@@ -4,6 +4,7 @@ import '@fontsource-variable/onest/wght.css';
 import './style.css';
 import { places, months, monthsGenitive, knownDays, type Place } from './data';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
+import { photos } from './photos';
 
 interface Country { name: string; iso: string; places: Place[]; months: number[]; }
 
@@ -149,9 +150,8 @@ const map = L.map(mapElement, {
   maxZoom: 19,
   zoomSnap: 0.25,
   zoomDelta: 1,
-  maxBounds: [[-85, -540], [85, 540]],
+  maxBounds: [[-85, -900], [85, 900]],
   maxBoundsViscosity: 0.8,
-  worldCopyJump: true,
   zoomControl: false,
 });
 L.control.zoom({ position: 'bottomright', zoomInTitle: 'Приблизить', zoomOutTitle: 'Отдалить' }).addTo(map);
@@ -161,8 +161,21 @@ let overview = true;
 
 const message = document.querySelector<HTMLDivElement>('#map-message')!;
 let tileLoaded = false;
-L.tileLayer(import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+const tileUrl = import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+// A coarse world underneath: without it, points sit on what looks like open sea until the detailed tiles arrive.
+// It loads one screen ahead on every side, so a quick swipe does not outrun it.
+const WorldLayer = L.TileLayer.extend({
+  _getTiledPixelBounds(this: L.TileLayer, center: L.LatLng) {
+    const bounds: L.Bounds = (L.TileLayer.prototype as any)._getTiledPixelBounds.call(this, center);
+    const size = bounds.getSize();
+    return L.bounds(bounds.min!.subtract(size), bounds.max!.add(size));
+  },
+}) as unknown as new (url: string, options: L.TileLayerOptions) => L.TileLayer;
+new WorldLayer(tileUrl, { minNativeZoom: 2, maxNativeZoom: 2, maxZoom: 8, keepBuffer: 8, updateWhenIdle: false, zIndex: 0 }).addTo(map);
+L.tileLayer(tileUrl, {
   maxZoom: 19,
+  keepBuffer: 4,
+  updateWhenIdle: false,
   attribution: import.meta.env.VITE_OSM_TILE_ATTRIBUTION || '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
 })
   .on('tileload', () => { tileLoaded = true; message.hidden = true; })
@@ -172,7 +185,7 @@ L.tileLayer(import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org
 // Source stores longitude first; Leaflet expects latitude first.
 const latLng = (place: Place): [number, number] => [place.coords[1], place.coords[0]];
 
-// The base map repeats sideways, so every point is drawn on the neighbouring copies of the world too.
+// The base map repeats sideways, so every point is drawn on every copy within maxBounds.
 const markers = new Map<string, L.Marker[]>();
 for (const place of places) {
   const tooltip = document.createElement('span');
@@ -180,7 +193,7 @@ for (const place of places) {
   name.textContent = place.name;
   tooltip.append(name, placeDates(place));
   const [lat, lng] = latLng(place);
-  markers.set(place.id, [-360, 0, 360].map(shift => L.marker([lat, lng + shift], {
+  markers.set(place.id, [-720, -360, 0, 360, 720].map(shift => L.marker([lat, lng + shift], {
     icon: L.divIcon({ className: 'travel-pin', iconSize: [28, 28], tooltipAnchor: [0, -8] }),
     keyboard: false, // The list tab offers the same actions to the keyboard.
     riseOnHover: true,
@@ -232,6 +245,51 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, te
 
 const noteDate = new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+/** Photos of a post in one row that scrolls sideways. */
+function gallery(id: number, name: string) {
+  const list = photos[id];
+  const wrap = el('div', 'gallery');
+  const strip = el('div', 'gallery-strip');
+  strip.tabIndex = 0;
+  strip.setAttribute('role', 'group');
+  strip.setAttribute('aria-label', `Фотографии из поста: ${plural(list.length, 'фото', 'фото', 'фото')}`);
+  list.forEach(([photo, width, height], i) => {
+    const img = el('img', '');
+    img.width = width;
+    img.height = height;
+    img.loading = i < 2 ? 'eager' : 'lazy';
+    img.decoding = 'async';
+    img.draggable = false;
+    img.style.aspectRatio = `${width} / ${height}`;
+    img.alt = `${name}, фото ${i + 1} из ${list.length}`;
+    img.src = `./photos/${photo}.webp`;
+    strip.append(img);
+  });
+  wrap.append(strip);
+  if (list.length > 1) {
+    const step = (direction: number) => {
+      const button = el('button', `gallery-step ${direction < 0 ? 'is-prev' : 'is-next'}`);
+      button.type = 'button';
+      button.setAttribute('aria-label', direction < 0 ? 'Предыдущие фото' : 'Следующие фото');
+      button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      button.addEventListener('click', () =>
+        strip.scrollBy({ left: direction * strip.clientWidth * 0.8, behavior: calm.matches ? 'auto' : 'smooth' }));
+      return button;
+    };
+    const prev = step(-1);
+    const next = step(1);
+    const update = () => {
+      prev.hidden = strip.scrollLeft < 8;
+      next.hidden = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8;
+    };
+    strip.addEventListener('scroll', update, { passive: true });
+    prev.hidden = true;
+    wrap.append(prev, next);
+    requestAnimationFrame(update);
+  }
+  return wrap;
+}
+
 function fillCard(place: Place) {
   const country = byIso.get(place.iso)!;
   const title = el('h2', 'card-title', place.name);
@@ -249,7 +307,9 @@ function fillCard(place: Place) {
     const note = notes[id];
     const block = el('article', 'note');
     const about = own ? 'Из канала' : 'Из канала, о стране';
-    block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`), el('p', 'note-text', note.text));
+    block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`));
+    if (photos[id]) block.append(gallery(id, own ? place.name : country.name));
+    block.append(el('p', 'note-text', note.text));
     if (channelUrl) {
       const link = el('a', 'note-link', 'Открыть пост в Telegram');
       link.href = `${channelUrl}/${id}`;
