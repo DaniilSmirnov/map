@@ -3,13 +3,14 @@ import 'leaflet/dist/leaflet.css';
 import '@fontsource-variable/onest/wght.css';
 import './style.css';
 import { places, months, monthsGenitive, knownDays, type Place } from './data';
-import { channelUrl, notes, placeNotes, countryNotes } from './notes';
+import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 
 interface Country { name: string; iso: string; places: Place[]; months: number[]; }
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 app.innerHTML = `
   <header class="page-header">
+    <a id="channel" class="channel"><img id="avatar" src="./avatar.jpg" width="40" height="40" alt=""></a>
     <h1>Где же был Данечка?</h1>
     <div class="tabs" role="tablist" aria-label="Вид">
       <button id="tab-map" role="tab" type="button" aria-controls="view-map">Карта</button>
@@ -38,6 +39,19 @@ app.innerHTML = `
     <div class="card-footer"><button id="card-list" class="card-list" type="button">В список</button></div>
   </dialog>
 `;
+
+/* Channel: the current avatar comes straight from Telegram, the local copy is the fallback. */
+if (channelName) {
+  const channel = document.querySelector<HTMLAnchorElement>('#channel')!;
+  channel.href = channelUrl;
+  channel.target = '_blank';
+  channel.rel = 'noopener';
+  channel.title = 'Telegram-канал';
+  channel.setAttribute('aria-label', 'Telegram-канал');
+  const live = new Image();
+  live.addEventListener('load', () => { document.querySelector<HTMLImageElement>('#avatar')!.src = live.src; });
+  live.src = `https://t.me/i/userpic/320/${channelName}.jpg`;
+}
 
 /* Theme: follows the system until the visitor picks the opposite one. */
 const themeKey = 'travel-atlas-theme';
