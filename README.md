@@ -12,11 +12,21 @@ npm run dev
 ## Сборка
 
 ```sh
-npm run build:pages
+npm run build
 npm run preview
 ```
 
-Статическая сборка создаётся в `dist/` и копируется в `docs/`. Для GitHub Pages выберите Deploy from a branch → main → /docs. После изменений обновляйте `docs/` командой `npm run build:pages` и коммитьте результат. Относительные пути подходят для GitHub Pages `/map/`.
+Статическая сборка создаётся в `dist/`. Vite использует относительные пути, поэтому сайт работает и по адресу `/map/`.
+
+## GitHub Pages
+
+1. В [Settings → Pages](https://github.com/DaniilSmirnov/map/settings/pages) выберите **Source: GitHub Actions**.
+2. Workflow `Build and deploy GitHub Pages` автоматически собирает и публикует `dist/` при каждом push в `main`. Для pull request выполняется только проверка TypeScript и сборка.
+3. При необходимости запустите workflow вручную в [Actions](https://github.com/DaniilSmirnov/map/actions), выбрав ветку `main`.
+
+Адрес сайта: https://daniilsmirnov.github.io/map/.
+
+Папку `docs/` и команду `npm run build:pages` оставили для совместимости с прежней публикацией из ветки. При публикации через Actions обновлять `docs/` и коммитить сгенерированные файлы не нужно.
 
 ## Данные
 
