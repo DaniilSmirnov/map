@@ -2,9 +2,10 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import '@fontsource-variable/onest/wght.css';
 import './style.css';
-import { places, months, monthsGenitive, knownDays, type Place } from './data';
+import { places, months, monthsGenitive, knownDays, type Place, type Region } from './data';
+import { initJourney } from './routes';
+import { stopDates } from './journey';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
-import { photos } from './photos';
 
 interface Country { name: string; iso: string; places: Place[]; months: number[]; }
 
@@ -112,6 +113,8 @@ function monthRanges(list: number[]) {
 
 /** Exact days where they are known, otherwise only the month. */
 function placeDates(place: Place) {
+  const dates=(stopDates[place.id]||[]).filter(d=>!d.uncertain);
+  if(dates.length) return dates.map(d=>d.label).join('; ');
   const known = knownDays[place.id];
   if (!known) return monthRanges(place.months);
   return place.months.map(month => {
@@ -124,7 +127,7 @@ const firstVisit = (place: Place) => place.months[0] * 100 + (knownDays[place.id
 
 /* Countries in the order they were first visited, places inside in the same order. */
 const byIso = new Map<string, Country>();
-for (const place of [...places].sort((a, b) => firstVisit(a) - firstVisit(b))) {
+for (const place of places.filter(p=>p.id!=='grodno').sort((a, b) => firstVisit(a) - firstVisit(b))) {
   const country = byIso.get(place.iso) ?? { name: place.country, iso: place.iso, places: [], months: [] };
   country.places.push(place);
   byIso.set(place.iso, country);
@@ -137,7 +140,7 @@ countries.forEach(country => {
 });
 
 document.querySelector('#summary')!.textContent =
-  `2026 год. ${plural(countries.length, 'страна', 'страны', 'стран')}, ${plural(places.length, 'место', 'места', 'мест')}`;
+  `2026 год. ${plural(countries.length, 'страна', 'страны', 'стран')}, ${plural(places.filter(p=>p.id!=='grodno').length, 'место', 'места', 'мест')}`;
 
 /* Map */
 const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -158,12 +161,14 @@ L.control.zoom({ position: 'bottomright', zoomInTitle: 'Приблизить', z
 map.attributionControl.setPrefix(false).setPosition('bottomleft');
 // True while the map shows every place and should stay fitted to the window.
 let overview = true;
+let activeMonth=0;
+let activeRegion: Region|'all'='all';
+let journey: ReturnType<typeof initJourney>|undefined;
+let visiblePlaces=places.filter(p=>p.id!=='grodno');
 
 const message = document.querySelector<HTMLDivElement>('#map-message')!;
 let tileLoaded = false;
 const tileUrl = import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-// A coarse world underneath: without it, points sit on what looks like open sea until the detailed tiles arrive.
-// It loads one screen ahead on every side, so a quick swipe does not outrun it.
 const WorldLayer = L.TileLayer.extend({
   _getTiledPixelBounds(this: L.TileLayer, center: L.LatLng) {
     const bounds: L.Bounds = (L.TileLayer.prototype as any)._getTiledPixelBounds.call(this, center);
@@ -185,7 +190,7 @@ L.tileLayer(tileUrl, {
 // Source stores longitude first; Leaflet expects latitude first.
 const latLng = (place: Place): [number, number] => [place.coords[1], place.coords[0]];
 
-// The base map repeats sideways, so every point is drawn on every copy within maxBounds.
+// The base map repeats sideways, so every point is drawn on the neighbouring copies of the world too.
 const markers = new Map<string, L.Marker[]>();
 for (const place of places) {
   const tooltip = document.createElement('span');
@@ -204,11 +209,13 @@ for (const place of places) {
 
 function fitAll(animate: boolean) {
   if (!mapElement.clientWidth) return; // The map tab is hidden.
-  const bounds = L.latLngBounds(places.map(latLng));
-  const options: L.FitBoundsOptions = { padding: [32, 40], duration: 0.8 };
+  const bounds = L.latLngBounds(visiblePlaces.map(latLng));
+  if(journey?.bounds().isValid()) bounds.extend(journey.bounds());
+  if(!bounds.isValid()) return;
+  const options: L.FitBoundsOptions = { paddingTopLeft:[32,40],paddingBottomRight:[window.innerWidth>720&&!document.querySelector<HTMLElement>('#route-panel')?.hidden?400:32,40], duration: 0.8 };
   // Zooming out further would only repeat the world.
   map.options.minZoom = 0;
-  map.setMinZoom(map.getBoundsZoom(bounds, false, L.point(64, 80)));
+  map.setMinZoom(map.getBoundsZoom(bounds, false, L.point(window.innerWidth>720&&!document.querySelector<HTMLElement>('#route-panel')?.hidden?432:64,80)));
   if (animate && !calm.matches) map.flyToBounds(bounds, options);
   else map.fitBounds(bounds, { ...options, animate: false });
   overview = true;
@@ -245,51 +252,6 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, te
 
 const noteDate = new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
-/** Photos of a post in one row that scrolls sideways. */
-function gallery(id: number, name: string) {
-  const list = photos[id];
-  const wrap = el('div', 'gallery');
-  const strip = el('div', 'gallery-strip');
-  strip.tabIndex = 0;
-  strip.setAttribute('role', 'group');
-  strip.setAttribute('aria-label', `Фотографии из поста: ${plural(list.length, 'фото', 'фото', 'фото')}`);
-  list.forEach(([photo, width, height], i) => {
-    const img = el('img', '');
-    img.width = width;
-    img.height = height;
-    img.loading = i < 2 ? 'eager' : 'lazy';
-    img.decoding = 'async';
-    img.draggable = false;
-    img.style.aspectRatio = `${width} / ${height}`;
-    img.alt = `${name}, фото ${i + 1} из ${list.length}`;
-    img.src = `./photos/${photo}.webp`;
-    strip.append(img);
-  });
-  wrap.append(strip);
-  if (list.length > 1) {
-    const step = (direction: number) => {
-      const button = el('button', `gallery-step ${direction < 0 ? 'is-prev' : 'is-next'}`);
-      button.type = 'button';
-      button.setAttribute('aria-label', direction < 0 ? 'Предыдущие фото' : 'Следующие фото');
-      button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-      button.addEventListener('click', () =>
-        strip.scrollBy({ left: direction * strip.clientWidth * 0.8, behavior: calm.matches ? 'auto' : 'smooth' }));
-      return button;
-    };
-    const prev = step(-1);
-    const next = step(1);
-    const update = () => {
-      prev.hidden = strip.scrollLeft < 8;
-      next.hidden = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8;
-    };
-    strip.addEventListener('scroll', update, { passive: true });
-    prev.hidden = true;
-    wrap.append(prev, next);
-    requestAnimationFrame(update);
-  }
-  return wrap;
-}
-
 function fillCard(place: Place) {
   const country = byIso.get(place.iso)!;
   const title = el('h2', 'card-title', place.name);
@@ -302,14 +264,17 @@ function fillCard(place: Place) {
   );
   cardBody.replaceChildren(title, el('p', 'card-dates', placeDates(place)), facts);
 
+  const evidence=el('section','note route-evidence');
+  evidence.append(el('p','note-date','Как восстановлено место'),el('p','',place.detail));
+  for(const d of stopDates[place.id]||[]) evidence.append(el('p','route-source',d.source+(d.uncertain?' · требует перепроверки':'')));
+  evidence.append(el('p','route-source',place.coordinateAccuracy==='landmark'?'Координата достопримечательности из вашей карты поездки. Это не GPS-точка камеры.':'Маркер ориентировочный: центр города или туристического района.'));
+  cardBody.append(evidence);
   const own = placeNotes[place.id];
   for (const id of own ?? countryNotes[place.iso] ?? []) {
     const note = notes[id];
     const block = el('article', 'note');
     const about = own ? 'Из канала' : 'Из канала, о стране';
-    block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`));
-    if (photos[id]) block.append(gallery(id, own ? place.name : country.name));
-    block.append(el('p', 'note-text', note.text));
+    block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`), el('p', 'note-text', note.text));
     if (channelUrl) {
       const link = el('a', 'note-link', 'Открыть пост в Telegram');
       link.href = `${channelUrl}/${id}`;
@@ -337,6 +302,7 @@ function fillCard(place: Place) {
 
 function openCard(place: Place, copyLng?: number) {
   window.clearTimeout(closing);
+  if(journey && !visiblePlaces.some(p=>p.id===place.id)) {activeMonth=0;activeRegion='all';journey.reset();applyRouteFilters();}
   markActive(place);
   fillCard(place);
   focusOn(place, copyLng);
@@ -359,7 +325,7 @@ function closeCard(then?: () => void) {
 
 function markActive(place: Place | null) {
   const toggle = (p: Place, active: boolean) =>
-    markers.get(p.id)!.forEach(marker => marker.getElement()!.classList.toggle('is-active', active));
+    markers.get(p.id)?.forEach(marker => marker.getElement()?.classList.toggle('is-active', active));
   if (cardPlace) toggle(cardPlace, false);
   cardPlace = place;
   if (place) toggle(place, true);
@@ -471,5 +437,18 @@ function leaveOverview() {
   showAll.hidden = false;
 }
 
+function applyRouteFilters() {
+  if(!journey) return;
+  visiblePlaces=places.filter(p=>(!activeMonth||p.months.includes(activeMonth))&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
+  const ids=new Set(visiblePlaces.map(p=>p.id));
+  for(const [id,copies] of markers) for(const marker of copies) {if(ids.has(id)){if(!map.hasLayer(marker))marker.addTo(map);}else if(map.hasLayer(marker))map.removeLayer(marker);}
+  journey.update(activeMonth,activeRegion);fitAll(false);
+}
+journey=initJourney(map,p=>openCard(p),reset=>{
+  if(reset){activeMonth=0;activeRegion='all';}
+  else {activeMonth=Number(document.querySelector<HTMLSelectElement>('#month-filter')!.value);activeRegion=document.querySelector<HTMLSelectElement>('#region-filter')!.value as Region|'all';}
+  applyRouteFilters();
+});
+applyRouteFilters();
 showTab(location.hash === '#list' ? 'list' : 'map');
 new ResizeObserver(resizeMap).observe(mapElement);

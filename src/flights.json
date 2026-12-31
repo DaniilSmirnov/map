@@ -1,0 +1,512 @@
+[
+  {
+    "id": "flight-01",
+    "date": "2026-01-02",
+    "from": "LCA",
+    "to": "SOF",
+    "flight": "WZZ4438",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-02T23:05",
+    "scheduledArrival": "2026-01-03T01:30"
+  },
+  {
+    "id": "flight-02",
+    "date": "2026-01-03",
+    "from": "SOF",
+    "to": "BER",
+    "flight": "RYR8841",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-03T09:45",
+    "scheduledArrival": "2026-01-03T11:00"
+  },
+  {
+    "id": "flight-03",
+    "date": "2026-01-06",
+    "from": "BER",
+    "to": "OTP",
+    "flight": "WMT3110",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-06T16:30",
+    "scheduledArrival": "2026-01-06T19:40"
+  },
+  {
+    "id": "flight-04",
+    "date": "2026-01-07",
+    "from": "OTP",
+    "to": "BEG",
+    "flight": "ASL103",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-07T16:05",
+    "scheduledArrival": "2026-01-07T16:35"
+  },
+  {
+    "id": "flight-05",
+    "date": "2026-01-08",
+    "from": "BEG",
+    "to": "ESB",
+    "flight": "TKJ508",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-08T14:00",
+    "scheduledArrival": "2026-01-08T18:00"
+  },
+  {
+    "id": "flight-06",
+    "date": "2026-01-08",
+    "from": "ESB",
+    "to": "AYT",
+    "flight": "TKJ4008",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-08T19:35",
+    "scheduledArrival": "2026-01-08T20:45"
+  },
+  {
+    "id": "flight-07",
+    "date": "2026-01-11",
+    "from": "AYT",
+    "to": "SAW",
+    "flight": "TKJ3037",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-11T21:05",
+    "scheduledArrival": "2026-01-11T22:25"
+  },
+  {
+    "id": "flight-08",
+    "date": "2026-01-12",
+    "from": "SAW",
+    "to": "LED",
+    "flight": "TKJ293",
+    "canceled": false,
+    "scheduledDeparture": "2026-01-12T00:45",
+    "scheduledArrival": "2026-01-12T04:45"
+  },
+  {
+    "id": "flight-09",
+    "date": "2026-02-21",
+    "from": "LED",
+    "to": "SKD",
+    "flight": "QNT742",
+    "canceled": false,
+    "scheduledDeparture": "2026-02-21T01:50",
+    "scheduledArrival": "2026-02-21T08:25"
+  },
+  {
+    "id": "flight-10",
+    "date": "2026-02-23",
+    "from": "SKD",
+    "to": "LED",
+    "flight": "UTA882",
+    "canceled": false,
+    "scheduledDeparture": "2026-02-23T19:10",
+    "scheduledArrival": "2026-02-23T22:10"
+  },
+  {
+    "id": "flight-11",
+    "date": "2026-03-05",
+    "from": "SVO",
+    "to": "IST",
+    "flight": "AFL2138",
+    "canceled": false,
+    "scheduledDeparture": "2026-03-05T18:15",
+    "scheduledArrival": "2026-03-05T23:30"
+  },
+  {
+    "id": "flight-12",
+    "date": "2026-03-09",
+    "from": "IST",
+    "to": "LED",
+    "flight": "THY401",
+    "canceled": false,
+    "scheduledDeparture": "2026-03-09T09:10",
+    "scheduledArrival": "2026-03-09T13:00"
+  },
+  {
+    "id": "flight-13",
+    "date": "2026-04-26",
+    "from": "LED",
+    "to": "VKO",
+    "flight": "AFL6009",
+    "canceled": false,
+    "scheduledDeparture": "2026-04-26T11:00",
+    "scheduledArrival": "2026-04-26T12:35"
+  },
+  {
+    "id": "flight-14",
+    "date": "2026-04-29",
+    "from": "SVO",
+    "to": "ALA",
+    "flight": "AFL1940",
+    "canceled": false,
+    "scheduledDeparture": "2026-04-29T22:55",
+    "scheduledArrival": "2026-04-30T05:15"
+  },
+  {
+    "id": "flight-15",
+    "date": "2026-05-08",
+    "from": "KGF",
+    "to": "ALA",
+    "flight": "AFE7124",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-08T23:50",
+    "scheduledArrival": "2026-05-09T01:25"
+  },
+  {
+    "id": "flight-16",
+    "date": "2026-05-09",
+    "from": "ALA",
+    "to": "KUL",
+    "flight": "XAX601",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-09T19:00",
+    "scheduledArrival": "2026-05-10T06:10"
+  },
+  {
+    "id": "flight-17",
+    "date": "2026-05-10",
+    "from": "KUL",
+    "to": "DAD",
+    "flight": "AXM642",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-10T09:15",
+    "scheduledArrival": "2026-05-10T10:50"
+  },
+  {
+    "id": "flight-18",
+    "date": "2026-05-14",
+    "from": "DAD",
+    "to": "HAN",
+    "flight": "HVN6070",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-14T20:25",
+    "scheduledArrival": "2026-05-14T21:55"
+  },
+  {
+    "id": "flight-19",
+    "date": "2026-05-22",
+    "from": "HAN",
+    "to": "TFU",
+    "flight": "CSC3906",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-22T09:00",
+    "scheduledArrival": "2026-05-22T11:50"
+  },
+  {
+    "id": "flight-20",
+    "date": "2026-05-24",
+    "from": "TFU",
+    "to": "LED",
+    "flight": "CSC3815",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-24T17:15",
+    "scheduledArrival": "2026-05-24T20:30"
+  },
+  {
+    "id": "flight-21",
+    "date": "2026-05-29",
+    "from": "LED",
+    "to": "VKO",
+    "flight": "AFL6009",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-29T11:00",
+    "scheduledArrival": "2026-05-29T12:40"
+  },
+  {
+    "id": "flight-22",
+    "date": "2026-05-31",
+    "from": "VKO",
+    "to": "LED",
+    "flight": "AFL6180",
+    "canceled": false,
+    "scheduledDeparture": "2026-05-31T20:30",
+    "scheduledArrival": "2026-05-31T21:55"
+  },
+  {
+    "id": "flight-23",
+    "date": "2026-06-12",
+    "from": "LED",
+    "to": "KGD",
+    "flight": "AFL6329",
+    "canceled": false,
+    "scheduledDeparture": "2026-06-12T16:50",
+    "scheduledArrival": "2026-06-12T17:40"
+  },
+  {
+    "id": "flight-24",
+    "date": "2026-06-13",
+    "from": "KGD",
+    "to": "LED",
+    "flight": "SDM6324",
+    "canceled": false,
+    "scheduledDeparture": "2026-06-13T10:25",
+    "scheduledArrival": "2026-06-13T13:20"
+  },
+  {
+    "id": "flight-25",
+    "date": "2026-06-20",
+    "from": "SVO",
+    "to": "PKX",
+    "flight": "CES2076",
+    "canceled": false,
+    "scheduledDeparture": "2026-06-20T17:15",
+    "scheduledArrival": "2026-06-21T05:30"
+  },
+  {
+    "id": "flight-26",
+    "date": "2026-06-21",
+    "from": "PKX",
+    "to": "HND",
+    "flight": "CES789",
+    "canceled": false,
+    "scheduledDeparture": "2026-06-21T11:20",
+    "scheduledArrival": "2026-06-21T16:00"
+  },
+  {
+    "id": "flight-27",
+    "date": "2026-06-26",
+    "from": "KIX",
+    "to": "HNL",
+    "flight": "ASA7594",
+    "canceled": false,
+    "scheduledDeparture": "2026-06-26T22:00",
+    "scheduledArrival": "2026-06-26T11:00"
+  },
+  {
+    "id": "flight-28",
+    "date": "2026-06-29",
+    "from": "HNL",
+    "to": "BUR",
+    "flight": "ASA1452",
+    "canceled": false,
+    "scheduledDeparture": "2026-06-29T10:31",
+    "scheduledArrival": "2026-06-29T19:03"
+  },
+  {
+    "id": "flight-29",
+    "date": "2026-07-05",
+    "from": "LAX",
+    "to": "MIA",
+    "flight": "AAL138",
+    "canceled": false,
+    "scheduledDeparture": "2026-07-05T23:59",
+    "scheduledArrival": "2026-07-06T08:09"
+  },
+  {
+    "id": "flight-30",
+    "date": "2026-07-07",
+    "from": "MIA",
+    "to": "LGA",
+    "flight": "DAL2300",
+    "canceled": false,
+    "scheduledDeparture": "2026-07-07T19:40",
+    "scheduledArrival": "2026-07-07T22:59"
+  },
+  {
+    "id": "flight-31",
+    "date": "2026-07-10",
+    "from": "JFK",
+    "to": "TAS",
+    "flight": "UZB102",
+    "canceled": false,
+    "scheduledDeparture": "2026-07-10T12:55",
+    "scheduledArrival": "2026-07-11T09:55"
+  },
+  {
+    "id": "flight-32",
+    "date": "2026-07-12",
+    "from": "TAS",
+    "to": "LED",
+    "flight": "UZB633",
+    "canceled": false,
+    "scheduledDeparture": "2026-07-12T08:30",
+    "scheduledArrival": "2026-07-12T11:40"
+  },
+  {
+    "id": "flight-33",
+    "date": "2026-08-09",
+    "from": "LED",
+    "to": "SAW",
+    "flight": "TKJ294",
+    "canceled": false,
+    "scheduledDeparture": "2026-08-09T06:20",
+    "scheduledArrival": "2026-08-09T10:15"
+  },
+  {
+    "id": "flight-34",
+    "date": "2026-08-09",
+    "from": "SAW",
+    "to": "BEG",
+    "flight": "TKJ113",
+    "canceled": false,
+    "scheduledDeparture": "2026-08-09T12:50",
+    "scheduledArrival": "2026-08-09T13:45"
+  },
+  {
+    "id": "flight-35",
+    "date": "2026-08-15",
+    "from": "BEG",
+    "to": "TIA",
+    "flight": "ASL166",
+    "canceled": false,
+    "scheduledDeparture": "2026-08-15T00:45",
+    "scheduledArrival": "2026-08-15T02:05"
+  },
+  {
+    "id": "flight-36",
+    "date": "2026-08-16",
+    "from": "TIA",
+    "to": "SAW",
+    "flight": "PGT288",
+    "canceled": false,
+    "scheduledDeparture": "2026-08-16T17:15",
+    "scheduledArrival": "2026-08-16T19:50"
+  },
+  {
+    "id": "flight-37",
+    "date": "2026-08-16",
+    "from": "SAW",
+    "to": "LED",
+    "flight": "PGT398",
+    "canceled": false,
+    "scheduledDeparture": "2026-08-16T22:00",
+    "scheduledArrival": "2026-08-17T01:45"
+  },
+  {
+    "id": "flight-38",
+    "date": "2026-09-06",
+    "from": "LED",
+    "to": "KUF",
+    "flight": "AFL6231",
+    "canceled": false,
+    "scheduledDeparture": "2026-09-06T11:55",
+    "scheduledArrival": "2026-09-06T15:15"
+  },
+  {
+    "id": "flight-39",
+    "date": "2026-09-10",
+    "from": "KUF",
+    "to": "LED",
+    "flight": "AUL582",
+    "canceled": false,
+    "scheduledDeparture": "2026-09-10T22:10",
+    "scheduledArrival": "2026-09-10T23:30"
+  },
+  {
+    "id": "flight-40",
+    "date": "2026-09-18",
+    "from": "VKO",
+    "to": "SAW",
+    "flight": "TKJ278",
+    "canceled": false,
+    "scheduledDeparture": "2026-09-18T05:55",
+    "scheduledArrival": "2026-09-18T10:10"
+  },
+  {
+    "id": "flight-41",
+    "date": "2026-09-18",
+    "from": "SAW",
+    "to": "BEG",
+    "flight": "TKJ113",
+    "canceled": false,
+    "scheduledDeparture": "2026-09-18T12:50",
+    "scheduledArrival": "2026-09-18T13:45"
+  },
+  {
+    "id": "flight-42",
+    "date": "2026-09-25",
+    "from": "BEG",
+    "to": "TIV",
+    "flight": "MNE153",
+    "canceled": false,
+    "scheduledDeparture": "2026-09-25T17:40",
+    "scheduledArrival": "2026-09-25T18:30"
+  },
+  {
+    "id": "flight-43",
+    "date": "2026-09-27",
+    "from": "TIV",
+    "to": "BEG",
+    "flight": "ASL681",
+    "canceled": false,
+    "scheduledDeparture": "2026-09-27T08:25",
+    "scheduledArrival": "2026-09-27T09:20"
+  },
+  {
+    "id": "flight-44",
+    "date": "2026-11-07",
+    "from": "BEG",
+    "to": "INI",
+    "flight": "ASL1106",
+    "canceled": false,
+    "scheduledDeparture": "2026-11-07T00:40",
+    "scheduledArrival": "2026-11-07T01:25"
+  },
+  {
+    "id": "flight-45",
+    "date": "2026-11-08",
+    "from": "INI",
+    "to": "BEG",
+    "flight": "ASL1101",
+    "canceled": false,
+    "scheduledDeparture": "2026-11-08T11:10",
+    "scheduledArrival": "2026-11-08T12:00"
+  },
+  {
+    "id": "flight-46",
+    "date": "2026-11-20",
+    "from": "BEG",
+    "to": "SKP",
+    "flight": "ASL792",
+    "canceled": false,
+    "scheduledDeparture": "2026-11-20T13:20",
+    "scheduledArrival": "2026-11-20T14:35"
+  },
+  {
+    "id": "flight-47",
+    "date": "2026-11-21",
+    "from": "SKP",
+    "to": "BEG",
+    "flight": "ASL793",
+    "canceled": false,
+    "scheduledDeparture": "2026-11-21T15:10",
+    "scheduledArrival": "2026-11-21T16:20"
+  },
+  {
+    "id": "flight-48",
+    "date": "2026-12-06",
+    "from": "BEG",
+    "to": "IST",
+    "flight": "THY1084",
+    "canceled": false,
+    "scheduledDeparture": "2026-12-06T20:20",
+    "scheduledArrival": "2026-12-07T00:10"
+  },
+  {
+    "id": "flight-49",
+    "date": "2026-12-07",
+    "from": "IST",
+    "to": "CPT",
+    "flight": "THY44",
+    "canceled": false,
+    "scheduledDeparture": "2026-12-07T02:00",
+    "scheduledArrival": "2026-12-07T12:05"
+  },
+  {
+    "id": "flight-50",
+    "date": "2026-12-30",
+    "from": "CPT",
+    "to": "IST",
+    "flight": "THY47",
+    "canceled": false,
+    "scheduledDeparture": "2026-12-30T00:55",
+    "scheduledArrival": "2026-12-30T13:10"
+  },
+  {
+    "id": "flight-51",
+    "date": "2026-12-30",
+    "from": "IST",
+    "to": "BEG",
+    "flight": "THY1079",
+    "canceled": false,
+    "scheduledDeparture": "2026-12-30T14:55",
+    "scheduledArrival": "2026-12-30T14:40"
+  }
+]

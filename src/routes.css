@@ -1,0 +1,80 @@
+/* Route explorer overlays the map; country tabs, cards and channel styling stay in style.css. */
+:root { --surface:var(--bg); --surface-raised:var(--bg); --border:var(--line); --subtle:color-mix(in srgb,var(--text) 5%,var(--bg)); --accent-strong:var(--accent-text); --accent-soft:color-mix(in srgb,var(--accent) 8%,var(--bg)); --marker:var(--accent); }
+.route-panel { position:absolute;right:16px;top:16px;z-index:900;width:350px;max-height:calc(100% - 70px);overflow:auto;overscroll-behavior:contain;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:17px 16px;box-shadow:0 4px 25px #0002;scrollbar-width:thin; }
+.route-panel-heading { display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px; }
+.route-panel-heading h2 { font-size:18px;font-weight:600;letter-spacing:-.03em; }
+.route-panel-heading button { width:30px;height:30px;color:var(--muted);font-size:25px; }
+.route-filters { display:grid;grid-template-columns:1fr 1fr;gap:10px; }
+.route-filters label { font-size:11px;color:var(--muted);display:grid;gap:5px; }
+.route-panel select { min-width:0;font:inherit;color:var(--text);background:var(--subtle);border:1px solid var(--line);border-radius:7px;padding:8px; }
+.route-filters select { width:100%;font-size:12px; }
+.route-filters button { grid-column:1/-1;justify-self:end;font-size:11px;color:var(--accent-text); }
+.route-toggle-button { position:absolute;z-index:900;left:16px;top:16px;padding:11px 16px;background:var(--bg);border-radius:10px;font-size:14px;box-shadow:0 1px 8px #0001; }
+.show-all { left:140px;right:auto; }
+.route-panel h3 { margin:0; }
+.journey-strip { padding:12px 18px; border-bottom:1px solid var(--border); display:flex; flex-wrap:wrap; align-items:center; gap:12px 22px; }
+.trip-filter { display:flex; flex:1; align-items:center; gap:10px; min-width:220px; }
+.trip-filter > span { font-size:12px; color:var(--muted); }
+.trip-filter select { min-width:0; width:100%; max-width:340px; border:1px solid var(--border); border-radius:8px; background:var(--subtle); padding:8px 10px; font-size:13px; }
+.layer-switches { display:flex; flex-wrap:wrap; align-items:center; gap:14px; }
+.layer-switches label { display:flex; align-items:center; gap:5px; font-size:11px; color:var(--muted); cursor:pointer; min-height:25px; }
+.layer-switches input { accent-color:var(--accent-strong); width:13px; height:13px; margin:0 2px 0 0; }
+.line-key { display:block; width:19px; height:0; border-top:2px solid #3c85bd; }
+.ground-key { border-color:#218b78; border-top-style:dashed; }
+.airport-key { display:block; width:8px; height:8px; background:#5882ac; transform:rotate(45deg); }
+.map-route-footer { display:flex; justify-content:space-between; gap:5px 15px; padding:10px 17px; flex-wrap:wrap; border-top:1px solid var(--border); color:var(--muted); font-size:10px; line-height:1.5; }
+.map-route-footer span:first-child { color:var(--accent-strong); font-weight:650; }
+.airport-pin { display:grid !important; place-items:center; }
+.airport-pin span { width:10px; height:10px; transform:rotate(45deg); border:2px solid var(--surface); background:#3979ac; box-shadow:0 0 0 1px #3979ac; }
+.transfer-pin span { background:var(--surface); border-color:#7b70ac; box-shadow:0 0 0 1px #7b70ac; }
+.itinerary-section { margin-top:22px; padding-top:20px; border-top:1px solid var(--border); }
+.itinerary-heading { display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+.route-panel .itinerary-heading h2 { margin:0; font-size:20px; }
+.itinerary-heading > span { font-size:11px; color:var(--muted); text-align:right; }
+.itinerary-tabs { display:flex; margin-top:13px; padding:3px; border-radius:10px; background:var(--subtle); border:1px solid var(--border); gap:4px; }
+.itinerary-tabs button { width:50%; background:transparent; border:1px solid transparent; border-radius:7px; padding:7px; color:var(--muted); font-size:12px; font-weight:600; }
+.itinerary-tabs button[aria-pressed=true] { color:var(--accent-strong); background:var(--surface-raised); border-color:var(--border); }
+.itinerary-help { margin:11px 0; color:var(--muted); font-size:11px; line-height:1.55; }
+.itinerary-list { max-height:390px; overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:var(--border) transparent; padding-right:3px; }
+.timeline-month { font-size:11px; font-weight:650; padding:9px 0; color:var(--muted); position:sticky; top:0; background:var(--surface); z-index:1; }
+.timeline-item { display:flex; gap:9px; text-align:left; border:1px solid transparent; background:transparent; width:100%; padding:10px 6px; border-bottom:1px solid var(--border); border-radius:6px; }
+.timeline-item > span:last-child { min-width:0; }
+.timeline-symbol { display:grid; place-items:center; flex:0 0 21px; width:21px; height:23px; border-radius:5px; background:var(--subtle); font-size:15px; color:#3979ac; }
+.ground .timeline-symbol { color:var(--accent-strong); }
+.timeline-item time { display:block; font-size:11px; color:var(--muted); margin-bottom:4px; }
+.timeline-item strong,.timeline-place strong { display:block; font-size:12px; line-height:1.45; font-weight:650; }
+.timeline-meta { display:block; font-size:11px; color:var(--text); margin-top:3px; line-height:1.5; }
+.timeline-item small,.timeline-place small { display:block; font-size:10px; color:var(--muted); margin-top:3px; line-height:1.45; }
+.timeline-item:hover,.timeline-place:hover { background:var(--subtle); }
+.timeline-item[aria-pressed=true] { background:var(--accent-soft); border:1px solid var(--accent); }
+.timeline-place { display:flex; gap:10px; background:transparent; border:0; border-bottom:1px solid var(--border); text-align:left; padding:12px 4px; width:100%; }
+.timeline-place > span:last-child > span { display:block; font-size:11px; line-height:1.55; color:var(--muted); margin-top:4px; }
+.place-dot { flex:0 0 8px; width:8px; height:8px; background:var(--marker); border-radius:50%; margin-top:5px; }
+.itinerary-empty { padding:16px 4px; font-size:12px; line-height:1.6; color:var(--muted); }
+.quality-details { margin-top:13px; font-size:11px; line-height:1.6; color:var(--muted); }
+.quality-details summary { cursor:pointer; font-weight:600; color:var(--accent-strong); padding:5px 0; }
+.quality-details p { margin:8px 0; }
+.route-popup h3 { font-size:16px; line-height:1.35; margin:0 12px 8px 0; }
+.route-popup p { font-size:12px; line-height:1.6; margin:9px 0; }
+.route-popup .route-popup-date { font-weight:650; color:var(--accent-strong); }
+.route-popup small { display:block; font-size:10px; color:var(--muted); line-height:1.55; }
+.popup-detail { margin:12px 0 !important; color:var(--muted); font-size:12px; }
+.popup-source { display:block; color:var(--accent-strong); margin-bottom:10px; font-size:11px; }
+.popup-dates { border-top:1px solid var(--border); margin-top:8px; }
+.popup-dates p { margin:9px 0; line-height:1.45; }
+.popup-dates strong { font-size:12px; }
+.popup-dates small { display:block; color:var(--muted); font-size:10px; margin-top:3px; }
+
+.route-panel .journey-strip { padding:12px 0;gap:9px; }
+.route-panel .trip-filter { display:grid;gap:5px;min-width:100%; }
+.route-panel .trip-filter select { max-width:none;font-size:12px; }
+.route-panel .layer-switches { gap:5px 14px; }
+.route-panel .itinerary-section { padding-top:13px;margin-top:0; }
+.route-panel .map-route-footer { margin-top:14px;padding:10px 0 0; }
+.route-panel .itinerary-list { scrollbar-width:thin; }
+.leaflet-popup-content-wrapper,.leaflet-popup-tip { background:var(--bg);color:var(--text); }
+.leaflet-popup-close-button { color:var(--muted) !important; }
+@media(max-width:720px) { .route-panel { top:68px;right:12px;left:12px;width:auto;max-height:calc(100% - 100px);padding:14px; } .route-panel .itinerary-list { max-height:250px; } .route-panel .itinerary-heading h2 { font-size:17px; } .route-panel .quality-details { font-size:11px; } .timeline-item strong,.timeline-place strong { font-size:12px; } }
+
+.route-panel-heading { position:sticky;top:-17px;z-index:3;background:var(--bg);padding:5px 0 8px; }
+.route-source { margin-top:8px;font-size:12px;color:var(--muted);line-height:1.5; }

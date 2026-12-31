@@ -1,0 +1,156 @@
+import airportData from './airports.json';
+import flightData from './flights.json';
+import { places, type Region } from './data';
+
+export type Coordinates = [number, number]; // longitude, latitude
+export interface Airport { code: string; name: string; city: string; country: string; region: Region; coords: Coordinates; transferOnly: boolean }
+export interface Flight { id: string; date: string; from: string; to: string; flight: string; canceled: boolean; scheduledDeparture: string; scheduledArrival: string }
+export const airports: Record<string, Airport> = Object.fromEntries(Object.entries(airportData).map(([code,a])=>[code,{...a,region:a.region as Region,coords:[a.coords[0],a.coords[1]] as Coordinates}]));
+export const flights = flightData as Flight[];
+export interface StopDate { from: string; to?: string; label: string; source: string; uncertain?: boolean }
+// Flight windows are airport anchors; they do not imply an uninterrupted city stay.
+export const stopDates: Record<string, StopDate[]> = {
+  paphos: [{from:'2026-01-01',to:'2026-01-02',label:'Начало января · до вылета с Кипра',source:'Фото + вылет LCA 2 января'}],
+  'north-cyprus': [{from:'2026-01-01',to:'2026-01-02',label:'Начало января · день требует уточнения',source:'Подтверждено владельцем',uncertain:true}],
+  sofia: [{from:'2026-01-03',label:'3 января · между рейсами',source:'Фото + Flighty'}],
+  berlin: [{from:'2026-01-03',to:'2026-01-06',label:'3–6 января · границы по перелётам',source:'Flighty; фото 4 января'}],
+  bucharest: [{from:'2026-01-06',to:'2026-01-07',label:'6–7 января · границы по перелётам',source:'Фото + Flighty'}],
+  antalya: [{from:'2026-01-08',to:'2026-01-11',label:'8–11 января · границы по перелётам',source:'Flighty + подтверждение владельца'}],
+  samarkand: [{from:'2026-02-21',to:'2026-02-23',label:'21–23 февраля · границы по перелётам',source:'Фото + Flighty'}],
+  tashkent: [{from:'2026-02-01',to:'2026-02-28',label:'Февраль · требует перепроверки',source:'Предыдущее визуальное распознавание; в Flighty только Самарканд',uncertain:true},{from:'2026-07-11',to:'2026-07-12',label:'11–12 июля',source:'Фото + Flighty'}],
+  valaam: [{from:'2026-02-25',label:'25 февраля',source:'Дата узнаваемого снимка'}],
+  sortavala: [{from:'2026-02-25',label:'25 февраля',source:'Геометки фото и видео'}],
+  istanbul: [{from:'2026-03-05',to:'2026-03-09',label:'5–9 марта · границы по перелётам',source:'Flighty; геометки 6–8 марта'}],
+  minsk: [{from:'2026-04-04',label:'4 апреля, 11:40 · Красный костёл',source:'Повторно проверено в Фото'}],
+  mir: [{from:'2026-04-04',label:'4 апреля, 13:05 · Мирский замок',source:'Повторно проверено в Фото'}],
+  nesvizh: [{from:'2026-04-04',label:'4 апреля, 14:51 · дворец',source:'Повторно проверено в Фото'}],
+  kosava: [{from:'2026-04-04',label:'4 апреля, 18:07 · дворец Пусловских',source:'Повторно проверено в Фото'}],
+  bison: [{from:'2026-04-04',label:'4 апреля, 15:36 · скульптура зубра',source:'Повторно проверено в Фото + ваша карта поездки'}],
+  trinity: [{from:'2026-04-04',label:'4 апреля, 16:00 · Троицкий костёл',source:'Повторно проверено в Фото + ваша карта поездки'}],
+  grodno: [{from:'2026-04-03',to:'2026-04-04',label:'Апрель · город требует перепроверки',source:'Предыдущее визуальное распознавание',uncertain:true}],
+  almaty: [{from:'2026-04-30',label:'30 апреля · прилёт и горная серия',source:'Flighty + повторно просмотренная апрельская серия'},{from:'2026-05-09',label:'9 мая · аэропорт ALA',source:'Flighty; прочие майские фото без уточнённого дня'}],
+  karaganda: [{from:'2026-05-01',to:'2026-05-08',label:'Май · вылет 8 мая',source:'Фото + Flighty; день городских снимков не уточнён'}],
+  danang: [{from:'2026-05-10',to:'2026-05-14',label:'10–14 мая · границы по перелётам',source:'Фото + Flighty'}],
+  hanoi: [{from:'2026-05-14',to:'2026-05-22',label:'14–22 мая · границы по перелётам',source:'Фото + Flighty; в этом окне также поездки за город'}],
+  chengdu: [{from:'2026-05-22',to:'2026-05-24',label:'22–24 мая · границы по перелётам',source:'Фото + Flighty'}],
+  kaliningrad: [{from:'2026-06-12',to:'2026-06-13',label:'12–13 июня',source:'Фото + Flighty'}],
+  sovetsk: [{from:'2026-06-13',label:'13 июня',source:'Геометка фото'}],
+  tokyo: [{from:'2026-06-21',to:'2026-06-22',label:'Прилёт 21 июня · геометка 22 июня',source:'Flighty + геометки фото'}],
+  osaka: [{from:'2026-06-23',label:'23 июня',source:'Геометки фото'}],
+  nara: [{from:'2026-06-24',label:'24 июня',source:'Геометка фото'}],
+  kyoto: [{from:'2026-06-25',label:'25 июня',source:'Геометки фото'}],
+  oahu: [{from:'2026-06-26',to:'2026-06-29',label:'26–29 июня · границы по перелётам',source:'Flighty + фото; июль исключён'}],
+  la: [{from:'2026-06-29',to:'2026-07-05',label:'Калифорния 29 июня – 5 июля',source:'Фото + BUR/LAX; включает наземные поездки за пределы города'}],
+  yosemite: [{from:'2026-07-03',label:'3 июля',source:'Геометки фото'}],
+  miami: [{from:'2026-07-06',to:'2026-07-07',label:'6–7 июля',source:'Фото + Flighty'}],
+  nyc: [{from:'2026-07-07',to:'2026-07-10',label:'7–10 июля',source:'Фото + Flighty'}],
+  belgrade: [{from:'2026-08-13',label:'13 августа · Земун',source:'Геометка фото'},{from:'2026-10-03',to:'2026-12-06',label:'Октябрь–декабрь · повторные записи с выездами',source:'История местоположений; фото 10 октября'},{from:'2026-12-30',to:'2026-12-31',label:'30–31 декабря · возвращение',source:'Flighty + история местоположений'}],
+  tirana: [{from:'2026-08-15',to:'2026-08-16',label:'15–16 августа',source:'Flighty + геометки фото'}],
+  vsevolozhsk: [{from:'2026-08-17',label:'17 августа',source:'Геометки фото'}],
+  tivat: [{from:'2026-09-25',to:'2026-09-27',label:'25–27 сентября · границы по перелётам',source:'Фото + Flighty'}],
+  novisad: [{from:'2026-10-17',label:'17 октября · дневная поездка',source:'История: остановка в центре 11:31–15:53'}],
+  subotica: [{from:'2026-11-04',label:'4 ноября · дневная поездка',source:'История: центр 13:19–15:29 + фото'}],
+  nis: [{from:'2026-11-07',to:'2026-11-08',label:'7–8 ноября',source:'Flighty + история + фото'}],
+  skopje: [{from:'2026-11-20',to:'2026-11-21',label:'20–21 ноября',source:'Flighty + история + фото'}],
+  capetown: [{from:'2026-12-07',to:'2026-12-30',label:'7–30 декабря · поездка в ЮАР с выездами',source:'Flighty + история + фото'}],
+  bettysbay: [{from:'2026-12-14',label:'14 декабря, 12:49–13:37 · район Stony Point',source:'Остановка в истории местоположений'}],
+  hermanus: [{from:'2026-12-14',label:'14 декабря, 14:51–15:49',source:'История местоположений + геометки фото'}],
+  agulhas: [{from:'2026-12-14',to:'2026-12-15',label:'14–15 декабря',source:'История местоположений + геометки фото'}],
+  bredasdorp: [{from:'2026-12-15',label:'15 декабря · по дороге',source:'Геометки фото'}],
+  swellendam: [{from:'2026-12-15',label:'15 декабря · по дороге',source:'Геометки фото'},{from:'2026-12-20',to:'2026-12-21',label:'20–21 декабря',source:'История местоположений + фото'}],
+  riversdale: [{from:'2026-12-15',label:'15 декабря · по дороге',source:'Геометки фото'}],
+  mosselbay: [{from:'2026-12-15',label:'15 декабря, 14:46',source:'История + геометки фото'}],
+  wilderness: [{from:'2026-12-15',label:'15 декабря',source:'Геометки видео'}],
+  knysna: [{from:'2026-12-15',to:'2026-12-17',label:'15–17 декабря · записи истории',source:'История + фото; прочие фото датированы до 20 декабря'}],
+  thecrags: [{from:'2026-12-17',label:'17 декабря, 14:05–16:30 · парки The Crags',source:'История + фото парков животных'}],
+  plettenberg: [{from:'2026-12-17',to:'2026-12-20',label:'17–20 декабря · район Плеттенберг-Бей',source:'История + фото; адрес проживания не отображается'}],
+  keurboom: [{from:'2026-12-19',label:'19 декабря · Arch Rock',source:'Геометки фото'}],
+  oudtshoorn: [{from:'2026-12-20',label:'20 декабря, 13:28',source:'История + геометки фото'}],
+  ladismith: [{from:'2026-12-20',label:'20 декабря · по дороге',source:'Геометки фото'}],
+  barrydale: [{from:'2026-12-20',to:'2026-12-21',label:'Обратная дорога · день требует уточнения',source:'Фото; история не даёт отдельной остановки',uncertain:true}],
+  simonstown: [{from:'2026-12-12',label:'12 декабря, 15:13–16:30 · район Боулдерс',source:'История + геометки фото'}],
+  capepoint: [{from:'2026-12-22',label:'22 декабря · по геометкам фото',source:'Фото; отдельной точки мыса в истории нет'}],
+  muizenberg: [{from:'2026-12-22',label:'22 декабря · точка истории у Мёйзенберга',source:'История + узнаваемые фото'}],
+};
+
+export interface GroundLeg { id: string; from: string; to: string; date: string; endDate?: string; source: 'history' | 'photo'; mode: string; note: string }
+const leg = (id: string, from: string, to: string, date: string, source: GroundLeg['source'], mode: string, note: string, endDate?: string): GroundLeg => ({id,from,to,date,endDate,source,mode,note});
+const photoNote = 'Порядок опорных точек подтверждается датами фото. Возможны промежуточные остановки и возвращения; дорога и транспорт не установлены.';
+const historyNote = 'Направление и день восстановлены по истории. Запись редкая: линия между точками не повторяет точную дорогу. Маркеры стоят в центрах городов.';
+export const groundLegs: GroundLeg[] = [
+  leg('by-1','minsk','mir','2026-04-04','photo','Наземный переезд',photoNote),
+  leg('by-2','mir','nesvizh','2026-04-04','photo','Наземный переезд',photoNote),
+  leg('by-3','nesvizh','bison','2026-04-04','photo','Наземный переезд',photoNote),
+  leg('by-4','bison','trinity','2026-04-04','photo','Наземный переезд',photoNote),
+  leg('by-5','trinity','kosava','2026-04-04','photo','Наземный переезд',photoNote),
+  leg('jp-1','tokyo','osaka','2026-06-22','photo','Способ переезда не уточнён',photoNote,'2026-06-23'),
+  leg('jp-2','osaka','nara','2026-06-23','photo','Наземный переезд',photoNote,'2026-06-24'),
+  leg('jp-3','nara','kyoto','2026-06-24','photo','Наземный переезд',photoNote,'2026-06-25'),
+  leg('jp-4','kyoto','airport:KIX','2026-06-25','photo','Наземный переезд','Фото Киото 25 июня → вылет KIX 26 июня. Промежуточные остановки неизвестны.','2026-06-26'),
+  leg('us-1','airport:BUR','yosemite','2026-06-29','photo','Способ переезда не уточнён','Прилёт BUR 29 июня → фото Йосемити 3 июля. Между ними были остановки в Калифорнии; их порядок не установлен.','2026-07-03'),
+  leg('us-2','yosemite','airport:LAX','2026-07-03','photo','Способ переезда не уточнён','Фото Йосемити 3 июля → вылет LAX 5 июля. Дорога и промежуточные остановки не установлены.','2026-07-05'),
+  leg('ns-1','belgrade','novisad','2026-10-17','history','Поезд · оценка истории',historyNote),
+  leg('ns-2','novisad','belgrade','2026-10-17','history','Наземный переезд',historyNote),
+  leg('su-1','belgrade','subotica','2026-11-04','history','Поезд · оценка истории',historyNote),
+  leg('su-2','subotica','belgrade','2026-11-04','history','Поезд · оценка истории',historyNote),
+  leg('sa-12-1','capetown','simonstown','2026-12-12','history','Автомобиль · оценка истории',historyNote),
+  leg('sa-12-2','simonstown','capetown','2026-12-12','history','Автомобиль · оценка истории',historyNote),
+  leg('sa-14-1','capetown','bettysbay','2026-12-14','history','Автомобиль · оценка истории',historyNote),
+  leg('sa-14-2','bettysbay','hermanus','2026-12-14','history','Автомобиль · оценка истории',historyNote),
+  leg('sa-14-3','hermanus','agulhas','2026-12-14','history','Автомобиль · оценка истории',historyNote),
+  leg('sa-15-1','agulhas','mosselbay','2026-12-15','history','Автомобиль · оценка истории','История: выезд из района Агульяса утром, Моссел-Бей в 14:46. Бредасдорп, Свеллендам и Риверсдейл видны в фото этого дня, но время отдельных проездов ещё не уточнено.'),
+  leg('sa-15-2','mosselbay','knysna','2026-12-15','history','Автомобиль · оценка истории','История: Моссел-Бей 14:46 → район Найсны 18:39. Уилдернесс есть на видео этого дня. Линия соединяет опорные точки и не повторяет дорогу.'),
+  leg('sa-17','knysna','thecrags','2026-12-17','history','Автомобиль · оценка истории','История: Найсна 10:43 → парки The Crags 14:05–16:30. На фото этой поездки — парки животных.'),
+  leg('sa-17-return','thecrags','plettenberg','2026-12-17','history','Автомобиль · оценка истории','После парков история показывает возвращение в район Плеттенберг-Бей. Адрес проживания заменён центром города.'),
+  leg('sa-20-1','plettenberg','oudtshoorn','2026-12-20','history','Автомобиль · оценка истории',historyNote),
+  leg('sa-20-2','oudtshoorn','swellendam','2026-12-20','history','Автомобиль · оценка истории','История подтверждает Оудсхорн 13:28 → Свеллендам 18:34. Ладисмит виден на фото этого дня; детальный ход дороги не записан.'),
+  leg('sa-21','swellendam','capetown','2026-12-21','history','Автомобиль · оценка истории','Возвращение в Кейптаун 21 декабря. Есть промежуточная точка к югу от Монтагу; точная дорога между редкими точками неизвестна.'),
+];
+
+export interface Trip { id: string; name: string; from: string; to: string; places: string[] }
+const trip = (id: string, name: string, from: string, to: string, ids: string[]): Trip => ({id,name,from,to,places:ids});
+export const trips: Trip[] = [
+  trip('winter','Кипр, Европа и Анталья','2026-01-01','2026-01-12',['paphos','north-cyprus','sofia','berlin','bucharest','antalya']),
+  trip('samarkand','Самарканд','2026-02-21','2026-02-23',['samarkand']),
+  trip('karelia','Карелия и Валаам','2026-02-25','2026-02-25',['sortavala','valaam']),
+  trip('istanbul','Стамбул','2026-03-05','2026-03-09',['istanbul']),
+  trip('belarus','Беларусь · Минск и замки','2026-04-03','2026-04-04',['minsk','mir','nesvizh','bison','trinity','kosava','grodno']),
+  trip('asia','Казахстан, Вьетнам и Чэнду','2026-04-29','2026-05-24',['almaty','karaganda','danang','hoian','hue','hanoi','halong','ninhbinh','chengdu']),
+  trip('baltic','Калининградская область','2026-06-12','2026-06-13',['kaliningrad','sovetsk']),
+  trip('pacific','Япония, Гавайи и США','2026-06-20','2026-07-12',['tokyo','osaka','nara','kyoto','oahu','la','santamonica','anaheim','yosemite','miami','nyc','tashkent']),
+  trip('balkans','Белград и Тирана','2026-08-09','2026-08-17',['belgrade','tirana','vsevolozhsk']),
+  trip('samara','Самара · аэропорт KUF','2026-09-06','2026-09-10',[]),
+  trip('montenegro','Черногория через Белград','2026-09-18','2026-09-27',['kotor','perast','tivat']),
+  trip('novisad','Нови-Сад','2026-10-17','2026-10-17',['belgrade','novisad']),
+  trip('subotica','Суботица','2026-11-04','2026-11-04',['belgrade','subotica']),
+  trip('nis','Ниш','2026-11-07','2026-11-08',['nis']),
+  trip('skopje','Скопье','2026-11-20','2026-11-21',['skopje']),
+  trip('garden-route','Garden Route · 14–21 декабря','2026-12-14','2026-12-21',['capetown','bettysbay','hermanus','agulhas','bredasdorp','swellendam','riversdale','mosselbay','wilderness','knysna','thecrags','plettenberg','keurboom','oudtshoorn','ladismith','barrydale']),
+  trip('south-africa','ЮАР · Кейптаун и Garden Route','2026-12-06','2026-12-30',places.filter(p=>p.country==='ЮАР').map(p=>p.id)),
+];
+export function node(id: string) {
+  if (id.startsWith('airport:')) { const a=airports[id.slice(8)]; return { name:`${a.city} · ${a.code}`,coords:a.coords,region:a.region }; }
+  const p=places.find(p=>p.id===id); if(!p) throw new Error(`Unknown route node: ${id}`); return p;
+}
+export function inWindow(from: string, to: string, start: string, end: string) { return from<=end && to>=start; }
+export function monthMatches(from: string, to: string, month: number) {
+  if(!month) return true;
+  const start=`2026-${String(month).padStart(2,'0')}-01`;
+  const end=`2026-${String(month).padStart(2,'0')}-31`;
+  return inWindow(from,to,start,end);
+}
+export function shortDate(date: string) { return new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(date.slice(0,10)+'T12:00:00Z')); }
+// Great-circle visualization, split at ±180°. This is not the flown GPS track.
+export function flightGeometry(start: Coordinates, end: Coordinates): Coordinates[][] {
+  const rad=Math.PI/180;
+  const vec=([lng,lat]: Coordinates)=>[Math.cos(lat*rad)*Math.cos(lng*rad),Math.cos(lat*rad)*Math.sin(lng*rad),Math.sin(lat*rad)];
+  const a=vec(start),b=vec(end),omega=Math.acos(Math.max(-1,Math.min(1,a.reduce((s,v,i)=>s+v*b[i],0))));
+  const points: Coordinates[]=[];
+  for(let i=0;i<=80;i++) { const t=i/80; const s=Math.sin(omega);const k=omega<1e-9?1-t:Math.sin((1-t)*omega)/s;const l=omega<1e-9?t:Math.sin(t*omega)/s;const v=a.map((x,j)=>x*k+b[j]*l);points.push([Math.atan2(v[1],v[0])/rad,Math.atan2(v[2],Math.hypot(v[0],v[1]))/rad]); }
+  const segments: Coordinates[][]=[[]];
+  for(const point of points) { const line=segments[segments.length-1],previous=line[line.length-1];
+    if(previous && Math.abs(point[0]-previous[0])>180) { const boundary=previous[0]>0?180:-180;const unwrapped=point[0]+(previous[0]>0?360:-360);const t=(boundary-previous[0])/(unwrapped-previous[0]);const lat=previous[1]+t*(point[1]-previous[1]);line.push([boundary,lat]);segments.push([[-boundary,lat]]); }
+    segments[segments.length-1].push(point);
+  }
+  return segments;
+}
