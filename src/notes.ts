@@ -1,6 +1,7 @@
 // Posts copied verbatim from the Telegram channel export; the key is the post number in the channel.
-// Public address such as 'https://t.me/<channel>'. While it is empty, notes are shown without a link to the post.
-export const channelUrl: string = '';
+// Public channel name without @. While it is empty, there are no links to Telegram and the avatar is the local copy.
+export const channelName: string = '';
+export const channelUrl = channelName && `https://t.me/${channelName}`;
 export interface Note { date: string; text: string; }
 export const notes: Record<number, Note> = {
   35: { date: '2022-11-30', text: "🇷🇸  Что глянуть в Белграде можно посмотреть тут\n\nА если вы как админ обожаете братушек с балканов и Белграда вам мало, то можно отправиться на автобусную станцию или аэропорт и отправиться в Ниш\n\nА что же делать в Нише? Посмотреть на башню из черепов, величайший памятник Сербии и истории освобождения балканов от турецкого ига" },
