@@ -1,324 +1,385 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import 'leaflet.markercluster';
-import 'leaflet.markercluster/dist/MarkerCluster.css';
+import '@fontsource-variable/onest/wght.css';
 import './style.css';
-import { places, months, shortMonths, type Place, type Region } from './data';
+import { places, months, monthsGenitive, knownDays, type Place } from './data';
+import { channelUrl, notes, placeNotes, countryNotes } from './notes';
 
-const regions: Region[] = ['Европа', 'Азия', 'Америка', 'Африка'];
-let activeMonth = 0;
-let activeRegion: Region | 'all' = 'all';
+interface Country { name: string; iso: string; places: Place[]; months: number[]; }
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 app.innerHTML = `
-  <main class="dashboard">
-    <header class="page-header">
-      <div class="header-title"><h1>Где же был Данечка?</h1><span class="year-label">2026</span></div>
-      <div class="theme-switch" role="group" aria-label="Цветовая тема">
-        <button data-theme-choice="system" aria-label="Системная тема" title="Системная тема" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></button>
-        <button data-theme-choice="light" aria-label="Светлая тема" title="Светлая тема" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-        <button data-theme-choice="dark" aria-label="Тёмная тема" title="Тёмная тема" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 13.1A8.8 8.8 0 0 1 10.9 3.3 9 9 0 1 0 20.7 13.1Z"/></svg></button>
-      </div>
-    </header>
-    <div class="dashboard-grid">
-      <section class="map-panel" aria-label="Карта путешествий">
-        <div class="map-toolbar">
-          <div class="filter-group">
-            <label class="filter"><span>Месяц</span>
-              <select id="month-filter">
-                <option value="0">Весь год</option>
-                ${months.map((name, i) => `<option value="${i + 1}">${name}</option>`).join('')}
-              </select>
-            </label>
-            <label class="filter"><span>Регион</span>
-              <select id="region-filter">
-                <option value="all">Все регионы</option>
-                ${regions.map(name => `<option value="${name}">${name}</option>`).join('')}
-              </select>
-            </label>
-          </div>
-          <div class="map-actions">
-            <button id="reset-filters" class="text-action" type="button" disabled>Сбросить</button>
-            <button id="fit-map" class="fit-button" type="button" title="Показать все выбранные точки" aria-label="Показать все выбранные точки">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="3"/></svg>
-            </button>
-          </div>
-        </div>
-        <div class="map-wrap">
-          <div id="travel-map" aria-label="Карта OpenStreetMap с местами путешествий"></div>
-          <div id="map-message" role="status" class="map-message" hidden></div>
-        </div>
-      </section>
-      <aside class="statistics" aria-labelledby="statistics-title">
-        <h2 id="statistics-title">Статистика</h2>
-        <div class="metrics" aria-live="polite">
-          <div class="metric"><strong id="country-count">0</strong><span>Стран</span></div>
-          <div class="metric"><strong id="place-count">0</strong><span>Мест</span></div>
-          <div class="metric"><strong id="region-count">0</strong><span>Регионов</span></div>
-          <div class="metric"><strong id="month-count">0</strong><span>Месяцев</span></div>
-        </div>
-        <section class="stat-section" aria-labelledby="months-title">
-          <h3 id="months-title">Места по месяцам</h3>
-          <div id="month-chart" class="month-chart"></div>
-        </section>
-        <section class="stat-section countries-section" aria-labelledby="countries-title">
-          <h3 id="countries-title">Места по странам</h3>
-          <div id="country-chart" class="country-chart"></div>
-        </section>
-      </aside>
+  <header class="page-header">
+    <h1>Где же был Данечка?</h1>
+    <div class="tabs" role="tablist" aria-label="Вид">
+      <button id="tab-map" role="tab" type="button" aria-controls="view-map">Карта</button>
+      <button id="tab-list" role="tab" type="button" aria-controls="view-list">Список</button>
     </div>
+  </header>
+  <main>
+    <section id="view-map" class="map-panel" role="tabpanel" aria-labelledby="tab-map">
+      <div id="travel-map"></div>
+      <button id="show-all" class="show-all" type="button" hidden>Показать все</button>
+      <div id="map-message" role="status" class="map-message" hidden>Подложка карты не загрузилась, но точки на месте</div>
+    </section>
+    <section id="view-list" class="sheet" role="tabpanel" aria-labelledby="tab-list">
+      <div class="list-header">
+        <p id="summary"></p>
+        <button id="theme-toggle" class="theme-toggle" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3.75a8.25 8.25 0 0 1 0 16.5Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <ul id="countries" class="countries"></ul>
+    </section>
   </main>
+  <dialog id="card" class="card" aria-labelledby="card-title">
+    <button id="card-close" class="card-close" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+    <div id="card-body" class="card-body"></div>
+    <div class="card-footer"><button id="card-list" class="card-list" type="button">В список</button></div>
+  </dialog>
 `;
 
-type ThemeChoice = 'system' | 'light' | 'dark';
+/* Theme: follows the system until the visitor picks the opposite one. */
+const themeKey = 'travel-atlas-theme';
 const colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
-const themeButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-theme-choice]')];
-let themeChoice: ThemeChoice = 'system';
+const themeToggle = document.querySelector<HTMLButtonElement>('#theme-toggle')!;
+const systemTheme = () => (colorScheme.matches ? 'dark' : 'light');
+let chosenTheme: string | null = null;
 try {
-  const stored = localStorage.getItem('travel-atlas-theme');
-  if (stored === 'dark' || stored === 'light') themeChoice = stored;
+  const stored = localStorage.getItem(themeKey);
+  if (stored === 'dark' || stored === 'light') chosenTheme = stored;
 } catch { /* Storage may be disabled; the theme still works for this visit. */ }
 
-function applyTheme(choice: ThemeChoice) {
-  themeChoice = choice;
-  const theme = choice === 'system' ? (colorScheme.matches ? 'dark' : 'light') : choice;
+function applyTheme() {
+  const theme = chosenTheme ?? systemTheme();
   document.documentElement.dataset.theme = theme;
-  document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#101a22' : '#eef0ed');
-  themeButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === choice)));
+  document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#121314' : '#ffffff');
+  const label = theme === 'dark' ? 'Включить светлую тему' : 'Включить тёмную тему';
+  themeToggle.setAttribute('aria-label', label);
+  themeToggle.title = label;
 }
-themeButtons.forEach(button => button.addEventListener('click', () => {
-  const choice = button.dataset.themeChoice as ThemeChoice;
-  applyTheme(choice);
-  try { localStorage.setItem('travel-atlas-theme', choice); } catch { /* Optional persistence. */ }
-}));
-colorScheme.addEventListener('change', () => { if (themeChoice === 'system') applyTheme('system'); });
-applyTheme(themeChoice);
+themeToggle.addEventListener('click', () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  chosenTheme = next === systemTheme() ? null : next;
+  applyTheme();
+  try {
+    if (chosenTheme) localStorage.setItem(themeKey, chosenTheme);
+    else localStorage.removeItem(themeKey);
+  } catch { /* Optional persistence. */ }
+});
+colorScheme.addEventListener('change', applyTheme);
+applyTheme();
 
-const monthSelect = document.querySelector<HTMLSelectElement>('#month-filter')!;
-const regionSelect = document.querySelector<HTMLSelectElement>('#region-filter')!;
-const resetFilters = document.querySelector<HTMLButtonElement>('#reset-filters')!;
-const fitButton = document.querySelector<HTMLButtonElement>('#fit-map')!;
-const message = document.querySelector<HTMLDivElement>('#map-message')!;
-const monthChart = document.querySelector<HTMLDivElement>('#month-chart')!;
-const countryChart = document.querySelector<HTMLDivElement>('#country-chart')!;
+/* Dates */
+function plural(count: number, one: string, few: string, many: string) {
+  const last = count % 10;
+  const lastTwo = count % 100;
+  const form = last === 1 && lastTwo !== 11 ? one : last >= 2 && last <= 4 && !(lastTwo >= 12 && lastTwo <= 14) ? few : many;
+  return `${count} ${form}`;
+}
 
-const map = L.map('travel-map', {
-  center: [35, 0],
+/** [2, 6, 7, 8] → «февраль, июнь – август» */
+function monthRanges(list: number[]) {
+  const ranges: [number, number][] = [];
+  for (const month of list) {
+    const current = ranges.at(-1);
+    if (current && month === current[1] + 1) current[1] = month;
+    else ranges.push([month, month]);
+  }
+  const name = (month: number) => months[month - 1].toLowerCase();
+  return ranges.map(([from, to]) => from === to ? name(from) : `${name(from)} – ${name(to)}`).join(', ');
+}
+
+/** Exact days where they are known, otherwise only the month. */
+function placeDates(place: Place) {
+  const known = knownDays[place.id];
+  if (!known) return monthRanges(place.months);
+  return place.months.map(month => {
+    const days = known.filter(([m]) => m === month).map(([, from, to]) => to ? `${from}–${to}` : String(from));
+    return days.length ? `${days.join(', ')} ${monthsGenitive[month - 1]}` : months[month - 1].toLowerCase();
+  }).join(', ');
+}
+
+const firstVisit = (place: Place) => place.months[0] * 100 + (knownDays[place.id]?.[0][1] ?? 0);
+
+/* Countries in the order they were first visited, places inside in the same order. */
+const byIso = new Map<string, Country>();
+for (const place of [...places].sort((a, b) => firstVisit(a) - firstVisit(b))) {
+  const country = byIso.get(place.iso) ?? { name: place.country, iso: place.iso, places: [], months: [] };
+  country.places.push(place);
+  byIso.set(place.iso, country);
+}
+const countries = [...byIso.values()].sort((a, b) =>
+  Math.min(...a.places.map(p => p.months[0])) - Math.min(...b.places.map(p => p.months[0])) ||
+  places.indexOf(a.places[0]) - places.indexOf(b.places[0]));
+countries.forEach(country => {
+  country.months = [...new Set(country.places.flatMap(p => p.months))].sort((a, b) => a - b);
+});
+
+document.querySelector('#summary')!.textContent =
+  `2026 год. ${plural(countries.length, 'страна', 'страны', 'стран')}, ${plural(places.length, 'место', 'места', 'мест')}`;
+
+/* Map */
+const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+const mapElement = document.querySelector<HTMLDivElement>('#travel-map')!;
+const showAll = document.querySelector<HTMLButtonElement>('#show-all')!;
+const map = L.map(mapElement, {
+  center: [30, 0],
   zoom: 1,
   minZoom: 0,
   maxZoom: 19,
   zoomSnap: 0.25,
   zoomDelta: 1,
-  maxBounds: [[-85, -180], [85, 180]],
+  maxBounds: [[-85, -540], [85, 540]],
   maxBoundsViscosity: 0.8,
-  attributionControl: true,
+  zoomControl: false,
 });
-map.attributionControl.setPrefix(false);
-const tiles = L.tileLayer(import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  maxZoom: 19,
-  noWrap: true,
-  attribution: import.meta.env.VITE_OSM_TILE_ATTRIBUTION || '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
-});
+L.control.zoom({ position: 'bottomright', zoomInTitle: 'Приблизить', zoomOutTitle: 'Отдалить' }).addTo(map);
+map.attributionControl.setPrefix(false).setPosition('bottomleft');
+// True while the map shows every place and should stay fitted to the window.
+let overview = true;
+
+const message = document.querySelector<HTMLDivElement>('#map-message')!;
 let tileLoaded = false;
-let tileFailed = false;
-let visiblePlaces: Place[] = [];
+L.tileLayer(import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: import.meta.env.VITE_OSM_TILE_ATTRIBUTION || '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
+})
+  .on('tileload', () => { tileLoaded = true; message.hidden = true; })
+  .on('tileerror', () => { message.hidden = tileLoaded; })
+  .addTo(map);
 
-function updateMapMessage() {
-  const text = visiblePlaces.length === 0
-    ? 'Нет мест для выбранных фильтров'
-    : tileFailed && !tileLoaded ? 'Не удалось загрузить подложку карты. Маркеры доступны.' : '';
-  message.textContent = text;
-  message.hidden = !text;
+// Source stores longitude first; Leaflet expects latitude first.
+const latLng = (place: Place): [number, number] => [place.coords[1], place.coords[0]];
+
+const markers = new Map<string, L.Marker>();
+for (const place of places) {
+  const tooltip = document.createElement('span');
+  const name = document.createElement('strong');
+  name.textContent = place.name;
+  tooltip.append(name, placeDates(place));
+  const marker = L.marker(latLng(place), {
+    icon: L.divIcon({ className: 'travel-pin', iconSize: [28, 28], tooltipAnchor: [0, -8] }),
+    keyboard: false, // The list tab offers the same actions to the keyboard.
+    riseOnHover: true,
+  }).bindTooltip(tooltip, { direction: 'top', className: 'travel-tip' }).addTo(map);
+  marker.on('click', () => openCard(place));
+  markers.set(place.id, marker);
 }
 
-tiles.on('tileload', () => { tileLoaded = true; updateMapMessage(); });
-tiles.on('tileerror', () => { tileFailed = true; updateMapMessage(); });
-tiles.addTo(map);
+function fitAll(animate: boolean) {
+  if (!mapElement.clientWidth) return; // The map tab is hidden.
+  const bounds = L.latLngBounds(places.map(latLng));
+  const options: L.FitBoundsOptions = { padding: [32, 40], duration: 0.8 };
+  if (animate && !calm.matches) map.flyToBounds(bounds, options);
+  else map.fitBounds(bounds, { ...options, animate: false });
+  overview = true;
+  showAll.hidden = true;
+}
 
-const pinIcon = L.divIcon({
-  className: 'travel-pin',
-  html: '<span aria-hidden="true"></span>',
-  iconSize: [22, 22],
-  iconAnchor: [11, 11],
-  popupAnchor: [0, -15],
-  tooltipAnchor: [0, -14],
+/** Bring a place into the part of the map that the card leaves free. */
+function focusOn(place: Place) {
+  overview = false;
+  showAll.hidden = false;
+  const zoom = Math.max(map.getZoom(), 6);
+  const narrow = window.innerWidth <= 720;
+  const shift = L.point(narrow ? 0 : 200, narrow ? mapElement.clientHeight * 0.32 : 0);
+  const center = map.unproject(map.project(latLng(place), zoom).add(shift), zoom);
+  if (calm.matches) map.setView(center, zoom, { animate: false });
+  else map.flyTo(center, zoom, { duration: 0.8 });
+}
+
+/* Card: opens over the map when a point is pressed */
+const card = document.querySelector<HTMLDialogElement>('#card')!;
+const cardBody = document.querySelector<HTMLDivElement>('#card-body')!;
+let cardPlace: Place | null = null;
+let closing = 0;
+
+function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text = '') {
+  const element = document.createElement(tag);
+  element.className = className;
+  element.textContent = text;
+  return element;
+}
+
+const noteDate = new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+function fillCard(place: Place) {
+  const country = byIso.get(place.iso)!;
+  const title = el('h2', 'card-title', place.name);
+  title.id = 'card-title';
+  title.tabIndex = -1;
+  const facts = el('div', 'card-country');
+  facts.append(
+    el('strong', '', country.name),
+    el('span', '', `${plural(country.places.length, 'место', 'места', 'мест')}, ${monthRanges(country.months)}`),
+  );
+  cardBody.replaceChildren(title, el('p', 'card-dates', placeDates(place)), facts);
+
+  const own = placeNotes[place.id];
+  for (const id of own ?? countryNotes[place.iso] ?? []) {
+    const note = notes[id];
+    const block = el('article', 'note');
+    const about = own ? 'Из канала' : 'Из канала, о стране';
+    block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`), el('p', 'note-text', note.text));
+    if (channelUrl) {
+      const link = el('a', 'note-link', 'Открыть пост в Telegram');
+      link.href = `${channelUrl}/${id}`;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      block.append(link);
+    }
+    cardBody.append(block);
+  }
+
+  const others = country.places.filter(p => p !== place);
+  if (others.length) {
+    const more = el('div', 'card-more');
+    more.append(el('p', '', 'Ещё в этой стране'));
+    for (const other of others) {
+      const button = el('button', '', other.name);
+      button.type = 'button';
+      button.addEventListener('click', () => openCard(other));
+      more.append(button);
+    }
+    cardBody.append(more);
+  }
+  cardBody.scrollTop = 0;
+}
+
+function openCard(place: Place) {
+  window.clearTimeout(closing);
+  markActive(place);
+  fillCard(place);
+  focusOn(place);
+  if (!card.open) card.showModal();
+  document.querySelector<HTMLElement>('#card-title')!.focus({ preventScroll: true });
+  card.getBoundingClientRect(); // Commit the closed position so that the opening is animated.
+  card.classList.add('is-open');
+}
+
+function closeCard(then?: () => void) {
+  if (!card.open) return;
+  card.classList.remove('is-open');
+  window.clearTimeout(closing);
+  closing = window.setTimeout(() => {
+    card.close();
+    markActive(null);
+    then?.();
+  }, calm.matches ? 0 : 320);
+}
+
+function markActive(place: Place | null) {
+  if (cardPlace) markers.get(cardPlace.id)!.getElement()!.classList.remove('is-active');
+  cardPlace = place;
+  if (place) markers.get(place.id)!.getElement()!.classList.add('is-active');
+}
+
+document.querySelector('#card-close')!.addEventListener('click', () => closeCard());
+card.addEventListener('cancel', event => { event.preventDefault(); closeCard(); });
+card.addEventListener('click', event => { if (event.target === card) closeCard(); });
+document.querySelector('#card-list')!.addEventListener('click', () => {
+  const place = cardPlace;
+  if (place) closeCard(() => showInList(place));
 });
-const clusters = L.markerClusterGroup({
-  maxClusterRadius: 62,
-  showCoverageOnHover: false,
-  spiderfyOnMaxZoom: true,
-  removeOutsideVisibleBounds: true,
-  iconCreateFunction: cluster => {
-    const count = cluster.getChildCount();
-    const size = count >= 20 ? 42 : count >= 8 ? 36 : 30;
-    return L.divIcon({
-      className: 'travel-cluster',
-      html: `<span>${count}</span>`,
-      iconSize: [size, size],
+
+/* List */
+interface Item { button: HTMLButtonElement; panel: HTMLUListElement; }
+const items = new Map<string, Item>();
+const placeButtons = new Map<string, HTMLButtonElement>();
+const list = document.querySelector<HTMLUListElement>('#countries')!;
+
+for (const country of countries) {
+  const element = el('li', 'country');
+  const heading = document.createElement('h2');
+  const button = el('button', 'country-row');
+  button.type = 'button';
+  button.setAttribute('aria-controls', `places-${country.iso}`);
+  button.append(
+    el('span', 'country-name', country.name),
+    el('span', 'country-count', plural(country.places.length, 'место', 'места', 'мест')),
+    el('span', 'country-months', monthRanges(country.months)),
+    el('span', 'country-sign'),
+  );
+  button.addEventListener('click', () => toggleCountry(country.iso, button.getAttribute('aria-expanded') !== 'true'));
+  heading.append(button);
+
+  const panel = el('ul', 'places');
+  panel.id = `places-${country.iso}`;
+  for (const place of country.places) {
+    const row = document.createElement('li');
+    const placeButton = el('button', 'place-row');
+    placeButton.type = 'button';
+    placeButton.title = 'Показать на карте';
+    placeButton.append(el('span', 'place-name', place.name), el('span', 'place-dates', placeDates(place)));
+    placeButton.addEventListener('click', () => {
+      showTab('map');
+      openCard(place);
     });
-  },
-}).addTo(map);
-
-function filteredPlaces() {
-  return places.filter(p => (!activeMonth || p.months.includes(activeMonth)) &&
-    (activeRegion === 'all' || p.region === activeRegion));
-}
-
-function popupContent(place: Place) {
-  const [lng, lat] = place.coords;
-  const content = document.createElement('div');
-  content.className = 'place-popup';
-  const title = document.createElement('h3');
-  title.textContent = place.name;
-  const country = document.createElement('p');
-  country.className = 'popup-country';
-  country.textContent = `${place.country} · ${place.months.map(m => months[m - 1]).join(', ')}`;
-  const coords = document.createElement('div');
-  coords.className = 'popup-coords';
-  const label = document.createElement('span');
-  label.textContent = place.coordinateAccuracy === 'exact' ? 'Точные координаты' : 'Ориентировочные координаты';
-  const value = document.createElement('strong');
-  // Preserve the precision stored in the source rather than inventing GPS digits.
-  value.textContent = `${lat}, ${lng}`;
-  coords.append(label, value);
-  const link = document.createElement('a');
-  link.href = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=15/${lat}/${lng}`;
-  link.target = '_blank';
-  link.rel = 'noopener';
-  link.textContent = 'Открыть в OpenStreetMap ↗';
-  content.append(title, country, coords, link);
-  return content;
-}
-
-function drawMarkers() {
-  map.closePopup();
-  clusters.clearLayers();
-  clusters.addLayers(visiblePlaces.map(place => {
-    // Source stores longitude first; Leaflet expects latitude first.
-    const [lng, lat] = place.coords;
-    return L.marker([lat, lng], {
-      icon: pinIcon,
-      title: place.name,
-      alt: place.name,
-      keyboard: true,
-      riseOnHover: true,
-    }).bindPopup(popupContent(place), { maxWidth: 260, minWidth: 175 });
-  }));
-}
-
-function fitPoints() {
-  if (!visiblePlaces.length) return;
-  if (visiblePlaces.length === 1) {
-    const [lng, lat] = visiblePlaces[0].coords;
-    map.setView([lat, lng], 11, { animate: false });
-    return;
+    placeButtons.set(place.id, placeButton);
+    row.append(placeButton);
+    panel.append(row);
   }
-  map.fitBounds(clusters.getBounds(), {
-    padding: [32, 32],
-    maxZoom: 11,
-    animate: false,
+  element.append(heading, panel);
+  list.append(element);
+  items.set(country.iso, { button, panel });
+  toggleCountry(country.iso, false);
+}
+
+function toggleCountry(iso: string, open: boolean) {
+  const { button, panel } = items.get(iso)!;
+  button.setAttribute('aria-expanded', String(open));
+  panel.hidden = !open;
+}
+
+function showInList(place: Place) {
+  showTab('list');
+  for (const iso of items.keys()) toggleCountry(iso, iso === place.iso);
+  for (const [id, button] of placeButtons) button.classList.toggle('is-found', id === place.id);
+  const button = placeButtons.get(place.id)!;
+  button.scrollIntoView({ block: 'center', behavior: 'instant' });
+  button.focus({ preventScroll: true });
+}
+
+/* Tabs */
+type Tab = 'map' | 'list';
+const tabs: Tab[] = ['map', 'list'];
+function showTab(active: Tab) {
+  for (const tab of tabs) {
+    const button = document.querySelector<HTMLButtonElement>(`#tab-${tab}`)!;
+    button.setAttribute('aria-selected', String(tab === active));
+    button.tabIndex = tab === active ? 0 : -1;
+    document.querySelector<HTMLElement>(`#view-${tab}`)!.hidden = tab !== active;
+  }
+  history.replaceState(null, '', active === 'list' ? '#list' : location.pathname + location.search);
+  if (active === 'map') resizeMap();
+}
+for (const tab of tabs) {
+  const button = document.querySelector<HTMLButtonElement>(`#tab-${tab}`)!;
+  button.addEventListener('click', () => showTab(tab));
+  button.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    const other = tab === 'map' ? 'list' : 'map';
+    showTab(other);
+    document.querySelector<HTMLButtonElement>(`#tab-${other}`)!.focus();
   });
 }
 
-function pluralCount(count: number, forms: [string, string, string]) {
-  const last = count % 10;
-  const lastTwo = count % 100;
-  return last === 1 && lastTwo !== 11 ? forms[0]
-    : last >= 2 && last <= 4 && !(lastTwo >= 12 && lastTwo <= 14) ? forms[1] : forms[2];
-}
-function setCount(id: string, count: number, forms: [string, string, string]) {
-  const element = document.querySelector<HTMLElement>(`#${id}`)!;
-  element.textContent = String(count);
-  if (element.nextElementSibling) element.nextElementSibling.textContent = pluralCount(count, forms);
+function resizeMap() {
+  if (!mapElement.clientWidth) return;
+  map.invalidateSize({ pan: false });
+  if (overview) fitAll(false);
 }
 
-function renderStats() {
-  setCount('country-count', new Set(visiblePlaces.map(p => p.iso)).size, ['Страна', 'Страны', 'Стран']);
-  setCount('place-count', visiblePlaces.length, ['Место', 'Места', 'Мест']);
-  setCount('region-count', new Set(visiblePlaces.map(p => p.region)).size, ['Регион', 'Региона', 'Регионов']);
-  setCount('month-count', new Set(visiblePlaces.flatMap(p => p.months.filter(m => !activeMonth || m === activeMonth))).size, ['Месяц', 'Месяца', 'Месяцев']);
-
-  // Always show the full year for the selected region; click a bar to filter the map by that month.
-  const inRegion = places.filter(p => activeRegion === 'all' || p.region === activeRegion);
-  const monthlyCounts = months.map((_, i) => inRegion.filter(p => p.months.includes(i + 1)).length);
-  const maxMonth = Math.max(1, ...monthlyCounts);
-  monthChart.replaceChildren();
-  monthlyCounts.forEach((count, i) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'month-bar' + (activeMonth === i + 1 ? ' is-active' : '');
-    button.setAttribute('aria-label', `${months[i]}: ${count} ${pluralCount(count, ['место', 'места', 'мест'])}`);
-    button.setAttribute('aria-pressed', String(activeMonth === i + 1));
-    button.title = `${months[i]}: ${count} ${pluralCount(count, ['место', 'места', 'мест'])}`;
-    button.disabled = count === 0;
-    const number = document.createElement('span');
-    number.className = 'month-value';
-    number.textContent = String(count);
-    const track = document.createElement('span');
-    track.className = 'month-track';
-    const bar = document.createElement('span');
-    bar.className = 'month-fill';
-    bar.style.height = `${count / maxMonth * 100}%`;
-    track.append(bar);
-    const label = document.createElement('span');
-    label.className = 'month-label';
-    label.textContent = shortMonths[i];
-    button.append(number, track, label);
-    button.addEventListener('click', () => {
-      activeMonth = activeMonth === i + 1 ? 0 : i + 1;
-      applyFilters();
-      monthChart.querySelectorAll<HTMLButtonElement>('button')[i]?.focus({ preventScroll: true });
-    });
-    monthChart.append(button);
-  });
-
-  const countryCounts = new Map<string, number>();
-  visiblePlaces.forEach(p => countryCounts.set(p.country, (countryCounts.get(p.country) || 0) + 1));
-  const sorted = [...countryCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ru'));
-  const maxCountry = Math.max(1, ...sorted.map(([, count]) => count));
-  countryChart.replaceChildren();
-  for (const [country, count] of sorted) {
-    const row = document.createElement('div');
-    row.className = 'country-row';
-    const name = document.createElement('span');
-    name.className = 'country-name';
-    name.textContent = country;
-    const track = document.createElement('span');
-    track.className = 'country-track';
-    track.setAttribute('aria-hidden', 'true');
-    const bar = document.createElement('span');
-    bar.style.width = `${count / maxCountry * 100}%`;
-    track.append(bar);
-    const value = document.createElement('strong');
-    value.textContent = String(count);
-    row.append(name, track, value);
-    countryChart.append(row);
-  }
-  if (!sorted.length) {
-    const empty = document.createElement('p');
-    empty.className = 'empty-stat';
-    empty.textContent = 'Нет мест';
-    countryChart.append(empty);
-  }
+showAll.addEventListener('click', () => fitAll(true));
+// Once the visitor moves the map, keep their view and offer the way back.
+map.on('dragstart', leaveOverview);
+document.querySelector('.leaflet-control-zoom')!.addEventListener('click', leaveOverview);
+mapElement.addEventListener('wheel', leaveOverview, { passive: true });
+function leaveOverview() {
+  overview = false;
+  showAll.hidden = false;
 }
 
-function applyFilters() {
-  visiblePlaces = filteredPlaces();
-  monthSelect.value = String(activeMonth);
-  regionSelect.value = activeRegion;
-  resetFilters.disabled = !activeMonth && activeRegion === 'all';
-  fitButton.disabled = visiblePlaces.length === 0;
-  drawMarkers();
-  renderStats();
-  updateMapMessage();
-  fitPoints();
-}
-
-monthSelect.addEventListener('change', () => { activeMonth = Number(monthSelect.value); applyFilters(); });
-regionSelect.addEventListener('change', () => { activeRegion = regionSelect.value as Region | 'all'; applyFilters(); });
-resetFilters.addEventListener('click', () => { activeMonth = 0; activeRegion = 'all'; applyFilters(); });
-fitButton.addEventListener('click', fitPoints);
-const observer = new ResizeObserver(() => map.invalidateSize({ pan: false }));
-observer.observe(document.querySelector('#travel-map')!);
-
-applyFilters();
+showTab(location.hash === '#list' ? 'list' : 'map');
+new ResizeObserver(resizeMap).observe(mapElement);
