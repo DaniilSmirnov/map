@@ -12,6 +12,7 @@ app.innerHTML = `
   <header class="page-header">
     <a id="channel" class="channel"><img id="avatar" src="./avatar.jpg" width="40" height="40" alt=""></a>
     <h1>Где же был Данечка?</h1>
+    <a class="channel-link" hidden>Telegram-канал</a>
     <div class="tabs" role="tablist" aria-label="Вид">
       <button id="tab-map" role="tab" type="button" aria-controls="view-map">Карта</button>
       <button id="tab-list" role="tab" type="button" aria-controls="view-list">Список</button>
@@ -26,6 +27,7 @@ app.innerHTML = `
     <section id="view-list" class="sheet" role="tabpanel" aria-labelledby="tab-list">
       <div class="list-header">
         <p id="summary"></p>
+        <a class="channel-link" hidden>Telegram-канал</a>
         <button id="theme-toggle" class="theme-toggle" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3.75a8.25 8.25 0 0 1 0 16.5Z" fill="currentColor"/></svg>
         </button>
@@ -43,9 +45,12 @@ app.innerHTML = `
 /* Channel: the current avatar comes straight from Telegram, the local copy is the fallback. */
 if (channelName) {
   const channel = document.querySelector<HTMLAnchorElement>('#channel')!;
-  channel.href = channelUrl;
-  channel.target = '_blank';
-  channel.rel = 'noopener';
+  for (const link of [channel, ...document.querySelectorAll<HTMLAnchorElement>('.channel-link')]) {
+    link.href = channelUrl;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.hidden = false;
+  }
   channel.title = 'Telegram-канал';
   channel.setAttribute('aria-label', 'Telegram-канал');
   const live = new Image();
@@ -146,6 +151,7 @@ const map = L.map(mapElement, {
   zoomDelta: 1,
   maxBounds: [[-85, -540], [85, 540]],
   maxBoundsViscosity: 0.8,
+  worldCopyJump: true,
   zoomControl: false,
 });
 L.control.zoom({ position: 'bottomright', zoomInTitle: 'Приблизить', zoomOutTitle: 'Отдалить' }).addTo(map);
@@ -166,25 +172,30 @@ L.tileLayer(import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org
 // Source stores longitude first; Leaflet expects latitude first.
 const latLng = (place: Place): [number, number] => [place.coords[1], place.coords[0]];
 
-const markers = new Map<string, L.Marker>();
+// The base map repeats sideways, so every point is drawn on the neighbouring copies of the world too.
+const markers = new Map<string, L.Marker[]>();
 for (const place of places) {
   const tooltip = document.createElement('span');
   const name = document.createElement('strong');
   name.textContent = place.name;
   tooltip.append(name, placeDates(place));
-  const marker = L.marker(latLng(place), {
+  const [lat, lng] = latLng(place);
+  markers.set(place.id, [-360, 0, 360].map(shift => L.marker([lat, lng + shift], {
     icon: L.divIcon({ className: 'travel-pin', iconSize: [28, 28], tooltipAnchor: [0, -8] }),
     keyboard: false, // The list tab offers the same actions to the keyboard.
     riseOnHover: true,
-  }).bindTooltip(tooltip, { direction: 'top', className: 'travel-tip' }).addTo(map);
-  marker.on('click', () => openCard(place));
-  markers.set(place.id, marker);
+  }).bindTooltip(tooltip.cloneNode(true) as HTMLElement, { direction: 'top', className: 'travel-tip' })
+    .on('click', () => openCard(place, lng + shift))
+    .addTo(map)));
 }
 
 function fitAll(animate: boolean) {
   if (!mapElement.clientWidth) return; // The map tab is hidden.
   const bounds = L.latLngBounds(places.map(latLng));
   const options: L.FitBoundsOptions = { padding: [32, 40], duration: 0.8 };
+  // Zooming out further would only repeat the world.
+  map.options.minZoom = 0;
+  map.setMinZoom(map.getBoundsZoom(bounds, false, L.point(64, 80)));
   if (animate && !calm.matches) map.flyToBounds(bounds, options);
   else map.fitBounds(bounds, { ...options, animate: false });
   overview = true;
@@ -192,13 +203,16 @@ function fitAll(animate: boolean) {
 }
 
 /** Bring a place into the part of the map that the card leaves free. */
-function focusOn(place: Place) {
+function focusOn(place: Place, copyLng?: number) {
   overview = false;
   showAll.hidden = false;
+  const [lat, lng] = latLng(place);
+  // Without a pressed point, go to the copy closest to the current view.
+  const target = L.latLng(lat, copyLng ?? lng + 360 * Math.round((map.getCenter().lng - lng) / 360));
   const zoom = Math.max(map.getZoom(), 6);
   const narrow = window.innerWidth <= 720;
   const shift = L.point(narrow ? 0 : 200, narrow ? mapElement.clientHeight * 0.32 : 0);
-  const center = map.unproject(map.project(latLng(place), zoom).add(shift), zoom);
+  const center = map.unproject(map.project(target, zoom).add(shift), zoom);
   if (calm.matches) map.setView(center, zoom, { animate: false });
   else map.flyTo(center, zoom, { duration: 0.8 });
 }
@@ -261,11 +275,11 @@ function fillCard(place: Place) {
   cardBody.scrollTop = 0;
 }
 
-function openCard(place: Place) {
+function openCard(place: Place, copyLng?: number) {
   window.clearTimeout(closing);
   markActive(place);
   fillCard(place);
-  focusOn(place);
+  focusOn(place, copyLng);
   if (!card.open) card.showModal();
   document.querySelector<HTMLElement>('#card-title')!.focus({ preventScroll: true });
   card.getBoundingClientRect(); // Commit the closed position so that the opening is animated.
@@ -284,9 +298,11 @@ function closeCard(then?: () => void) {
 }
 
 function markActive(place: Place | null) {
-  if (cardPlace) markers.get(cardPlace.id)!.getElement()!.classList.remove('is-active');
+  const toggle = (p: Place, active: boolean) =>
+    markers.get(p.id)!.forEach(marker => marker.getElement()!.classList.toggle('is-active', active));
+  if (cardPlace) toggle(cardPlace, false);
   cardPlace = place;
-  if (place) markers.get(place.id)!.getElement()!.classList.add('is-active');
+  if (place) toggle(place, true);
 }
 
 document.querySelector('#card-close')!.addEventListener('click', () => closeCard());

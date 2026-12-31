@@ -1,6 +1,6 @@
 // Posts copied verbatim from the Telegram channel export; the key is the post number in the channel.
-// Public channel name without @. While it is empty, there are no links to Telegram and the avatar is the local copy.
-export const channelName: string = '';
+// Public channel name without @: used for the post links, the channel link and the live avatar.
+export const channelName: string = 'where_is_danechka';
 export const channelUrl = channelName && `https://t.me/${channelName}`;
 export interface Note { date: string; text: string; }
 export const notes: Record<number, Note> = {

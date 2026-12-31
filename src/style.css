@@ -34,6 +34,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .page-header h1 { font-size: 22px; font-weight: 600; letter-spacing: -.025em; line-height: 1.15; }
 .channel { flex: none; display: block; }
 .channel img { display: block; width: 40px; height: 40px; border-radius: 50%; }
+.channel-link { flex: none; margin-left: auto; padding: 10px 0; color: var(--accent-text); font-weight: 500; text-decoration: none; }
+.channel-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.list-header .channel-link { display: none; }
+.page-header .channel-link:not([hidden]) + .tabs { margin-left: 12px; }
 .tabs { margin-left: auto; display: flex; flex: none; gap: 4px; }
 .tabs button { height: 44px; padding: 0 14px; border-radius: 10px; color: var(--muted); font-weight: 500; }
 .tabs button:hover { color: var(--text); }
@@ -132,6 +136,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @media (max-width: 640px) {
   :root { --header: 60px; }
   .page-header { padding: 0 12px 0 16px; gap: 8px; }
+  .page-header .channel-link { display: none; }
+  .page-header .channel-link:not([hidden]) + .tabs { margin-left: auto; }
+  .list-header { gap: 8px; font-size: 14px; }
+  .list-header .channel-link { display: block; }
   .channel img { width: 32px; height: 32px; }
   .page-header h1 { font-size: clamp(14px, 4vw, 18px); }
   .tabs { gap: 0; }
