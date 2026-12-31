@@ -99,7 +99,8 @@ export function initJourney(map: L.Map, openPlace: (place: Place)=>void, changed
       }
       if(!items.length) list.innerHTML='<p class="itinerary-empty">Для выбранной поездки пока известны только места. Откройте вкладку «Места»: их порядок ещё не установлен.</p>';
     } else {
-      const sorted=matchedPlaces().map(p=>({p,dates:matchingDates(p)})).sort((a,b)=>(a.dates[0]?.from||'2026-99').localeCompare(b.dates[0]?.from||'2026-99')||a.p.name.localeCompare(b.p.name,'ru'));
+      const order=(dates: ReturnType<typeof matchingDates>)=>{const d=dates[0];const time=d?.label.match(/\b(\d{1,2}:\d{2})\b/)?.[1];return (d?.from||'2026-99')+'T'+(time?.padStart(5,'0')||'99:99');};
+      const sorted=matchedPlaces().map(p=>({p,dates:matchingDates(p)})).sort((a,b)=>order(a.dates).localeCompare(order(b.dates))||a.p.name.localeCompare(b.p.name,'ru'));
       for(const {p,dates} of sorted) {
         const b=document.createElement('button');b.type='button';b.className='timeline-place';b.innerHTML=`<span class="place-dot" aria-hidden="true"></span><span><strong>${escape(p.name)}</strong><span>${dates.length?dates.map(d=>escape(d.label)+(d.uncertain?' · ?':'')).join('<br>'):p.months.map(m=>months[m-1]).join(', ')+' · день и порядок не уточнены'}</span><small>${dates.length?dates.map(d=>escape(d.source)).join('<br>'):p.evidence==='gps'?'Геометки фото':p.evidence==='confirmed'?'Подтверждено владельцем':'Визуальное распознавание фото'}</small></span>`;b.addEventListener('click',()=>openPlace(p));list.append(b);
       }
