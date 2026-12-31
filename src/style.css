@@ -43,7 +43,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 :root[data-theme="dark"] .leaflet-tile-pane { filter: grayscale(1) invert(1) contrast(.72) brightness(.78); }
 
 /* Overlap tiles slightly: fractional zoom otherwise leaves hairline gaps */
-.leaflet-tile-pane .leaflet-tile { width: 257px !important; height: 257px !important; }
+.leaflet-tile-pane .leaflet-tile { width: 257px !important; height: 257px !important; mix-blend-mode: normal !important; }
 
 .travel-pin { display: grid; place-items: center; }
 .travel-pin::before {
