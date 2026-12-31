@@ -2,7 +2,7 @@ export type Region = 'Европа' | 'Азия' | 'Америка' | 'Афри�
 export type Evidence = 'gps' | 'visual' | 'confirmed';
 export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'approximate'; months: number[]; evidence: Evidence; detail: string; }
 export const months = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
-export const shortMonths = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
+export const monthsGenitive = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 // Coordinates are [longitude, latitude]. Existing records are approximate; only mark verified GPS points exact.
 const p = (id: string, name: string, country: string, iso: string, region: Region, coords: [number,number], m: number[], evidence: Evidence, detail: string, coordinateAccuracy: 'exact' | 'approximate' = 'approximate'): Place => ({id,name,country,iso,region,coords,coordinateAccuracy,months:m,evidence,detail});
 export const places: Place[] = [
@@ -73,6 +73,35 @@ export const places: Place[] = [
   p('ladismith','Ладисмит','ЮАР','710','Африка',[21.27,-33.49],[12],'gps','Дороги и окрестности Ладисмита 20 декабря.'),
   p('barrydale','Барридейл','ЮАР','710','Африка',[20.72,-33.9],[12],'gps','Остановка на обратном пути к Кейптауну.'),
 ];
+// Days known from photo dates and geotags: [month, first day, last day?]. A place without an entry shows only its months.
+export const knownDays: Record<string, [month: number, from: number, to?: number][]> = {
+  berlin: [[1,4]],
+  valaam: [[2,25]],
+  sortavala: [[2,25]],
+  istanbul: [[3,6,8]],
+  sovetsk: [[6,13]],
+  tokyo: [[6,22]],
+  osaka: [[6,23]],
+  nara: [[6,24]],
+  kyoto: [[6,25]],
+  yosemite: [[7,3]],
+  belgrade: [[8,13],[10,10]],
+  tirana: [[8,15]],
+  vsevolozhsk: [[8,17]],
+  simonstown: [[12,12]],
+  capepoint: [[12,22]],
+  hermanus: [[12,14]],
+  agulhas: [[12,14]],
+  bredasdorp: [[12,15]],
+  swellendam: [[12,15],[12,20,21]],
+  mosselbay: [[12,15]],
+  wilderness: [[12,15]],
+  knysna: [[12,15,20]],
+  plettenberg: [[12,17]],
+  keurboom: [[12,19]],
+  oudtshoorn: [[12,20]],
+  ladismith: [[12,20]],
+};
 export const evidenceLabels: Record<Evidence,string> = {gps:'По геометкам',visual:'Узнано на фото',confirmed:'Подтверждено вами'};
 export const chapters = [
   {month:1,title:'Начать год с дороги',text:'Средиземное море, зимний Берлин и новые города Европы.',theme:'europe',tags:['Кипр','Берлин','Бухарест']},
