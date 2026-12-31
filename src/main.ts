@@ -1,114 +1,287 @@
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
+import 'leaflet.markercluster';
+import 'leaflet.markercluster/dist/MarkerCluster.css';
 import './style.css';
-import { geoNaturalEarth1, geoMercator, geoPath, geoGraticule10, type GeoProjection } from 'd3-geo';
-import { feature } from 'topojson-client';
-import world from 'world-atlas/countries-110m.json';
-import { places, months, shortMonths, chapters, evidenceLabels, type Place, type Region } from './data';
+import { places, months, shortMonths, type Place, type Region } from './data';
 
-const pin = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.7" fill="currentColor"/></svg>';
-const arrow = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const globe = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="4" ry="9" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18" stroke="currentColor" stroke-width="1.5"/></svg>';
-const svgNS = 'http://www.w3.org/2000/svg';
-const countries = feature(world as never, world.objects.countries as never) as unknown as GeoJSON.FeatureCollection;
-const countryCount = new Set(places.map(p=>p.country)).size;
-let month = 0;
-let region: Region | 'Мир' = 'Мир';
-let selected = places.find(p=>p.id==='capetown')!;
-let showRoutes = true;
-let zoom = 1;
-let offset = {x:0,y:0};
-let projection: GeoProjection;
-let playing = false;
-let timer: ReturnType<typeof setTimeout> | undefined;
+const regions: Region[] = ['Европа', 'Азия', 'Америка', 'Африка'];
+let activeMonth = 0;
+let activeRegion: Region | 'all' = 'all';
 
-function landscape(theme: string): string {
-  const designs: Record<string,string> = {
-    cape:'<path d="M0 170 58 140 91 58 129 137 158 101 206 101 220 111 288 111 320 145V220H0Z" fill="#315b68"/><path d="m0 182 70-29 60 33 65-34 125 32v36H0Z" fill="#a3bfc1"/><path d="M0 196q80-18 160 0t160 0v24H0Z" fill="#6996bb"/>',
-    samarkand:'<path d="M0 177h320v43H0Z" fill="#dfbe99"/><path d="M53 177V83h77v94m60 0V83h77v94" fill="#82a4ad"/><path d="M65 177v-62q26-43 52 0v62m86 0v-62q26-43 51 0v62" fill="#245c7d"/><path d="M130 177V110h60v67" fill="#e4c99e"/><path d="M144 109V81q16-43 32 0v28" fill="#1f6e90"/><path d="M40 177V57h9v120m224 0V57h9v120" stroke="#42768f" stroke-width="6"/>',
-    japan:'<path d="M0 182h320v38H0Z" fill="#b6c2b0"/><path d="M130 182v-91h60v91" fill="#cfd4c4"/><path d="m105 102 55-24 55 24zm-9 34 64-24 64 24zm-10 37 74-25 74 25z" fill="#294b55"/><path d="M159 76V45" stroke="#294b55" stroke-width="3"/><path d="M0 183q30-26 55 0t65 0" fill="none" stroke="#6c8a67" stroke-width="18"/>',
-    vietnam:'<path d="m0 185 27-52 31 52 47-90 35 90 49-114 43 114 35-84 53 84v35H0Z" fill="#6b917f"/><path d="m0 196 70-24 57 24 72-44 52 44 69-25v49H0Z" fill="#a5bba4"/><path d="M0 196q70-8 140 7t180-7v24H0Z" fill="#81b3ba"/><path d="m117 169 55-7-8 11h-39Z" fill="#27556a"/>',
-    america:'<path d="M0 183 54 152 85 82 126 104 157 37 193 115 228 81 277 160 320 181v39H0Z" fill="#8298a3"/><path d="m157 37-22 58 24-13 18 18Z" fill="#fff"/><path d="M0 200q100-32 166 0t154-4v24H0Z" fill="#a5b7a0"/><path d="m199 220-25-20 19-21-9-17 11-25" fill="none" stroke="#dceaf4" stroke-width="9"/>',
-    castle:'<path d="M0 185h320v35H0Z" fill="#9eb8a5"/><path d="M72 185V97h176v88Z" fill="#c9998a"/><path d="M62 185V91h35v94m126 0V91h35v94" fill="#d5b29d"/><path d="m55 91 24-38 25 38zm162 0 23-38 24 38Z" fill="#627b8b"/><path d="M146 185v-34a14 14 0 0 1 28 0v34" fill="#6e7c80"/><path d="M114 117h9v15h-9m82-15h9v15h-9" fill="#637b8a"/>',
-    istanbul:'<path d="M0 187h320v33H0Z" fill="#8eafbf"/><path d="M95 184v-59h133v59" fill="#b4a995"/><path d="M110 125a51 51 0 0 1 102 0" fill="#5e8793"/><path d="M161 73V56" stroke="#5e8793" stroke-width="3"/><path d="M75 184V71m169 113V71" stroke="#9d9d91" stroke-width="8"/><path d="m68 72 7-25 7 25m155 0 7-25 7 25Z" fill="#5e8793"/><path d="M0 205q90-11 170 0t150 0" fill="none" stroke="#d8e9ef" stroke-width="2"/>',
-    bay:'<path d="M0 167 51 64 82 119 125 40 166 151 218 75 266 143 320 61v159H0Z" fill="#879d9b"/><path d="M0 181q75-38 145 0t175-5v44H0Z" fill="#84b1c3"/><path d="M56 182v-35h41v35m4 0v-49h30v49" fill="#ded3bc"/><path d="m53 148 24-22 25 22zm44-15 19-19 19 19Z" fill="#b58679"/>',
-    balkan:'<path d="M0 186h320v34H0Z" fill="#a0bbc9"/><path d="M25 185v-57h53v57m7 0V96h51v89m8 0v-68h61v68m7 0v-45h63v45" fill="#d4bca3"/><path d="m20 128 32-25 32 25zm58-32 33-25 32 25zm59 21 37-26 38 26Z" fill="#b38374"/><path d="M0 202q100-15 175 0t145 0" fill="none" stroke="#e8f2f7" stroke-width="3"/>',
-    europe:'<path d="M0 185h320v35H0Z" fill="#b1c0ac"/><path d="M60 114h200v13H60Zm10 58h180v13H70Z" fill="#bdc6bf"/><path d="M79 127v45m30-45v45m35-45v45m34-45v45m34-45v45m29-45v45" stroke="#a4b3b0" stroke-width="12"/><path d="M145 113V93h30v20m-9-21 11-11 9 13" fill="#45697b"/>',
-  };
-  return `<svg class="landscape" viewBox="0 0 320 220" role="img" aria-label="Иллюстрация направления"><rect width="320" height="220" fill="#e0edf1"/><circle cx="252" cy="54" r="24" fill="#f1bd8f"/><path d="M28 51h57m108 33h40M60 83h30" stroke="#fff" stroke-width="4" stroke-linecap="round"/>${designs[theme]||designs.europe}</svg>`;
+const app = document.querySelector<HTMLDivElement>('#app')!;
+app.innerHTML = `
+  <main class="dashboard">
+    <header class="page-header">
+      <h1>Где же был Данечка? <span>2026</span></h1>
+    </header>
+    <div class="dashboard-grid">
+      <section class="map-panel" aria-label="Карта путешествий">
+        <div class="map-toolbar">
+          <div class="filter-group">
+            <label class="filter"><span>Месяц</span>
+              <select id="month-filter">
+                <option value="0">Весь год</option>
+                ${months.map((name, i) => `<option value="${i + 1}">${name}</option>`).join('')}
+              </select>
+            </label>
+            <label class="filter"><span>Регион</span>
+              <select id="region-filter">
+                <option value="all">Все регионы</option>
+                ${regions.map(name => `<option value="${name}">${name}</option>`).join('')}
+              </select>
+            </label>
+          </div>
+          <div class="map-actions">
+            <button id="reset-filters" class="text-action" type="button" disabled>Сбросить</button>
+            <button id="fit-map" class="fit-button" type="button" title="Показать все выбранные точки" aria-label="Показать все выбранные точки">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <div id="travel-map" aria-label="Карта OpenStreetMap с местами путешествий"></div>
+          <div id="map-message" role="status" class="map-message" hidden></div>
+        </div>
+      </section>
+      <aside class="statistics" aria-labelledby="statistics-title">
+        <h2 id="statistics-title">Статистика</h2>
+        <div class="metrics" aria-live="polite">
+          <div class="metric"><strong id="country-count">0</strong><span>Стран</span></div>
+          <div class="metric"><strong id="place-count">0</strong><span>Мест</span></div>
+          <div class="metric"><strong id="region-count">0</strong><span>Регионов</span></div>
+          <div class="metric"><strong id="month-count">0</strong><span>Месяцев</span></div>
+        </div>
+        <section class="stat-section" aria-labelledby="months-title">
+          <h3 id="months-title">Места по месяцам</h3>
+          <div id="month-chart" class="month-chart"></div>
+        </section>
+        <section class="stat-section countries-section" aria-labelledby="countries-title">
+          <h3 id="countries-title">Места по странам</h3>
+          <div id="country-chart" class="country-chart"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+`;
+
+const monthSelect = document.querySelector<HTMLSelectElement>('#month-filter')!;
+const regionSelect = document.querySelector<HTMLSelectElement>('#region-filter')!;
+const resetFilters = document.querySelector<HTMLButtonElement>('#reset-filters')!;
+const fitButton = document.querySelector<HTMLButtonElement>('#fit-map')!;
+const message = document.querySelector<HTMLDivElement>('#map-message')!;
+const monthChart = document.querySelector<HTMLDivElement>('#month-chart')!;
+const countryChart = document.querySelector<HTMLDivElement>('#country-chart')!;
+
+const map = L.map('travel-map', {
+  center: [35, 0],
+  zoom: 1,
+  minZoom: 0,
+  maxZoom: 19,
+  zoomSnap: 0.25,
+  zoomDelta: 1,
+  maxBounds: [[-85, -180], [85, 180]],
+  maxBoundsViscosity: 0.8,
+  attributionControl: true,
+});
+map.attributionControl.setPrefix(false);
+const tiles = L.tileLayer(import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  noWrap: true,
+  attribution: import.meta.env.VITE_OSM_TILE_ATTRIBUTION || '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
+});
+let tileLoaded = false;
+let tileFailed = false;
+let visiblePlaces: Place[] = [];
+
+function updateMapMessage() {
+  const text = visiblePlaces.length === 0
+    ? 'Нет мест для выбранных фильтров'
+    : tileFailed && !tileLoaded ? 'Не удалось загрузить подложку карты. Маркеры доступны.' : '';
+  message.textContent = text;
+  message.hidden = !text;
 }
 
-document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
-  <header class="site-header"><a class="brand" href="#" aria-label="В пути — на главную"><span class="brand-icon">${pin}</span><span>в пути<span class="brand-sub">Личный атлас</span></span></a><nav aria-label="Основная навигация"><a href="#atlas">Карта года</a><a href="#chapters">Истории</a><a href="#places">Все места</a></nav><a class="year-link" href="#chapters"><span class="year-dot"></span>2026<span class="tiny-arrow">↗</span></a></header>
-  <main><section class="hero" id="atlas"><div class="hero-intro"><div class="intro-note"><span class="little-line"></span>Мои путешествия / 2026</div><h1>Год,<br>который был<br><span class="heading-last">в пути<span class="heading-dot">.</span></span></h1><p class="hero-copy">От зимнего Берлина до летней Японии.<br>От Гавайев — к океану в Кейптауне.<br>Места, из которых сложился этот год.</p><a class="primary-button" href="#chapters">Прожить этот год ещё раз ${arrow}</a><div class="hero-metrics"><div><strong>${countryCount}</strong><span>стран</span></div><div><strong>${places.length}</strong><span>мест на карте</span></div><div><strong>12</strong><span>месяцев открытий</span></div></div><div class="passport-stamp"><span>Собрано из воспоминаний</span><strong>2026</strong><span>Всё это было</span></div></div>
-  <div class="atlas-shell"><div class="atlas-toolbar"><span class="map-title">${globe}<span>Мир стал немного ближе</span></span><button class="icon-button expand-map" aria-label="Развернуть карту" title="Развернуть карту">⤢</button></div><div class="region-tabs" role="group" aria-label="Регион карты">${['Мир','Европа','Азия','Америка','Африка'].map(r=>`<button data-region="${r}" class="${r==='Мир'?'active':''}" aria-pressed="${r==='Мир'}">${r}</button>`).join('')}</div><div class="map-viewport"><svg id="travel-map" viewBox="0 0 1100 610" role="group" aria-label="Интерактивная карта путешествий. Выберите точку для просмотра места."><defs><clipPath id="map-clip"><rect width="1100" height="610"/></clipPath></defs><g clip-path="url(#map-clip)"><g id="map-scene"></g></g></svg><div class="map-watermark">Тихий океан</div><div class="map-controls"><button data-zoom="in" aria-label="Приблизить карту">+</button><button data-zoom="out" aria-label="Отдалить карту">−</button><button data-zoom="reset" aria-label="Сбросить масштаб">⌖</button></div><div id="map-tooltip" role="status"></div><div id="place-preview" class="place-preview" aria-live="polite"></div><div class="compass" aria-hidden="true"><span>С</span><svg viewBox="0 0 30 40"><path d="m15 2 8 32-8-6-8 6Z" fill="#31516b"/><path d="M15 2v26l-8 6Z" fill="#fff"/></svg></div></div><div class="map-bottom"><span><i class="legend-dot"></i><span id="visible-count">${places.length} мест</span></span><label class="route-toggle"><input type="checkbox" id="route-toggle" checked><span class="toggle-track"></span>Линии путешествий</label></div></div></section>
-  <section class="year-timeline" aria-label="Фильтр по месяцам"><div class="timeline-heading"><span class="timeline-year">2026</span><button id="play-year" class="play-button" aria-label="Показать год по месяцам"><span>▶</span>Листать год</button></div><div class="month-strip"><button data-month="0" class="month-button active" aria-pressed="true"><span>Весь год</span><i></i></button>${shortMonths.map((m,i)=>`<button data-month="${i+1}" class="month-button" aria-pressed="false"><span>${m}</span><i style="--height:${Math.min(34,7+places.filter(p=>p.months.includes(i+1)).length*2)}px"></i></button>`).join('')}</div><p class="route-note">Линии — схема путешествий, а не точные траектории перелётов. Порядок остановок внутри месяца может отличаться.</p></section>
-  <section class="chapters-section" id="chapters"><div class="section-heading"><div><p class="section-kicker">У каждой точки — своя история</p><h2>Двенадцать глав.<br>Один большой год.</h2></div><p>Города менялись. Любопытство оставалось.<br>Выберите месяц и вернитесь в его места.</p></div><div class="chapter-feature"><div class="feature-art">${landscape('cape')}<span class="art-caption">Последняя глава года</span><div class="coordinate-tag">33°55′ ю. ш. / 18°25′ в. д.</div></div><div class="feature-copy"><span class="chapter-date">Декабрь 2026</span><h3>Там, где год<br>встречает океан.</h3><p>Цветные улицы Бо-Каап, ветер на мысе Доброй Надежды и дорога вдоль побережья. Большое путешествие по ЮАР — в финале года.</p><button class="text-button" data-chapter="12">Посмотреть на карте ${arrow}</button><div class="feature-tags"><span>Кейптаун</span><span>Капский полуостров</span><span>Garden Route</span></div></div></div><div class="chapters-grid">${chapters.map(c=>`<button class="chapter-card" data-chapter="${c.month}" aria-label="${months[c.month-1]}: ${c.title}. Показать на карте"><div class="chapter-art">${landscape(c.theme)}<span class="chapter-number">${String(c.month).padStart(2,'0')}</span><span class="chapter-open">↗</span></div><div class="chapter-body"><span class="chapter-date">${months[c.month-1]}</span><h3>${c.title}</h3><p>${c.text}</p><span class="chapter-places">${places.filter(p=>p.months.includes(c.month)).length} ${plural(places.filter(p=>p.months.includes(c.month)).length,'место','места','мест')} на карте</span></div></button>`).join('')}</div></section>
-  <section class="places-section" id="places"><div class="section-heading"><div><p class="section-kicker">Большие города и маленькие остановки</p><h2>Каждое место<br>имеет значение.</h2></div><div class="list-search"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.5"/></svg><input id="place-search" type="search" placeholder="Найти город или страну" aria-label="Поиск города или страны"></div></div><div class="list-meta"><span id="list-count"></span><button id="clear-filters" hidden>Сбросить фильтры</button></div><div id="places-list" class="places-list"></div><p class="data-note">Атлас собран по геометкам, узнаваемым объектам на фотографиях и вашим уточнениям. Маркеры обозначают центры городов и районов. Петковичский и посёлок Крылово пока не нанесены: регион требует уточнения. Личные фотографии на сайте не используются.</p></section>
-  <section class="closing"><div class="closing-globe">${globe}</div><p>Самое ценное в путешествиях —<br>то, что остаётся с тобой.</p><a href="#atlas" class="text-button">Вернуться к карте ${arrow}</a><span class="closing-year" aria-hidden="true">2026</span></section></main>
-  <footer><a class="brand footer-brand" href="#">${pin}<span>в пути</span></a><span>Личный атлас путешествий · 2026</span><a href="#places">${places.length} точек воспоминаний</a></footer>
-  <dialog id="place-dialog"><button class="dialog-close icon-button" aria-label="Закрыть подробности">×</button><div id="dialog-content"></div></dialog>`;
+tiles.on('tileload', () => { tileLoaded = true; updateMapMessage(); });
+tiles.on('tileerror', () => { tileFailed = true; updateMapMessage(); });
+tiles.addTo(map);
 
-const scene = document.querySelector<SVGGElement>('#map-scene')!;
-const svg = document.querySelector<SVGSVGElement>('#travel-map')!;
-function filtered(): Place[] {return places.filter(p=>(!month||p.months.includes(month))&&(region==='Мир'||p.region===region));}
-function element<K extends keyof SVGElementTagNameMap>(tag:K,attrs:Record<string,string>={}) {const el=document.createElementNS(svgNS,tag); Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v)); return el;}
-function getProjection(): GeoProjection {
-  if(region==='Мир') return geoNaturalEarth1().scale(194).translate([550,310]);
-  const config: Record<Region, {center:[number,number]; scale:number}> = {'Европа':{center:[25,49],scale:720},'Азия':{center:[101,30],scale:460},'Америка':{center:[-116,30],scale:520},'Африка':{center:[22,-34],scale:7900}};
-  const c=config[region]; return geoMercator().center(c.center).scale(c.scale).translate([550,310]).clipExtent([[0,0],[1100,610]]);
+const pinIcon = L.divIcon({
+  className: 'travel-pin',
+  html: '<span aria-hidden="true"></span>',
+  iconSize: [22, 22],
+  iconAnchor: [11, 11],
+  popupAnchor: [0, -15],
+  tooltipAnchor: [0, -14],
+});
+const clusters = L.markerClusterGroup({
+  maxClusterRadius: 62,
+  showCoverageOnHover: false,
+  spiderfyOnMaxZoom: true,
+  removeOutsideVisibleBounds: true,
+  iconCreateFunction: cluster => {
+    const count = cluster.getChildCount();
+    const size = count >= 20 ? 42 : count >= 8 ? 36 : 30;
+    return L.divIcon({
+      className: 'travel-cluster',
+      html: `<span>${count}</span>`,
+      iconSize: [size, size],
+    });
+  },
+}).addTo(map);
+
+function filteredPlaces() {
+  return places.filter(p => (!activeMonth || p.months.includes(activeMonth)) &&
+    (activeRegion === 'all' || p.region === activeRegion));
 }
-function setTransform() {scene.setAttribute('transform',`translate(${550+offset.x},${305+offset.y}) scale(${zoom}) translate(-550,-305)`);}
-function drawMap() {
-  projection=getProjection(); const path=geoPath(projection); scene.replaceChildren();
-  scene.append(element('path',{d:path(geoGraticule10())||'',class:'graticule'}));
-  const visited=new Set(filtered().map(p=>p.iso));
-  for(const c of countries.features){ if(c.id==='010')continue; const id=String(c.id).padStart(3,'0'); scene.append(element('path',{d:path(c)||'',class:`country ${visited.has(id)?'visited':''}`})); }
-  const shown=filtered();
-  if(showRoutes){
-    const anchors = month ? shown : ['berlin','samarkand','istanbul','mir','almaty','hanoi','chengdu','tokyo','oahu','la','yosemite','miami','nyc','belgrade','kotor','skopje','capetown'].map(id=>places.find(p=>p.id===id)!).filter(p=>region==='Мир'||p.region===region);
-    for(let i=1;i<anchors.length;i++) {const line:GeoJSON.LineString={type:'LineString',coordinates:[anchors[i-1].coords,anchors[i].coords]}; scene.append(element('path',{d:path(line)||'',class:'journey-line'}));}
-  }
-  if(region==='Мир') {
-    const labels:[string,[number,number]][]=[['Северная Америка',[-110,48]],['Южная Америка',[-62,-20]],['Африка',[18,8]],['Азия',[90,49]],['Австралия',[136,-26]],['Атлантический океан',[-32,6]]];
-    for(const [label,c] of labels){const pt=projection(c)!;const text=element('text',{x:String(pt[0]),y:String(pt[1]),class:'map-label'});text.textContent=label;scene.append(text);}
-  }
-  for(const place of shown){
-    const pt=projection(place.coords);if(!pt)continue;
-    const g=element('g',{class:`map-point ${place.id===selected.id?'selected':''}`,transform:`translate(${pt[0]},${pt[1]})`,tabindex:'0',role:'button','aria-label':`${place.name}, ${place.country}. ${place.months.map(m=>months[m-1]).join(', ')}.`,'data-place':place.id});
-    g.append(element('circle',{r:'13',class:'point-hit'}),element('circle',{r:place.id===selected.id?'10':'5',class:'point-ring'}),element('circle',{r:place.id===selected.id?'3':'2',class:'point-core'}));
-    const select=()=>selectPlace(place);
-    g.addEventListener('click',select);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select();}});
-    g.addEventListener('pointerenter',()=>{const tt=document.querySelector<HTMLDivElement>('#map-tooltip')!;tt.textContent=`${place.name} · ${place.country}`;tt.classList.add('visible');});g.addEventListener('pointerleave',()=>document.querySelector('#map-tooltip')!.classList.remove('visible'));
-    g.addEventListener('focus',()=>{const tt=document.querySelector<HTMLDivElement>('#map-tooltip')!;tt.textContent=`${place.name} · ${place.country}`;tt.classList.add('visible');});g.addEventListener('blur',()=>document.querySelector('#map-tooltip')!.classList.remove('visible'));
-    scene.append(g);
-  }
-  setTransform();
-  document.querySelector('#visible-count')!.textContent=`${shown.length} ${plural(shown.length,'место','места','мест')} на карте`;
-  document.querySelector('.map-watermark')!.textContent=region==='Мир'?'Тихий океан':region==='Африка'?'Южная Африка':region==='Америка'?'От океана до океана':region==='Азия'?'Дальше на восток':'Европейские истории';
+
+function popupContent(place: Place) {
+  const [lng, lat] = place.coords;
+  const content = document.createElement('div');
+  content.className = 'place-popup';
+  const title = document.createElement('h3');
+  title.textContent = place.name;
+  const country = document.createElement('p');
+  country.className = 'popup-country';
+  country.textContent = `${place.country} · ${place.months.map(m => months[m - 1]).join(', ')}`;
+  const coords = document.createElement('div');
+  coords.className = 'popup-coords';
+  const label = document.createElement('span');
+  label.textContent = place.coordinateAccuracy === 'exact' ? 'Точные координаты' : 'Ориентировочные координаты';
+  const value = document.createElement('strong');
+  // Preserve the precision stored in the source rather than inventing GPS digits.
+  value.textContent = `${lat}, ${lng}`;
+  coords.append(label, value);
+  const link = document.createElement('a');
+  link.href = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=15/${lat}/${lng}`;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.textContent = 'Открыть в OpenStreetMap ↗';
+  content.append(title, country, coords, link);
+  return content;
 }
-function plural(n:number,a:string,b:string,c:string){return n%100>=11&&n%100<=14?c:n%10===1?a:n%10>=2&&n%10<=4?b:c;}
-function preview(){document.querySelector('#place-preview')!.innerHTML=`<div class="preview-pin">${pin}</div><div><span class="preview-country">${selected.country} <span>/${selected.months.map(m=>shortMonths[m-1]).join(', ')}</span></span><h3>${selected.name}</h3><button id="open-details">Об этом месте ${arrow}</button></div><span class="preview-evidence" title="${evidenceLabels[selected.evidence]}">${selected.evidence==='gps'?'⌖':selected.evidence==='confirmed'?'✓':'◉'}</span>`;document.querySelector('#open-details')!.addEventListener('click',()=>openDetails(selected));}
-function selectPlace(p:Place){selected=p;scene.querySelectorAll('.map-point').forEach(el=>{el.classList.toggle('selected',el.getAttribute('data-place')===p.id);el.querySelector('.point-ring')!.setAttribute('r',el.classList.contains('selected')?'10':'5');el.querySelector('.point-core')!.setAttribute('r',el.classList.contains('selected')?'3':'2');});preview();}
-function openDetails(p:Place){const chapter=chapters.find(c=>c.month===p.months[0])!;document.querySelector('#dialog-content')!.innerHTML=`${landscape(p.region==='Африка'?'cape':p.region==='Америка'?'america':chapter.theme)}<div class="dialog-body"><span class="chapter-date">${p.country} / ${p.months.map(m=>months[m-1]).join(', ')} 2026</span><h2>${p.name}</h2><p>${p.detail}</p><span class="evidence-badge ${p.evidence}">${evidenceLabels[p.evidence]}</span><p class="coordinate-note">На карте указан центр города или района, а не точные координаты снимка.</p><button class="primary-button" id="dialog-map">Найти на карте ${arrow}</button></div>`;const dialog=document.querySelector<HTMLDialogElement>('#place-dialog')!;dialog.showModal();document.querySelector('#dialog-map')!.addEventListener('click',()=>{dialog.close();month=p.months[0];region=p.region;selected=p;update();document.querySelector('#atlas')!.scrollIntoView({behavior:scrollBehavior()});});}
-function scrollBehavior():ScrollBehavior{return matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';}
-function renderList(){const query=document.querySelector<HTMLInputElement>('#place-search')!.value.trim().toLocaleLowerCase('ru');const shown=filtered().filter(p=>`${p.name} ${p.country}`.toLocaleLowerCase('ru').includes(query));document.querySelector('#list-count')!.textContent=`${shown.length} ${plural(shown.length,'место','места','мест')}${month?` · ${months[month-1]} 2026`:''}${region!=='Мир'?` · ${region}`:''}`;document.querySelector<HTMLButtonElement>('#clear-filters')!.hidden=!month&&region==='Мир'&&!query;document.querySelector('#places-list')!.innerHTML=shown.length?shown.map(p=>`<button class="place-row" data-detail="${p.id}"><span class="place-row-pin">${pin}</span><span class="place-row-name">${p.name}<small>${p.country}</small></span><span class="place-row-month">${p.months.map(m=>shortMonths[m-1]).join(', ')}</span><span class="place-row-evidence ${p.evidence}">${evidenceLabels[p.evidence]}</span><span class="place-row-arrow">↗</span></button>`).join(''):'<div class="empty-state"><h3>Такого места пока нет в атласе</h3><p>Попробуйте другое название или сбросьте фильтры.</p><button id="empty-reset" class="text-button">Показать все места</button></div>';document.querySelectorAll<HTMLButtonElement>('[data-detail]').forEach(b=>b.addEventListener('click',()=>openDetails(places.find(p=>p.id===b.dataset.detail)!)));document.querySelector('#empty-reset')?.addEventListener('click',reset);}
-function update(){zoom=1;offset={x:0,y:0};const shown=filtered();if(!shown.some(p=>p.id===selected.id)&&shown.length)selected=shown[0];document.querySelectorAll<HTMLButtonElement>('[data-month]').forEach(b=>{const active=Number(b.dataset.month)===month;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});document.querySelectorAll<HTMLButtonElement>('[data-region]').forEach(b=>{const active=b.dataset.region===region;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});document.querySelector<HTMLDivElement>('#place-preview')!.hidden=!shown.length;drawMap();preview();renderList();}
-function reset(){month=0;region='Мир';document.querySelector<HTMLInputElement>('#place-search')!.value='';update();}
-document.querySelectorAll<HTMLButtonElement>('[data-month]').forEach(b=>b.addEventListener('click',()=>{stopPlayback();month=Number(b.dataset.month);update();}));
-document.querySelectorAll<HTMLButtonElement>('[data-region]').forEach(b=>b.addEventListener('click',()=>{region=b.dataset.region as Region|'Мир';update();}));
-document.querySelectorAll<HTMLButtonElement>('[data-chapter]').forEach(b=>b.addEventListener('click',()=>{stopPlayback();month=Number(b.dataset.chapter);region='Мир';update();document.querySelector('#atlas')!.scrollIntoView({behavior:scrollBehavior()});}));
-document.querySelector<HTMLInputElement>('#route-toggle')!.addEventListener('change',e=>{showRoutes=(e.target as HTMLInputElement).checked;drawMap();});
-document.querySelector('#place-search')!.addEventListener('input',renderList);document.querySelector('#clear-filters')!.addEventListener('click',reset);
-document.querySelector('.dialog-close')!.addEventListener('click',()=>document.querySelector<HTMLDialogElement>('#place-dialog')!.close());
-document.querySelector<HTMLDialogElement>('#place-dialog')!.addEventListener('click',e=>{if(e.target===e.currentTarget)(e.currentTarget as HTMLDialogElement).close();});
-document.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.zoom==='reset'){zoom=1;offset={x:0,y:0};}else{zoom=Math.max(1,Math.min(7,zoom*(b.dataset.zoom==='in'?1.5:1/1.5)));if(zoom===1)offset={x:0,y:0};}setTransform();}));
-let drag: {x:number;y:number;ox:number;oy:number;id:number}|null=null;
-svg.addEventListener('pointerdown',e=>{if((e.target as Element).closest('.map-point'))return;drag={x:e.clientX,y:e.clientY,ox:offset.x,oy:offset.y,id:e.pointerId};svg.setPointerCapture(e.pointerId);svg.classList.add('dragging');});
-svg.addEventListener('pointermove',e=>{if(!drag)return;const ratio=1100/svg.getBoundingClientRect().width;offset={x:drag.ox+(e.clientX-drag.x)*ratio,y:drag.oy+(e.clientY-drag.y)*ratio};setTransform();});
-const endDrag=()=>{drag=null;svg.classList.remove('dragging');};svg.addEventListener('pointerup',endDrag);svg.addEventListener('pointercancel',endDrag);
-document.querySelector('.expand-map')!.addEventListener('click',()=>{const shell=document.querySelector('.atlas-shell')!;shell.classList.toggle('expanded');const expanded=shell.classList.contains('expanded');document.body.classList.toggle('map-expanded',expanded);const b=document.querySelector<HTMLButtonElement>('.expand-map')!;b.textContent=expanded?'×':'⤢';b.setAttribute('aria-label',expanded?'Свернуть карту':'Развернуть карту');});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('map-expanded'))(document.querySelector('.expand-map') as HTMLButtonElement).click();});
-function stopPlayback(){playing=false;clearTimeout(timer);document.querySelector('#play-year')!.innerHTML='<span>▶</span>Листать год';}
-function tick(){if(!playing)return;month=month>=12?1:month+1;region='Мир';update();timer=setTimeout(tick,2500);}
-document.querySelector('#play-year')!.addEventListener('click',()=>{if(playing){stopPlayback();return;}playing=true;document.querySelector('#play-year')!.innerHTML='<span>Ⅱ</span>Остановить';tick();});
-document.addEventListener('visibilitychange',()=>{if(document.hidden)stopPlayback();});
-update();
+
+function drawMarkers() {
+  map.closePopup();
+  clusters.clearLayers();
+  clusters.addLayers(visiblePlaces.map(place => {
+    // Source stores longitude first; Leaflet expects latitude first.
+    const [lng, lat] = place.coords;
+    return L.marker([lat, lng], {
+      icon: pinIcon,
+      title: place.name,
+      alt: place.name,
+      keyboard: true,
+      riseOnHover: true,
+    }).bindPopup(popupContent(place), { maxWidth: 260, minWidth: 175 });
+  }));
+}
+
+function fitPoints() {
+  if (!visiblePlaces.length) return;
+  if (visiblePlaces.length === 1) {
+    const [lng, lat] = visiblePlaces[0].coords;
+    map.setView([lat, lng], 11, { animate: false });
+    return;
+  }
+  map.fitBounds(clusters.getBounds(), {
+    padding: [32, 32],
+    maxZoom: 11,
+    animate: false,
+  });
+}
+
+function setCount(id: string, count: number) {
+  document.querySelector<HTMLElement>(`#${id}`)!.textContent = String(count);
+}
+
+function renderStats() {
+  setCount('country-count', new Set(visiblePlaces.map(p => p.iso)).size);
+  setCount('place-count', visiblePlaces.length);
+  setCount('region-count', new Set(visiblePlaces.map(p => p.region)).size);
+  setCount('month-count', new Set(visiblePlaces.flatMap(p => p.months.filter(m => !activeMonth || m === activeMonth))).size);
+
+  // Always show the full year for the selected region; click a bar to filter the map by that month.
+  const inRegion = places.filter(p => activeRegion === 'all' || p.region === activeRegion);
+  const monthlyCounts = months.map((_, i) => inRegion.filter(p => p.months.includes(i + 1)).length);
+  const maxMonth = Math.max(1, ...monthlyCounts);
+  monthChart.replaceChildren();
+  monthlyCounts.forEach((count, i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'month-bar' + (activeMonth === i + 1 ? ' is-active' : '');
+    button.setAttribute('aria-label', `${months[i]}: ${count} мест`);
+    button.setAttribute('aria-pressed', String(activeMonth === i + 1));
+    button.title = `${months[i]}: ${count} мест`;
+    button.disabled = count === 0;
+    const number = document.createElement('span');
+    number.className = 'month-value';
+    number.textContent = String(count);
+    const track = document.createElement('span');
+    track.className = 'month-track';
+    const bar = document.createElement('span');
+    bar.className = 'month-fill';
+    bar.style.height = `${count / maxMonth * 100}%`;
+    track.append(bar);
+    const label = document.createElement('span');
+    label.className = 'month-label';
+    label.textContent = shortMonths[i];
+    button.append(number, track, label);
+    button.addEventListener('click', () => {
+      activeMonth = activeMonth === i + 1 ? 0 : i + 1;
+      applyFilters();
+      monthChart.querySelectorAll<HTMLButtonElement>('button')[i]?.focus({ preventScroll: true });
+    });
+    monthChart.append(button);
+  });
+
+  const countryCounts = new Map<string, number>();
+  visiblePlaces.forEach(p => countryCounts.set(p.country, (countryCounts.get(p.country) || 0) + 1));
+  const sorted = [...countryCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ru'));
+  const maxCountry = Math.max(1, ...sorted.map(([, count]) => count));
+  countryChart.replaceChildren();
+  for (const [country, count] of sorted) {
+    const row = document.createElement('div');
+    row.className = 'country-row';
+    const name = document.createElement('span');
+    name.className = 'country-name';
+    name.textContent = country;
+    const track = document.createElement('span');
+    track.className = 'country-track';
+    track.setAttribute('aria-hidden', 'true');
+    const bar = document.createElement('span');
+    bar.style.width = `${count / maxCountry * 100}%`;
+    track.append(bar);
+    const value = document.createElement('strong');
+    value.textContent = String(count);
+    row.append(name, track, value);
+    countryChart.append(row);
+  }
+  if (!sorted.length) {
+    const empty = document.createElement('p');
+    empty.className = 'empty-stat';
+    empty.textContent = 'Нет мест';
+    countryChart.append(empty);
+  }
+}
+
+function applyFilters() {
+  visiblePlaces = filteredPlaces();
+  monthSelect.value = String(activeMonth);
+  regionSelect.value = activeRegion;
+  resetFilters.disabled = !activeMonth && activeRegion === 'all';
+  fitButton.disabled = visiblePlaces.length === 0;
+  drawMarkers();
+  renderStats();
+  updateMapMessage();
+  fitPoints();
+}
+
+monthSelect.addEventListener('change', () => { activeMonth = Number(monthSelect.value); applyFilters(); });
+regionSelect.addEventListener('change', () => { activeRegion = regionSelect.value as Region | 'all'; applyFilters(); });
+resetFilters.addEventListener('click', () => { activeMonth = 0; activeRegion = 'all'; applyFilters(); });
+fitButton.addEventListener('click', fitPoints);
+const observer = new ResizeObserver(() => map.invalidateSize({ pan: false }));
+observer.observe(document.querySelector('#travel-map')!);
+
+applyFilters();

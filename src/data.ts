@@ -1,9 +1,10 @@
 export type Region = 'Европа' | 'Азия' | 'Америка' | 'Африка';
 export type Evidence = 'gps' | 'visual' | 'confirmed';
-export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; months: number[]; evidence: Evidence; detail: string; }
+export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'approximate'; months: number[]; evidence: Evidence; detail: string; }
 export const months = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
 export const shortMonths = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
-const p = (id: string, name: string, country: string, iso: string, region: Region, coords: [number,number], m: number[], evidence: Evidence, detail: string): Place => ({id,name,country,iso,region,coords,months:m,evidence,detail});
+// Coordinates are [longitude, latitude]. Existing records are approximate; only mark verified GPS points exact.
+const p = (id: string, name: string, country: string, iso: string, region: Region, coords: [number,number], m: number[], evidence: Evidence, detail: string, coordinateAccuracy: 'exact' | 'approximate' = 'approximate'): Place => ({id,name,country,iso,region,coords,coordinateAccuracy,months:m,evidence,detail});
 export const places: Place[] = [
   p('paphos','Пафос','Кипр','196','Европа',[32.42,34.77],[1],'visual','Морские пещеры, побережье и корабль Edro III. Январь начался у Средиземного моря.'),
   p('north-cyprus','Северный Кипр','Кипр','196','Европа',[34.05,35.35],[1],'confirmed','Поездка подтверждена вами. Точная последовательность остановок на северной части острова пока не восстановлена.'),
