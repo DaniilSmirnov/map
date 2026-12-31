@@ -4,7 +4,7 @@ import '@fontsource-variable/onest/wght.css';
 import './style.css';
 import { places, months, monthsGenitive, knownDays, type Place, type Region } from './data';
 import { initJourney } from './routes';
-import { stopDates } from './journey';
+import { stopDates, availableYears, flights, airportSummary, shortDate } from './journey';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 import { photos } from './photos';
 
@@ -35,7 +35,10 @@ app.innerHTML = `
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3.75a8.25 8.25 0 0 1 0 16.5Z" fill="currentColor"/></svg>
         </button>
       </div>
+      <label class="list-year-filter">Период<select id="list-year-filter"><option value="0">За всё время</option>${availableYears.map(y=>`<option value="${y}">${y}</option>`).join('')}</select></label>
+      <p id="places-caption" class="section-caption">Места по фото и хронологии · 2026</p>
       <ul id="countries" class="countries"></ul>
+      <section id="airport-index" class="airport-index" aria-label="Аэропорты из Flighty"></section>
     </section>
   </main>
   <dialog id="card" class="card" aria-labelledby="card-title">
@@ -169,6 +172,7 @@ L.control.zoom({ position: 'bottomright', zoomInTitle: 'Приблизить', z
 map.attributionControl.setPrefix(false).setPosition('bottomleft');
 // True while the map shows every place and should stay fitted to the window.
 let overview = true;
+let activeYear=0;
 let activeMonth=0;
 let activeRegion: Region|'all'='all';
 let journey: ReturnType<typeof initJourney>|undefined;
@@ -390,7 +394,7 @@ function fillCard(place: Place) {
 
 function openCard(place: Place, copyLng?: number) {
   window.clearTimeout(closing);
-  if(journey && !visiblePlaces.some(p=>p.id===place.id)) {activeMonth=0;activeRegion='all';journey.reset();applyRouteFilters();}
+  if(journey && !visiblePlaces.some(p=>p.id===place.id)) {activeYear=place.years?.[0]||2026;activeMonth=0;activeRegion='all';journey.reset();applyRouteFilters();}
   markActive(place);
   fillCard(place);
   focusOn(place, copyLng);
@@ -531,14 +535,43 @@ function leaveOverview() {
   showAll.hidden = false;
 }
 
+function renderAirportIndex() {
+  const records=airportSummary(activeYear);
+  const count=flights.filter(f=>!f.canceled&&(!activeYear||Number(f.date.slice(0,4))===activeYear)).length;
+  const canceled=flights.filter(f=>f.canceled&&(!activeYear||Number(f.date.slice(0,4))===activeYear)).length;
+  document.querySelector('#summary')!.textContent=`${activeYear||'2016–2026'} · ${plural(count,'перелёт','перелёта','перелётов')} · ${plural(records.length,'аэропорт','аэропорта','аэропортов')}${canceled?' · отменён: '+canceled:''}`;
+  const showPlaces=!activeYear||activeYear===2026;
+  document.querySelector<HTMLElement>('#countries')!.hidden=!showPlaces;
+  document.querySelector<HTMLElement>('#places-caption')!.hidden=!showPlaces;
+  document.querySelector('#places-caption')!.textContent=`Места по фото и хронологии · 2026 · ${countries.length} стран · ${places.filter(p=>p.id!=='grodno').length} мест`;
+  document.querySelector<HTMLSelectElement>('#list-year-filter')!.value=String(activeYear);
+  const index=document.querySelector<HTMLElement>('#airport-index')!;
+  index.replaceChildren(el('h2','','Аэропорты из Flighty'),el('p','airport-explainer','По первому появлению в журнале. Это точки прилёта и вылета; выход в город и наземный маршрут требуют других подтверждений.'));
+  if(!records.length) index.append(el('p','airport-explainer','Перелётов без отметки об отмене за этот год в экспорте нет.'));
+  const rows=el('ul','airport-rows');
+  for(const {airport:a,dates,arrivals,departures,missingArrivalDates} of records) {
+    const row=el('li','');const button=el('button','airport-row');button.type='button';
+    const title=el('span','airport-row-title');title.append(el('strong','',a.city),el('span','airport-row-code',a.code==='NQZ'?'NQZ / TSE':a.code));
+    const date=shortDate(dates[0])+(dates.length>1?' — '+shortDate(dates.at(-1)!):'');
+    button.append(title,el('span','airport-row-country',a.country+' · '+a.name),el('span','airport-row-dates',date),el('span','airport-row-count',`Прилётов: ${arrivals} · вылетов: ${departures}${missingArrivalDates?" · дата прилёта не уточнена: "+missingArrivalDates:""}`));
+    button.addEventListener('click',()=>{activeMonth=0;activeRegion='all';journey!.reset();showTab('map');applyRouteFilters();journey!.openAirport(a.code);});
+    row.append(button);rows.append(row);
+  }
+  index.append(rows);
+}
+document.querySelector('#list-year-filter')!.addEventListener('change',e=>{activeYear=Number((e.target as HTMLSelectElement).value);activeMonth=0;activeRegion='all';journey!.reset();applyRouteFilters();});
+
 function applyRouteFilters() {
   if(!journey) return;
+  journey.update(activeMonth,activeRegion,activeYear);
+  renderAirportIndex();
   visiblePlaces=places.filter(p=>(!activeMonth||p.months.includes(activeMonth))&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
   const ids=new Set(visiblePlaces.map(p=>p.id));
   for(const [id,copies] of markers) for(const marker of copies) {if(ids.has(id)){if(!map.hasLayer(marker))marker.addTo(map);}else if(map.hasLayer(marker))map.removeLayer(marker);}
-  journey.update(activeMonth,activeRegion);fitAll(false);
+  fitAll(false);
 }
 journey=initJourney(map,setInstantly,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCard(p),reset=>{
+  activeYear=Number(document.querySelector<HTMLSelectElement>('#year-filter')!.value);
   if(reset){activeMonth=0;activeRegion='all';}
   else {activeMonth=Number(document.querySelector<HTMLSelectElement>('#month-filter')!.value);activeRegion=document.querySelector<HTMLSelectElement>('#region-filter')!.value as Region|'all';}
   applyRouteFilters();

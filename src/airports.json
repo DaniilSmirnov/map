@@ -1,9 +1,25 @@
 {
+  "AER": {
+    "code": "AER",
+    "canonicalCode": "AER",
+    "name": "Sochi International Airport",
+    "city": "Сочи",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      39.9566,
+      43.449902
+    ],
+    "transferOnly": false
+  },
   "ALA": {
     "code": "ALA",
+    "canonicalCode": "ALA",
     "name": "Almaty International Airport",
     "city": "Алматы",
     "country": "Казахстан",
+    "countryIso": "KZ",
     "region": "Азия",
     "coords": [
       77.042828,
@@ -11,11 +27,69 @@
     ],
     "transferOnly": false
   },
+  "AMS": {
+    "code": "AMS",
+    "canonicalCode": "AMS",
+    "name": "Amsterdam Airport Schiphol",
+    "city": "Амстердам",
+    "country": "Нидерланды",
+    "countryIso": "NL",
+    "region": "Европа",
+    "coords": [
+      4.76389,
+      52.308601
+    ],
+    "transferOnly": false
+  },
+  "ARH": {
+    "code": "ARH",
+    "canonicalCode": "ARH",
+    "name": "Talagi Airport",
+    "city": "Архангельск",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      40.71670150756836,
+      64.60030364990234
+    ],
+    "transferOnly": false
+  },
+  "ARN": {
+    "code": "ARN",
+    "canonicalCode": "ARN",
+    "name": "Stockholm-Arlanda Airport",
+    "city": "Стокгольм",
+    "country": "Швеция",
+    "countryIso": "SE",
+    "region": "Европа",
+    "coords": [
+      17.928829,
+      59.64849
+    ],
+    "transferOnly": false
+  },
+  "AUH": {
+    "code": "AUH",
+    "canonicalCode": "AUH",
+    "name": "Zayed International Airport",
+    "city": "Абу-Даби",
+    "country": "ОАЭ",
+    "countryIso": "AE",
+    "region": "Азия",
+    "coords": [
+      54.649237,
+      24.440966
+    ],
+    "transferOnly": false
+  },
   "AYT": {
     "code": "AYT",
+    "canonicalCode": "AYT",
     "name": "Antalya International Airport",
     "city": "Анталья",
     "country": "Турция",
+    "countryIso": "TR",
     "region": "Азия",
     "coords": [
       30.800501,
@@ -23,11 +97,27 @@
     ],
     "transferOnly": false
   },
+  "BCN": {
+    "code": "BCN",
+    "canonicalCode": "BCN",
+    "name": "Josep Tarradellas Barcelona-El Prat Airport",
+    "city": "Барселона",
+    "country": "Испания",
+    "countryIso": "ES",
+    "region": "Европа",
+    "coords": [
+      2.07846,
+      41.2971
+    ],
+    "transferOnly": false
+  },
   "BEG": {
     "code": "BEG",
+    "canonicalCode": "BEG",
     "name": "Belgrade Nikola Tesla Airport",
     "city": "Белград",
     "country": "Сербия",
+    "countryIso": "RS",
     "region": "Европа",
     "coords": [
       20.309099,
@@ -37,9 +127,11 @@
   },
   "BER": {
     "code": "BER",
+    "canonicalCode": "BER",
     "name": "Berlin Brandenburg Airport",
     "city": "Берлин",
     "country": "Германия",
+    "countryIso": "DE",
     "region": "Европа",
     "coords": [
       13.502341,
@@ -47,11 +139,97 @@
     ],
     "transferOnly": false
   },
+  "BGY": {
+    "code": "BGY",
+    "canonicalCode": "BGY",
+    "name": "Il Caravaggio International Airport",
+    "city": "Бергамо",
+    "country": "Италия",
+    "countryIso": "IT",
+    "region": "Европа",
+    "coords": [
+      9.708851,
+      45.669362
+    ],
+    "transferOnly": false
+  },
+  "BNE": {
+    "code": "BNE",
+    "canonicalCode": "BNE",
+    "name": "Brisbane International Airport",
+    "city": "Брисбен",
+    "country": "Австралия",
+    "countryIso": "AU",
+    "region": "Океания",
+    "coords": [
+      153.11700439453125,
+      -27.384199142456055
+    ],
+    "transferOnly": false
+  },
+  "BOJ": {
+    "code": "BOJ",
+    "canonicalCode": "BOJ",
+    "name": "Burgas Airport",
+    "city": "Бургас",
+    "country": "Болгария",
+    "countryIso": "BG",
+    "region": "Европа",
+    "coords": [
+      27.515173,
+      42.569917
+    ],
+    "transferOnly": false
+  },
+  "BSZ": {
+    "code": "BSZ",
+    "canonicalCode": "BSZ",
+    "name": "Manas International Airport",
+    "city": "Бишкек",
+    "country": "Киргизия",
+    "countryIso": "KG",
+    "region": "Азия",
+    "coords": [
+      74.4776,
+      43.061298
+    ],
+    "transferOnly": false
+  },
+  "BUD": {
+    "code": "BUD",
+    "canonicalCode": "BUD",
+    "name": "Budapest Liszt Ferenc International Airport",
+    "city": "Будапешт",
+    "country": "Венгрия",
+    "countryIso": "HU",
+    "region": "Европа",
+    "coords": [
+      19.262393,
+      47.43018
+    ],
+    "transferOnly": false
+  },
+  "BUF": {
+    "code": "BUF",
+    "canonicalCode": "BUF",
+    "name": "Buffalo Niagara International Airport",
+    "city": "Буффало",
+    "country": "Соединенные Штаты",
+    "countryIso": "US",
+    "region": "Америка",
+    "coords": [
+      -78.732201,
+      42.940498
+    ],
+    "transferOnly": false
+  },
   "BUR": {
     "code": "BUR",
+    "canonicalCode": "BUR",
     "name": "Hollywood Burbank/Bob Hope Airport",
     "city": "Бербанк / Лос-Анджелес",
     "country": "США",
+    "countryIso": "US",
     "region": "Америка",
     "coords": [
       -118.35805,
@@ -59,11 +237,41 @@
     ],
     "transferOnly": false
   },
+  "BVA": {
+    "code": "BVA",
+    "canonicalCode": "BVA",
+    "name": "Beauvais-Tillé airport",
+    "city": "Бове / Париж",
+    "country": "Франция",
+    "countryIso": "FR",
+    "region": "Европа",
+    "coords": [
+      2.11278,
+      49.454399
+    ],
+    "transferOnly": false
+  },
+  "CDG": {
+    "code": "CDG",
+    "canonicalCode": "CDG",
+    "name": "Charles de Gaulle International Airport",
+    "city": "Париж",
+    "country": "Франция",
+    "countryIso": "FR",
+    "region": "Европа",
+    "coords": [
+      2.554117,
+      49.00896
+    ],
+    "transferOnly": false
+  },
   "CPT": {
     "code": "CPT",
+    "canonicalCode": "CPT",
     "name": "Cape Town International Airport",
     "city": "Кейптаун",
     "country": "ЮАР",
+    "countryIso": "ZA",
     "region": "Африка",
     "coords": [
       18.604333,
@@ -73,9 +281,11 @@
   },
   "DAD": {
     "code": "DAD",
+    "canonicalCode": "DAD",
     "name": "Da Nang International Airport",
     "city": "Дананг",
     "country": "Вьетнам",
+    "countryIso": "VN",
     "region": "Азия",
     "coords": [
       108.198997,
@@ -83,23 +293,125 @@
     ],
     "transferOnly": false
   },
+  "DME": {
+    "code": "DME",
+    "canonicalCode": "DME",
+    "name": "Domodedovo International Airport",
+    "city": "Москва",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      37.9063,
+      55.408798
+    ],
+    "transferOnly": false
+  },
+  "DXB": {
+    "code": "DXB",
+    "canonicalCode": "DXB",
+    "name": "Dubai International Airport",
+    "city": "Дубай",
+    "country": "ОАЭ",
+    "countryIso": "AE",
+    "region": "Азия",
+    "coords": [
+      55.370992,
+      25.24979
+    ],
+    "transferOnly": false
+  },
+  "EGO": {
+    "code": "EGO",
+    "canonicalCode": "EGO",
+    "name": "Belgorod International Airport",
+    "city": "Белгород",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      36.590099,
+      50.643799
+    ],
+    "transferOnly": false
+  },
   "ESB": {
     "code": "ESB",
+    "canonicalCode": "ESB",
     "name": "Esenboğa International Airport",
     "city": "Анкара",
     "country": "Турция",
+    "countryIso": "TR",
     "region": "Азия",
     "coords": [
       32.995098,
       40.128101
     ],
-    "transferOnly": true
+    "transferOnly": false
+  },
+  "EVN": {
+    "code": "EVN",
+    "canonicalCode": "EVN",
+    "name": "Zvartnots International Airport",
+    "city": "Ереван",
+    "country": "Армения",
+    "countryIso": "AM",
+    "region": "Азия",
+    "coords": [
+      44.397887,
+      40.148941
+    ],
+    "transferOnly": false
+  },
+  "GIB": {
+    "code": "GIB",
+    "canonicalCode": "GIB",
+    "name": "Gibraltar Airport",
+    "city": "Гибралтар",
+    "country": "Гибралтар",
+    "countryIso": "GI",
+    "region": "Европа",
+    "coords": [
+      -5.34978,
+      36.151679
+    ],
+    "transferOnly": false
+  },
+  "GOJ": {
+    "code": "GOJ",
+    "canonicalCode": "GOJ",
+    "name": "Nizhny Novgorod / Strigino International Airport",
+    "city": "Нижний Новгород",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      43.785152,
+      56.227351
+    ],
+    "transferOnly": false
+  },
+  "GYD": {
+    "code": "GYD",
+    "canonicalCode": "GYD",
+    "name": "Heydar Aliyev International Airport",
+    "city": "Баку",
+    "country": "Азербайджан",
+    "countryIso": "AZ",
+    "region": "Азия",
+    "coords": [
+      50.050931,
+      40.47278
+    ],
+    "transferOnly": false
   },
   "HAN": {
     "code": "HAN",
+    "canonicalCode": "HAN",
     "name": "Noi Bai International Airport",
     "city": "Ханой",
     "country": "Вьетнам",
+    "countryIso": "VN",
     "region": "Азия",
     "coords": [
       105.806999,
@@ -107,11 +419,55 @@
     ],
     "transferOnly": false
   },
+  "HEL": {
+    "code": "HEL",
+    "canonicalCode": "HEL",
+    "name": "Helsinki Vantaa Airport",
+    "city": "Хельсинки",
+    "country": "Финляндия",
+    "countryIso": "FI",
+    "region": "Европа",
+    "coords": [
+      24.963341,
+      60.318363
+    ],
+    "transferOnly": false
+  },
+  "HIJ": {
+    "code": "HIJ",
+    "canonicalCode": "HIJ",
+    "name": "Hiroshima Airport",
+    "city": "Хиросима",
+    "country": "Япония",
+    "countryIso": "JP",
+    "region": "Азия",
+    "coords": [
+      132.919006,
+      34.4361
+    ],
+    "transferOnly": false
+  },
+  "HKG": {
+    "code": "HKG",
+    "canonicalCode": "HKG",
+    "name": "Hong Kong International Airport",
+    "city": "Гонконг",
+    "country": "Гонконг (САР)",
+    "countryIso": "HK",
+    "region": "Азия",
+    "coords": [
+      113.914862,
+      22.31184
+    ],
+    "transferOnly": false
+  },
   "HND": {
     "code": "HND",
+    "canonicalCode": "HND",
     "name": "Tokyo Haneda International Airport",
     "city": "Токио",
     "country": "Япония",
+    "countryIso": "JP",
     "region": "Азия",
     "coords": [
       139.786958,
@@ -121,9 +477,11 @@
   },
   "HNL": {
     "code": "HNL",
+    "canonicalCode": "HNL",
     "name": "Daniel K. Inouye International Airport",
     "city": "Гонолулу / Оаху",
     "country": "США",
+    "countryIso": "US",
     "region": "Америка",
     "coords": [
       -157.92567,
@@ -131,11 +489,27 @@
     ],
     "transferOnly": false
   },
+  "ICN": {
+    "code": "ICN",
+    "canonicalCode": "ICN",
+    "name": "Incheon International Airport",
+    "city": "Сеул",
+    "country": "Республика Корея",
+    "countryIso": "KR",
+    "region": "Азия",
+    "coords": [
+      126.450996,
+      37.469101
+    ],
+    "transferOnly": false
+  },
   "INI": {
     "code": "INI",
+    "canonicalCode": "INI",
     "name": "Niš Constantine the Great Airport",
     "city": "Ниш",
     "country": "Сербия",
+    "countryIso": "RS",
     "region": "Европа",
     "coords": [
       21.856242,
@@ -143,11 +517,27 @@
     ],
     "transferOnly": false
   },
+  "INV": {
+    "code": "INV",
+    "canonicalCode": "INV",
+    "name": "Inverness Airport",
+    "city": "Инвернесс",
+    "country": "Великобритания",
+    "countryIso": "GB",
+    "region": "Европа",
+    "coords": [
+      -4.0475,
+      57.5425
+    ],
+    "transferOnly": false
+  },
   "IST": {
     "code": "IST",
+    "canonicalCode": "IST",
     "name": "İstanbul Airport",
     "city": "Стамбул",
     "country": "Турция",
+    "countryIso": "TR",
     "region": "Европа",
     "coords": [
       28.732136,
@@ -155,11 +545,27 @@
     ],
     "transferOnly": false
   },
+  "ITM": {
+    "code": "ITM",
+    "canonicalCode": "ITM",
+    "name": "Osaka Itami International Airport",
+    "city": "Осака",
+    "country": "Япония",
+    "countryIso": "JP",
+    "region": "Азия",
+    "coords": [
+      135.440829,
+      34.780853
+    ],
+    "transferOnly": false
+  },
   "JFK": {
     "code": "JFK",
+    "canonicalCode": "JFK",
     "name": "John F. Kennedy International Airport",
     "city": "Нью-Йорк",
     "country": "США",
+    "countryIso": "US",
     "region": "Америка",
     "coords": [
       -73.779317,
@@ -169,9 +575,11 @@
   },
   "KGD": {
     "code": "KGD",
+    "canonicalCode": "KGD",
     "name": "Khrabrovo Airport",
     "city": "Калининград",
     "country": "Россия",
+    "countryIso": "RU",
     "region": "Европа",
     "coords": [
       20.598559,
@@ -181,9 +589,11 @@
   },
   "KGF": {
     "code": "KGF",
+    "canonicalCode": "KGF",
     "name": "Sary-Arka Airport",
     "city": "Караганда",
     "country": "Казахстан",
+    "countryIso": "KZ",
     "region": "Азия",
     "coords": [
       73.334396,
@@ -193,9 +603,11 @@
   },
   "KIX": {
     "code": "KIX",
+    "canonicalCode": "KIX",
     "name": "Kansai International Airport",
     "city": "Осака",
     "country": "Япония",
+    "countryIso": "JP",
     "region": "Азия",
     "coords": [
       135.244003,
@@ -203,11 +615,41 @@
     ],
     "transferOnly": false
   },
+  "KJA": {
+    "code": "KJA",
+    "canonicalCode": "KJA",
+    "name": "Krasnoyarsk International Airport",
+    "city": "Красноярск",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Азия",
+    "coords": [
+      92.485788,
+      56.175743
+    ],
+    "transferOnly": false
+  },
+  "KOJ": {
+    "code": "KOJ",
+    "canonicalCode": "KOJ",
+    "name": "Kagoshima Airport",
+    "city": "Кагосима",
+    "country": "Япония",
+    "countryIso": "JP",
+    "region": "Азия",
+    "coords": [
+      130.718994,
+      31.8034
+    ],
+    "transferOnly": false
+  },
   "KUF": {
     "code": "KUF",
+    "canonicalCode": "KUF",
     "name": "Kurumoch International Airport",
     "city": "Самара",
     "country": "Россия",
+    "countryIso": "RU",
     "region": "Европа",
     "coords": [
       50.164299,
@@ -217,21 +659,53 @@
   },
   "KUL": {
     "code": "KUL",
+    "canonicalCode": "KUL",
     "name": "Kuala Lumpur International Airport",
     "city": "Куала-Лумпур",
     "country": "Малайзия",
+    "countryIso": "MY",
     "region": "Азия",
     "coords": [
       101.709999,
       2.74558
     ],
-    "transferOnly": true
+    "transferOnly": false
+  },
+  "KVK": {
+    "code": "KVK",
+    "canonicalCode": "KVK",
+    "name": "Kirovsk-Apatity Airport",
+    "city": "Кировск / Апатиты",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      33.585294,
+      67.462851
+    ],
+    "transferOnly": false
+  },
+  "KZN": {
+    "code": "KZN",
+    "canonicalCode": "KZN",
+    "name": "Kazan International Airport",
+    "city": "Казань",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      49.278702,
+      55.606201
+    ],
+    "transferOnly": false
   },
   "LAX": {
     "code": "LAX",
+    "canonicalCode": "LAX",
     "name": "Los Angeles International Airport",
     "city": "Лос-Анджелес",
     "country": "США",
+    "countryIso": "US",
     "region": "Америка",
     "coords": [
       -118.407997,
@@ -241,9 +715,11 @@
   },
   "LCA": {
     "code": "LCA",
+    "canonicalCode": "LCA",
     "name": "Larnaca International Airport",
     "city": "Ларнака",
     "country": "Кипр",
+    "countryIso": "CY",
     "region": "Европа",
     "coords": [
       33.624901,
@@ -253,9 +729,11 @@
   },
   "LED": {
     "code": "LED",
+    "canonicalCode": "LED",
     "name": "Pulkovo Airport",
     "city": "Санкт-Петербург",
     "country": "Россия",
+    "countryIso": "RU",
     "region": "Европа",
     "coords": [
       30.262501,
@@ -265,9 +743,11 @@
   },
   "LGA": {
     "code": "LGA",
+    "canonicalCode": "LGA",
     "name": "LaGuardia Airport",
     "city": "Нью-Йорк",
     "country": "США",
+    "countryIso": "US",
     "region": "Америка",
     "coords": [
       -73.872597,
@@ -275,11 +755,111 @@
     ],
     "transferOnly": false
   },
+  "LGW": {
+    "code": "LGW",
+    "canonicalCode": "LGW",
+    "name": "London Gatwick Airport",
+    "city": "Лондон",
+    "country": "Великобритания",
+    "countryIso": "GB",
+    "region": "Европа",
+    "coords": [
+      -0.185739,
+      51.148744
+    ],
+    "transferOnly": false
+  },
+  "LHR": {
+    "code": "LHR",
+    "canonicalCode": "LHR",
+    "name": "London Heathrow Airport",
+    "city": "Лондон",
+    "country": "Великобритания",
+    "countryIso": "GB",
+    "region": "Европа",
+    "coords": [
+      -0.459909,
+      51.470748
+    ],
+    "transferOnly": false
+  },
+  "LPP": {
+    "code": "LPP",
+    "canonicalCode": "LPP",
+    "name": "Lappeenranta Airport",
+    "city": "Лаппеэнранта",
+    "country": "Финляндия",
+    "countryIso": "FI",
+    "region": "Европа",
+    "coords": [
+      28.144743,
+      61.044601
+    ],
+    "transferOnly": false
+  },
+  "LTN": {
+    "code": "LTN",
+    "canonicalCode": "LTN",
+    "name": "London Luton Airport",
+    "city": "Лондон / Лутон",
+    "country": "Великобритания",
+    "countryIso": "GB",
+    "region": "Европа",
+    "coords": [
+      -0.368333,
+      51.874699
+    ],
+    "transferOnly": false
+  },
+  "LYS": {
+    "code": "LYS",
+    "canonicalCode": "LYS",
+    "name": "Lyon Saint-Exupéry Airport",
+    "city": "Лион",
+    "country": "Франция",
+    "countryIso": "FR",
+    "region": "Европа",
+    "coords": [
+      5.090139,
+      45.725996
+    ],
+    "transferOnly": false
+  },
+  "MCX": {
+    "code": "MCX",
+    "canonicalCode": "MCX",
+    "name": "Makhachkala Uytash International Airport",
+    "city": "Махачкала",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      47.652302,
+      42.816799
+    ],
+    "transferOnly": false
+  },
+  "MEL": {
+    "code": "MEL",
+    "canonicalCode": "MEL",
+    "name": "Melbourne Airport",
+    "city": "Мельбурн",
+    "country": "Австралия",
+    "countryIso": "AU",
+    "region": "Океания",
+    "coords": [
+      144.837898,
+      -37.670732
+    ],
+    "transferOnly": false
+  },
   "MIA": {
     "code": "MIA",
+    "canonicalCode": "MIA",
     "name": "Miami International Airport",
     "city": "Майами",
     "country": "США",
+    "countryIso": "US",
     "region": "Америка",
     "coords": [
       -80.289751,
@@ -287,11 +867,97 @@
     ],
     "transferOnly": false
   },
+  "MMK": {
+    "code": "MMK",
+    "canonicalCode": "MMK",
+    "name": "Emperor Nicholas II Murmansk Airport",
+    "city": "Мурманск",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      32.750801,
+      68.7817
+    ],
+    "transferOnly": false
+  },
+  "MSQ": {
+    "code": "MSQ",
+    "canonicalCode": "MSQ",
+    "name": "Minsk National Airport",
+    "city": "Минск",
+    "country": "Беларусь",
+    "countryIso": "BY",
+    "region": "Европа",
+    "coords": [
+      28.039964,
+      53.888071
+    ],
+    "transferOnly": false
+  },
+  "NCE": {
+    "code": "NCE",
+    "canonicalCode": "NCE",
+    "name": "Nice-Côte d'Azur Airport",
+    "city": "Ницца",
+    "country": "Франция",
+    "countryIso": "FR",
+    "region": "Европа",
+    "coords": [
+      7.21587,
+      43.658401
+    ],
+    "transferOnly": false
+  },
+  "NQZ": {
+    "code": "NQZ",
+    "canonicalCode": "NQZ",
+    "name": "Nursultan Nazarbayev International Airport",
+    "city": "Астана",
+    "country": "Казахстан",
+    "countryIso": "KZ",
+    "region": "Азия",
+    "coords": [
+      71.467094,
+      51.027035
+    ],
+    "transferOnly": false
+  },
+  "NRT": {
+    "code": "NRT",
+    "canonicalCode": "NRT",
+    "name": "Narita International Airport",
+    "city": "Токио / Нарита",
+    "country": "Япония",
+    "countryIso": "JP",
+    "region": "Азия",
+    "coords": [
+      140.388714,
+      35.76858
+    ],
+    "transferOnly": false
+  },
+  "ORD": {
+    "code": "ORD",
+    "canonicalCode": "ORD",
+    "name": "Chicago O'Hare International Airport",
+    "city": "Чикаго",
+    "country": "Соединенные Штаты",
+    "countryIso": "US",
+    "region": "Америка",
+    "coords": [
+      -87.9048,
+      41.9786
+    ],
+    "transferOnly": false
+  },
   "OTP": {
     "code": "OTP",
+    "canonicalCode": "OTP",
     "name": "Bucharest Henri Coandă International Airport",
     "city": "Бухарест",
     "country": "Румыния",
+    "countryIso": "RO",
     "region": "Европа",
     "coords": [
       26.103285,
@@ -299,23 +965,97 @@
     ],
     "transferOnly": false
   },
+  "OVB": {
+    "code": "OVB",
+    "canonicalCode": "OVB",
+    "name": "Novosibirsk Tolmachevo Airport",
+    "city": "Новосибирск",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Азия",
+    "coords": [
+      82.618675,
+      55.019756
+    ],
+    "transferOnly": false
+  },
+  "PEK": {
+    "code": "PEK",
+    "canonicalCode": "PEK",
+    "name": "Beijing Capital International Airport",
+    "city": "Пекин",
+    "country": "Китай",
+    "countryIso": "CN",
+    "region": "Азия",
+    "coords": [
+      116.596702,
+      40.077349
+    ],
+    "transferOnly": false
+  },
+  "PKV": {
+    "code": "PKV",
+    "canonicalCode": "PKV",
+    "name": "Princess Olga Pskov International Airport",
+    "city": "Псков",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      28.39384,
+      57.781316
+    ],
+    "transferOnly": false
+  },
   "PKX": {
     "code": "PKX",
+    "canonicalCode": "PKX",
     "name": "Beijing Daxing International Airport",
     "city": "Пекин",
     "country": "Китай",
+    "countryIso": "CN",
     "region": "Азия",
     "coords": [
       116.413967,
       39.501289
     ],
-    "transferOnly": true
+    "transferOnly": false
+  },
+  "PMI": {
+    "code": "PMI",
+    "canonicalCode": "PMI",
+    "name": "Palma de Mallorca Airport",
+    "city": "Пальма-де-Мальорка",
+    "country": "Испания",
+    "countryIso": "ES",
+    "region": "Европа",
+    "coords": [
+      2.73881,
+      39.551701
+    ],
+    "transferOnly": false
+  },
+  "PVG": {
+    "code": "PVG",
+    "canonicalCode": "PVG",
+    "name": "Shanghai Pudong International Airport",
+    "city": "Шанхай",
+    "country": "Китай",
+    "countryIso": "CN",
+    "region": "Азия",
+    "coords": [
+      121.805,
+      31.1434
+    ],
+    "transferOnly": false
   },
   "SAW": {
     "code": "SAW",
+    "canonicalCode": "SAW",
     "name": "Istanbul Sabiha Gökçen International Airport",
     "city": "Стамбул",
     "country": "Турция",
+    "countryIso": "TR",
     "region": "Азия",
     "coords": [
       29.3092,
@@ -323,11 +1063,27 @@
     ],
     "transferOnly": false
   },
+  "SJJ": {
+    "code": "SJJ",
+    "canonicalCode": "SJJ",
+    "name": "Sarajevo International Airport",
+    "city": "Сараево",
+    "country": "Босния и Герцеговина",
+    "countryIso": "BA",
+    "region": "Европа",
+    "coords": [
+      18.331499,
+      43.8246
+    ],
+    "transferOnly": false
+  },
   "SKD": {
     "code": "SKD",
+    "canonicalCode": "SKD",
     "name": "Samarkand International Airport",
     "city": "Самарканд",
     "country": "Узбекистан",
+    "countryIso": "UZ",
     "region": "Азия",
     "coords": [
       66.981467,
@@ -337,9 +1093,11 @@
   },
   "SKP": {
     "code": "SKP",
+    "canonicalCode": "SKP",
     "name": "Skopje International Airport",
     "city": "Скопье",
     "country": "Северная Македония",
+    "countryIso": "MK",
     "region": "Европа",
     "coords": [
       21.622581,
@@ -349,9 +1107,11 @@
   },
   "SOF": {
     "code": "SOF",
+    "canonicalCode": "SOF",
     "name": "Sofia Airport",
     "city": "София",
     "country": "Болгария",
+    "countryIso": "BG",
     "region": "Европа",
     "coords": [
       23.417671,
@@ -359,11 +1119,41 @@
     ],
     "transferOnly": false
   },
+  "STN": {
+    "code": "STN",
+    "canonicalCode": "STN",
+    "name": "London Stansted Airport",
+    "city": "Лондон / Станстед",
+    "country": "Великобритания",
+    "countryIso": "GB",
+    "region": "Европа",
+    "coords": [
+      0.235,
+      51.884998
+    ],
+    "transferOnly": false
+  },
+  "STW": {
+    "code": "STW",
+    "canonicalCode": "STW",
+    "name": "Stavropol Shpakovskoye Airport",
+    "city": "Ставрополь",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      42.11280059814453,
+      45.10919952392578
+    ],
+    "transferOnly": false
+  },
   "SVO": {
     "code": "SVO",
+    "canonicalCode": "SVO",
     "name": "Sheremetyevo International Airport",
     "city": "Москва",
     "country": "Россия",
+    "countryIso": "RU",
     "region": "Европа",
     "coords": [
       37.386677,
@@ -371,11 +1161,27 @@
     ],
     "transferOnly": false
   },
+  "SVX": {
+    "code": "SVX",
+    "canonicalCode": "SVX",
+    "name": "Koltsovo Airport",
+    "city": "Екатеринбург",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Азия",
+    "coords": [
+      60.802700042725,
+      56.743099212646
+    ],
+    "transferOnly": false
+  },
   "TAS": {
     "code": "TAS",
+    "canonicalCode": "TAS",
     "name": "Tashkent International Airport",
     "city": "Ташкент",
     "country": "Узбекистан",
+    "countryIso": "UZ",
     "region": "Азия",
     "coords": [
       69.281197,
@@ -385,9 +1191,11 @@
   },
   "TFU": {
     "code": "TFU",
+    "canonicalCode": "TFU",
     "name": "Chengdu Tianfu International Airport",
     "city": "Чэнду",
     "country": "Китай",
+    "countryIso": "CN",
     "region": "Азия",
     "coords": [
       104.441284,
@@ -397,9 +1205,11 @@
   },
   "TIA": {
     "code": "TIA",
+    "canonicalCode": "TIA",
     "name": "Tirana International Airport Mother Teresa",
     "city": "Тирана",
     "country": "Албания",
+    "countryIso": "AL",
     "region": "Европа",
     "coords": [
       19.7206,
@@ -409,9 +1219,11 @@
   },
   "TIV": {
     "code": "TIV",
+    "canonicalCode": "TIV",
     "name": "Tivat Airport",
     "city": "Тиват",
     "country": "Черногория",
+    "countryIso": "ME",
     "region": "Европа",
     "coords": [
       18.723301,
@@ -419,15 +1231,171 @@
     ],
     "transferOnly": false
   },
+  "TLL": {
+    "code": "TLL",
+    "canonicalCode": "TLL",
+    "name": "Lennart Meri Tallinn Airport",
+    "city": "Таллин",
+    "country": "Эстония",
+    "countryIso": "EE",
+    "region": "Европа",
+    "coords": [
+      24.83264,
+      59.413246
+    ],
+    "transferOnly": false
+  },
+  "TLS": {
+    "code": "TLS",
+    "canonicalCode": "TLS",
+    "name": "Toulouse-Blagnac Airport",
+    "city": "Тулуза",
+    "country": "Франция",
+    "countryIso": "FR",
+    "region": "Европа",
+    "coords": [
+      1.36382,
+      43.629101
+    ],
+    "transferOnly": false
+  },
+  "TMP": {
+    "code": "TMP",
+    "canonicalCode": "TMP",
+    "name": "Tampere-Pirkkala Airport",
+    "city": "Тампере",
+    "country": "Финляндия",
+    "countryIso": "FI",
+    "region": "Европа",
+    "coords": [
+      23.604401,
+      61.414101
+    ],
+    "transferOnly": false
+  },
+  "TPE": {
+    "code": "TPE",
+    "canonicalCode": "TPE",
+    "name": "Taiwan Taoyuan International Airport",
+    "city": "Тайбэй / Таоюань",
+    "country": "Тайвань",
+    "countryIso": "TW",
+    "region": "Азия",
+    "coords": [
+      121.233002,
+      25.0777
+    ],
+    "transferOnly": false
+  },
+  "TSE": {
+    "code": "TSE",
+    "canonicalCode": "NQZ",
+    "name": "Nursultan Nazarbayev International Airport",
+    "city": "Астана",
+    "country": "Казахстан",
+    "countryIso": "KZ",
+    "region": "Азия",
+    "coords": [
+      71.467094,
+      51.027035
+    ],
+    "transferOnly": false
+  },
+  "UFA": {
+    "code": "UFA",
+    "canonicalCode": "UFA",
+    "name": "Ufa International Airport",
+    "city": "Уфа",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      55.874401,
+      54.557499
+    ],
+    "transferOnly": false
+  },
+  "VAR": {
+    "code": "VAR",
+    "canonicalCode": "VAR",
+    "name": "Varna Airport",
+    "city": "Варна",
+    "country": "Болгария",
+    "countryIso": "BG",
+    "region": "Европа",
+    "coords": [
+      27.8251,
+      43.232101
+    ],
+    "transferOnly": false
+  },
+  "VIE": {
+    "code": "VIE",
+    "canonicalCode": "VIE",
+    "name": "Vienna International Airport",
+    "city": "Вена",
+    "country": "Австрия",
+    "countryIso": "AT",
+    "region": "Европа",
+    "coords": [
+      16.5697,
+      48.110298
+    ],
+    "transferOnly": false
+  },
   "VKO": {
     "code": "VKO",
+    "canonicalCode": "VKO",
     "name": "Vnukovo International Airport",
     "city": "Москва",
     "country": "Россия",
+    "countryIso": "RU",
     "region": "Европа",
     "coords": [
       37.261501,
       55.591499
+    ],
+    "transferOnly": false
+  },
+  "VOG": {
+    "code": "VOG",
+    "canonicalCode": "VOG",
+    "name": "Volgograd International Airport",
+    "city": "Волгоград",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      44.339194,
+      48.78134
+    ],
+    "transferOnly": false
+  },
+  "WAW": {
+    "code": "WAW",
+    "canonicalCode": "WAW",
+    "name": "Warsaw Chopin Airport",
+    "city": "Варшава",
+    "country": "Польша",
+    "countryIso": "PL",
+    "region": "Европа",
+    "coords": [
+      20.9671,
+      52.165699
+    ],
+    "transferOnly": false
+  },
+  "ZIA": {
+    "code": "ZIA",
+    "canonicalCode": "ZIA",
+    "name": "Zhukovsky International Airport",
+    "city": "Москва / Жуковский",
+    "country": "Россия",
+    "countryIso": "RU",
+    "region": "Европа",
+    "coords": [
+      38.150002,
+      55.553299
     ],
     "transferOnly": false
   }

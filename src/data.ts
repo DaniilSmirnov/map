@@ -1,11 +1,11 @@
-export type Region = 'Европа' | 'Азия' | 'Америка' | 'Африка';
+export type Region = 'Европа' | 'Азия' | 'Америка' | 'Африка' | 'Океания';
 export type Evidence = 'gps' | 'visual' | 'confirmed' | 'history';
-export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'landmark' | 'approximate'; months: number[]; evidence: Evidence; detail: string; }
+export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'landmark' | 'approximate'; months: number[]; years?: number[]; evidence: Evidence; detail: string; }
 export const months = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
 export const monthsGenitive = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 export const shortMonths = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
 // Coordinates are [longitude, latitude]. Existing records are approximate; only mark verified GPS points exact.
-const p = (id: string, name: string, country: string, iso: string, region: Region, coords: [number,number], m: number[], evidence: Evidence, detail: string, coordinateAccuracy: 'exact' | 'landmark' | 'approximate' = 'approximate'): Place => ({id,name,country,iso,region,coords,coordinateAccuracy,months:m,evidence,detail});
+const p = (id: string, name: string, country: string, iso: string, region: Region, coords: [number,number], m: number[], evidence: Evidence, detail: string, coordinateAccuracy: 'exact' | 'landmark' | 'approximate' = 'approximate'): Place => ({id,name,country,iso,region,coords,coordinateAccuracy,months:m,years:[2026],evidence,detail});
 export const places: Place[] = [
   p('bison','Скульптура зубра','Беларусь','112','Европа',[26.3682513,53.2996125],[4],'gps','4 апреля в 15:36. Фото зубра и соседнее видео с геометкой Петковичский; координаты скульптуры взяты из вашей карты поездки.','landmark'),
   p('trinity','Троицкий костёл','Беларусь','112','Европа',[26.3651294,53.3349794],[4],'visual','4 апреля в 16:00. Белый готический костёл; координата объекта сверена с вашей картой поездки.','landmark'),

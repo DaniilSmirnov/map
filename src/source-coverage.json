@@ -1,0 +1,38 @@
+{
+  "sources": {
+    "flighty": {
+      "records": 264,
+      "notCanceled": 263,
+      "canceled": 1,
+      "from": "2016-12-30",
+      "to": "2026-12-30",
+      "yearCounts": {
+        "2016": 1,
+        "2017": 1,
+        "2021": 31,
+        "2022": 30,
+        "2023": 36,
+        "2024": 57,
+        "2025": 56,
+        "2026": 51
+      },
+      "diverted": 1,
+      "missingScheduledDeparture": 2,
+      "missingScheduledArrival": 25,
+      "physicalAirports": 99,
+      "gaps": 64
+    },
+    "timeline": {
+      "from": "2026-10-03",
+      "to": "2026-12-31",
+      "records": 518,
+      "visits": 154,
+      "activities": 128,
+      "pathBlocks": 236,
+      "pathSamples": 620
+    }
+  },
+  "airportAliases": {
+    "TSE": "NQZ"
+  }
+}

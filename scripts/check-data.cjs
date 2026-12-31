@@ -10,17 +10,22 @@ function load(file) {
   const fallback=m.require.bind(m);m.require=id=>id.startsWith('.')&&fs.existsSync(path.resolve(path.dirname(file),id)+'.ts')?load(path.resolve(path.dirname(file),id)+'.ts'):fallback(id);
   m._compile(ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true,resolveJsonModule:true}}).outputText,file);return m.exports;
 }
-const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates}=load('src/journey.ts');
+const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates,airportSummary,flightYearMatches,placeYearMatches,flightGaps,sourceCoverage,flightDestination,flightArrivalDate}=load('src/journey.ts');
 const {places}=load('src/data.ts');
-assert.equal(flights.length,51);assert.equal(Object.keys(airports).length,36);
-assert.equal(new Set(flights.map(f=>f.id)).size,51);
+assert.equal(flights.length,264);assert.equal(Object.keys(airports).length,100);
+assert.equal(flights.filter(f=>!f.canceled).length,263);assert.equal(flights.filter(f=>f.canceled).length,1);
+assert.equal(airportSummary().length,99);assert.deepEqual(airports.TSE.coords,airports.NQZ.coords);assert.equal(airports.TSE.canonicalCode,"NQZ");
+assert.equal(flights.filter(f=>flightYearMatches(f,2026)&&!f.canceled).length,51);
+assert.equal(airportSummary(2020).length,0);
+assert.equal(sourceCoverage.sources.timeline.from,"2026-10-03");assert.equal(sourceCoverage.sources.timeline.to,"2026-12-31");
+assert.equal(new Set(flights.map(f=>f.id)).size,264);
 assert.equal(new Set(places.map(p=>p.id)).size,places.length);
 const allowed=['id','date','from','to','flight','canceled','scheduledDeparture','scheduledArrival'].sort();
 for(const f of flights) {
-  assert.deepEqual(Object.keys(f).sort(),allowed,'Unexpected field in public flight data');
-  assert.match(f.date,/^2026-\d\d-\d\d$/);assert.equal(f.canceled,false);
-  assert(airports[f.from]&&airports[f.to]);
-  const start=airports[f.from].coords,end=airports[f.to].coords;
+  assert.deepEqual(Object.keys(f).sort(),f.divertedTo?[...allowed,'divertedTo'].sort():allowed,'Unexpected field in public flight data');
+  assert.match(f.date,/^20\d\d-\d\d-\d\d$/);assert.equal(typeof f.canceled,"boolean");
+  assert(airports[f.from]&&airports[flightDestination(f)]);
+  const start=airports[f.from].coords,end=airports[flightDestination(f)].coords;
   const points=flightPath(start,end);
   assert(Math.abs(points[0][0]-start[0])<1e-6);
   assert(Math.abs((points.at(-1)[0]-end[0])%360)<1e-6&&Math.abs(points.at(-1)[1]-end[1])<1e-6);
@@ -29,6 +34,14 @@ for(const f of flights) {
     if(i) assert(Math.abs(points[i][0]-points[i-1][0])<=180,'Line jumps across the world');
   }
 }
+assert(monthMatches('2025-06-29','2025-07-03',7,2025));
+assert(!monthMatches('2025-06-29','2025-07-03',7,2026));
+assert(!placeYearMatches({years:[2026]},2025));assert(placeYearMatches({years:[2026]},0));
+for(const g of flightGaps) {assert.notEqual(airports[g.from].canonicalCode,airports[g.to].canonicalCode);assert(g.after<=g.before);}
+for(const summary of airportSummary()) {assert(summary.dates.length>0);assert(summary.arrivals+summary.departures>0);}
+assert.equal(flightDestination(flights.find(f=>f.date==='2024-11-03'&&f.flight==='AFL6699')),'LED');
+assert.equal(flightArrivalDate({...flights[0],divertedTo:'LED',scheduledArrival:'2017-01-01T10:10'}),flights[0].date);
+assert.equal(flightArrivalDate({...flights[0],scheduledArrival:'2016-12-31T10:10'}),'2016-12-31');
 const pacific=flightPath(airports.KIX.coords,airports.HNL.coords);
 assert(pacific.at(-1)[0]>180,'KIX–HNL must run on past the date line');
 assert.deepEqual(places.find(p=>p.id==='oahu').months,[6]);
@@ -46,4 +59,4 @@ for(const [id,dates] of Object.entries(stopDates)) {assert(places.some(p=>p.id==
 const belarus=groundLegs.filter(l=>l.id.startsWith('by-'));
 assert.deepEqual(belarus.map(l=>l.from).concat(belarus.at(-1).to),['minsk','mir','nesvizh','bison','trinity','kosava']);
 assert(stopDates.grodno.every(d=>d.uncertain));
-console.log(`Validated ${flights.length} flights, 36 airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
+console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);

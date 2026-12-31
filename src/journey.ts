@@ -1,12 +1,28 @@
 import airportData from './airports.json';
 import flightData from './flights.json';
+import coverageData from './source-coverage.json';
 import { places, type Region } from './data';
 
 export type Coordinates = [number, number]; // longitude, latitude
-export interface Airport { code: string; name: string; city: string; country: string; region: Region; coords: Coordinates; transferOnly: boolean }
-export interface Flight { id: string; date: string; from: string; to: string; flight: string; canceled: boolean; scheduledDeparture: string; scheduledArrival: string }
+export interface Airport { code: string; canonicalCode: string; countryIso: string; name: string; city: string; country: string; region: Region; coords: Coordinates; transferOnly: boolean }
+export interface Flight { id: string; date: string; from: string; to: string; divertedTo?: string; flight: string; canceled: boolean; scheduledDeparture: string; scheduledArrival: string }
 export const airports: Record<string, Airport> = Object.fromEntries(Object.entries(airportData).map(([code,a])=>[code,{...a,region:a.region as Region,coords:[a.coords[0],a.coords[1]] as Coordinates}]));
 export const flights = flightData as Flight[];
+export function flightDestination(f: Flight) {return f.divertedTo||f.to;}
+export function flightArrivalDate(f: Flight) {return !f.divertedTo&&f.scheduledArrival?f.scheduledArrival.slice(0,10):f.date;}
+export const sourceCoverage=coverageData;
+export const availableYears=[...new Set(flights.map(f=>Number(f.date.slice(0,4))))].sort((a,b)=>b-a);
+export function flightYearMatches(f: Flight,year: number) {return !year||Number(f.date.slice(0,4))===year;}
+export function placeYearMatches(p: {years?: number[]},year: number) {return !year||(p.years||[2026]).includes(year);}
+export function airportSummary(year=0) {
+  const result=new Map<string,{airport:Airport;dates:string[];arrivals:number;departures:number;missingArrivalDates:number}>();
+  for(const f of flights.filter(f=>!f.canceled&&flightYearMatches(f,year))) for(const kind of ['from','to'] as const) {
+    const a=airports[airports[kind==='to'?flightDestination(f):f.from].canonicalCode],item=result.get(a.code)||{airport:a,dates:[],arrivals:0,departures:0,missingArrivalDates:0};
+    const date=kind==='to'?flightArrivalDate(f):f.date;item.dates.push(date);if(kind==='from')item.departures++;else {item.arrivals++;if(!f.scheduledArrival||f.divertedTo)item.missingArrivalDates++;}result.set(a.code,item);
+  }
+  return [...result.values()].map(x=>({...x,dates:[...new Set(x.dates)].sort()})).sort((a,b)=>a.dates[0].localeCompare(b.dates[0]));
+}
+export const flightGaps=flights.filter(f=>!f.canceled).flatMap((f,i,list)=>{const next=list[i+1];return next&&airports[flightDestination(f)].canonicalCode!==airports[next.from].canonicalCode?[{from:flightDestination(f),to:next.from,after:flightArrivalDate(f),before:next.date}]:[];});
 export interface StopDate { from: string; to?: string; label: string; source: string; uncertain?: boolean }
 // Flight windows are airport anchors; they do not imply an uninterrupted city stay.
 export const stopDates: Record<string, StopDate[]> = {
@@ -133,13 +149,13 @@ export function node(id: string) {
   const p=places.find(p=>p.id===id); if(!p) throw new Error(`Unknown route node: ${id}`); return p;
 }
 export function inWindow(from: string, to: string, start: string, end: string) { return from<=end && to>=start; }
-export function monthMatches(from: string, to: string, month: number) {
+export function monthMatches(from: string, to: string, month: number, year=0) {
   if(!month) return true;
-  const start=`2026-${String(month).padStart(2,'0')}-01`;
-  const end=`2026-${String(month).padStart(2,'0')}-31`;
-  return inWindow(from,to,start,end);
+  const first=year||Number(from.slice(0,4)),last=year||Number(to.slice(0,4));
+  for(let y=first;y<=last;y++){const start=`${y}-${String(month).padStart(2,'0')}-01`,end=`${y}-${String(month).padStart(2,'0')}-31`;if(inWindow(from,to,start,end))return true;}
+  return false;
 }
-export function shortDate(date: string) { return new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(date.slice(0,10)+'T12:00:00Z')); }
+export function shortDate(date: string) { return new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(date.slice(0,10)+'T12:00:00Z')); }
 // Great-circle visualization, not the flown GPS track. Longitudes stay continuous and may run past ±180°.
 export function flightPath(start: Coordinates, end: Coordinates): Coordinates[] {
   const rad=Math.PI/180;
