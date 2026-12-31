@@ -1,2 +1,11 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f4f7f9"><meta name="description" content="Карта OpenStreetMap и статистика путешествий 2026 года."><title>Где же был Данечка?</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"></head><body><div id="app"></div><script type="module" src="/src/main.ts"></script></body></html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#eef0ed"><meta name="description" content="Карта OpenStreetMap и статистика путешествий 2026 года."><title>Где же был Данечка?</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><script>
+try {
+  const saved = localStorage.getItem('travel-atlas-theme');
+  const dark = saved === 'dark' || (saved !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  document.querySelector('meta[name="theme-color"]').content = dark ? '#101a22' : '#eef0ed';
+} catch {
+  document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+</script></head><body><div id="app"></div><script type="module" src="/src/main.ts"></script></body></html>

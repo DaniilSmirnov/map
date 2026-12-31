@@ -13,7 +13,12 @@ const app = document.querySelector<HTMLDivElement>('#app')!;
 app.innerHTML = `
   <main class="dashboard">
     <header class="page-header">
-      <h1>Где же был Данечка? <span>2026</span></h1>
+      <div class="header-title"><h1>Где же был Данечка?</h1><span class="year-label">2026</span></div>
+      <div class="theme-switch" role="group" aria-label="Цветовая тема">
+        <button data-theme-choice="system" aria-label="Системная тема" title="Системная тема" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></button>
+        <button data-theme-choice="light" aria-label="Светлая тема" title="Светлая тема" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <button data-theme-choice="dark" aria-label="Тёмная тема" title="Тёмная тема" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 13.1A8.8 8.8 0 0 1 10.9 3.3 9 9 0 1 0 20.7 13.1Z"/></svg></button>
+      </div>
     </header>
     <div class="dashboard-grid">
       <section class="map-panel" aria-label="Карта путешествий">
@@ -64,6 +69,30 @@ app.innerHTML = `
     </div>
   </main>
 `;
+
+type ThemeChoice = 'system' | 'light' | 'dark';
+const colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
+const themeButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-theme-choice]')];
+let themeChoice: ThemeChoice = 'system';
+try {
+  const stored = localStorage.getItem('travel-atlas-theme');
+  if (stored === 'dark' || stored === 'light') themeChoice = stored;
+} catch { /* Storage may be disabled; the theme still works for this visit. */ }
+
+function applyTheme(choice: ThemeChoice) {
+  themeChoice = choice;
+  const theme = choice === 'system' ? (colorScheme.matches ? 'dark' : 'light') : choice;
+  document.documentElement.dataset.theme = theme;
+  document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#101a22' : '#eef0ed');
+  themeButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === choice)));
+}
+themeButtons.forEach(button => button.addEventListener('click', () => {
+  const choice = button.dataset.themeChoice as ThemeChoice;
+  applyTheme(choice);
+  try { localStorage.setItem('travel-atlas-theme', choice); } catch { /* Optional persistence. */ }
+}));
+colorScheme.addEventListener('change', () => { if (themeChoice === 'system') applyTheme('system'); });
+applyTheme(themeChoice);
 
 const monthSelect = document.querySelector<HTMLSelectElement>('#month-filter')!;
 const regionSelect = document.querySelector<HTMLSelectElement>('#region-filter')!;
@@ -191,15 +220,23 @@ function fitPoints() {
   });
 }
 
-function setCount(id: string, count: number) {
-  document.querySelector<HTMLElement>(`#${id}`)!.textContent = String(count);
+function pluralCount(count: number, forms: [string, string, string]) {
+  const last = count % 10;
+  const lastTwo = count % 100;
+  return last === 1 && lastTwo !== 11 ? forms[0]
+    : last >= 2 && last <= 4 && !(lastTwo >= 12 && lastTwo <= 14) ? forms[1] : forms[2];
+}
+function setCount(id: string, count: number, forms: [string, string, string]) {
+  const element = document.querySelector<HTMLElement>(`#${id}`)!;
+  element.textContent = String(count);
+  if (element.nextElementSibling) element.nextElementSibling.textContent = pluralCount(count, forms);
 }
 
 function renderStats() {
-  setCount('country-count', new Set(visiblePlaces.map(p => p.iso)).size);
-  setCount('place-count', visiblePlaces.length);
-  setCount('region-count', new Set(visiblePlaces.map(p => p.region)).size);
-  setCount('month-count', new Set(visiblePlaces.flatMap(p => p.months.filter(m => !activeMonth || m === activeMonth))).size);
+  setCount('country-count', new Set(visiblePlaces.map(p => p.iso)).size, ['Страна', 'Страны', 'Стран']);
+  setCount('place-count', visiblePlaces.length, ['Место', 'Места', 'Мест']);
+  setCount('region-count', new Set(visiblePlaces.map(p => p.region)).size, ['Регион', 'Региона', 'Регионов']);
+  setCount('month-count', new Set(visiblePlaces.flatMap(p => p.months.filter(m => !activeMonth || m === activeMonth))).size, ['Месяц', 'Месяца', 'Месяцев']);
 
   // Always show the full year for the selected region; click a bar to filter the map by that month.
   const inRegion = places.filter(p => activeRegion === 'all' || p.region === activeRegion);
@@ -210,9 +247,9 @@ function renderStats() {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'month-bar' + (activeMonth === i + 1 ? ' is-active' : '');
-    button.setAttribute('aria-label', `${months[i]}: ${count} мест`);
+    button.setAttribute('aria-label', `${months[i]}: ${count} ${pluralCount(count, ['место', 'места', 'мест'])}`);
     button.setAttribute('aria-pressed', String(activeMonth === i + 1));
-    button.title = `${months[i]}: ${count} мест`;
+    button.title = `${months[i]}: ${count} ${pluralCount(count, ['место', 'места', 'мест'])}`;
     button.disabled = count === 0;
     const number = document.createElement('span');
     number.className = 'month-value';
