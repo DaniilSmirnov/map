@@ -140,17 +140,20 @@ export function monthMatches(from: string, to: string, month: number) {
   return inWindow(from,to,start,end);
 }
 export function shortDate(date: string) { return new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(date.slice(0,10)+'T12:00:00Z')); }
-// Great-circle visualization, split at ±180°. This is not the flown GPS track.
-export function flightGeometry(start: Coordinates, end: Coordinates): Coordinates[][] {
+// Great-circle visualization, not the flown GPS track. Longitudes stay continuous and may run past ±180°.
+export function flightPath(start: Coordinates, end: Coordinates): Coordinates[] {
   const rad=Math.PI/180;
   const vec=([lng,lat]: Coordinates)=>[Math.cos(lat*rad)*Math.cos(lng*rad),Math.cos(lat*rad)*Math.sin(lng*rad),Math.sin(lat*rad)];
   const a=vec(start),b=vec(end),omega=Math.acos(Math.max(-1,Math.min(1,a.reduce((s,v,i)=>s+v*b[i],0))));
   const points: Coordinates[]=[];
-  for(let i=0;i<=80;i++) { const t=i/80; const s=Math.sin(omega);const k=omega<1e-9?1-t:Math.sin((1-t)*omega)/s;const l=omega<1e-9?t:Math.sin(t*omega)/s;const v=a.map((x,j)=>x*k+b[j]*l);points.push([Math.atan2(v[1],v[0])/rad,Math.atan2(v[2],Math.hypot(v[0],v[1]))/rad]); }
-  const segments: Coordinates[][]=[[]];
-  for(const point of points) { const line=segments[segments.length-1],previous=line[line.length-1];
-    if(previous && Math.abs(point[0]-previous[0])>180) { const boundary=previous[0]>0?180:-180;const unwrapped=point[0]+(previous[0]>0?360:-360);const t=(boundary-previous[0])/(unwrapped-previous[0]);const lat=previous[1]+t*(point[1]-previous[1]);line.push([boundary,lat]);segments.push([[-boundary,lat]]); }
-    segments[segments.length-1].push(point);
+  for(let i=0;i<=80;i++) {
+    const t=i/80,s=Math.sin(omega);
+    const k=omega<1e-9?1-t:Math.sin((1-t)*omega)/s,l=omega<1e-9?t:Math.sin(t*omega)/s;
+    const v=a.map((x,j)=>x*k+b[j]*l);
+    let lng=Math.atan2(v[1],v[0])/rad;
+    const previous=points.at(-1);
+    if(previous) lng+=360*Math.round((previous[0]-lng)/360);
+    points.push([lng,Math.atan2(v[2],Math.hypot(v[0],v[1]))/rad]);
   }
-  return segments;
+  return points;
 }

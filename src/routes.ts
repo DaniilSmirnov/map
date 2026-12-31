@@ -1,11 +1,11 @@
 import L from 'leaflet';
 import './routes.css';
 import { places, months, type Place, type Region } from './data';
-import { airports, flights, groundLegs, trips, stopDates, node, shortDate, monthMatches, inWindow, flightGeometry, type Flight, type GroundLeg } from './journey';
+import { airports, flights, groundLegs, trips, stopDates, node, shortDate, monthMatches, inWindow, flightPath, type Flight, type GroundLeg } from './journey';
 
 const latlng = (coords: [number,number]): L.LatLngTuple => [coords[1],coords[0]];
 const escape = (text: string) => text.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
-export function initJourney(map: L.Map, openPlace: (place: Place)=>void, changed: (reset: boolean)=>void) {
+export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, openPlace: (place: Place)=>void, changed: (reset: boolean)=>void) {
   let month=0,region: Region|'all'='all',tripId='',showFlights=true,showGround=true,showAirports=true,includeReview=false,tab='route',selected='';
   const layer=L.featureGroup().addTo(map);
   const lineLayers=new Map<string,L.Polyline[]>();
@@ -49,7 +49,15 @@ export function initJourney(map: L.Map, openPlace: (place: Place)=>void, changed
     for(const [key,lines] of lineLayers) for(const line of lines) {line.setStyle({weight:key===id?4.5:2.2,opacity:key===id?1:.58,color:key===id?'#db8749':key.startsWith('flight')?'#3c85bd':'#218b78'});if(key===id)line.bringToFront();}
     panel.querySelectorAll('[data-route]').forEach(x=>x.setAttribute('aria-pressed',String((x as HTMLElement).dataset.route===id)));
     const lines=lineLayers.get(id);
-    if(lines?.length) {if(fit) {const bounds=L.latLngBounds([]);const f=filteredFlights.find(f=>f.id===id);const g=filteredLegs.find(l=>l.id===id);if(f)flightGeometry(airports[f.from].coords,airports[f.to].coords).flat().forEach(c=>bounds.extend(latlng(c)));else if(g)bounds.extend(latlng(node(g.from).coords)).extend(latlng(node(g.to).coords));map.fitBounds(bounds,{paddingTopLeft:[35,40],paddingBottomRight:[window.innerWidth>720&&!shell.hidden?410:35,50],maxZoom:10,animate:false});}lines[0].openPopup();}
+    if(!lines?.length) return;
+    const flight=filteredFlights.find(f=>f.id===id),leg=filteredLegs.find(l=>l.id===id);
+    // Longitudes run on past ±180°, so a Pacific flight is framed as one piece instead of the whole world.
+    const points=flight?flightPath(airports[flight.from].coords,airports[flight.to].coords):leg?[node(leg.from).coords,node(leg.to).coords]:[];
+    if(!points.length) return;
+    const middle=flight?latlng(points[Math.floor(points.length/2)]):L.latLngBounds(points.map(latlng)).getCenter();
+    const open=()=>lines[0].openPopup(middle);
+    if(fit) setInstantly(()=>{map.fitBounds(L.latLngBounds(points.map(latlng)),{paddingTopLeft:[35,40],paddingBottomRight:[window.innerWidth>720&&!shell.hidden?410:35,50],maxZoom:10,animate:false});open();});
+    else open();
   }
   function draw() {
     map.closePopup();
@@ -62,7 +70,7 @@ export function initJourney(map: L.Map, openPlace: (place: Place)=>void, changed
       routeBounds.extend(latlng(airports[f.from].coords)).extend(latlng(airports[f.to].coords));
       const title=`${airports[f.from].city} → ${airports[f.to].city}`;
       const popup=routePopup(title,shortDate(f.date),`${f.from} → ${f.to} · ${f.flight}. ${f.scheduledDeparture.slice(11,16)} → ${f.scheduledArrival.slice(11,16)} — плановое местное время аэропортов.`, 'Flighty · геодезическая дуга между аэропортами, не фактическая траектория полёта');
-      const lines=[0,-360,360,-720,720].flatMap(shift=>flightGeometry(airports[f.from].coords,airports[f.to].coords).map(points=>L.polyline(points.map(c=>[c[1],c[0]+shift] as L.LatLngTuple),{color:'#3c85bd',weight:2.2,opacity:.58,className:'flight-route'}).bindTooltip(`${shortDate(f.date)} · ${f.from} → ${f.to}`).bindPopup(popup,{maxWidth:300}).on('click',()=>selectRoute(f.id,false)).addTo(layer)));
+      const lines=[0,-360,360,-720,720].map(shift=>L.polyline(flightPath(airports[f.from].coords,airports[f.to].coords).map(c=>[c[1],c[0]+shift] as L.LatLngTuple),{smoothFactor:.2,color:'#3c85bd',weight:2.2,opacity:.58,className:'flight-route'}).bindTooltip(`${shortDate(f.date)} · ${f.from} → ${f.to}`).bindPopup(popup,{maxWidth:300}).on('click',()=>selectRoute(f.id,false)).addTo(layer));
       lineLayers.set(f.id,lines);
     }
     if(showGround) for(const l of filteredLegs) {

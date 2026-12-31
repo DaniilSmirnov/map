@@ -6,6 +6,7 @@ import { places, months, monthsGenitive, knownDays, type Place, type Region } fr
 import { initJourney } from './routes';
 import { stopDates } from './journey';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
+import { photos } from './photos';
 
 interface Country { name: string; iso: string; places: Place[]; months: number[]; }
 
@@ -169,6 +170,8 @@ let visiblePlaces=places.filter(p=>p.id!=='grodno');
 const message = document.querySelector<HTMLDivElement>('#map-message')!;
 let tileLoaded = false;
 const tileUrl = import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
+// A coarse world underneath: without it, points sit on what looks like open sea until the detailed tiles arrive.
+// It loads one screen ahead on every side, so a quick swipe does not outrun it.
 const WorldLayer = L.TileLayer.extend({
   _getTiledPixelBounds(this: L.TileLayer, center: L.LatLng) {
     const bounds: L.Bounds = (L.TileLayer.prototype as any)._getTiledPixelBounds.call(this, center);
@@ -202,24 +205,53 @@ for (const place of places) {
     icon: L.divIcon({ className: 'travel-pin', iconSize: [28, 28], tooltipAnchor: [0, -8] }),
     keyboard: false, // The list tab offers the same actions to the keyboard.
     riseOnHover: true,
+    zIndexOffset: 1000, // Above the airports.
   }).bindTooltip(tooltip.cloneNode(true) as HTMLElement, { direction: 'top', className: 'travel-tip' })
     .on('click', () => openCard(place, lng + shift))
     .addTo(map)));
 }
 
+/**
+ * An instant view change during a zoom animation leaves points and lines on different scales:
+ * the animation still finishes afterwards and moves the map back. Wait for it to end.
+ */
+let pendingView = () => {};
+function setInstantly(change: () => void) {
+  const zooming = () => (map as unknown as { _animatingZoom?: boolean })._animatingZoom;
+  const waiting = pendingView !== noView;
+  pendingView = change;
+  if (waiting) return;
+  const run = () => {
+    if (zooming()) { requestAnimationFrame(run); return; }
+    const next = pendingView;
+    pendingView = noView;
+    next();
+  };
+  run();
+}
+function noView() {}
+pendingView = noView;
+
 function fitAll(animate: boolean) {
   if (!mapElement.clientWidth) return; // The map tab is hidden.
   const bounds = L.latLngBounds(visiblePlaces.map(latLng));
-  if(journey?.bounds().isValid()) bounds.extend(journey.bounds());
-  if(!bounds.isValid()) return;
-  const options: L.FitBoundsOptions = { paddingTopLeft:[32,40],paddingBottomRight:[window.innerWidth>720&&!document.querySelector<HTMLElement>('#route-panel')?.hidden?400:32,40], duration: 0.8 };
-  // Zooming out further would only repeat the world.
-  map.options.minZoom = 0;
-  map.setMinZoom(map.getBoundsZoom(bounds, false, L.point(window.innerWidth>720&&!document.querySelector<HTMLElement>('#route-panel')?.hidden?432:64,80)));
-  if (animate && !calm.matches) map.flyToBounds(bounds, options);
-  else map.fitBounds(bounds, { ...options, animate: false });
+  if (journey?.bounds().isValid()) bounds.extend(journey.bounds());
+  if (!bounds.isValid()) return;
+  const panelOpen = window.innerWidth > 720 && document.querySelector<HTMLElement>('#route-panel')?.hidden === false;
+  const right = panelOpen ? 400 : 32;
+  const options: L.FitBoundsOptions = { paddingTopLeft: [32, 40], paddingBottomRight: [right, 40], duration: 0.8 };
   overview = true;
   showAll.hidden = true;
+  setInstantly(() => {
+    // Zooming out past the whole year would only repeat the world. Set the option directly:
+    // setMinZoom() starts a zoom animation of its own.
+    map.options.minZoom = 0;
+    const world = L.latLngBounds(places.map(latLng));
+    map.options.minZoom = Math.min(map.getBoundsZoom(world, false, L.point(32 + right, 80)), map.getBoundsZoom(bounds, false, L.point(32 + right, 80)));
+    map.fire('zoomlevelschange');
+    if (animate && !calm.matches) map.flyToBounds(bounds, options);
+    else map.fitBounds(bounds, { ...options, animate: false });
+  });
 }
 
 /** Bring a place into the part of the map that the card leaves free. */
@@ -252,6 +284,51 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, te
 
 const noteDate = new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+/** Photos of a post in one row that scrolls sideways. */
+function gallery(id: number, name: string) {
+  const list = photos[id];
+  const wrap = el('div', 'gallery');
+  const strip = el('div', 'gallery-strip');
+  strip.tabIndex = 0;
+  strip.setAttribute('role', 'group');
+  strip.setAttribute('aria-label', `Фотографии из поста: ${plural(list.length, 'фото', 'фото', 'фото')}`);
+  list.forEach(([photo, width, height], i) => {
+    const img = el('img', '');
+    img.width = width;
+    img.height = height;
+    img.loading = i < 2 ? 'eager' : 'lazy';
+    img.decoding = 'async';
+    img.draggable = false;
+    img.style.aspectRatio = `${width} / ${height}`;
+    img.alt = `${name}, фото ${i + 1} из ${list.length}`;
+    img.src = `./photos/${photo}.webp`;
+    strip.append(img);
+  });
+  wrap.append(strip);
+  if (list.length > 1) {
+    const step = (direction: number) => {
+      const button = el('button', `gallery-step ${direction < 0 ? 'is-prev' : 'is-next'}`);
+      button.type = 'button';
+      button.setAttribute('aria-label', direction < 0 ? 'Предыдущие фото' : 'Следующие фото');
+      button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      button.addEventListener('click', () =>
+        strip.scrollBy({ left: direction * strip.clientWidth * 0.8, behavior: calm.matches ? 'auto' : 'smooth' }));
+      return button;
+    };
+    const prev = step(-1);
+    const next = step(1);
+    const update = () => {
+      prev.hidden = strip.scrollLeft < 8;
+      next.hidden = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8;
+    };
+    strip.addEventListener('scroll', update, { passive: true });
+    prev.hidden = true;
+    wrap.append(prev, next);
+    requestAnimationFrame(update);
+  }
+  return wrap;
+}
+
 function fillCard(place: Place) {
   const country = byIso.get(place.iso)!;
   const title = el('h2', 'card-title', place.name);
@@ -274,7 +351,9 @@ function fillCard(place: Place) {
     const note = notes[id];
     const block = el('article', 'note');
     const about = own ? 'Из канала' : 'Из канала, о стране';
-    block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`), el('p', 'note-text', note.text));
+    block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`));
+    if (photos[id]) block.append(gallery(id, own ? place.name : country.name));
+    block.append(el('p', 'note-text', note.text));
     if (channelUrl) {
       const link = el('a', 'note-link', 'Открыть пост в Telegram');
       link.href = `${channelUrl}/${id}`;
@@ -444,7 +523,7 @@ function applyRouteFilters() {
   for(const [id,copies] of markers) for(const marker of copies) {if(ids.has(id)){if(!map.hasLayer(marker))marker.addTo(map);}else if(map.hasLayer(marker))map.removeLayer(marker);}
   journey.update(activeMonth,activeRegion);fitAll(false);
 }
-journey=initJourney(map,p=>openCard(p),reset=>{
+journey=initJourney(map,setInstantly,p=>openCard(p),reset=>{
   if(reset){activeMonth=0;activeRegion='all';}
   else {activeMonth=Number(document.querySelector<HTMLSelectElement>('#month-filter')!.value);activeRegion=document.querySelector<HTMLSelectElement>('#region-filter')!.value as Region|'all';}
   applyRouteFilters();

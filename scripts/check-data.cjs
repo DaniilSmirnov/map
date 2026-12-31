@@ -10,7 +10,7 @@ function load(file) {
   const fallback=m.require.bind(m);m.require=id=>id.startsWith('.')&&fs.existsSync(path.resolve(path.dirname(file),id)+'.ts')?load(path.resolve(path.dirname(file),id)+'.ts'):fallback(id);
   m._compile(ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true,resolveJsonModule:true}}).outputText,file);return m.exports;
 }
-const {airports,flights,groundLegs,trips,node,flightGeometry,monthMatches,stopDates}=load('src/journey.ts');
+const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates}=load('src/journey.ts');
 const {places}=load('src/data.ts');
 assert.equal(flights.length,51);assert.equal(Object.keys(airports).length,36);
 assert.equal(new Set(flights.map(f=>f.id)).size,51);
@@ -21,15 +21,16 @@ for(const f of flights) {
   assert.match(f.date,/^2026-\d\d-\d\d$/);assert.equal(f.canceled,false);
   assert(airports[f.from]&&airports[f.to]);
   const start=airports[f.from].coords,end=airports[f.to].coords;
-  const segments=flightGeometry(start,end);
-  assert(Math.abs(segments[0][0][0]-start[0])<1e-6);
-  assert(Math.abs(segments.at(-1).at(-1)[0]-end[0])<1e-6);
-  for(const points of segments) for(let i=0;i<points.length;i++) {
-    assert(points[i].every(Number.isFinite));assert(Math.abs(points[i][0])<=180&&Math.abs(points[i][1])<=90);
-    if(i) assert(Math.abs(points[i][0]-points[i-1][0])<=180,'Line crosses world without dateline split');
+  const points=flightPath(start,end);
+  assert(Math.abs(points[0][0]-start[0])<1e-6);
+  assert(Math.abs((points.at(-1)[0]-end[0])%360)<1e-6&&Math.abs(points.at(-1)[1]-end[1])<1e-6);
+  for(let i=0;i<points.length;i++) {
+    assert(points[i].every(Number.isFinite)&&Math.abs(points[i][1])<=90);
+    if(i) assert(Math.abs(points[i][0]-points[i-1][0])<=180,'Line jumps across the world');
   }
 }
-assert.equal(flightGeometry(airports.KIX.coords,airports.HNL.coords).length,2);
+const pacific=flightPath(airports.KIX.coords,airports.HNL.coords);
+assert(pacific.at(-1)[0]>180,'KIX–HNL must run on past the date line');
 assert.deepEqual(places.find(p=>p.id==='oahu').months,[6]);
 assert.deepEqual(places.find(p=>p.id==='almaty').months,[4,5]);
 assert.deepEqual(places.find(p=>p.id==='tashkent').months,[7]);
