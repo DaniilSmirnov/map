@@ -97,7 +97,7 @@ function plural(count: number, one: string, few: string, many: string) {
   const last = count % 10;
   const lastTwo = count % 100;
   const form = last === 1 && lastTwo !== 11 ? one : last >= 2 && last <= 4 && !(lastTwo >= 12 && lastTwo <= 14) ? few : many;
-  return `${count} ${form}`;
+  return `${count}\u00a0${form}`;
 }
 
 /** [2, 6, 7, 8] → «февраль, июнь – август» */
@@ -124,11 +124,18 @@ function placeDates(place: Place) {
   }).join(', ');
 }
 
-const firstVisit = (place: Place) => place.months[0] * 100 + (knownDays[place.id]?.[0][1] ?? 0);
+/** Sortable moment of the first visit; places known only by month go after the dated ones. */
+function firstVisit(place: Place) {
+  const stop = (stopDates[place.id] || []).find(d => !d.uncertain);
+  const time = stop?.label.match(/\b(\d{1,2}):(\d{2})\b/);
+  if (stop) return `${stop.from}T${time ? `${time[1].padStart(2, '0')}:${time[2]}` : '99'}`;
+  const day = knownDays[place.id]?.[0][1] ?? 99;
+  return `2026-${String(place.months[0]).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+}
 
 /* Countries in the order they were first visited, places inside in the same order. */
 const byIso = new Map<string, Country>();
-for (const place of places.filter(p=>p.id!=='grodno').sort((a, b) => firstVisit(a) - firstVisit(b))) {
+for (const place of places.filter(p=>p.id!=='grodno').sort((a, b) => firstVisit(a).localeCompare(firstVisit(b)))) {
   const country = byIso.get(place.iso) ?? { name: place.country, iso: place.iso, places: [], months: [] };
   country.places.push(place);
   byIso.set(place.iso, country);
@@ -261,12 +268,14 @@ function focusOn(place: Place, copyLng?: number) {
   const [lat, lng] = latLng(place);
   // Without a pressed point, go to the copy closest to the current view.
   const target = L.latLng(lat, copyLng ?? lng + 360 * Math.round((map.getCenter().lng - lng) / 360));
-  const zoom = Math.max(map.getZoom(), 6);
-  const narrow = window.innerWidth <= 720;
-  const shift = L.point(narrow ? 0 : 200, narrow ? mapElement.clientHeight * 0.32 : 0);
-  const center = map.unproject(map.project(target, zoom).add(shift), zoom);
-  if (calm.matches) map.setView(center, zoom, { animate: false });
-  else map.flyTo(center, zoom, { duration: 0.8 });
+  setInstantly(() => {
+    const zoom = Math.max(map.getZoom(), 6);
+    const narrow = window.innerWidth <= 720;
+    const shift = L.point(narrow ? 0 : 200, narrow ? mapElement.clientHeight * 0.32 : 0);
+    const center = map.unproject(map.project(target, zoom).add(shift), zoom);
+    if (calm.matches) map.setView(center, zoom, { animate: false });
+    else map.flyTo(center, zoom, { duration: 0.8 });
+  });
 }
 
 /* Card: opens over the map when a point is pressed */
@@ -399,6 +408,8 @@ function closeCard(then?: () => void) {
     card.close();
     markActive(null);
     then?.();
+    // Opened from the list: the pressed row is hidden now, so the keyboard would start over from the top.
+    if (!document.activeElement?.getClientRects().length || document.activeElement === document.body) document.querySelector<HTMLElement>('#tab-map')!.focus();
   }, calm.matches ? 0 : 320);
 }
 
@@ -471,7 +482,8 @@ function showInList(place: Place) {
   showTab('list');
   for (const iso of items.keys()) toggleCountry(iso, iso === place.iso);
   for (const [id, button] of placeButtons) button.classList.toggle('is-found', id === place.id);
-  const button = placeButtons.get(place.id)!;
+  // Unconfirmed places are not in the list, only their country is.
+  const button = placeButtons.get(place.id) ?? items.get(place.iso)!.button;
   button.scrollIntoView({ block: 'center', behavior: 'instant' });
   button.focus({ preventScroll: true });
 }
@@ -508,7 +520,10 @@ function resizeMap() {
 
 showAll.addEventListener('click', () => fitAll(true));
 // Once the visitor moves the map, keep their view and offer the way back.
-map.on('dragstart', leaveOverview);
+map.on('dragstart boxzoomend autopanstart', leaveOverview);
+mapElement.addEventListener('dblclick', leaveOverview);
+mapElement.addEventListener('touchstart', event => { if (event.touches.length > 1) leaveOverview(); }, { passive: true });
+mapElement.addEventListener('keydown', event => { if (/^(Arrow|[-+=_]$)/.test(event.key)) leaveOverview(); });
 document.querySelector('.leaflet-control-zoom')!.addEventListener('click', leaveOverview);
 mapElement.addEventListener('wheel', leaveOverview, { passive: true });
 function leaveOverview() {
@@ -523,11 +538,13 @@ function applyRouteFilters() {
   for(const [id,copies] of markers) for(const marker of copies) {if(ids.has(id)){if(!map.hasLayer(marker))marker.addTo(map);}else if(map.hasLayer(marker))map.removeLayer(marker);}
   journey.update(activeMonth,activeRegion);fitAll(false);
 }
-journey=initJourney(map,setInstantly,p=>openCard(p),reset=>{
+journey=initJourney(map,setInstantly,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCard(p),reset=>{
   if(reset){activeMonth=0;activeRegion='all';}
   else {activeMonth=Number(document.querySelector<HTMLSelectElement>('#month-filter')!.value);activeRegion=document.querySelector<HTMLSelectElement>('#region-filter')!.value as Region|'all';}
   applyRouteFilters();
 });
 applyRouteFilters();
-showTab(location.hash === '#list' ? 'list' : 'map');
+const showHash = () => showTab(location.hash === '#list' ? 'list' : 'map');
+showHash();
+window.addEventListener('hashchange', showHash);
 new ResizeObserver(resizeMap).observe(mapElement);
