@@ -1,6 +1,4 @@
-import L from 'leaflet';
-import { addBasemap } from './basemap';
-import 'leaflet/dist/leaflet.css';
+import { TravelMap } from './map';
 import '@fontsource-variable/onest/wght.css';
 import './style.css';
 import { places, months, monthsGenitive, knownDays, type Place, type Region } from './data';
@@ -8,7 +6,6 @@ import { initJourney } from './routes';
 import { stopDates, availableYears, flights, airportSummary, shortDate, placeYearMatches, placeMonthMatches, stopYearMatches } from './journey';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 import { photos } from './photos';
-import { NearView } from './near';
 import { activityCalendar } from './activity';
 
 interface Country { name: string; iso: string; places: Place[]; months: number[]; }
@@ -163,19 +160,6 @@ document.querySelector('#summary')!.textContent =
 const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
 const mapElement = document.querySelector<HTMLDivElement>('#travel-map')!;
 const showAll = document.querySelector<HTMLButtonElement>('#show-all')!;
-const map = L.map(mapElement, {
-  center: [30, 0],
-  zoom: 1,
-  minZoom: 0,
-  maxZoom: 19,
-  zoomSnap: 0.25,
-  zoomDelta: 1,
-  maxBounds: [[-85, -900], [85, 900]],
-  maxBoundsViscosity: 0.8,
-  zoomControl: false,
-});
-L.control.zoom({ position: 'bottomright', zoomInTitle: 'Приблизить', zoomOutTitle: 'Отдалить' }).addTo(map);
-map.attributionControl.setPrefix(false).setPosition('bottomleft');
 // True while the map shows every place and should stay fitted to the window.
 let overview = true;
 let activeMonth=0;
@@ -184,89 +168,31 @@ let journey: ReturnType<typeof initJourney>|undefined;
 let visiblePlaces=places.filter(p=>p.id!=='grodno');
 
 const message = document.querySelector<HTMLDivElement>('#map-message')!;
-repaintMap = addBasemap(map, currentTheme(), ok => { message.hidden = ok; });
-
-// Source stores longitude first; Leaflet expects latitude first.
-const latLng = (place: Place): [number, number] => [place.coords[1], place.coords[0]];
-
-// The base map repeats sideways, so every point is drawn on the neighbouring copies of the world too.
-const markers = new Map<string, L.Marker[]>();
-const nearMarkers = new NearView(map);
-for (const place of places) {
-  const tooltip = document.createElement('span');
-  const name = document.createElement('strong');
-  name.textContent = place.name;
-  tooltip.append(name, placeDates(place));
-  const [lat, lng] = latLng(place);
-  markers.set(place.id, [-720, -360, 0, 360, 720].map(shift => L.marker([lat, lng + shift], {
-    icon: L.divIcon({ className: 'travel-pin', iconSize: [28, 28], tooltipAnchor: [0, -8] }),
-    keyboard: false, // The list tab offers the same actions to the keyboard.
-    riseOnHover: true,
-    zIndexOffset: 1000, // Above the airports.
-  }).bindTooltip(tooltip.cloneNode(true) as HTMLElement, { direction: 'top', className: 'travel-tip' })
-    .on('click', () => openCard(place, lng + shift))
-    // A marker gets a new element each time it comes back into view.
-    .on('add', event => (event.target as L.Marker).getElement()?.classList.toggle('is-active', place === cardPlace))));
-}
-
-/**
- * An instant view change during a zoom animation leaves points and lines on different scales:
- * the animation still finishes afterwards and moves the map back. Wait for it to end.
- */
-let pendingView = () => {};
-function setInstantly(change: () => void) {
-  const zooming = () => (map as unknown as { _animatingZoom?: boolean })._animatingZoom;
-  const waiting = pendingView !== noView;
-  pendingView = change;
-  if (waiting) return;
-  const run = () => {
-    if (zooming()) { requestAnimationFrame(run); return; }
-    const next = pendingView;
-    pendingView = noView;
-    next();
-  };
-  run();
-}
-function noView() {}
-pendingView = noView;
+const map = new TravelMap(mapElement, currentTheme(), problem => {
+  message.hidden = !problem;
+  message.textContent = problem === 'webgl' ? 'Браузер не может показать карту, все места есть в списке' : 'Подложка карты не загрузилась, но точки на месте';
+});
+repaintMap = theme => map.setTheme(theme);
+map.onPlace = id => openCard(places.find(place => place.id === id)!);
 
 function fitAll(animate: boolean) {
   if (!mapElement.clientWidth) return; // The map tab is hidden.
-  const bounds = L.latLngBounds(visiblePlaces.map(latLng));
-  if (journey?.bounds().isValid()) bounds.extend(journey.bounds());
-  if (!bounds.isValid()) return;
+  const points = [...visiblePlaces.map(place => place.coords), ...(journey?.points() ?? [])];
+  if (!points.length) return;
   const panelOpen = window.innerWidth > 720 && document.querySelector<HTMLElement>('#route-panel')?.hidden === false;
-  const right = panelOpen ? 400 : 32;
-  const options: L.FitBoundsOptions = { paddingTopLeft: [32, 40], paddingBottomRight: [right, 40], duration: 0.8 };
+  const padding = { top: 40, bottom: 40, left: 32, right: panelOpen ? 400 : 32 };
   overview = true;
   showAll.hidden = true;
-  setInstantly(() => {
-    // Zooming out past the whole year would only repeat the world. Set the option directly:
-    // setMinZoom() starts a zoom animation of its own.
-    map.options.minZoom = 0;
-    const world = L.latLngBounds(places.map(latLng));
-    map.options.minZoom = Math.min(map.getBoundsZoom(world, false, L.point(32 + right, 80)), map.getBoundsZoom(bounds, false, L.point(32 + right, 80)));
-    map.fire('zoomlevelschange');
-    if (animate && !calm.matches) map.flyToBounds(bounds, options);
-    else map.fitBounds(bounds, { ...options, animate: false });
-  });
+  map.limitZoom([...places.map(place => place.coords), ...points], padding);
+  map.fit(points, { padding, duration: animate && !calm.matches ? 800 : 0 });
 }
 
 /** Bring a place into the part of the map that the card leaves free. */
-function focusOn(place: Place, copyLng?: number) {
+function focusOn(place: Place) {
   overview = false;
   showAll.hidden = false;
-  const [lat, lng] = latLng(place);
-  // Without a pressed point, go to the copy closest to the current view.
-  const target = L.latLng(lat, copyLng ?? lng + 360 * Math.round((map.getCenter().lng - lng) / 360));
-  setInstantly(() => {
-    const zoom = Math.max(map.getZoom(), 6);
-    const narrow = window.innerWidth <= 720;
-    const shift = L.point(narrow ? 0 : 200, narrow ? mapElement.clientHeight * 0.32 : 0);
-    const center = map.unproject(map.project(target, zoom).add(shift), zoom);
-    if (calm.matches) map.setView(center, zoom, { animate: false });
-    else map.flyTo(center, zoom, { duration: 0.8 });
-  });
+  const narrow = window.innerWidth <= 720;
+  map.flyTo(place.coords, 5, narrow ? [0, -mapElement.clientHeight * 0.32] : [-200, 0], calm.matches ? 0 : 800);
 }
 
 /* Card: opens over the map when a point is pressed */
@@ -382,12 +308,12 @@ function fillCard(place: Place) {
   cardBody.scrollTop = 0;
 }
 
-function openCard(place: Place, copyLng?: number) {
+function openCard(place: Place) {
   window.clearTimeout(closing);
   if(journey && !visiblePlaces.some(p=>p.id===place.id)) {activeYear=place.years?.[0]||2026;activeMonth=0;activeRegion='all';journey.reset();applyRouteFilters();}
   markActive(place);
   fillCard(place);
-  focusOn(place, copyLng);
+  focusOn(place);
   if (!card.open) card.showModal();
   document.querySelector<HTMLElement>('#card-title')!.focus({ preventScroll: true });
   card.getBoundingClientRect(); // Commit the closed position so that the opening is animated.
@@ -408,11 +334,8 @@ function closeCard(then?: () => void) {
 }
 
 function markActive(place: Place | null) {
-  const toggle = (p: Place, active: boolean) =>
-    markers.get(p.id)?.forEach(marker => marker.getElement()?.classList.toggle('is-active', active));
-  if (cardPlace) toggle(cardPlace, false);
   cardPlace = place;
-  if (place) toggle(place, true);
+  map.setActive(place?.id ?? '');
 }
 
 document.querySelector('#card-close')!.addEventListener('click', () => closeCard());
@@ -526,18 +449,13 @@ for (const tab of tabs) {
 
 function resizeMap() {
   if (!mapElement.clientWidth) return;
-  map.invalidateSize({ pan: false });
+  map.resize();
   if (overview) fitAll(false);
 }
 
 showAll.addEventListener('click', () => fitAll(true));
 // Once the visitor moves the map, keep their view and offer the way back.
-map.on('dragstart boxzoomend autopanstart', leaveOverview);
-mapElement.addEventListener('dblclick', leaveOverview);
-mapElement.addEventListener('touchstart', event => { if (event.touches.length > 1) leaveOverview(); }, { passive: true });
-mapElement.addEventListener('keydown', event => { if (/^(Arrow|[-+=_]$)/.test(event.key)) leaveOverview(); });
-document.querySelector('.leaflet-control-zoom')!.addEventListener('click', leaveOverview);
-mapElement.addEventListener('wheel', leaveOverview, { passive: true });
+map.onMove = leaveOverview;
 function leaveOverview() {
   overview = false;
   showAll.hidden = false;
@@ -576,11 +494,16 @@ function applyRouteFilters() {
   journey.update(activeMonth,activeRegion,activeYear);
   renderAirportIndex();renderCountries();
   visiblePlaces=places.filter(p=>placeMonthMatches(p,activeMonth,activeYear)&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
-  const ids=new Set(visiblePlaces.map(p=>p.id));
-  for(const [id,copies] of markers) for(const marker of copies) {const p=places.find(p=>p.id===id)!;const tip=document.createElement('span');const title=document.createElement('strong');title.textContent=p.name;tip.append(title,placeDates(p));marker.setTooltipContent(tip);if(ids.has(id)){if(!nearMarkers.has(marker))nearMarkers.add(marker);}else if(nearMarkers.has(marker))nearMarkers.remove(marker);}
+  map.setPlaces(visiblePlaces.map(place => {
+    const tip = document.createElement('span');
+    const name = document.createElement('strong');
+    name.textContent = place.name;
+    tip.append(name, placeDates(place));
+    return { id: place.id, coords: place.coords, tip };
+  }));
   fitAll(false);
 }
-journey=initJourney(map,setInstantly,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCard(p),reset=>{
+journey=initJourney(map,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCard(p),reset=>{
   activeYear=Number(document.querySelector<HTMLSelectElement>('#year-filter')!.value);
   if(reset){activeMonth=0;activeRegion='all';}
   else {activeMonth=Number(document.querySelector<HTMLSelectElement>('#month-filter')!.value);activeRegion=document.querySelector<HTMLSelectElement>('#region-filter')!.value as Region|'all';}
