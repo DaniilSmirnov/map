@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,241);assert.equal(history.visits.length,378);
+assert.equal(history.places.length,243);assert.equal(history.visits.length,380);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -152,7 +152,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='palma'),2022),'2022-11-11');as
 
 // Google Photos, May, June and October 2022.
 const inTrip=(id,ids)=>{for(const p of ids) assert(outings.some(o=>o.id===id&&o.places.some(q=>q.id===p)),id+' '+p);};
-inTrip('stockholm-may-2022',['narva','tallinn','oleviste','stockholm','stadshuset']);inTrip('archive-paris',['kohtuotsa','eiffel-tower','orsay','disneyland-paris']);inTrip('kazakhstan-2022',['almaty','medeu','shymbulak','karaganda','temirtau','kok-tobe']);
+inTrip('stockholm-may-2022',['narva','tallinn','oleviste','stockholm','stadshuset','langholmen']);inTrip('archive-paris',['kohtuotsa','eiffel-tower','orsay','disneyland-paris']);inTrip('kazakhstan-2022',['almaty','medeu','shymbulak','karaganda','temirtau','kok-tobe','atakent']);
 assert.deepEqual(outing('stockholm-may-2022').flights,[]);for(const id of ['stockholm-may-2022','archive-paris']) assert.equal(outing(id).steps[0].place.id,'narva');assert.deepEqual(outing('kazakhstan-2022').flights.map(f=>f.to),['BSZ']);assert.deepEqual(outing('archive-paris').flights.map(f=>f.to),['BVA','HEL','TLL']);
 assert.equal(nov.places.length,37);
 
