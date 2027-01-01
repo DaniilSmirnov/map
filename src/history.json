@@ -2000,6 +2000,481 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "confirmed",
       "detail": "1–2 августа 2018: остановка автобуса, подтверждена владельцем. Сёл с таким названием несколько, выбрано село между Дряново и Ямболом: оно ближе всего к маршруту этих дней."
+    },
+    {
+      "id": "kaliakra",
+      "name": "Мыс Калиакра",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        28.46581,
+        43.36075
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 августа 2017: на фото памятник Ушакову и обелиск."
+    },
+    {
+      "id": "aalto",
+      "name": "Университет Аалто, Эспоо",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.8281,
+        60.18608
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "gps",
+      "detail": "15–17 ноября 2019: название места из Google Фото."
+    },
+    {
+      "id": "ladoga-ring",
+      "name": "Монумент «Разорванное кольцо»",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        31.06619,
+        60.08145
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 октября 2020: монумент на берегу Ладоги узнан на фото."
+    },
+    {
+      "id": "osinovets",
+      "name": "Осиновецкий маяк",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        31.08061,
+        60.1188
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 октября 2020: маяк на Ладоге узнан на фото."
+    },
+    {
+      "id": "shlisselburg",
+      "name": "Шлиссельбург",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        31.03845,
+        59.9473
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "493970",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 октября 2020: на фото вид на крепость Орешек."
+    },
+    {
+      "id": "novgorod",
+      "name": "Великий Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        31.27104,
+        58.52131
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "519336",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 октября 2020: город узнан на фото."
+    },
+    {
+      "id": "novgorod-kremlin",
+      "name": "Новгородский кремль",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        31.27529,
+        58.52113
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 октября 2020: на фото кремль и памятник «Тысячелетие России»."
+    },
+    {
+      "id": "gatchina",
+      "name": "Гатчина",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        30.12833,
+        59.57639
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "561887",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 октября 2020: город узнан на фото."
+    },
+    {
+      "id": "priorat",
+      "name": "Приоратский дворец, Гатчина",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        30.12136,
+        59.55828
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 октября 2020: дворец узнан на фото."
+    },
+    {
+      "id": "samara-arena",
+      "name": "Самара Арена",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        50.2375,
+        53.27801
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 января 2021: стадион узнан на фото."
+    },
+    {
+      "id": "samara-kuibyshev",
+      "name": "Площадь Куйбышева, Самара",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        50.10136,
+        53.19577
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 января 2021: площадь узнана на фото."
+    },
+    {
+      "id": "izborsk",
+      "name": "Изборск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        27.86291,
+        57.70757
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "554873",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 февраля и 28 августа 2021: узнан на фото."
+    },
+    {
+      "id": "kaliningrad-cathedral",
+      "name": "Кафедральный собор, Калининград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.51149,
+        54.70644
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 февраля 2021: собор узнан на фото."
+    },
+    {
+      "id": "zelenogradsk",
+      "name": "Зеленоградск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.47668,
+        54.95893
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "463828",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 февраля 2021: город узнан на фото."
+    },
+    {
+      "id": "moscow",
+      "name": "Москва",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        37.61556,
+        55.75222
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "524901",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 февраля и 14 мая 2021: фото и название места в Google Фото."
+    },
+    {
+      "id": "vdnkh",
+      "name": "ВДНХ, Москва",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        37.63761,
+        55.82628
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 февраля 2021: узнана на фото. Точка стоит у главного входа."
+    },
+    {
+      "id": "red-square",
+      "name": "Красная площадь, Москва",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        37.6215,
+        55.75359
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 февраля 2021: узнана на фото."
+    },
+    {
+      "id": "adler",
+      "name": "Адлер",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        39.92391,
+        43.42896
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "584243",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "gps",
+      "detail": "11–16 апреля 2021: название места из Google Фото."
+    },
+    {
+      "id": "sochi-olympic",
+      "name": "Олимпийский парк, Сочи",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        39.95423,
+        43.40529
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 и 15 апреля 2021: парк узнан на фото."
+    },
+    {
+      "id": "krasnaya-polyana",
+      "name": "Красная Поляна",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        40.20403,
+        43.67952
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "542681",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 и 16 апреля 2021: горы узнаны на фото. Точка стоит в посёлке, место съёмки неизвестно."
+    },
+    {
+      "id": "malye-korely",
+      "name": "Малые Корелы",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        40.9407,
+        64.45353
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 мая 2021: музей деревянного зодчества узнан на фото."
+    },
+    {
+      "id": "belgorod",
+      "name": "Белгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        36.58015,
+        50.61074
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "578072",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12–14 июня 2021: город на фото, рейсы DME–EGO и EGO–DME в те же дни."
+    },
+    {
+      "id": "sofia-nevsky",
+      "name": "Собор Александра Невского, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33279,
+        42.69581
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "29 июля 2021: собор узнан на фото."
+    },
+    {
+      "id": "ravadinovo",
+      "name": "Замок в Равадиново",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.67225,
+        42.38911
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 июля 2021: замок узнан на фото."
+    },
+    {
+      "id": "sozopol",
+      "name": "Созопол",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.6956,
+        42.41801
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "726963",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 июля 2021: город узнан на фото."
+    },
+    {
+      "id": "buzludzha",
+      "name": "Бузлуджа",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        25.3937,
+        42.73576
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2021: монумент узнан на фото."
+    },
+    {
+      "id": "tsarevets",
+      "name": "Крепость Царевец, Велико-Тырново",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        25.65245,
+        43.08359
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24–25 июля 2021: крепость узнана на фото."
+    },
+    {
+      "id": "tosno-falls",
+      "name": "Тосненский водопад",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        30.80875,
+        59.64432
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 октября 2021: водопад узнан на фото."
+    },
+    {
+      "id": "nizhny",
+      "name": "Нижний Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.00505,
+        56.32644
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23–24 октября 2021: город узнан на фото, рейсы LED–GOJ и GOJ–LED."
+    },
+    {
+      "id": "nizhny-kremlin",
+      "name": "Нижегородский кремль",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.00211,
+        56.32803
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23–24 октября 2021: кремль узнан на фото."
+    },
+    {
+      "id": "kazan-kremlin",
+      "name": "Казанский кремль",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        49.1061,
+        55.79907
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 июля 2020 и 26 сентября 2021: кремль узнан на фото."
     }
   ],
   "visits": [
@@ -2197,6 +2672,13 @@
       "note": "День снимка, а не границы поездки."
     },
     {
+      "place": "kaliakra",
+      "from": "2017-08-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
       "place": "spb",
       "from": "2018-05-15",
       "source": "Название места в Google Фото",
@@ -2315,6 +2797,13 @@
       "source": "Название места в Google Фото",
       "precision": "day",
       "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "spb",
+      "from": "2018-11-11",
+      "source": "Геометка в приложении Фото",
+      "precision": "day",
+      "note": "Датированный объект из медиатеки; городской маркер обобщён."
     },
     {
       "place": "spb",
@@ -2437,11 +2926,26 @@
       "to": "2019-08-16"
     },
     {
-      "place": "spb",
-      "from": "2018-11-11",
-      "source": "Геометка в приложении Фото",
+      "place": "aalto",
+      "from": "2019-11-15",
+      "source": "Название места в Google Фото",
       "precision": "day",
-      "note": "Датированный объект из медиатеки; городской маркер обобщён."
+      "note": "Дни снимков, а не границы поездки.",
+      "to": "2019-11-17"
+    },
+    {
+      "place": "samara",
+      "from": "2020-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "zhigulevsk",
+      "from": "2020-05-30",
+      "source": "Название места в Google Фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
     },
     {
       "place": "kazan",
@@ -2458,11 +2962,159 @@
       "note": "Мечеть в Казанском кремле."
     },
     {
+      "place": "kazan-kremlin",
+      "from": "2020-07-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "ladoga-ring",
+      "from": "2020-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "osinovets",
+      "from": "2020-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "shlisselburg",
+      "from": "2020-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "novgorod",
+      "from": "2020-10-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "novgorod-kremlin",
+      "from": "2020-10-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "gatchina",
+      "from": "2020-10-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "priorat",
+      "from": "2020-10-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "samara",
+      "from": "2021-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "samara-arena",
+      "from": "2021-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "samara-kuibyshev",
+      "from": "2021-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "kaliningrad",
+      "from": "2021-01-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рейс LED–KGD в первый день.",
+      "to": "2021-01-24"
+    },
+    {
       "place": "tolyatti",
       "from": "2021-01-29",
       "source": "Геометка в приложении Фото",
       "precision": "day",
       "note": "Геометка Центрального района; на карте центр города, без адресов."
+    },
+    {
+      "place": "vyborg",
+      "from": "2021-02-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "pskov",
+      "from": "2021-02-13",
+      "source": "Название места в Google Фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "izborsk",
+      "from": "2021-02-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "kaliningrad",
+      "from": "2021-02-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рейс LED–KGD в первый день."
+    },
+    {
+      "place": "kaliningrad-cathedral",
+      "from": "2021-02-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "zelenogradsk",
+      "from": "2021-02-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "moscow",
+      "from": "2021-02-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "vdnkh",
+      "from": "2021-02-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "red-square",
+      "from": "2021-02-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
     },
     {
       "place": "tolyatti",
@@ -2479,11 +3131,62 @@
       "note": "Геометка Центрального района; на карте центр города, без адресов."
     },
     {
+      "place": "adler",
+      "from": "2021-04-11",
+      "source": "Название места в Google Фото",
+      "precision": "day",
+      "note": "Дни снимков, а не границы поездки.",
+      "to": "2021-04-16"
+    },
+    {
       "place": "sochi",
       "from": "2021-04-12",
       "source": "Фото: узнаваемый монумент + Flighty",
       "precision": "day",
       "note": "Ночная серия у монумента «Россия»; прилёт в AER 11 апреля."
+    },
+    {
+      "place": "sochi-olympic",
+      "from": "2021-04-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "krasnaya-polyana",
+      "from": "2021-04-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "sochi-olympic",
+      "from": "2021-04-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "krasnaya-polyana",
+      "from": "2021-04-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "tolyatti",
+      "from": "2021-05-03",
+      "source": "Название места в Google Фото",
+      "precision": "day",
+      "note": "На карте только центр города, без адресов.",
+      "to": "2021-05-12"
+    },
+    {
+      "place": "moscow",
+      "from": "2021-05-14",
+      "source": "Название места в Google Фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
     },
     {
       "place": "arkhangelsk",
@@ -2509,11 +3212,33 @@
       "to": "2021-05-23"
     },
     {
+      "place": "malye-korely",
+      "from": "2021-05-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "oreshek",
+      "from": "2021-05-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
       "place": "tolyatti",
       "from": "2021-06-02",
       "source": "Геометка в приложении Фото",
       "precision": "day",
       "note": "Геометка Центрального района; на карте центр города, без адресов."
+    },
+    {
+      "place": "belgorod",
+      "from": "2021-06-12",
+      "source": "Фото города + Flighty",
+      "precision": "day",
+      "note": "Город на фото, рейсы DME–EGO 12 июня и EGO–DME 14 июня.",
+      "to": "2021-06-14"
     },
     {
       "place": "spb",
@@ -2530,6 +3255,107 @@
       "note": "Собор Александра Невского снят из самолёта, рейс SVO–SOF в тот же день. Прогулка по городу подтверждена владельцем."
     },
     {
+      "place": "burgas",
+      "from": "2021-07-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "nesebar",
+      "from": "2021-07-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "ravadinovo",
+      "from": "2021-07-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "sozopol",
+      "from": "2021-07-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "buzludzha",
+      "from": "2021-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "tarnovo",
+      "from": "2021-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дни снимков, а не границы поездки.",
+      "to": "2021-07-25"
+    },
+    {
+      "place": "tsarevets",
+      "from": "2021-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дни снимков, а не границы поездки.",
+      "to": "2021-07-25"
+    },
+    {
+      "place": "pobiti-kamani",
+      "from": "2021-07-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "sunnybeach",
+      "from": "2021-07-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "burgas",
+      "from": "2021-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "sofia",
+      "from": "2021-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дни снимков, а не границы поездки.",
+      "to": "2021-07-30"
+    },
+    {
+      "place": "sofia-nevsky",
+      "from": "2021-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "vyborg",
+      "from": "2021-08-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "izborsk",
+      "from": "2021-08-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
       "place": "pskov",
       "from": "2021-08-29",
       "source": "Фото крепости + подтверждение владельца",
@@ -2544,11 +3370,70 @@
       "note": "День снимка, а не границы поездки."
     },
     {
+      "place": "staraya-ladoga",
+      "from": "2021-09-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
       "place": "tolyatti",
       "from": "2021-09-07",
       "source": "Геометка в приложении Фото",
       "precision": "day",
       "note": "Геометка Центрального района; на карте центр города, без адресов."
+    },
+    {
+      "place": "kazan",
+      "from": "2021-09-26",
+      "source": "Название места в Google Фото",
+      "precision": "day",
+      "note": "Рейсы LED–KZN 26 сентября и KZN–LED 27 сентября."
+    },
+    {
+      "place": "kazan-kremlin",
+      "from": "2021-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "tosno-falls",
+      "from": "2021-10-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
+    },
+    {
+      "place": "nizhny",
+      "from": "2021-10-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рейсы LED–GOJ 23 октября и GOJ–LED 25 октября.",
+      "to": "2021-10-24"
+    },
+    {
+      "place": "nizhny-kremlin",
+      "from": "2021-10-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дни снимков, а не границы поездки.",
+      "to": "2021-10-24"
+    },
+    {
+      "place": "burgas",
+      "from": "2021-12-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рейсы DME–BOJ 22 декабря и BOJ–DME 27 декабря.",
+      "to": "2021-12-27"
+    },
+    {
+      "place": "nesebar",
+      "from": "2021-12-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День снимка, а не границы поездки."
     },
     {
       "place": "tallinn",
@@ -4703,12 +5588,13 @@
       "id": "archive-bulgaria17",
       "name": "Болгария",
       "from": "2017-07-31",
-      "to": "2017-08-05",
+      "to": "2017-08-09",
       "places": [
         "nesebar",
         "nesebar-sofia",
         "burgas",
-        "ruse"
+        "ruse",
+        "kaliakra"
       ]
     },
     {
@@ -4749,6 +5635,80 @@
         "ruse",
         "sofia",
         "burgas"
+      ]
+    },
+    {
+      "id": "archive-kaliningrad21",
+      "name": "Калининград и Зеленоградск",
+      "from": "2021-02-22",
+      "to": "2021-02-23",
+      "places": [
+        "kaliningrad",
+        "kaliningrad-cathedral",
+        "zelenogradsk"
+      ]
+    },
+    {
+      "id": "archive-sochi21",
+      "name": "Сочи",
+      "from": "2021-04-11",
+      "to": "2021-04-17",
+      "places": [
+        "sochi",
+        "adler",
+        "sochi-olympic",
+        "krasnaya-polyana"
+      ]
+    },
+    {
+      "id": "archive-arkhangelsk21",
+      "name": "Архангельск",
+      "from": "2021-05-22",
+      "to": "2021-05-23",
+      "places": [
+        "arkhangelsk",
+        "arkhangelsk-lenina",
+        "solombala",
+        "malye-korely"
+      ]
+    },
+    {
+      "id": "archive-bulgaria21",
+      "name": "Болгария",
+      "from": "2021-07-15",
+      "to": "2021-07-30",
+      "places": [
+        "sofia",
+        "sofia-nevsky",
+        "burgas",
+        "nesebar",
+        "ravadinovo",
+        "sozopol",
+        "buzludzha",
+        "tarnovo",
+        "tsarevets",
+        "pobiti-kamani",
+        "sunnybeach"
+      ]
+    },
+    {
+      "id": "archive-nizhny21",
+      "name": "Нижний Новгород",
+      "from": "2021-10-23",
+      "to": "2021-10-25",
+      "places": [
+        "nizhny",
+        "nizhny-kremlin"
+      ]
+    },
+    {
+      "id": "archive-bulgaria21w",
+      "name": "Болгария зимой",
+      "from": "2021-12-22",
+      "to": "2021-12-27",
+      "places": [
+        "burgas",
+        "nesebar"
       ]
     }
   ],

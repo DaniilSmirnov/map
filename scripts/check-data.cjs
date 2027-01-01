@@ -64,7 +64,7 @@ assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,123);assert.equal(history.visits.length,213);
+assert.equal(history.places.length,154);assert.equal(history.visits.length,270);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -116,9 +116,9 @@ assert.equal(history.posts['214'].date,'2024-04-04');
 
 // Before 2022: old visits stay in their own year and do not leak into 2026.
 const kazan=places.find(p=>p.id==='kazan'),sofia=places.find(p=>p.id==='sofia');
-assert.equal(firstVisitDay(kazan,2020),'2020-07-19');assert.deepEqual(kazan.years,[2020]);assert(!placeMonthMatches(kazan,7,2026));
+assert.equal(firstVisitDay(kazan,2020),'2020-07-19');assert.deepEqual(kazan.years,[2020,2021]);assert(!placeMonthMatches(kazan,7,2026));
 assert.equal(firstVisitDay(sofia,2021),'2021-07-15');assert.equal(firstVisitDay(sofia,2026),'2026-01-03');assert(!placeMonthMatches(sofia,7,2026));
-assert.equal(firstVisitDay(places.find(p=>p.id==='pskov'),2021),'2021-08-29');
+assert.equal(firstVisitDay(places.find(p=>p.id==='pskov'),2021),'2021-02-13');
 
 // Sights inside cities are separate points, except in Tolyatti and St Petersburg (the owner's rule).
 const sights=places.filter(p=>p.coordinateSource==='OpenStreetMap');
@@ -130,3 +130,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='kulsharif'),2020),'2020-07-19'
 assert.equal(firstVisitDay(places.find(p=>p.id==='nesebar'),2016),'2016-07-16');assert.equal(firstVisitDay(places.find(p=>p.id==='ruse'),2018),'2018-08-02');
 assert.equal(firstVisitDay(places.find(p=>p.id==='almaty'),2017),'2017-01-03');assert(!placeMonthMatches(places.find(p=>p.id==='almaty'),1,2026));
 assert.equal(firstVisitDay(sofia,2019),'2019-07-22');assert.equal(firstVisitDay(places.find(p=>p.id==='spb'),2019),null,'A window must not count as an exact day');
+
+// Google Photos, November 2019 – December 2021.
+assert.equal(firstVisitDay(places.find(p=>p.id==='aalto'),2019),'2019-11-15');assert.equal(firstVisitDay(places.find(p=>p.id==='novgorod'),2020),'2020-10-18');
+assert.equal(firstVisitDay(places.find(p=>p.id==='belgorod'),2021),'2021-06-12');assert(placeMonthMatches(places.find(p=>p.id==='burgas'),12,2021));
