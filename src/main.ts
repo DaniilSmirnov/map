@@ -7,6 +7,7 @@ import { initJourney } from './routes';
 import { stopDates, availableYears, flights, airportSummary, shortDate } from './journey';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 import { photos } from './photos';
+import { NearView } from './near';
 
 interface Country { name: string; iso: string; places: Place[]; months: number[]; }
 
@@ -206,6 +207,7 @@ const latLng = (place: Place): [number, number] => [place.coords[1], place.coord
 
 // The base map repeats sideways, so every point is drawn on the neighbouring copies of the world too.
 const markers = new Map<string, L.Marker[]>();
+const nearMarkers = new NearView(map);
 for (const place of places) {
   const tooltip = document.createElement('span');
   const name = document.createElement('strong');
@@ -219,7 +221,8 @@ for (const place of places) {
     zIndexOffset: 1000, // Above the airports.
   }).bindTooltip(tooltip.cloneNode(true) as HTMLElement, { direction: 'top', className: 'travel-tip' })
     .on('click', () => openCard(place, lng + shift))
-    .addTo(map)));
+    // A marker gets a new element each time it comes back into view.
+    .on('add', event => (event.target as L.Marker).getElement()?.classList.toggle('is-active', place === cardPlace))));
 }
 
 /**
@@ -567,7 +570,7 @@ function applyRouteFilters() {
   renderAirportIndex();
   visiblePlaces=places.filter(p=>(!activeMonth||p.months.includes(activeMonth))&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
   const ids=new Set(visiblePlaces.map(p=>p.id));
-  for(const [id,copies] of markers) for(const marker of copies) {if(ids.has(id)){if(!map.hasLayer(marker))marker.addTo(map);}else if(map.hasLayer(marker))map.removeLayer(marker);}
+  for(const [id,copies] of markers) for(const marker of copies) {if(ids.has(id)){if(!nearMarkers.has(marker))nearMarkers.add(marker);}else if(nearMarkers.has(marker))nearMarkers.remove(marker);}
   fitAll(false);
 }
 journey=initJourney(map,setInstantly,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCard(p),reset=>{

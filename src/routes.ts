@@ -1,5 +1,6 @@
 import L from 'leaflet';
 import './routes.css';
+import { NearView } from './near';
 import { places, months, type Place, type Region } from './data';
 import { airports, flights, groundLegs, trips, stopDates, node, shortDate, monthMatches, inWindow, flightPath, availableYears, flightYearMatches, flightDestination, flightArrivalDate, placeYearMatches, flightGaps, type Flight, type GroundLeg } from './journey';
 
@@ -11,6 +12,9 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   const layer=L.featureGroup().addTo(map);
   const lineLayers=new Map<string,L.Polyline[]>();
   const airportLayer=L.featureGroup().addTo(map);
+  // Lines that come back into view are drawn last, so lift the chosen route above them again.
+  const nearLines=new NearView(map,layer,()=>lineLayers.get(selected)?.forEach(line=>{if(layer.hasLayer(line))line.bringToFront();})),nearAirports=new NearView(map,airportLayer);
+  function addLines(id: string,lines: L.Polyline[]) {lineLayers.set(id,lines);for(const line of lines) nearLines.add(line);}
   let filteredFlights: Flight[]=[], filteredLegs: GroundLeg[]=[];
   let routeBounds=L.latLngBounds([]);
   const shell=document.createElement('aside');shell.className='route-panel';shell.id='route-panel';shell.setAttribute('aria-label','Маршруты за всё время');
@@ -64,7 +68,7 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   /** Highlights the route; `fit` also brings it into view with its popup. */
   function selectRoute(id: string,fit=true) {
     selected=id;
-    for(const [key,lines] of lineLayers) for(const line of lines) {line.setStyle({weight:key===id?4.5:2.2,opacity:key===id?1:.58,color:key===id?'#db8749':key.startsWith('flight')?'#3c85bd':'#218b78'});if(key===id)line.bringToFront();}
+    for(const [key,lines] of lineLayers) for(const line of lines) {line.setStyle({weight:key===id?4.5:2.2,opacity:key===id?1:.58,color:key===id?'#db8749':key.startsWith('flight')?'#3c85bd':'#218b78'});if(key===id&&layer.hasLayer(line))line.bringToFront();}
     panel.querySelectorAll('[data-route]').forEach(x=>x.setAttribute('aria-pressed',String((x as HTMLElement).dataset.route===id)));
     const lines=lineLayers.get(id);
     if(!fit||!lines?.length) return;
@@ -79,7 +83,7 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   }
   function draw() {
     map.closePopup();
-    layer.clearLayers();airportLayer.clearLayers();lineLayers.clear();routeBounds=L.latLngBounds([]);
+    nearLines.clear();nearAirports.clear();lineLayers.clear();routeBounds=L.latLngBounds([]);
     const airportCodes=new Set<string>();
     filteredFlights=flights.filter(f=>!f.canceled&&flightYearMatches(f,year)&&monthMatches(f.date,flightArrivalDate(f),month,year)&&withinTrip(f.date,flightArrivalDate(f))&&(region==='all'||airports[f.from].region===region||airports[flightDestination(f)].region===region));
     filteredLegs=groundLegs.filter(l=>(!year||Number(l.date.slice(0,4))===year)&&monthMatches(l.date,l.endDate||l.date,month,year)&&withinTrip(l.date,l.endDate||l.date)&&(region==='all'||node(l.from).region===region||node(l.to).region===region));
@@ -88,14 +92,15 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
       routeBounds.extend(latlng(airports[f.from].coords)).extend(latlng(airports[flightDestination(f)].coords));
       const title=`${airports[f.from].city} → ${airports[flightDestination(f)].city}`;
       const popup=routePopup(title,shortDate(f.date),`${f.from} → ${flightDestination(f)} · ${f.flight}. План исходной записи: ${f.from} ${f.scheduledDeparture.slice(11,16)||"время не указано"} → ${f.to} ${f.scheduledArrival.slice(11,16)||"время не указано"} (местное время аэропортов).${f.divertedTo?` В Flighty отмечен уход на ${f.divertedTo}; время прилёта туда не установлено.`:""}`, 'Flighty · геодезическая дуга между аэропортами, не фактическая траектория полёта');
-      const lines=[0,-360,360,-720,720].map(shift=>L.polyline(flightPath(airports[f.from].coords,airports[flightDestination(f)].coords).map(c=>[c[1],c[0]+shift] as L.LatLngTuple),{smoothFactor:.2,color:'#3c85bd',weight:2.2,opacity:.58,className:'flight-route'}).bindTooltip(`${shortDate(f.date)} · ${f.from} → ${flightDestination(f)}`).bindPopup(popup,{maxWidth:300,...popupSpace}).on('click',()=>selectRoute(f.id,false)).addTo(layer));
-      lineLayers.set(f.id,lines);
+      const path=flightPath(airports[f.from].coords,airports[flightDestination(f)].coords);
+      const lines=[0,-360,360,-720,720].map(shift=>L.polyline(path.map(c=>[c[1],c[0]+shift] as L.LatLngTuple),{smoothFactor:.2,color:'#3c85bd',weight:2.2,opacity:.58,className:'flight-route'}).bindTooltip(`${shortDate(f.date)} · ${f.from} → ${flightDestination(f)}`).bindPopup(popup,{maxWidth:300,...popupSpace}).on('click',()=>selectRoute(f.id,false)));
+      addLines(f.id,lines);
     }
     if(showGround) for(const l of filteredLegs) {
       const a=node(l.from),b=node(l.to);routeBounds.extend(latlng(a.coords)).extend(latlng(b.coords));
       const title=`${a.name} → ${b.name}`;
-      const lines=[0,-360,360,-720,720].map(shift=>L.polyline([[a.coords[1],a.coords[0]+shift],[b.coords[1],b.coords[0]+shift]],{color:'#218b78',weight:2.2,opacity:.7,dashArray:l.source==='history'?'7 5':'2 7',className:'ground-route'}).bindTooltip(`${shortDate(l.date)} · ${title}`).bindPopup(routePopup(title,shortDate(l.date)+(l.endDate?' – '+shortDate(l.endDate):''),l.note,`${l.source==='history'?'История местоположений':'Датированные фотографии'} · ${l.mode}`),{maxWidth:300,...popupSpace}).on('click',()=>selectRoute(l.id,false)).addTo(layer));
-      lineLayers.set(l.id,lines);
+      const lines=[0,-360,360,-720,720].map(shift=>L.polyline([[a.coords[1],a.coords[0]+shift],[b.coords[1],b.coords[0]+shift]],{color:'#218b78',weight:2.2,opacity:.7,dashArray:l.source==='history'?'7 5':'2 7',className:'ground-route'}).bindTooltip(`${shortDate(l.date)} · ${title}`).bindPopup(routePopup(title,shortDate(l.date)+(l.endDate?' – '+shortDate(l.endDate):''),l.note,`${l.source==='history'?'История местоположений':'Датированные фотографии'} · ${l.mode}`),{maxWidth:300,...popupSpace}).on('click',()=>selectRoute(l.id,false)));
+      addLines(l.id,lines);
     }
     // Airports remain useful when the flight-line layer is switched off.
     filteredFlights.forEach(f=>{airportCodes.add(airports[f.from].canonicalCode);airportCodes.add(airports[flightDestination(f)].canonicalCode);});
@@ -105,7 +110,7 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
       const missingArrivals=records.filter(f=>airports[flightDestination(f)].canonicalCode===code&&(!f.scheduledArrival||!!f.divertedTo)).length;
       const description=(a.transferOnly?'Пересадка по последовательности рейсов. Посещение города не подтверждено.':'Аэропорт из журнала перелётов. Наличие рейса не подтверждает выход в город.')+(missingArrivals?' Для '+missingArrivals+' прилётов точная дата не заполнена; вместо неё показана дата записи Flighty.':'');
       const icon=L.divIcon({className:'airport-pin'+(a.transferOnly?' transfer-pin':''),html:'<span></span>',iconSize:[16,16],iconAnchor:[8,8]});
-      for(const shift of [0,-360,360,-720,720]) L.marker([a.coords[1],a.coords[0]+shift],{icon,title:`${code} · ${a.city}`,alt:`Аэропорт ${code}, ${a.city}`,keyboard:shift===0}).bindTooltip(`${code} · ${a.city}`).bindPopup(routePopup(`${a.city} · ${code}`,[...new Set(records.flatMap(f=>[...(airports[f.from].canonicalCode===code?[f.date]:[]),...(airports[flightDestination(f)].canonicalCode===code?[flightArrivalDate(f)]:[])]))].sort().slice(0,12).map(shortDate).join(', ')+(records.length>12?' · всего '+records.length+' рейсов':''),description,'Координаты аэропорта: OurAirports · '+a.name),{maxWidth:280,...popupSpace}).addTo(airportLayer);
+      for(const shift of [0,-360,360,-720,720]) nearAirports.add(L.marker([a.coords[1],a.coords[0]+shift],{icon,title:`${code} · ${a.city}`,alt:`Аэропорт ${code}, ${a.city}`,keyboard:shift===0}).bindTooltip(`${code} · ${a.city}`).bindPopup(routePopup(`${a.city} · ${code}`,[...new Set(records.flatMap(f=>[...(airports[f.from].canonicalCode===code?[f.date]:[]),...(airports[flightDestination(f)].canonicalCode===code?[flightArrivalDate(f)]:[])]))].sort().slice(0,12).map(shortDate).join(', ')+(records.length>12?' · всего '+records.length+' рейсов':''),description,'Координаты аэропорта: OurAirports · '+a.name),{maxWidth:280,...popupSpace}));
     }
     const summary=document.querySelector('#route-summary')!;
     const canceled=flights.filter(f=>f.canceled&&flightYearMatches(f,year)&&monthMatches(f.date,f.date,month,year)).length;
@@ -139,7 +144,7 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   }
   return {
     update(m: number,r: Region|'all',y=0) {year=y;month=m;region=r;(shell.querySelector('#year-filter') as HTMLSelectElement).value=String(y);for(const option of tripSelect.options){const t=trips.find(t=>t.id===option.value);option.disabled=!!t&&!!year&&Number(t.from.slice(0,4))!==year;}(shell.querySelector('#month-filter') as HTMLSelectElement).value=String(m);(shell.querySelector('#region-filter') as HTMLSelectElement).value=r;draw();},
-    openAirport(code: string) {if(!showAirports){showAirports=true;strip.querySelector<HTMLInputElement>('#show-airports')!.checked=true;draw();}const a=airports[airports[code].canonicalCode];const marker=airportLayer.getLayers().find(m=>m instanceof L.Marker&&m.options.title===`${a.code} · ${a.city}`) as L.Marker|undefined;if(narrowPanel.matches)showPanel(false);leaveOverview();setInstantly(()=>{map.setView([a.coords[1],a.coords[0]],9,{animate:false});marker?.openPopup();});},
+    openAirport(code: string) {if(!showAirports){showAirports=true;strip.querySelector<HTMLInputElement>('#show-airports')!.checked=true;draw();}const a=airports[airports[code].canonicalCode];const marker=nearAirports.all().find(m=>m instanceof L.Marker&&m.options.title===`${a.code} · ${a.city}`) as L.Marker|undefined;if(narrowPanel.matches)showPanel(false);leaveOverview();setInstantly(()=>{map.setView([a.coords[1],a.coords[0]],9,{animate:false});marker?.openPopup();});},
     placeMatches: matchesPlace,
     monthsFor(p: Place) { const t=currentTrip();return p.months.filter(m=>!t||monthMatches(t.from,t.to,m)); },
     reset() {tripId='';tripSelect.value='';selected='';},
