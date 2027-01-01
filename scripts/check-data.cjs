@@ -64,7 +64,7 @@ assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,104);assert.equal(history.visits.length,154);
+assert.equal(history.places.length,121);assert.equal(history.visits.length,211);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -125,3 +125,8 @@ const sights=places.filter(p=>p.coordinateSource==='OpenStreetMap');
 assert(['kulsharif','arkhangelsk-lenina','solombala','pskov-kremlin'].every(id=>sights.some(p=>p.id===id)));
 for(const p of sights) for(const [lon,lat] of [[49.3461,53.5303],[30.31413,59.93863]]) assert(Math.hypot((p.coords[0]-lon)*Math.cos(lat*Math.PI/180),p.coords[1]-lat)>0.25,p.id+' is inside a city that is shown only as a whole');
 assert.equal(firstVisitDay(places.find(p=>p.id==='kulsharif'),2020),'2020-07-19');assert.equal(firstVisitDay(places.find(p=>p.id==='solombala'),2021),null);
+
+// Google Photos, July 2016 – October 2019: place names from day headers.
+assert.equal(firstVisitDay(places.find(p=>p.id==='nesebar'),2016),'2016-07-16');assert.equal(firstVisitDay(places.find(p=>p.id==='ruse'),2018),'2018-08-02');
+assert.equal(firstVisitDay(places.find(p=>p.id==='almaty'),2017),'2017-01-03');assert(!placeMonthMatches(places.find(p=>p.id==='almaty'),1,2026));
+assert.equal(firstVisitDay(sofia,2019),'2019-07-22');assert.equal(firstVisitDay(places.find(p=>p.id==='spb'),2019),null,'A window must not count as an exact day');
