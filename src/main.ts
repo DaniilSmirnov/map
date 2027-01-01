@@ -1,4 +1,5 @@
 import L from 'leaflet';
+import { addBasemap } from './basemap';
 import 'leaflet/dist/leaflet.css';
 import '@fontsource-variable/onest/wght.css';
 import './style.css';
@@ -70,15 +71,18 @@ if (channelName) {
 const themeKey = 'travel-atlas-theme';
 const colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
 const themeToggle = document.querySelector<HTMLButtonElement>('#theme-toggle')!;
-const systemTheme = () => (colorScheme.matches ? 'dark' : 'light');
-let chosenTheme: string | null = null;
+const systemTheme = (): 'light' | 'dark' => (colorScheme.matches ? 'dark' : 'light');
+let chosenTheme: 'light' | 'dark' | null = null;
 try {
   const stored = localStorage.getItem(themeKey);
   if (stored === 'dark' || stored === 'light') chosenTheme = stored;
 } catch { /* Storage may be disabled; the theme still works for this visit. */ }
 
+const currentTheme = () => chosenTheme ?? systemTheme();
+let repaintMap: (theme: 'light' | 'dark') => void = () => {};
 function applyTheme() {
-  const theme = chosenTheme ?? systemTheme();
+  const theme = currentTheme();
+  repaintMap(theme);
   document.documentElement.dataset.theme = theme;
   document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#121314' : '#ffffff');
   const label = theme === 'dark' ? 'Включить светлую тему' : 'Включить тёмную тему';
@@ -180,27 +184,7 @@ let journey: ReturnType<typeof initJourney>|undefined;
 let visiblePlaces=places.filter(p=>p.id!=='grodno');
 
 const message = document.querySelector<HTMLDivElement>('#map-message')!;
-let tileLoaded = false;
-const tileUrl = import.meta.env.VITE_OSM_TILE_URL || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-// A coarse world underneath: without it, points sit on what looks like open sea until the detailed tiles arrive.
-// It loads one screen ahead on every side, so a quick swipe does not outrun it.
-const WorldLayer = L.TileLayer.extend({
-  _getTiledPixelBounds(this: L.TileLayer, center: L.LatLng) {
-    const bounds: L.Bounds = (L.TileLayer.prototype as any)._getTiledPixelBounds.call(this, center);
-    const size = bounds.getSize();
-    return L.bounds(bounds.min!.subtract(size), bounds.max!.add(size));
-  },
-}) as unknown as new (url: string, options: L.TileLayerOptions) => L.TileLayer;
-new WorldLayer(tileUrl, { minNativeZoom: 2, maxNativeZoom: 2, maxZoom: 8, keepBuffer: 8, updateWhenIdle: false, zIndex: 0 }).addTo(map);
-L.tileLayer(tileUrl, {
-  maxZoom: 19,
-  keepBuffer: 4,
-  updateWhenIdle: false,
-  attribution: import.meta.env.VITE_OSM_TILE_ATTRIBUTION || '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
-})
-  .on('tileload', () => { tileLoaded = true; message.hidden = true; })
-  .on('tileerror', () => { message.hidden = tileLoaded; })
-  .addTo(map);
+repaintMap = addBasemap(map, currentTheme(), ok => { message.hidden = ok; });
 
 // Source stores longitude first; Leaflet expects latitude first.
 const latLng = (place: Place): [number, number] => [place.coords[1], place.coords[0]];
