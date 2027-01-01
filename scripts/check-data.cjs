@@ -21,7 +21,7 @@ assert.equal(sourceCoverage.sources.timeline.from,"2026-10-03");assert.equal(sou
 assert.equal(new Set(flights.map(f=>f.id)).size,264);
 assert.equal(new Set(places.map(p=>p.id)).size,places.length);
 for(const p of places) for(const year of p.years) {const day=firstVisitDay(p,year);if(day){assert(day.startsWith(String(year)));assert(placeMonthMatches(p,Number(day.slice(5,7)),year));}}
-assert.equal(firstVisitDay(places.find(p=>p.id==='hue')),null);assert.equal(firstVisitDay(places.find(p=>p.id==='tashkent')),'2026-07-11');
+assert.equal(firstVisitDay(places.find(p=>p.id==='hue')),'2026-05-10');assert.equal(firstVisitDay(places.find(p=>p.id==='tashkent')),'2026-07-11');
 const allowed=['id','date','from','to','flight','canceled','scheduledDeparture','scheduledArrival'].sort();
 for(const f of flights) {
   assert.deepEqual(Object.keys(f).sort(),f.divertedTo?[...allowed,'divertedTo'].sort():allowed,'Unexpected field in public flight data');
@@ -64,7 +64,7 @@ assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,66);assert.equal(history.visits.length,96);
+assert.equal(history.places.length,88);assert.equal(history.visits.length,129);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -80,4 +80,19 @@ assert(history.visits.filter(v=>v.place==='london').every(v=>!v.from.startsWith(
 const {notes,placeNotes}=load('src/notes.ts');for(const ids of Object.values(placeNotes))for(const id of ids)assert(notes[id]);
 console.log(`Validated ${history.places.length} added places, ${history.visits.length} visit records, ${history.legs.length} new connections and ${Object.keys(history.posts).length} linked summaries.`);
 
-assert.equal(firstVisitDay(tokyo,2023),'2023-05-04');assert.equal(firstVisitDay(places.find(p=>p.id==='london'),2024),null,'Date windows must not count as exact calendar days');
+assert.equal(firstVisitDay(tokyo,2023),'2023-05-03');assert.equal(firstVisitDay(places.find(p=>p.id==='london'),2024),null,'Date windows must not count as exact calendar days');
+
+// Second pass: precise photo days replace broad windows; route detours must survive.
+assert.equal(firstVisitDay(places.find(p=>p.id==='narva'),2022),'2022-07-30');
+assert.equal(firstVisitDay(places.find(p=>p.id==='charyn'),2022),'2022-08-25');
+assert.equal(firstVisitDay(places.find(p=>p.id==='coffs'),2025),'2025-03-18');
+assert.equal(firstVisitDay(places.find(p=>p.id==='monaco'),2023),'2023-04-04');
+assert.equal(firstVisitDay(places.find(p=>p.id==='banahills'),2026),'2026-05-11');
+assert(!groundLegs.some(l=>['au-1','au-2','au-3'].includes(l.id)),'Old bypasses must be replaced by the coastal chain');
+const coastal=groundLegs.filter(l=>l.id.startsWith('au-coast-'));
+assert.deepEqual(coastal.map(l=>l.from).concat(coastal.at(-1).to),['brisbane','goldcoast','ballina','coffs','portmacquarie','newcastle-au','sydney','katoomba','melbourne','portcampbell','phillipisland','melbourne']);
+assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('central-europe-')).map(l=>[l.from,l.to]),[['budapest','prague'],['prague','brno'],['brno','prague'],['prague','budapest']]);
+assert(!placeMonthMatches(places.find(p=>p.id==='escaldes'),11,2023));
+assert(placeMonthMatches(places.find(p=>p.id==='escaldes'),11,2022));
+assert(places.find(p=>p.id==='newcastle-au').coords[0]>150);
+assert(places.find(p=>p.id==='ballina').coords[1]<-28);
