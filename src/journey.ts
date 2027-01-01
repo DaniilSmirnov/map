@@ -165,7 +165,15 @@ export function monthMatches(from: string, to: string, month: number, year=0) {
   for(let y=first;y<=last;y++){const start=`${y}-${String(month).padStart(2,'0')}-01`,end=`${y}-${String(month).padStart(2,'0')}-31`;if(inWindow(from,to,start,end))return true;}
   return false;
 }
-export function shortDate(date: string) { return new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(date.slice(0,10)+'T12:00:00Z')); }
+// Creating a formatter is slow, and the map asks for the same dates thousands of times.
+const shortDateFormat=new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const shortDates=new Map<string,string>();
+export function shortDate(date: string) {
+  const day=date.slice(0,10);
+  let text=shortDates.get(day);
+  if(text===undefined) shortDates.set(day,text=shortDateFormat.format(new Date(day+'T12:00:00Z')));
+  return text;
+}
 // Great-circle visualization, not the flown GPS track. Longitudes stay continuous and may run past ±180°.
 export function flightPath(start: Coordinates, end: Coordinates): Coordinates[] {
   const rad=Math.PI/180;
