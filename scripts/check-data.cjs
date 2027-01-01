@@ -64,12 +64,12 @@ assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,91);assert.equal(history.visits.length,134);
+assert.equal(history.places.length,98);assert.equal(history.visits.length,147);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
 assert(placeMonthMatches(almaty,5,2025));assert(placeMonthMatches(almaty,7,2025));assert(!placeMonthMatches(almaty,8,2025));assert(placeMonthMatches(almaty,8,2022));
-assert(!places.some(p=>['sealand','alishan','kirkenes','macau'].includes(p.id)),'Plans, guest posts and adverts must not create visits');
+assert(!places.some(p=>['sealand','alishan','kirkenes'].includes(p.id)),'Plans, guest posts and adverts must not create visits');
 for(const p of places) {assert(p.years?.length);assert(p.coords.every(Number.isFinite));assert(Math.abs(p.coords[0])<=180&&Math.abs(p.coords[1])<=85);}
 for(const p of history.places) {assert(p.gazetteerId);assert(p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
 const heidelberg=places.find(p=>p.id==='heidelberg-za');assert(heidelberg.coords[0]>20&&heidelberg.coords[0]<22&&heidelberg.coords[1]<-33,'Heidelberg must be in Western Cape, not Gauteng');
@@ -100,3 +100,16 @@ assert(places.find(p=>p.id==='ballina').coords[1]<-28);
 assert.equal(firstVisitDay(places.find(p=>p.id==='chongqing'),2026),'2026-05-22');
 assert.equal(firstVisitDay(places.find(p=>p.id==='hongkong'),2023),'2023-08-29');
 assert(!placeMonthMatches(places.find(p=>p.id==='hongkong'),10,2022));
+
+// Third pass: photo-confirmed visits, correct homonyms and return legs.
+assert.equal(firstVisitDay(places.find(p=>p.id==='taipei'),2024),'2024-04-02');
+assert.equal(firstVisitDay(places.find(p=>p.id==='macau'),2023),'2023-09-06');
+assert.equal(firstVisitDay(places.find(p=>p.id==='macau'),2024),null,'Later publication date must not become a visit');
+assert.equal(firstVisitDay(places.find(p=>p.id==='nyc'),2025),'2025-11-02');
+assert.equal(places.find(p=>p.id==='niagara-us').iso,'840');
+assert.equal(places.find(p=>p.id==='niagara-us').gazetteerId,'5128723');
+assert(places.find(p=>p.id==='winnetka').coords[0]>-88&&places.find(p=>p.id==='winnetka').coords[0]<-87);
+assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('us-niagara-')).map(l=>[l.from,l.to]),[['buffalo','niagara-us'],['niagara-us','buffalo']]);
+assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('hk-mo-')).map(l=>[l.from,l.to]),[['hongkong','macau'],['macau','hongkong']]);
+assert(!groundLegs.some(l=>l.from==='nyc'&&l.to==='buffalo'),'Flighty flight must not become an invented ground connection');
+assert.equal(history.posts['214'].date,'2024-04-04');
