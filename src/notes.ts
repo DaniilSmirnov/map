@@ -1,6 +1,6 @@
 import historyData from './history.json';
 // Posts copied verbatim from the Telegram channel export; the key is the post number in the channel.
-// Public channel name without @: used for the post links, the channel link and the live avatar.
+// Public channel name without @: used for the post links and the channel link.
 export const channelName: string = 'where_is_danechka';
 export const channelUrl = channelName && `https://t.me/${channelName}`;
 export interface Note { date: string; text: string; summary?: boolean; }

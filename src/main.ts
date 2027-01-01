@@ -13,7 +13,7 @@ interface Country { name: string; iso: string; places: Place[]; months: number[]
 const app = document.querySelector<HTMLDivElement>('#app')!;
 app.innerHTML = `
   <header class="page-header">
-    <a id="channel" class="channel"><img id="avatar" src="./avatar.jpg" width="40" height="40" alt=""></a>
+    <a id="channel" class="channel"><img src="./favicon.png?v=2" width="40" height="40" alt=""></a>
     <h1>Где же был Данечка?</h1>
     <a class="channel-link" hidden>Telegram-канал</a>
     <div class="tabs" role="tablist" aria-label="Вид">
@@ -48,7 +48,7 @@ app.innerHTML = `
   </dialog>
 `;
 
-/* Channel: the current avatar comes straight from Telegram, the local copy is the fallback. */
+/* Channel links. */
 if (channelName) {
   const channel = document.querySelector<HTMLAnchorElement>('#channel')!;
   for (const link of [channel, ...document.querySelectorAll<HTMLAnchorElement>('.channel-link')]) {
@@ -59,9 +59,6 @@ if (channelName) {
   }
   channel.title = 'Telegram-канал';
   channel.setAttribute('aria-label', 'Telegram-канал');
-  const live = new Image();
-  live.addEventListener('load', () => { document.querySelector<HTMLImageElement>('#avatar')!.src = live.src; });
-  live.src = `https://t.me/i/userpic/320/${channelName}.jpg`;
 }
 
 /* Theme: follows the system until the visitor picks the opposite one. */
