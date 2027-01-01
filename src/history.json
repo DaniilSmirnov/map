@@ -3017,6 +3017,771 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "confirmed",
       "detail": "12 ноября 2022: вечер на пляже, дракон из песка."
+    },
+    {
+      "id": "tallinn-raekoja",
+      "name": "Ратушная площадь, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.74531,
+        59.43701
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2022: площадь днём. 3 мая 2022: площадь после возвращения из Стокгольма. 13 июня 2022: вечер на площади."
+    },
+    {
+      "id": "tallinn-nevsky",
+      "name": "Собор Александра Невского, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.73932,
+        59.43575
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2022: купола собора на Тоомпеа."
+    },
+    {
+      "id": "toompea-castle",
+      "name": "Замок Тоомпеа и башня Длинный Герман, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.73738,
+        59.43574
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2022: башня Длинный Герман."
+    },
+    {
+      "id": "oleviste",
+      "name": "Церковь Олевисте, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.7479,
+        59.44132
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2022: шпиль церкви с улиц старого города."
+    },
+    {
+      "id": "viru-gate",
+      "name": "Вируские ворота, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.75025,
+        59.43646
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2022: две башни ворот."
+    },
+    {
+      "id": "kohtuotsa",
+      "name": "Смотровая площадка Кохтуотса, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.7422,
+        59.43773
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 июня 2022: закат над старым городом."
+    },
+    {
+      "id": "dramaten",
+      "name": "Драматический театр, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.07704,
+        59.33332
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: здание театра и синий трамвай."
+    },
+    {
+      "id": "stockholm-palace",
+      "name": "Королевский дворец, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.07017,
+        59.32693
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: здание дворца с набережной. Посещение внутри не установлено."
+    },
+    {
+      "id": "stortorget",
+      "name": "Площадь Стурторгет, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.07083,
+        59.32522
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: цветные дома на главной площади Гамла-Стана."
+    },
+    {
+      "id": "nationalmuseum-sto",
+      "name": "Национальный музей, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.07815,
+        59.32849
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: здание музея через воду. Посещение внутри не установлено."
+    },
+    {
+      "id": "tyska-kyrkan",
+      "name": "Немецкая церковь, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.07169,
+        59.32412
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: башня церкви в Гамла-Стане."
+    },
+    {
+      "id": "monteliusvagen",
+      "name": "Монтелиусвеген, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.06041,
+        59.32075
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: вид на Гамла-Стан и церковь Риддархольмен."
+    },
+    {
+      "id": "stadshuset",
+      "name": "Стокгольмская ратуша",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.05422,
+        59.3275
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: здание ратуши с башней."
+    },
+    {
+      "id": "puhavaimu",
+      "name": "Церковь Святого Духа, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.74591,
+        59.43814
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2022: старинные часы на фасаде."
+    },
+    {
+      "id": "t-centralen",
+      "name": "Станция метро T-Centralen, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.06094,
+        59.3319
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2022: сине-белые росписи на сводах станции."
+    },
+    {
+      "id": "tour-saint-jacques",
+      "name": "Башня Сен-Жак, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.34892,
+        48.858
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: башня в сквере."
+    },
+    {
+      "id": "conciergerie",
+      "name": "Консьержери, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.34603,
+        48.85595
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: здание с моста через Сену."
+    },
+    {
+      "id": "notre-dame",
+      "name": "Собор Парижской Богоматери",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35005,
+        48.85294
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: фасад собора во время реставрации."
+    },
+    {
+      "id": "louvre",
+      "name": "Лувр, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.33803,
+        48.86115
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: двор и стеклянная пирамида. 16 июня 2022: залы музея, «Мона Лиза» и Ника Самофракийская."
+    },
+    {
+      "id": "tuileries",
+      "name": "Сад Тюильри, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.32696,
+        48.86357
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: аллеи сада."
+    },
+    {
+      "id": "arc-de-triomphe",
+      "name": "Триумфальная арка, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.29504,
+        48.87378
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: арка с площади. 16 июня 2022: арка с авеню."
+    },
+    {
+      "id": "trocadero",
+      "name": "Трокадеро, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.28873,
+        48.86199
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: площадка с видом на Эйфелеву башню."
+    },
+    {
+      "id": "eiffel-tower",
+      "name": "Эйфелева башня, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.2945,
+        48.85826
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: подъём на башню и вид на город сверху."
+    },
+    {
+      "id": "champ-de-mars",
+      "name": "Марсово поле, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.29782,
+        48.85615
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: вечер на газоне у башни."
+    },
+    {
+      "id": "pont-alexandre",
+      "name": "Мост Александра III, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.31356,
+        48.86373
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 июня 2022: фонари моста и ночная башня."
+    },
+    {
+      "id": "mairie-10",
+      "name": "Мэрия 10-го округа, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35779,
+        48.8718
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: фасад мэрии."
+    },
+    {
+      "id": "porte-saint-martin",
+      "name": "Ворота Сен-Мартен, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35601,
+        48.86924
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: триумфальная арка на бульваре."
+    },
+    {
+      "id": "arts-et-metiers",
+      "name": "Музей искусств и ремёсел, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35541,
+        48.8661
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: вход с надписью. Посещение музея не установлено."
+    },
+    {
+      "id": "pompidou",
+      "name": "Центр Помпиду, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35242,
+        48.8605
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: здание и площадь перед ним."
+    },
+    {
+      "id": "les-halles",
+      "name": "Форум-де-Аль, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.34714,
+        48.86188
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: крыша-навес La Canopée."
+    },
+    {
+      "id": "sacre-coeur",
+      "name": "Базилика Сакре-Кёр, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.34302,
+        48.8868
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: базилика на Монмартре."
+    },
+    {
+      "id": "mur-je-taime",
+      "name": "Стена «Я тебя люблю», Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.33852,
+        48.88482
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: стена в сквере на Монмартре."
+    },
+    {
+      "id": "moulin-rouge",
+      "name": "Мулен Руж, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.33236,
+        48.88411
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: красная мельница кабаре."
+    },
+    {
+      "id": "liberty-paris",
+      "name": "Статуя Свободы на Лебедином острове, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.2797,
+        48.85003
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: статуя и вид на Сену."
+    },
+    {
+      "id": "bir-hakeim",
+      "name": "Мост Бир-Хакейм, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.288,
+        48.8558
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2022: колонны моста и Эйфелева башня."
+    },
+    {
+      "id": "orsay",
+      "name": "Музей Орсе, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.32658,
+        48.85992
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 июня 2022: залы музея, картины Ван Гога и Моне."
+    },
+    {
+      "id": "place-vendome",
+      "name": "Вандомская площадь, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.32943,
+        48.86746
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 июня 2022: площадь с колонной."
+    },
+    {
+      "id": "fondation-lv",
+      "name": "Фонд Louis Vuitton, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.26334,
+        48.87665
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 июня 2022: здание, выставка и терраса на крыше."
+    },
+    {
+      "id": "porte-saint-denis",
+      "name": "Ворота Сен-Дени, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35268,
+        48.86979
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 июня 2022: вечер у арки."
+    },
+    {
+      "id": "gare-de-lest",
+      "name": "Восточный вокзал, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35945,
+        48.87607
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 июня 2022: фасад вокзала утром."
+    },
+    {
+      "id": "disneyland-paris",
+      "name": "Диснейленд Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.77571,
+        48.87232
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 июня 2022: день в парке: замок, пиратский корабль, дом с привидениями."
+    },
+    {
+      "id": "bhv-marais",
+      "name": "Универмаг BHV, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.35335,
+        48.85747
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 июня 2022: угловой фасад с куполом."
+    },
+    {
+      "id": "almaty-2",
+      "name": "Вокзал Алматы-2",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.93903,
+        43.274
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 октября 2022: отъезд поездом в Караганду. 17 октября 2022: возвращение поездом."
+    },
+    {
+      "id": "kok-tobe",
+      "name": "Кок-Тобе, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.97521,
+        43.23358
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 октября 2022: телебашня, вид на город и горы."
+    },
+    {
+      "id": "almaty-zoo",
+      "name": "Алматинский зоопарк",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.97674,
+        43.26389
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 октября 2022: слоны, жирафы, носороги и аквариум."
+    },
+    {
+      "id": "almaty-central-park",
+      "name": "Центральный парк, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.96584,
+        43.26132
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 октября 2022: колоннада у главного входа."
+    },
+    {
+      "id": "ascension-cathedral",
+      "name": "Вознесенский собор, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.95311,
+        43.25879
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 октября 2022: цветные купола собора в парке Панфиловцев."
+    },
+    {
+      "id": "glory-memorial",
+      "name": "Мемориал Славы, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.95523,
+        43.25891
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 октября 2022: скульптура в парке Панфиловцев."
+    },
+    {
+      "id": "abai-square",
+      "name": "Площадь Абая, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.9575,
+        43.24312
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 октября 2022: дворец Республики и гостиница «Казахстан»."
+    },
+    {
+      "id": "almaty-circus",
+      "name": "Казахский государственный цирк, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.91728,
+        43.23918
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "29 октября 2022: здание цирка с площади."
+    },
+    {
+      "id": "esentai-mall",
+      "name": "Esentai Mall, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.92802,
+        43.21859
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "29 октября 2022: торговый центр у реки Есентай."
     }
   ],
   "visits": [
@@ -4791,9 +5556,10 @@
     {
       "place": "paris",
       "precision": "day",
-      "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
-      "note": "Эйфелева башня на личном снимке; рейсы TLL–BVA 14 июня и CDG–HEL 18 июня согласуются с серией.",
-      "from": "2022-06-14"
+      "source": "Узнано на фото + Flighty",
+      "note": "Прогулки по городу 14–17 июня; вылет утром 18 июня.",
+      "from": "2022-06-14",
+      "to": "2022-06-18"
     },
     {
       "place": "escaldes",
@@ -5429,6 +6195,470 @@
       "source": "Подтверждено владельцем",
       "precision": "day",
       "note": "День перед ночным выездом в аэропорт и рейсом ALA–SAW."
+    },
+    {
+      "place": "tallinn-raekoja",
+      "from": "2022-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь днём."
+    },
+    {
+      "place": "tallinn-raekoja",
+      "from": "2022-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь после возвращения из Стокгольма."
+    },
+    {
+      "place": "tallinn-raekoja",
+      "from": "2022-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер на площади."
+    },
+    {
+      "place": "tallinn-nevsky",
+      "from": "2022-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купола собора на Тоомпеа."
+    },
+    {
+      "place": "toompea-castle",
+      "from": "2022-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня Длинный Герман."
+    },
+    {
+      "place": "oleviste",
+      "from": "2022-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Шпиль церкви с улиц старого города."
+    },
+    {
+      "place": "viru-gate",
+      "from": "2022-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Две башни ворот."
+    },
+    {
+      "place": "kohtuotsa",
+      "from": "2022-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Закат над старым городом."
+    },
+    {
+      "place": "dramaten",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание театра и синий трамвай."
+    },
+    {
+      "place": "stockholm-palace",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание дворца с набережной. Посещение внутри не установлено."
+    },
+    {
+      "place": "stortorget",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цветные дома на главной площади Гамла-Стана."
+    },
+    {
+      "place": "nationalmuseum-sto",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание музея через воду. Посещение внутри не установлено."
+    },
+    {
+      "place": "tyska-kyrkan",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня церкви в Гамла-Стане."
+    },
+    {
+      "place": "monteliusvagen",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на Гамла-Стан и церковь Риддархольмен."
+    },
+    {
+      "place": "stadshuset",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание ратуши с башней."
+    },
+    {
+      "place": "puhavaimu",
+      "from": "2022-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старинные часы на фасаде."
+    },
+    {
+      "place": "t-centralen",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сине-белые росписи на сводах станции."
+    },
+    {
+      "place": "tour-saint-jacques",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня в сквере."
+    },
+    {
+      "place": "conciergerie",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с моста через Сену."
+    },
+    {
+      "place": "notre-dame",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад собора во время реставрации."
+    },
+    {
+      "place": "louvre",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор и стеклянная пирамида."
+    },
+    {
+      "place": "louvre",
+      "from": "2022-06-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Залы музея, «Мона Лиза» и Ника Самофракийская."
+    },
+    {
+      "place": "tuileries",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Аллеи сада."
+    },
+    {
+      "place": "arc-de-triomphe",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка с площади."
+    },
+    {
+      "place": "arc-de-triomphe",
+      "from": "2022-06-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка с авеню."
+    },
+    {
+      "place": "trocadero",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадка с видом на Эйфелеву башню."
+    },
+    {
+      "place": "eiffel-tower",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подъём на башню и вид на город сверху."
+    },
+    {
+      "place": "champ-de-mars",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер на газоне у башни."
+    },
+    {
+      "place": "pont-alexandre",
+      "from": "2022-06-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонари моста и ночная башня."
+    },
+    {
+      "place": "mairie-10",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад мэрии."
+    },
+    {
+      "place": "porte-saint-martin",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Триумфальная арка на бульваре."
+    },
+    {
+      "place": "arts-et-metiers",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход с надписью. Посещение музея не установлено."
+    },
+    {
+      "place": "pompidou",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание и площадь перед ним."
+    },
+    {
+      "place": "les-halles",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крыша-навес La Canopée."
+    },
+    {
+      "place": "sacre-coeur",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Базилика на Монмартре."
+    },
+    {
+      "place": "mur-je-taime",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стена в сквере на Монмартре."
+    },
+    {
+      "place": "moulin-rouge",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красная мельница кабаре."
+    },
+    {
+      "place": "liberty-paris",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Статуя и вид на Сену."
+    },
+    {
+      "place": "bir-hakeim",
+      "from": "2022-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонны моста и Эйфелева башня."
+    },
+    {
+      "place": "orsay",
+      "from": "2022-06-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Залы музея, картины Ван Гога и Моне."
+    },
+    {
+      "place": "place-vendome",
+      "from": "2022-06-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с колонной."
+    },
+    {
+      "place": "fondation-lv",
+      "from": "2022-06-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание, выставка и терраса на крыше."
+    },
+    {
+      "place": "porte-saint-denis",
+      "from": "2022-06-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер у арки."
+    },
+    {
+      "place": "gare-de-lest",
+      "from": "2022-06-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад вокзала утром."
+    },
+    {
+      "place": "disneyland-paris",
+      "from": "2022-06-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День в парке: замок, пиратский корабль, дом с привидениями."
+    },
+    {
+      "place": "bhv-marais",
+      "from": "2022-06-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Угловой фасад с куполом."
+    },
+    {
+      "place": "almaty-2",
+      "from": "2022-10-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Отъезд поездом в Караганду."
+    },
+    {
+      "place": "almaty-2",
+      "from": "2022-10-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение поездом."
+    },
+    {
+      "place": "kok-tobe",
+      "from": "2022-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Телебашня, вид на город и горы."
+    },
+    {
+      "place": "almaty-zoo",
+      "from": "2022-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Слоны, жирафы, носороги и аквариум."
+    },
+    {
+      "place": "almaty-central-park",
+      "from": "2022-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колоннада у главного входа."
+    },
+    {
+      "place": "ascension-cathedral",
+      "from": "2022-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цветные купола собора в парке Панфиловцев."
+    },
+    {
+      "place": "glory-memorial",
+      "from": "2022-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптура в парке Панфиловцев."
+    },
+    {
+      "place": "abai-square",
+      "from": "2022-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец Республики и гостиница «Казахстан»."
+    },
+    {
+      "place": "almaty-circus",
+      "from": "2022-10-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание цирка с площади."
+    },
+    {
+      "place": "esentai-mall",
+      "from": "2022-10-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговый центр у реки Есентай."
+    },
+    {
+      "place": "narva",
+      "from": "2022-05-01",
+      "source": "Фото + билет Elron",
+      "precision": "day",
+      "note": "Утренний поезд Elron в Таллин."
+    },
+    {
+      "place": "tallinn",
+      "from": "2022-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День в старом городе перед вечерним паромом."
+    },
+    {
+      "place": "stockholm",
+      "from": "2022-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День в городе между двумя паромами."
+    },
+    {
+      "place": "tallinn",
+      "from": "2022-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение на пароме и прогулка по старому городу."
+    },
+    {
+      "place": "narva",
+      "from": "2022-06-13",
+      "source": "Фото: платёж в магазине Нарвы",
+      "precision": "day",
+      "note": "Остановка утром по дороге в Таллин."
+    },
+    {
+      "place": "almaty",
+      "from": "2022-09-29",
+      "to": "2022-10-14",
+      "source": "Фото: узнаваемая серия",
+      "precision": "window",
+      "note": "Жизнь в городе до поездки в Караганду: снимки улиц и погода в телефоне. День каждого выхода не установлен."
+    },
+    {
+      "place": "almaty",
+      "from": "2022-10-17",
+      "to": "2022-10-30",
+      "source": "Фото: узнаваемая серия",
+      "precision": "window",
+      "note": "После возвращения из Караганды. День каждого выхода не установлен."
+    },
+    {
+      "place": "medeu",
+      "from": "2022-10-09",
+      "source": "Фото: маршрут такси и узнаваемые виды",
+      "precision": "day",
+      "note": "Поездка в горы: Медеу и канатная дорога."
+    },
+    {
+      "place": "shymbulak",
+      "from": "2022-10-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по склонам у курорта."
+    },
+    {
+      "place": "temirtau",
+      "from": "2022-10-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старый синий трамвай и металлургический комбинат у водохранилища."
     }
   ],
   "legs": [
@@ -6051,6 +7281,60 @@
       "mode": "Способ переезда не установлен",
       "note": "Макао 6 сентября, личный кадр Monster Building в Гонконге 7 сентября. Транспорт обратного перехода неизвестен. Линия связывает опорные точки, точная дорога не восстановлена.",
       "endDate": "2023-09-07"
+    },
+    {
+      "id": "baltic-22-1",
+      "from": "narva",
+      "to": "tallinn",
+      "date": "2022-05-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Поезд Elron на фото и в билете. Линия схематична."
+    },
+    {
+      "id": "baltic-22-2",
+      "from": "tallinn",
+      "to": "stockholm",
+      "date": "2022-05-01",
+      "endDate": "2022-05-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Паром",
+      "note": "Посадочный талон парома Baltic Queen и снимки с борта. Линия схематична."
+    },
+    {
+      "id": "baltic-22-3",
+      "from": "stockholm",
+      "to": "tallinn",
+      "date": "2022-05-02",
+      "endDate": "2022-05-03",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Паром",
+      "note": "Посадочный талон парома Baltic Queen и снимки с борта. Линия схематична."
+    },
+    {
+      "id": "kz-22-1",
+      "from": "almaty-2",
+      "to": "karaganda",
+      "date": "2022-10-14",
+      "endDate": "2022-10-15",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Ночной поезд: билет и снимки с вокзала. Линия схематична."
+    },
+    {
+      "id": "kz-22-2",
+      "from": "karaganda",
+      "to": "almaty-2",
+      "date": "2022-10-16",
+      "endDate": "2022-10-17",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Ночной поезд: снимки с вокзалов. Линия схематична."
     }
   ],
   "trips": [
@@ -6301,12 +7585,43 @@
     },
     {
       "id": "archive-paris",
-      "name": "Париж · июнь 2022",
+      "name": "Таллин и Париж",
       "to": "2022-06-18",
       "places": [
-        "paris"
+        "narva",
+        "tallinn",
+        "tallinn-raekoja",
+        "kohtuotsa",
+        "paris",
+        "tour-saint-jacques",
+        "conciergerie",
+        "notre-dame",
+        "louvre",
+        "tuileries",
+        "arc-de-triomphe",
+        "trocadero",
+        "eiffel-tower",
+        "champ-de-mars",
+        "pont-alexandre",
+        "mairie-10",
+        "porte-saint-martin",
+        "arts-et-metiers",
+        "pompidou",
+        "les-halles",
+        "sacre-coeur",
+        "mur-je-taime",
+        "moulin-rouge",
+        "liberty-paris",
+        "bir-hakeim",
+        "orsay",
+        "place-vendome",
+        "fondation-lv",
+        "porte-saint-denis",
+        "gare-de-lest",
+        "disneyland-paris",
+        "bhv-marais"
       ],
-      "from": "2022-06-14"
+      "from": "2022-06-13"
     },
     {
       "id": "archive-andorra",
@@ -6586,6 +7901,53 @@
       "places": [
         "burgas",
         "nesebar"
+      ]
+    },
+    {
+      "id": "stockholm-may-2022",
+      "name": "Таллин и Стокгольм",
+      "from": "2022-05-01",
+      "to": "2022-05-03",
+      "places": [
+        "narva",
+        "tallinn-raekoja",
+        "tallinn-nevsky",
+        "toompea-castle",
+        "oleviste",
+        "puhavaimu",
+        "tallinn",
+        "dramaten",
+        "stockholm-palace",
+        "stortorget",
+        "nationalmuseum-sto",
+        "tyska-kyrkan",
+        "monteliusvagen",
+        "stadshuset",
+        "t-centralen",
+        "stockholm",
+        "viru-gate"
+      ]
+    },
+    {
+      "id": "kazakhstan-2022",
+      "name": "Алматы, Караганда и Темиртау",
+      "from": "2022-09-29",
+      "to": "2022-10-30",
+      "places": [
+        "almaty",
+        "medeu",
+        "shymbulak",
+        "almaty-2",
+        "temirtau",
+        "karaganda",
+        "kok-tobe",
+        "almaty-zoo",
+        "almaty-central-park",
+        "ascension-cathedral",
+        "glory-memorial",
+        "abai-square",
+        "almaty-circus",
+        "esentai-mall"
       ]
     }
   ],
