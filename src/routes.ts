@@ -24,9 +24,10 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   const gaps=document.createElement('details');gaps.className='quality-details';gaps.id='flight-gaps';
   shell.append(panel);shell.append(gaps);document.querySelector('#view-map')!.append(shell);
   const toggle=document.createElement('button');toggle.className='route-toggle-button';toggle.type='button';toggle.textContent='Маршруты';toggle.setAttribute('aria-controls','route-panel');toggle.setAttribute('aria-expanded','true');document.querySelector('#view-map')!.append(toggle);
+  const pointsOnly=document.createElement('label');pointsOnly.className='points-only';pointsOnly.innerHTML='<input type="checkbox" role="switch" id="points-only">Только точки';toggle.after(pointsOnly);
   // Popups open clear of the buttons in the corner and of the panel.
   const popupSpace={autoPanPaddingTopLeft:L.point(10,70),autoPanPaddingBottomRight:L.point(10,40)};
-  function showPanel(show: boolean){shell.hidden=!show;popupSpace.autoPanPaddingBottomRight.x=show&&window.innerWidth>720?380:10;toggle.setAttribute('aria-expanded',String(show));}
+  function showPanel(show: boolean){shell.hidden=!show;popupSpace.autoPanPaddingTopLeft.y=window.innerHeight>500?118:70;popupSpace.autoPanPaddingBottomRight.x=show&&window.innerWidth>720?380:10;toggle.setAttribute('aria-expanded',String(show));}
   const narrowPanel=window.matchMedia('(max-width:720px),(max-height:500px)');showPanel(!narrowPanel.matches);narrowPanel.addEventListener('change',()=>showPanel(!narrowPanel.matches));
   toggle.addEventListener('click',()=>{showPanel(shell.hidden);panelToggled();});shell.querySelector('#close-routes')!.addEventListener('click',()=>{showPanel(false);panelToggled();});
   const footer=document.createElement('div');footer.className='map-route-footer';footer.innerHTML='<span id="route-summary"></span><span>Линии схематичны · точный трек не записан</span>';shell.append(footer);
@@ -37,8 +38,18 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   shell.querySelector('#month-filter')!.addEventListener('change',()=>changed(false));
   shell.querySelector('#region-filter')!.addEventListener('change',()=>changed(false));
   shell.querySelector('#reset-filters')!.addEventListener('click',()=>{(shell.querySelector('#year-filter') as HTMLSelectElement).value='0';includeReview=false;strip.querySelector<HTMLInputElement>('#show-review')!.checked=false;tripId='';tripSelect.value='';selected='';changed(true);});
-  strip.querySelector<HTMLInputElement>('#show-flights')!.addEventListener('change',e=>{showFlights=(e.target as HTMLInputElement).checked;draw();});
-  strip.querySelector<HTMLInputElement>('#show-ground')!.addEventListener('change',e=>{showGround=(e.target as HTMLInputElement).checked;draw();});
+  // «Только точки» is a shortcut for both line layers, so it always agrees with their checkboxes.
+  const flightsBox=strip.querySelector<HTMLInputElement>('#show-flights')!,groundBox=strip.querySelector<HTMLInputElement>('#show-ground')!,pointsOnlyBox=pointsOnly.querySelector('input')!;
+  let linesBefore={flights:true,ground:true};
+  function showLines(flightsOn: boolean,groundOn: boolean) {
+    showFlights=flightsBox.checked=flightsOn;showGround=groundBox.checked=groundOn;pointsOnlyBox.checked=!flightsOn&&!groundOn;
+    draw();
+  }
+  pointsOnlyBox.addEventListener('change',()=>{
+    if(pointsOnlyBox.checked){linesBefore={flights:showFlights,ground:showGround};showLines(false,false);}
+    else showLines(linesBefore.flights,linesBefore.ground);
+  });
+  for(const box of [flightsBox,groundBox]) box.addEventListener('change',()=>{linesBefore={flights:true,ground:true};showLines(flightsBox.checked,groundBox.checked);});
   strip.querySelector<HTMLInputElement>('#show-airports')!.addEventListener('change',e=>{showAirports=(e.target as HTMLInputElement).checked;draw();});
   panel.querySelectorAll<HTMLButtonElement>('[data-itinerary-tab]').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.itineraryTab!;panel.querySelectorAll('[data-itinerary-tab]').forEach(x=>x.setAttribute('aria-pressed',String((x as HTMLElement).dataset.itineraryTab===tab)));renderList();}));
   strip.querySelector<HTMLInputElement>('#show-review')!.addEventListener('change',e=>{includeReview=(e.target as HTMLInputElement).checked;changed(false);});

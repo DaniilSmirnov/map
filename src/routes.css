@@ -11,6 +11,13 @@
 .route-filters button { grid-column:1/-1;justify-self:end;font-size:11px;color:var(--accent-text); }
 .route-toggle-button { position:absolute;z-index:900;left:16px;top:16px;padding:11px 16px;background:var(--bg);border-radius:10px;font-size:14px;box-shadow:0 1px 8px #0001; }
 .show-all { left:140px;right:auto; }
+.points-only { position:absolute;z-index:900;left:16px;top:66px;height:42px;padding:0 16px 0 12px;display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:10px;font-size:14px;box-shadow:0 1px 8px #0001;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent; }
+.points-only input { appearance:none;flex:none;position:relative;width:34px;height:20px;margin:0;border-radius:10px;background:var(--muted);cursor:pointer;transition:background-color .2s; }
+.points-only input::before { content:"";position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--bg);transition:transform .2s; }
+.points-only input:checked { background:var(--accent); }
+.points-only input:checked::before { transform:translateX(14px); }
+.points-only input:focus-visible { border-radius:10px; }
+@media(max-height:500px) and (min-width:480px) { .points-only { left:280px;top:16px; } }
 .route-panel h3 { margin:0; }
 .journey-strip { padding:12px 18px; border-bottom:1px solid var(--border); display:flex; flex-wrap:wrap; align-items:center; gap:12px 22px; }
 .trip-filter { display:flex; flex:1; align-items:center; gap:10px; min-width:220px; }
