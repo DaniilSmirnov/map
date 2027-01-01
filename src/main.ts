@@ -3,7 +3,8 @@ import '@fontsource-variable/onest/wght.css';
 import './style.css';
 import { places, months, monthsGenitive, knownDays, type Place, type Region } from './data';
 import { initJourney } from './routes';
-import { stopDates, availableYears, flights, airportSummary, shortDate, placeYearMatches, placeMonthMatches, stopYearMatches } from './journey';
+import { stopDates, availableYears, flights, airports, flightPath, flightDestination, airportSummary, shortDate, placeYearMatches, placeMonthMatches, stopYearMatches } from './journey';
+import { dateRange, outingsOf, type Outing } from './outings';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 import { photos } from './photos';
 import { activityCalendar } from './activity';
@@ -44,7 +45,7 @@ app.innerHTML = `
   <dialog id="card" class="card" aria-labelledby="card-title">
     <button id="card-close" class="card-close" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
     <div id="card-body" class="card-body"></div>
-    <div class="card-footer"><button id="card-list" class="card-list" type="button">В список</button></div>
+    <div class="card-footer"><button id="card-fold" class="card-fold" type="button" aria-expanded="true">Свернуть</button><button id="card-list" class="card-list" type="button">В список</button></div>
   </dialog>
 `;
 
@@ -170,7 +171,8 @@ const map = new TravelMap(mapElement, currentTheme(), problem => {
   message.textContent = problem === 'webgl' ? 'Браузер не может показать карту, все места есть в списке' : 'Подложка карты не загрузилась, но точки на месте';
 });
 repaintMap = theme => map.setTheme(theme);
-map.onPlace = id => openCard(places.find(place => place.id === id)!);
+map.onPlace = id => openCard(places.find(place => place.id === id)!, outing);
+map.onEmpty = () => closeCard();
 
 function fitAll(animate: boolean) {
   if (!mapElement.clientWidth) return; // The map tab is hidden.
@@ -184,18 +186,37 @@ function fitAll(animate: boolean) {
   map.fit(points, { padding, duration: animate && !calm.matches ? 800 : 0 });
 }
 
-/** Bring a place into the part of the map that the card leaves free. */
-function focusOn(place: Place) {
+/** Longitudes of one piece: a trip across the Pacific is not framed as the whole world. */
+function together(points: [number, number][]) {
+  const turn = (lng: number) => ((lng % 360) + 360) % 360;
+  const sorted = points.map(([lng]) => turn(lng)).sort((a, b) => a - b);
+  let start = sorted[0], widest = sorted[0] + 360 - sorted.at(-1)!;
+  sorted.forEach((lng, index) => { if (index && lng - sorted[index - 1] > widest) { widest = lng - sorted[index - 1]; start = lng; } });
+  const shift = start + (360 - widest) / 2 > 180 ? -360 : 0;
+  return points.map(([lng, lat]): [number, number] => [start + turn(lng - start) + shift, lat]);
+}
+
+/** Everything the trip has on the map, with the curves of its flights. */
+function tripPoints(trip: Outing) {
+  return [...trip.places.map(place => place.coords), ...trip.flights.flatMap(flight => flightPath(airports[flight.from].coords, airports[flightDestination(flight)].coords))];
+}
+
+/** Bring the whole trip into the part of the map that the card leaves free. */
+function focusOn(points: [number, number][]) {
   overview = false;
   showAll.hidden = false;
   const narrow = window.innerWidth <= 720;
-  map.flyTo(place.coords, 5, narrow ? [0, -mapElement.clientHeight * 0.32] : [-200, 0], calm.matches ? 0 : 800);
+  const below = narrow ? Math.max(0, mapElement.getBoundingClientRect().bottom - (window.innerHeight - card.offsetHeight)) : 0;
+  map.popupSpace.right = narrow ? 10 : 434;
+  map.popupSpace.bottom = below + 40;
+  map.fit(together(points), { padding: { top: 70, bottom: below + 28, left: 36, right: narrow ? 36 : 460 }, maxZoom: 8, duration: calm.matches ? 0 : 800 });
 }
 
 /* Card: opens over the map when a point is pressed */
 const card = document.querySelector<HTMLDialogElement>('#card')!;
 const cardBody = document.querySelector<HTMLDivElement>('#card-body')!;
 let cardPlace: Place | null = null;
+let outing: Outing | null = null;
 let closing = 0;
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text = '') {
@@ -252,7 +273,63 @@ function gallery(id: number, name: string) {
   return wrap;
 }
 
-function fillCard(place: Place) {
+/** The trip on the map: which one, when, and every flight and stop in order. */
+function tripSection(place: Place, trip: Outing) {
+  const section = el('section', 'trip');
+  const choices = outingsOf(place, activeYear);
+  const heading = el('div', 'trip-heading');
+  const whole = el('button', 'trip-whole', 'Весь маршрут');
+  whole.type = 'button';
+  whole.addEventListener('click', () => focusOn(tripPoints(trip)));
+  heading.append(el('p', 'trip-name', trip.name), whole);
+  if (choices.length > 1) {
+    const label = el('label', 'trip-choice', `Поездка, всего ${choices.length}`);
+    const select = el('select', '');
+    for (const choice of choices) {
+      const option = el('option', '', `${dateRange(choice.from, choice.to)} · ${choice.name}`);
+      option.value = choice.id;
+      option.selected = choice === trip;
+      select.append(option);
+    }
+    select.addEventListener('change', () => {
+      openCard(place, choices.find(choice => choice.id === select.value));
+      document.querySelector<HTMLElement>('.trip-choice select')?.focus({ preventScroll: true });
+    });
+    label.append(select);
+    section.append(label);
+  }
+  const route = el('ol', 'trip-steps');
+  for (const step of trip.steps) {
+    const row = el('li', step.kind === 'flight' ? 'is-flight' : step.place === place ? 'is-current' : '');
+    const button = el('button', '');
+    button.type = 'button';
+    if (step.kind === 'flight') {
+      const { from } = step.flight, to = flightDestination(step.flight);
+      button.append(el('span', '', `${airports[from].city} → ${airports[to].city}`), el('small', '', `${dateRange(step.date)} · перелёт ${from}–${to}`));
+      button.addEventListener('click', () => {
+        journey!.selectLine(step.flight.id);
+        focusOn(flightPath(airports[from].coords, airports[to].coords));
+        route.querySelectorAll('button').forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+      });
+    } else {
+      button.append(el('span', '', step.place.name), el('small', '', !step.date ? 'день не уточнён' : (step.loose && step.date !== step.to ? 'в промежутке ' : '') + dateRange(step.date, step.to)));
+      if (step.place === place) button.setAttribute('aria-current', 'true');
+      button.addEventListener('click', () => {
+        const scroll = cardBody.scrollTop;
+        openCard(step.place, trip);
+        cardBody.scrollTop = scroll;
+        focusOn([step.place.coords]);
+      });
+    }
+    row.append(button);
+    route.append(row);
+  }
+  section.append(heading, route);
+  if (trip.steps.length > 1 && !trip.flights.length && !trip.legs.length) section.append(el('p', 'route-source', 'Порядок остановок не установлен, поэтому линий на карте нет.'));
+  return section;
+}
+
+function fillCard(place: Place, trip: Outing | null) {
   const country = byIso.get(place.iso)!;
   const title = el('h2', 'card-title', place.name);
   title.id = 'card-title';
@@ -263,7 +340,7 @@ function fillCard(place: Place) {
     el('strong', '', country.name),
     el('span', '', `${plural(scopedCountry.length, 'место', 'места', 'мест')}, ${monthRanges([...new Set(scopedCountry.flatMap(p=>monthsForYear(p)))].sort((a,b)=>a-b))}`),
   );
-  cardBody.replaceChildren(title, el('p', 'card-dates', placeDates(place)), facts);
+  cardBody.replaceChildren(title, el('p', 'card-dates', trip ? (trip.approximate ? 'Примерно ' : '') + dateRange(trip.from, trip.to) : placeDates(place)), ...(trip ? [tripSection(place, trip)] : []), facts);
 
   const evidence=el('section','note route-evidence');
   evidence.append(el('p','note-date','Как восстановлено место'));
@@ -305,25 +382,38 @@ function fillCard(place: Place) {
   cardBody.scrollTop = 0;
 }
 
-function openCard(place: Place) {
+/** Opens the place together with one of its trips: the given one if the place is in it, otherwise the latest. */
+function openCard(place: Place, wanted?: Outing | null) {
   window.clearTimeout(closing);
   if(journey && !visiblePlaces.some(p=>p.id===place.id)) {activeYear=place.years?.[0]||2026;activeMonth=0;activeRegion='all';journey.reset();applyRouteFilters();}
+  const before = outing;
+  outing = wanted?.places.includes(place) ? wanted : outingsOf(place, activeYear)[0] ?? null;
+  if (!card.open) { foldCard(false); card.show(); }
+  document.querySelector('#view-map')!.classList.add('is-trip');
   markActive(place);
-  fillCard(place);
-  focusOn(place);
-  if (!card.open) card.showModal();
+  fillCard(place, outing);
+  journey!.showOuting(outing);
+  showPlaces();
+  // Another stop of the trip on the screen: the route stays where the visitor left it.
+  if (!outing || outing !== before) focusOn(outing ? tripPoints(outing) : [place.coords]);
   document.querySelector<HTMLElement>('#card-title')!.focus({ preventScroll: true });
   card.getBoundingClientRect(); // Commit the closed position so that the opening is animated.
   card.classList.add('is-open');
 }
 
 function closeCard(then?: () => void) {
-  if (!card.open) return;
+  if (!card.classList.contains('is-open')) return;
   card.classList.remove('is-open');
+  document.querySelector('#view-map')!.classList.remove('is-trip');
+  outing = null;
+  journey!.showOuting(null);
+  showPlaces();
+  markActive(null);
+  map.popupSpace.right = 10;
+  map.popupSpace.bottom = 40;
   window.clearTimeout(closing);
   closing = window.setTimeout(() => {
     card.close();
-    markActive(null);
     then?.();
     // Opened from the list: the pressed row is hidden now, so the keyboard would start over from the top.
     if (!document.activeElement?.getClientRects().length || document.activeElement === document.body) document.querySelector<HTMLElement>('#tab-map')!.focus();
@@ -336,8 +426,18 @@ function markActive(place: Place | null) {
 }
 
 document.querySelector('#card-close')!.addEventListener('click', () => closeCard());
-card.addEventListener('cancel', event => { event.preventDefault(); closeCard(); });
-card.addEventListener('click', event => { if (event.target === card) closeCard(); });
+document.addEventListener('keydown', event => { if (event.key === 'Escape') closeCard(); });
+// On a phone the card covers half of the map; folded, it leaves only the name and the dates.
+const fold = document.querySelector<HTMLButtonElement>('#card-fold')!;
+function foldCard(folded: boolean) {
+  card.classList.toggle('is-folded', folded);
+  fold.textContent = folded ? 'Подробнее' : 'Весь маршрут на карте';
+  fold.setAttribute('aria-expanded', String(!folded));
+}
+fold.addEventListener('click', () => {
+  foldCard(!card.classList.contains('is-folded'));
+  if (outing) focusOn(tripPoints(outing));
+});
 document.querySelector('#card-list')!.addEventListener('click', () => {
   const place = cardPlace;
   if (place) closeCard(() => showInList(place));
@@ -432,6 +532,7 @@ function showTab(active: Tab) {
   }
   history.replaceState(null, '', active === 'list' ? '#list' : location.pathname + location.search);
   if (active === 'map') resizeMap();
+  else closeCard();
 }
 for (const tab of tabs) {
   const button = document.querySelector<HTMLButtonElement>(`#tab-${tab}`)!;
@@ -450,7 +551,7 @@ function resizeMap() {
   if (overview) fitAll(false);
 }
 
-showAll.addEventListener('click', () => fitAll(true));
+showAll.addEventListener('click', () => { closeCard(); fitAll(true); });
 // Once the visitor moves the map, keep their view and offer the way back.
 map.onMove = leaveOverview;
 function leaveOverview() {
@@ -486,18 +587,24 @@ function renderAirportIndex() {
 }
 document.querySelector('#list-year-filter')!.addEventListener('change',e=>{activeYear=Number((e.target as HTMLSelectElement).value);activeMonth=0;activeRegion='all';journey!.reset();applyRouteFilters();});
 
-function applyRouteFilters() {
-  if(!journey) return;
-  journey.update(activeMonth,activeRegion,activeYear);
-  renderAirportIndex();renderCountries();
-  visiblePlaces=places.filter(p=>placeMonthMatches(p,activeMonth,activeYear)&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
-  map.setPlaces(visiblePlaces.map(place => {
+/** The places of the filters, and those of the trip on the map. */
+function showPlaces() {
+  map.setPlaces([...new Set([...visiblePlaces, ...(outing?.places ?? [])])].map(place => {
     const tip = document.createElement('span');
     const name = document.createElement('strong');
     name.textContent = place.name;
     tip.append(name, placeDates(place));
     return { id: place.id, coords: place.coords, tip };
   }));
+  map.highlight(outing?.places.map(place => place.id));
+}
+
+function applyRouteFilters() {
+  if(!journey) return;
+  journey.update(activeMonth,activeRegion,activeYear);
+  renderAirportIndex();renderCountries();
+  visiblePlaces=places.filter(p=>placeMonthMatches(p,activeMonth,activeYear)&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
+  showPlaces();
   fitAll(false);
 }
 journey=initJourney(map,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCard(p),reset=>{
@@ -506,6 +613,13 @@ journey=initJourney(map,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCa
   else {activeMonth=Number(document.querySelector<HTMLSelectElement>('#month-filter')!.value);activeRegion=document.querySelector<HTMLSelectElement>('#region-filter')!.value as Region|'all';}
   applyRouteFilters();
 });
+// The panel waits under the card; its button brings it back.
+document.querySelector('.route-toggle-button')!.addEventListener('click', event => {
+  if (!outing) return;
+  event.stopImmediatePropagation();
+  closeCard();
+  journey!.openPanel();
+}, { capture: true });
 applyRouteFilters();
 const showHash = () => showTab(location.hash === '#list' ? 'list' : 'map');
 showHash();

@@ -61,6 +61,19 @@ for(const [id,dates] of Object.entries(stopDates)) {assert(places.some(p=>p.id==
 const belarus=groundLegs.filter(l=>l.id.startsWith('by-'));
 assert.deepEqual(belarus.map(l=>l.from).concat(belarus.at(-1).to),['minsk','mir','nesvizh','bison','trinity','kosava']);
 assert(stopDates.grodno.every(d=>d.uncertain));
+const {outings,outingsOf,dateRange}=load('src/outings.ts');
+const outing=id=>outings.find(o=>o.id===id);
+assert(places.every(p=>outingsOf(p).length),'Every place opens a trip');assert.equal(new Set(outings.map(o=>o.id)).size,outings.length);
+for(const o of outings) {
+  assert(o.from<=o.to);assert(o.flights.every(f=>!f.canceled));
+  const ids=new Set(o.places.map(p=>p.id));
+  assert(o.legs.every(l=>[l.from,l.to].every(id=>id.startsWith('airport:')||ids.has(id))));
+  assert(o.places.every(p=>o.steps.some(s=>s.kind==='stop'&&s.place===p)));
+}
+assert.deepEqual(outing('baltic').steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id),['KGD','kaliningrad','sovetsk','LED']);
+assert.deepEqual(outing('archive-dubai').flights.map(f=>f.to),['DXB','LED']);
+assert.equal(outing('garden-route'),undefined);assert.equal(outingsOf(places.find(p=>p.id==='tokyo'),2023)[0].id,'archive-china-hk23');
+assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 июня 2026');
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));

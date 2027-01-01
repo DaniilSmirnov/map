@@ -39,6 +39,7 @@ export class TravelMap {
   private lines = new Map<string, RouteLine>();
   private selected = '';
   private active = '';
+  private dimmed?: Set<string>;
   private hovered = '';
   private base: StyleSpecification = emptyStyle();
   private minZoom = -2;
@@ -48,6 +49,8 @@ export class TravelMap {
 
   onPlace = (_id: string) => {};
   onLine = (_id: string) => {};
+  /** An empty part of the map was pressed while no popup was open. */
+  onEmpty = () => {};
   /** The visitor moved the map. */
   onMove = () => {};
   /** Part of the map covered by buttons and panels; popups open outside it. */
@@ -139,6 +142,12 @@ export class TravelMap {
     for (const kind of kinds) this.setFilter(`route-${kind}-selected`, this.lineFilter(kind, true));
   }
 
+  /** Keeps these places bright and fades the others; without a list all are bright. */
+  highlight(ids?: string[]) {
+    this.dimmed = ids && new Set(ids);
+    this.setData('places');
+  }
+
   setActive(id: string) {
     this.active = id;
     this.setFilter('places-active', ['==', ['get', 'id'], id]);
@@ -205,7 +214,11 @@ export class TravelMap {
   private press(event: MapMouseEvent) {
     const touch = (event.originalEvent as PointerEvent).pointerType === 'touch' || matchMedia('(pointer: coarse)').matches;
     const hit = this.find(event.point, touch ? 16 : 10, touch ? 10 : 5);
-    if (!hit) { this.closePopup(); return; }
+    if (!hit) {
+      if (this.popup?.isOpen()) this.closePopup();
+      else this.onEmpty();
+      return;
+    }
     this.hideTip();
     if (hit.kind === 'place') { this.closePopup(); this.onPlace(hit.id); }
     else if (hit.kind === 'airport') this.openAirport(hit.id);
@@ -287,7 +300,7 @@ export class TravelMap {
       ? [...this.lines.values()].map(({ id, kind, path }) => ({ type: 'Feature', properties: { id, kind }, geometry: { type: 'LineString', coordinates: path } }))
       : [...(source === 'airports' ? this.airports : this.places).values()].map(mark => ({
         type: 'Feature',
-        properties: { id: mark.id, icon: 'transferOnly' in mark && mark.transferOnly ? 'transfer' : 'visited' },
+        properties: { id: mark.id, dim: source === 'places' && !!this.dimmed && !this.dimmed.has(mark.id), icon: 'transferOnly' in mark && mark.transferOnly ? 'transfer' : 'visited' },
         geometry: { type: 'Point', coordinates: mark.coords },
       }));
     return { type: 'FeatureCollection', features };
@@ -331,7 +344,7 @@ export class TravelMap {
       type: 'circle',
       source: 'places',
       ...(filter && { filter }),
-      paint: { 'circle-radius': 5.5 * scale, 'circle-color': pin, 'circle-stroke-width': 2 * scale, 'circle-stroke-color': ring },
+      paint: { 'circle-radius': 5.5 * scale, 'circle-color': pin, 'circle-stroke-width': 2 * scale, 'circle-stroke-color': ring, 'circle-opacity': ['case', ['get', 'dim'], 0.3, 1], 'circle-stroke-opacity': ['case', ['get', 'dim'], 0.3, 1] },
     });
     return {
       ...this.base,
