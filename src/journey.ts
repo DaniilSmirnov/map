@@ -167,7 +167,7 @@ export const trips: Trip[] = [
   trip('karelia','Карелия и Валаам','2026-02-25','2026-02-25',['sortavala','valaam']),
   trip('istanbul','Стамбул','2026-03-05','2026-03-09',['istanbul']),
   trip('belarus','Беларусь · Минск и замки','2026-04-03','2026-04-04',['minsk','mir','nesvizh','bison','trinity','kosava','grodno']),
-  trip('asia','Казахстан, Вьетнам и Чэнду','2026-04-29','2026-05-24',['almaty','karaganda','danang','hue','banahills','marblemountains','hoian','hanoi','halong','ninhbinh','hangmua','chengdu']),
+  trip('asia','Казахстан, Вьетнам и Чэнду','2026-04-29','2026-05-24',['almaty','karaganda','danang','hue','banahills','marblemountains','hoian','hanoi','halong','ninhbinh','hangmua','chongqing','chengdu']),
   trip('baltic','Калининградская область','2026-06-12','2026-06-13',['kaliningrad','sovetsk']),
   trip('pacific','Япония, Гавайи и США','2026-06-20','2026-07-12',['tokyo','osaka','nara','kyoto','oahu','la','santamonica','anaheim','yosemite','miami','nyc','tashkent']),
   trip('balkans','Белград и Тирана','2026-08-09','2026-08-17',['belgrade','tirana','vsevolozhsk']),

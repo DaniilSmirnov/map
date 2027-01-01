@@ -64,7 +64,7 @@ assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,88);assert.equal(history.visits.length,129);
+assert.equal(history.places.length,91);assert.equal(history.visits.length,134);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -96,3 +96,7 @@ assert(!placeMonthMatches(places.find(p=>p.id==='escaldes'),11,2023));
 assert(placeMonthMatches(places.find(p=>p.id==='escaldes'),11,2022));
 assert(places.find(p=>p.id==='newcastle-au').coords[0]>150);
 assert(places.find(p=>p.id==='ballina').coords[1]<-28);
+
+assert.equal(firstVisitDay(places.find(p=>p.id==='chongqing'),2026),'2026-05-22');
+assert.equal(firstVisitDay(places.find(p=>p.id==='hongkong'),2023),'2023-08-29');
+assert(!placeMonthMatches(places.find(p=>p.id==='hongkong'),10,2022));
