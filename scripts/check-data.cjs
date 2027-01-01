@@ -64,14 +64,14 @@ assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,100);assert.equal(history.visits.length,150);
+assert.equal(history.places.length,104);assert.equal(history.visits.length,154);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
 assert(placeMonthMatches(almaty,5,2025));assert(placeMonthMatches(almaty,7,2025));assert(!placeMonthMatches(almaty,8,2025));assert(placeMonthMatches(almaty,8,2022));
 assert(!places.some(p=>['sealand','alishan','kirkenes'].includes(p.id)),'Plans, guest posts and adverts must not create visits');
 for(const p of places) {assert(p.years?.length);assert(p.coords.every(Number.isFinite));assert(Math.abs(p.coords[0])<=180&&Math.abs(p.coords[1])<=85);}
-for(const p of history.places) {assert(p.gazetteerId);assert(p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
+for(const p of history.places) {assert(p.coordinateSource==='OpenStreetMap'||p.gazetteerId&&p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
 const heidelberg=places.find(p=>p.id==='heidelberg-za');assert(heidelberg.coords[0]>20&&heidelberg.coords[0]<22&&heidelberg.coords[1]<-33,'Heidelberg must be in Western Cape, not Gauteng');
 assert(stopDates.barrydale.some(d=>d.from==='2026-12-20'&&!d.uncertain));
 for(const v of history.visits) {assert(places.some(p=>p.id===v.place));assert(v.from<=(v.to||v.from));for(const id of v.postIds||[])assert(history.posts[id]||[369].includes(id));}
@@ -119,3 +119,9 @@ const kazan=places.find(p=>p.id==='kazan'),sofia=places.find(p=>p.id==='sofia');
 assert.equal(firstVisitDay(kazan,2020),'2020-07-19');assert.deepEqual(kazan.years,[2020]);assert(!placeMonthMatches(kazan,7,2026));
 assert.equal(firstVisitDay(sofia,2021),'2021-07-15');assert.equal(firstVisitDay(sofia,2026),'2026-01-03');assert(!placeMonthMatches(sofia,7,2026));
 assert.equal(firstVisitDay(places.find(p=>p.id==='pskov'),2021),'2021-08-29');
+
+// Sights inside cities are separate points, except in Tolyatti and St Petersburg (the owner's rule).
+const sights=places.filter(p=>p.coordinateSource==='OpenStreetMap');
+assert(['kulsharif','arkhangelsk-lenina','solombala','pskov-kremlin'].every(id=>sights.some(p=>p.id===id)));
+for(const p of sights) for(const [lon,lat] of [[49.3461,53.5303],[30.31413,59.93863]]) assert(Math.hypot((p.coords[0]-lon)*Math.cos(lat*Math.PI/180),p.coords[1]-lat)>0.25,p.id+' is inside a city that is shown only as a whole');
+assert.equal(firstVisitDay(places.find(p=>p.id==='kulsharif'),2020),'2020-07-19');assert.equal(firstVisitDay(places.find(p=>p.id==='solombala'),2021),null);
