@@ -31,9 +31,6 @@
 .airport-key { display:block; width:8px; height:8px; background:#5882ac; transform:rotate(45deg); }
 .map-route-footer { display:flex; justify-content:space-between; gap:5px 15px; padding:10px 17px; flex-wrap:wrap; border-top:1px solid var(--border); color:var(--muted); font-size:10px; line-height:1.5; }
 .map-route-footer span:first-child { color:var(--accent-strong); font-weight:650; }
-.airport-pin { display:grid !important; place-items:center; }
-.airport-pin span { width:10px; height:10px; transform:rotate(45deg); border:2px solid var(--surface); background:#3979ac; box-shadow:0 0 0 1px #3979ac; }
-.transfer-pin span { background:var(--surface); border-color:#7b70ac; box-shadow:0 0 0 1px #7b70ac; }
 .itinerary-section { margin-top:22px; padding-top:20px; border-top:1px solid var(--border); }
 .itinerary-heading { display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
 .route-panel .itinerary-heading h2 { margin:0; font-size:20px; }
@@ -79,8 +76,8 @@
 .route-panel .itinerary-section { padding-top:13px;margin-top:0; }
 .route-panel .map-route-footer { margin-top:14px;padding:10px 0 0; }
 .route-panel .itinerary-list { scrollbar-width:thin; }
-.leaflet-popup-content-wrapper,.leaflet-popup-tip { background:var(--bg);color:var(--text); }
-.leaflet-popup-close-button { color:var(--muted) !important; }
+.maplibregl-popup-content { background:var(--bg);color:var(--text);padding:16px 20px;border-radius:12px;font-size:13px;box-shadow:0 3px 14px #0006; }
+.maplibregl-popup-close-button { color:var(--muted);font-size:18px;width:28px;height:28px; }
 @media(max-width:720px) { .route-panel { top:68px;right:12px;left:12px;width:auto;max-height:calc(100% - 100px);padding:14px; } .route-panel .itinerary-list { max-height:250px; } .route-panel .itinerary-heading h2 { font-size:17px; } .route-panel .quality-details { font-size:11px; } .timeline-item strong,.timeline-place strong { font-size:12px; } }
 
 .route-panel-heading { position:sticky;top:-17px;z-index:3;background:var(--bg);padding:5px 0 8px; }
