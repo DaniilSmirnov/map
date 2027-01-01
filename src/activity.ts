@@ -1,8 +1,7 @@
 import './activity.css';
 import { months, monthsGenitive, shortMonths, type Place } from './data';
-import { firstVisitDay } from './journey';
+import { firstVisitDay, placeMonthMatches } from './journey';
 
-const YEAR = 2026;
 const DAY = 86_400_000;
 const WEEKDAYS = ['Пн', '', 'Ср', '', 'Пт', '', ''];
 /** The week of 1 July opens the second half, so a phone can show the halves one under the other. */
@@ -23,15 +22,16 @@ function el<K extends keyof HTMLElementTagNameMap>(tag: K, className = '', text 
 }
 
 /** A GitHub-like year: one action is one place, on the day of its first visit. */
-export function activityCalendar(places: Place[], openPlace: (place: Place) => void) {
+export function activityCalendar(places: Place[], openPlace: (place: Place) => void, YEAR=2026) {
   const byDay = new Map<string, Place[]>();
   const undated: Place[] = [];
   for (const place of places) {
-    const day = firstVisitDay(place);
+    const day = firstVisitDay(place,YEAR);
     if (day) byDay.set(day, [...(byDay.get(day) ?? []), place]);
     else undated.push(place);
   }
-  undated.sort((a, b) => a.months[0] - b.months[0]);
+  const firstMonth=(place:Place)=>Array.from({length:12},(_,i)=>i+1).find(m=>placeMonthMatches(place,m,YEAR))||1;
+  undated.sort((a, b) => firstMonth(a) - firstMonth(b));
 
   const root = el('section', 'activity');
   const title = el('h2', '', `${counted(places.length)} за ${YEAR} год`);
@@ -116,7 +116,7 @@ export function activityCalendar(places: Place[], openPlace: (place: Place) => v
   const undatedButton = el('button', 'activity-undated', `Ещё ${counted(undated.length)} без точного дня`);
   undatedButton.type = 'button';
   undatedButton.setAttribute('aria-pressed', 'false');
-  found.set(undatedButton, { heading: 'Известен только месяц', places: undated });
+  found.set(undatedButton, { heading: 'Точный день не установлен', places: undated });
   if (undated.length) footer.append(undatedButton);
   footer.append(legend);
 
@@ -135,7 +135,7 @@ export function activityCalendar(places: Place[], openPlace: (place: Place) => v
       const open = el('button', '', place.name);
       open.type = 'button';
       open.title = 'Показать на карте';
-      if (button === undatedButton) open.append(el('span', '', ` ${months[place.months[0] - 1].toLowerCase()}`));
+      if (button === undatedButton) open.append(el('span', '', ` ${months[firstMonth(place) - 1].toLowerCase()}`));
       open.addEventListener('click', () => openPlace(place));
       row.append(open);
       rows.append(row);
@@ -186,5 +186,5 @@ export function activityCalendar(places: Place[], openPlace: (place: Place) => v
   }
 
   root.append(title, halves, footer, details, tip);
-  return root;
+  return Object.assign(root, {dispose: () => narrow.removeEventListener('change', setColumns)});
 }

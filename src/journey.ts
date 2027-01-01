@@ -1,3 +1,4 @@
+import historyData from './history.json';
 import airportData from './airports.json';
 import flightData from './flights.json';
 import coverageData from './source-coverage.json';
@@ -11,7 +12,7 @@ export const flights = flightData as Flight[];
 export function flightDestination(f: Flight) {return f.divertedTo||f.to;}
 export function flightArrivalDate(f: Flight) {return !f.divertedTo&&f.scheduledArrival?f.scheduledArrival.slice(0,10):f.date;}
 export const sourceCoverage=coverageData;
-export const availableYears=[...new Set(flights.map(f=>Number(f.date.slice(0,4))))].sort((a,b)=>b-a);
+export const availableYears=[...new Set([...flights.map(f=>Number(f.date.slice(0,4))),...places.flatMap(p=>p.years||[])])].sort((a,b)=>b-a);
 export function flightYearMatches(f: Flight,year: number) {return !year||Number(f.date.slice(0,4))===year;}
 export function placeYearMatches(p: {years?: number[]},year: number) {return !year||(p.years||[2026]).includes(year);}
 export function airportSummary(year=0) {
@@ -23,7 +24,7 @@ export function airportSummary(year=0) {
   return [...result.values()].map(x=>({...x,dates:[...new Set(x.dates)].sort()})).sort((a,b)=>a.dates[0].localeCompare(b.dates[0]));
 }
 export const flightGaps=flights.filter(f=>!f.canceled).flatMap((f,i,list)=>{const next=list[i+1];return next&&airports[flightDestination(f)].canonicalCode!==airports[next.from].canonicalCode?[{from:flightDestination(f),to:next.from,after:flightArrivalDate(f),before:next.date}]:[];});
-export interface StopDate { from: string; to?: string; label: string; source: string; uncertain?: boolean }
+export interface StopDate { from: string; to?: string; label: string; source: string; uncertain?: boolean; precision?: string; note?:string; postIds?: number[] }
 // Flight windows are airport anchors; they do not imply an uninterrupted city stay.
 export const stopDates: Record<string, StopDate[]> = {
   paphos: [{from:'2026-01-01',to:'2026-01-02',label:'Начало января · до вылета с Кипра',source:'Фото + вылет LCA 2 января'}],
@@ -91,15 +92,40 @@ export const stopDates: Record<string, StopDate[]> = {
 /** These have a stop date for the route, but the source does not say on which day the place itself was seen. */
 const dayUnknown=new Set(['paphos','karaganda']);
 /** First day of the first confirmed visit, or null when only the month is known. */
-export function firstVisitDay(place: Place): string|null {
-  if(dayUnknown.has(place.id)) return null;
-  const stop=(stopDates[place.id]||[]).find(d=>!d.uncertain);
+export function firstVisitDay(place: Place, year=2026): string|null {
+  if(!placeYearMatches(place,year)||(year===2026&&dayUnknown.has(place.id))) return null;
+  const stop=(stopDates[place.id]||[]).find(d=>!d.uncertain&&d.precision!=='window'&&d.from.startsWith(String(year)));
   if(stop) return stop.from;
-  const day=knownDays[place.id]?.[0];
+  const day=year===2026?knownDays[place.id]?.[0]:null;
   return day?`2026-${String(day[0]).padStart(2,'0')}-${String(day[1]).padStart(2,'0')}`:null;
 }
 
-export interface GroundLeg { id: string; from: string; to: string; date: string; endDate?: string; source: 'history' | 'photo'; mode: string; note: string }
+// Creating a formatter is slow, and the map asks for the same dates thousands of times.
+const shortDateFormat=new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const shortDates=new Map<string,string>();
+export function shortDate(date: string) {
+  const day=date.slice(0,10);
+  let text=shortDates.get(day);
+  if(text===undefined) shortDates.set(day,text=shortDateFormat.format(new Date(day+'T12:00:00Z')));
+  return text;
+}
+
+for(const visit of historyData.visits) {
+  const dates=stopDates[visit.place] ||= [];
+  dates.push({from:visit.from,to:visit.to,source:visit.source,label:(visit.precision==='window'?'Окно поездки: ':'')+shortDate(visit.from)+(visit.to?' — '+shortDate(visit.to):''),precision:visit.precision,note:visit.note,postIds:visit.postIds});
+}
+// The new photo pass resolved the day previously left open in Barrydale.
+stopDates.barrydale=stopDates.barrydale.filter(d=>!d.uncertain);
+for(const dates of Object.values(stopDates)) dates.sort((a,b)=>a.from.localeCompare(b.from));
+export function stopYearMatches(d:StopDate,year:number) {return !year||inWindow(d.from,d.to||d.from,`${year}-01-01`,`${year}-12-31`);}
+export function placeMonthMatches(p:{id:string;months:number[];baseMonths?:number[];years?:number[]},month:number,year=0) {
+  if(!placeYearMatches(p,year)) return false;
+  if(!month) return true;
+  if(!year) return p.months.includes(month);
+  return (year===2026&&(p.baseMonths||[]).includes(month))||(stopDates[p.id]||[]).some(d=>!d.uncertain&&stopYearMatches(d,year)&&monthMatches(d.from,d.to||d.from,month,year));
+}
+
+export interface GroundLeg { id: string; from: string; to: string; date: string; endDate?: string; source: 'history' | 'photo' | 'telegram'; precision?:string; mode: string; note: string }
 const leg = (id: string, from: string, to: string, date: string, source: GroundLeg['source'], mode: string, note: string, endDate?: string): GroundLeg => ({id,from,to,date,endDate,source,mode,note});
 const photoNote = 'Порядок опорных точек подтверждается датами фото. Возможны промежуточные остановки и возвращения; дорога и транспорт не установлены.';
 const historyNote = 'Направление и день восстановлены по истории. Запись редкая: линия между точками не повторяет точную дорогу. Маркеры стоят в центрах городов.';
@@ -154,6 +180,9 @@ export const trips: Trip[] = [
   trip('garden-route','Garden Route · 14–21 декабря','2026-12-14','2026-12-21',['capetown','bettysbay','hermanus','agulhas','bredasdorp','swellendam','riversdale','mosselbay','wilderness','knysna','thecrags','plettenberg','keurboom','oudtshoorn','ladismith','barrydale']),
   trip('south-africa','ЮАР · Кейптаун и Garden Route','2026-12-06','2026-12-30',places.filter(p=>p.country==='ЮАР').map(p=>p.id)),
 ];
+groundLegs.push(...historyData.legs as GroundLeg[]);
+trips.push(...historyData.trips as Trip[]);
+
 export function node(id: string) {
   if (id.startsWith('airport:')) { const a=airports[id.slice(8)]; return { name:`${a.city} · ${a.code}`,coords:a.coords,region:a.region }; }
   const p=places.find(p=>p.id===id); if(!p) throw new Error(`Unknown route node: ${id}`); return p;
@@ -165,15 +194,7 @@ export function monthMatches(from: string, to: string, month: number, year=0) {
   for(let y=first;y<=last;y++){const start=`${y}-${String(month).padStart(2,'0')}-01`,end=`${y}-${String(month).padStart(2,'0')}-31`;if(inWindow(from,to,start,end))return true;}
   return false;
 }
-// Creating a formatter is slow, and the map asks for the same dates thousands of times.
-const shortDateFormat=new Intl.DateTimeFormat('ru',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
-const shortDates=new Map<string,string>();
-export function shortDate(date: string) {
-  const day=date.slice(0,10);
-  let text=shortDates.get(day);
-  if(text===undefined) shortDates.set(day,text=shortDateFormat.format(new Date(day+'T12:00:00Z')));
-  return text;
-}
+
 // Great-circle visualization, not the flown GPS track. Longitudes stay continuous and may run past ±180°.
 export function flightPath(start: Coordinates, end: Coordinates): Coordinates[] {
   const rad=Math.PI/180;

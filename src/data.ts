@@ -1,11 +1,12 @@
+import historyData from './history.json';
 export type Region = 'Европа' | 'Азия' | 'Америка' | 'Африка' | 'Океания';
-export type Evidence = 'gps' | 'visual' | 'confirmed' | 'history';
-export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'landmark' | 'approximate'; months: number[]; years?: number[]; evidence: Evidence; detail: string; }
+export type Evidence = 'gps' | 'visual' | 'confirmed' | 'history' | 'telegram';
+export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'landmark' | 'approximate'; months: number[]; baseMonths?: number[]; years?: number[]; evidence: Evidence; detail: string; }
 export const months = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
 export const monthsGenitive = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 export const shortMonths = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
 // Coordinates are [longitude, latitude]. Existing records are approximate; only mark verified GPS points exact.
-const p = (id: string, name: string, country: string, iso: string, region: Region, coords: [number,number], m: number[], evidence: Evidence, detail: string, coordinateAccuracy: 'exact' | 'landmark' | 'approximate' = 'approximate'): Place => ({id,name,country,iso,region,coords,coordinateAccuracy,months:m,years:[2026],evidence,detail});
+const p = (id: string, name: string, country: string, iso: string, region: Region, coords: [number,number], m: number[], evidence: Evidence, detail: string, coordinateAccuracy: 'exact' | 'landmark' | 'approximate' = 'approximate'): Place => ({id,name,country,iso,region,coords,coordinateAccuracy,months:m,baseMonths:m,years:[2026],evidence,detail});
 export const places: Place[] = [
   p('bison','Скульптура зубра','Беларусь','112','Европа',[26.3682513,53.2996125],[4],'gps','4 апреля в 15:36. Фото зубра и соседнее видео с геометкой Петковичский; координаты скульптуры взяты из вашей карты поездки.','landmark'),
   p('trinity','Троицкий костёл','Беларусь','112','Европа',[26.3651294,53.3349794],[4],'visual','4 апреля в 16:00. Белый готический костёл; координата объекта сверена с вашей картой поездки.','landmark'),
@@ -110,7 +111,21 @@ export const knownDays: Record<string, [month: number, from: number, to?: number
   oudtshoorn: [[12,20]],
   ladismith: [[12,20]],
 };
-export const evidenceLabels: Record<Evidence,string> = {gps:'По геометкам',visual:'Узнано на фото',confirmed:'Подтверждено вами',history:'История местоположений'};
+// Each source contributes dated visits; airport records alone never create a city visit.
+for (const item of historyData.places) {
+  if (!places.some(p=>p.id===item.id)) places.push({...item,coords:item.coords as [number,number],region:item.region as Region,evidence:item.evidence as Evidence,coordinateAccuracy:'approximate',months:[],years:[],baseMonths:[]});
+}
+for (const place of places) {
+  const visits=historyData.visits.filter(v=>v.place===place.id);
+  const years=new Set(place.years||[]),months=new Set(place.months);
+  for(const visit of visits) {
+    for(let y=Number(visit.from.slice(0,4));y<=Number((visit.to||visit.from).slice(0,4));y++) years.add(y);
+    const a=new Date(visit.from+'T12:00:00Z'),b=new Date((visit.to||visit.from)+'T12:00:00Z');
+    for(let d=new Date(a.getUTCFullYear(),a.getUTCMonth(),1);d<=b;d.setMonth(d.getMonth()+1)) months.add(d.getMonth()+1);
+  }
+  place.years=[...years].sort();place.months=[...months].sort((a,b)=>a-b);
+}
+export const evidenceLabels: Record<Evidence,string> = {gps:'По геометкам',visual:'Узнано на фото',confirmed:'Подтверждено вами',history:'История местоположений',telegram:'Личный рассказ в Telegram'};
 export const chapters = [
   {month:1,title:'Начать год с дороги',text:'Средиземное море, зимний Берлин и новые города Европы.',theme:'europe',tags:['Кипр','Берлин','Бухарест']},
   {month:2,title:'Синий цвет Самарканда',text:'Мозаики Регистана, огни Ташкента и снежный Валаам.',theme:'samarkand',tags:['Самарканд','Ташкент','Валаам']},

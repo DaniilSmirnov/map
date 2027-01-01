@@ -10,7 +10,7 @@ function load(file) {
   const fallback=m.require.bind(m);m.require=id=>id.startsWith('.')&&fs.existsSync(path.resolve(path.dirname(file),id)+'.ts')?load(path.resolve(path.dirname(file),id)+'.ts'):fallback(id);
   m._compile(ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true,resolveJsonModule:true}}).outputText,file);return m.exports;
 }
-const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates,airportSummary,flightYearMatches,placeYearMatches,flightGaps,sourceCoverage,flightDestination,flightArrivalDate,firstVisitDay}=load('src/journey.ts');
+const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates,airportSummary,flightYearMatches,placeYearMatches,flightGaps,sourceCoverage,flightDestination,flightArrivalDate,placeMonthMatches,availableYears,firstVisitDay}=load('src/journey.ts');
 const {places}=load('src/data.ts');
 assert.equal(flights.length,264);assert.equal(Object.keys(airports).length,100);
 assert.equal(flights.filter(f=>!f.canceled).length,263);assert.equal(flights.filter(f=>f.canceled).length,1);
@@ -20,7 +20,7 @@ assert.equal(airportSummary(2020).length,0);
 assert.equal(sourceCoverage.sources.timeline.from,"2026-10-03");assert.equal(sourceCoverage.sources.timeline.to,"2026-12-31");
 assert.equal(new Set(flights.map(f=>f.id)).size,264);
 assert.equal(new Set(places.map(p=>p.id)).size,places.length);
-for(const p of places) {const day=firstVisitDay(p);if(day) {assert.match(day,/^2026-\d\d-\d\d$/);assert.equal(Number(day.slice(5,7)),p.months[0],`${p.id}: first day is outside its first month`);}}
+for(const p of places) for(const year of p.years) {const day=firstVisitDay(p,year);if(day){assert(day.startsWith(String(year)));assert(placeMonthMatches(p,Number(day.slice(5,7)),year));}}
 assert.equal(firstVisitDay(places.find(p=>p.id==='hue')),null);assert.equal(firstVisitDay(places.find(p=>p.id==='tashkent')),'2026-07-11');
 const allowed=['id','date','from','to','flight','canceled','scheduledDeparture','scheduledArrival'].sort();
 for(const f of flights) {
@@ -47,7 +47,7 @@ assert.equal(flightArrivalDate({...flights[0],scheduledArrival:'2016-12-31T10:10
 const pacific=flightPath(airports.KIX.coords,airports.HNL.coords);
 assert(pacific.at(-1)[0]>180,'KIX–HNL must run on past the date line');
 assert.deepEqual(places.find(p=>p.id==='oahu').months,[6]);
-assert.deepEqual(places.find(p=>p.id==='almaty').months,[4,5]);
+assert.deepEqual(Array.from({length:12},(_,i)=>i+1).filter(m=>placeMonthMatches(places.find(p=>p.id==='almaty'),m,2026)),[4,5]);
 assert.deepEqual(places.find(p=>p.id==='tashkent').months,[7]);
 assert(monthMatches('2026-06-29','2026-07-03',6)&&monthMatches('2026-06-29','2026-07-03',7));
 assert(!monthMatches('2026-06-26','2026-06-29',7));
@@ -62,3 +62,22 @@ const belarus=groundLegs.filter(l=>l.id.startsWith('by-'));
 assert.deepEqual(belarus.map(l=>l.from).concat(belarus.at(-1).to),['minsk','mir','nesvizh','bison','trinity','kosava']);
 assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
+
+const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
+assert.equal(history.places.length,66);assert.equal(history.visits.length,96);
+assert(availableYears.includes(2018));
+const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
+assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
+assert(placeMonthMatches(almaty,5,2025));assert(placeMonthMatches(almaty,7,2025));assert(!placeMonthMatches(almaty,8,2025));assert(placeMonthMatches(almaty,8,2022));
+assert(!places.some(p=>['sealand','alishan','kirkenes','macau'].includes(p.id)),'Plans, guest posts and adverts must not create visits');
+for(const p of places) {assert(p.years?.length);assert(p.coords.every(Number.isFinite));assert(Math.abs(p.coords[0])<=180&&Math.abs(p.coords[1])<=85);}
+for(const p of history.places) {assert(p.gazetteerId);assert(p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
+const heidelberg=places.find(p=>p.id==='heidelberg-za');assert(heidelberg.coords[0]>20&&heidelberg.coords[0]<22&&heidelberg.coords[1]<-33,'Heidelberg must be in Western Cape, not Gauteng');
+assert(stopDates.barrydale.some(d=>d.from==='2026-12-20'&&!d.uncertain));
+for(const v of history.visits) {assert(places.some(p=>p.id===v.place));assert(v.from<=(v.to||v.from));for(const id of v.postIds||[])assert(history.posts[id]||[369].includes(id));}
+assert(history.visits.filter(v=>v.place==='krasnoyarsk').every(v=>v.from==='2025-08-02'));
+assert(history.visits.filter(v=>v.place==='london').every(v=>!v.from.startsWith('2024-11')),'Publication date must not become visit date');
+const {notes,placeNotes}=load('src/notes.ts');for(const ids of Object.values(placeNotes))for(const id of ids)assert(notes[id]);
+console.log(`Validated ${history.places.length} added places, ${history.visits.length} visit records, ${history.legs.length} new connections and ${Object.keys(history.posts).length} linked summaries.`);
+
+assert.equal(firstVisitDay(tokyo,2023),'2023-05-04');assert.equal(firstVisitDay(places.find(p=>p.id==='london'),2024),null,'Date windows must not count as exact calendar days');

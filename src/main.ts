@@ -4,7 +4,7 @@ import '@fontsource-variable/onest/wght.css';
 import './style.css';
 import { places, months, monthsGenitive, knownDays, type Place, type Region } from './data';
 import { initJourney } from './routes';
-import { stopDates, availableYears, flights, airportSummary, shortDate } from './journey';
+import { stopDates, availableYears, flights, airportSummary, shortDate, placeYearMatches, placeMonthMatches, stopYearMatches } from './journey';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 import { photos } from './photos';
 import { NearView } from './near';
@@ -97,6 +97,8 @@ themeToggle.addEventListener('click', () => {
 colorScheme.addEventListener('change', applyTheme);
 applyTheme();
 
+let activeYear=0;
+
 /* Dates */
 function plural(count: number, one: string, few: string, many: string) {
   const last = count % 10;
@@ -118,9 +120,9 @@ function monthRanges(list: number[]) {
 }
 
 /** Exact days where they are known, otherwise only the month. */
-function placeDates(place: Place) {
-  const dates=(stopDates[place.id]||[]).filter(d=>!d.uncertain);
-  if(dates.length) return dates.map(d=>d.label).join('; ');
+function placeDates(place: Place,year=activeYear) {
+  const dates=(stopDates[place.id]||[]).filter(d=>!d.uncertain&&stopYearMatches(d,year));
+  if(dates.length) return dates.map(d=>(!year&&!d.label.includes(d.from.slice(0,4))?d.from.slice(0,4)+' · ':'')+d.label).join('; ');
   const known = knownDays[place.id];
   if (!known) return monthRanges(place.months);
   return place.months.map(month => {
@@ -130,8 +132,8 @@ function placeDates(place: Place) {
 }
 
 /** Sortable moment of the first visit; places known only by month go after the dated ones. */
-function firstVisit(place: Place) {
-  const stop = (stopDates[place.id] || []).find(d => !d.uncertain);
+function firstVisit(place: Place,year=0) {
+  const stop = (stopDates[place.id] || []).find(d => !d.uncertain&&stopYearMatches(d,year));
   const time = stop?.label.match(/\b(\d{1,2}):(\d{2})\b/);
   if (stop) return `${stop.from}T${time ? `${time[1].padStart(2, '0')}:${time[2]}` : '99'}`;
   const day = knownDays[place.id]?.[0][1] ?? 99;
@@ -145,9 +147,7 @@ for (const place of places.filter(p=>p.id!=='grodno').sort((a, b) => firstVisit(
   country.places.push(place);
   byIso.set(place.iso, country);
 }
-const countries = [...byIso.values()].sort((a, b) =>
-  Math.min(...a.places.map(p => p.months[0])) - Math.min(...b.places.map(p => p.months[0])) ||
-  places.indexOf(a.places[0]) - places.indexOf(b.places[0]));
+const countries = [...byIso.values()].sort((a,b)=>firstVisit(a.places[0]).localeCompare(firstVisit(b.places[0])));
 countries.forEach(country => {
   country.months = [...new Set(country.places.flatMap(p => p.months))].sort((a, b) => a - b);
 });
@@ -174,7 +174,6 @@ L.control.zoom({ position: 'bottomright', zoomInTitle: 'Приблизить', z
 map.attributionControl.setPrefix(false).setPosition('bottomleft');
 // True while the map shows every place and should stay fitted to the window.
 let overview = true;
-let activeYear=0;
 let activeMonth=0;
 let activeRegion: Region|'all'='all';
 let journey: ReturnType<typeof initJourney>|undefined;
@@ -351,23 +350,26 @@ function fillCard(place: Place) {
   const title = el('h2', 'card-title', place.name);
   title.id = 'card-title';
   title.tabIndex = -1;
+  const scopedCountry=country.places.filter(p=>placeYearMatches(p,activeYear));
   const facts = el('div', 'card-country');
   facts.append(
     el('strong', '', country.name),
-    el('span', '', `${plural(country.places.length, 'место', 'места', 'мест')}, ${monthRanges(country.months)}`),
+    el('span', '', `${plural(scopedCountry.length, 'место', 'места', 'мест')}, ${monthRanges([...new Set(scopedCountry.flatMap(p=>monthsForYear(p)))].sort((a,b)=>a-b))}`),
   );
   cardBody.replaceChildren(title, el('p', 'card-dates', placeDates(place)), facts);
 
   const evidence=el('section','note route-evidence');
-  evidence.append(el('p','note-date','Как восстановлено место'),el('p','',place.detail));
-  for(const d of stopDates[place.id]||[]) evidence.append(el('p','route-source',d.source+(d.uncertain?' · требует перепроверки':'')));
+  evidence.append(el('p','note-date','Как восстановлено место'));
+  if(!activeYear||(activeYear===2026&&place.baseMonths?.length)) evidence.append(el('p','',place.detail));
+  for(const d of (stopDates[place.id]||[]).filter(d=>stopYearMatches(d,activeYear))) evidence.append(el('p','route-source',(!activeYear&&!d.label.includes(d.from.slice(0,4))?d.from.slice(0,4)+' · ':'')+d.label+' · '+d.source+(d.note?' · '+d.note:'')+(d.uncertain?' · требует перепроверки':'')));
   evidence.append(el('p','route-source',place.coordinateAccuracy==='landmark'?'Координата достопримечательности из вашей карты поездки. Это не GPS-точка камеры.':'Маркер ориентировочный: центр города или туристического района.'));
   cardBody.append(evidence);
   const own = placeNotes[place.id];
-  for (const id of own ?? countryNotes[place.iso] ?? []) {
+  const linked=(stopDates[place.id]||[]).filter(d=>stopYearMatches(d,activeYear)).flatMap(d=>d.postIds||[]);
+  for (const id of [...new Set([...(own ?? countryNotes[place.iso] ?? []),...linked])].filter(id=>!activeYear||notes[id].date.startsWith(String(activeYear))||linked.includes(id))) {
     const note = notes[id];
     const block = el('article', 'note');
-    const about = own ? 'Из канала' : 'Из канала, о стране';
+    const about = note.summary?'Пересказ поста, опубликован':own ? 'Из канала, опубликовано' : 'Из канала о стране, опубликовано';
     block.append(el('p', 'note-date', `${about}, ${noteDate.format(new Date(note.date))}`));
     if (photos[id]) block.append(gallery(id, own ? place.name : country.name));
     block.append(el('p', 'note-text', note.text));
@@ -381,7 +383,7 @@ function fillCard(place: Place) {
     cardBody.append(block);
   }
 
-  const others = country.places.filter(p => p !== place);
+  const others = country.places.filter(p => p !== place&&placeYearMatches(p,activeYear));
   if (others.length) {
     const more = el('div', 'card-more');
     more.append(el('p', '', 'Ещё в этой стране'));
@@ -443,7 +445,13 @@ const items = new Map<string, Item>();
 const placeButtons = new Map<string, HTMLButtonElement>();
 const list = document.querySelector<HTMLUListElement>('#countries')!;
 
-for (const country of countries) {
+function monthsForYear(p:Place) {return Array.from({length:12},(_,i)=>i+1).filter(m=>placeMonthMatches(p,m,activeYear));}
+function renderCountries() {
+const expanded=new Set([...items].filter(([,item])=>item.button.getAttribute('aria-expanded')==='true').map(([id])=>id));
+items.clear();placeButtons.clear();list.replaceChildren();
+const scopedCountries=countries.map(original=>({...original,places:original.places.filter(p=>placeYearMatches(p,activeYear)).sort((a,b)=>firstVisit(a,activeYear).localeCompare(firstVisit(b,activeYear)))})).filter(c=>c.places.length).sort((a,b)=>firstVisit(a.places[0],activeYear).localeCompare(firstVisit(b.places[0],activeYear)));
+for (const original of scopedCountries) {
+  const country={...original,months:[...new Set(original.places.flatMap(monthsForYear))].sort((a,b)=>a-b)};
   const element = el('li', 'country');
   const heading = document.createElement('h2');
   const button = el('button', 'country-row');
@@ -477,14 +485,19 @@ for (const country of countries) {
   element.append(heading, panel);
   list.append(element);
   items.set(country.iso, { button, panel });
-  toggleCountry(country.iso, false);
+  toggleCountry(country.iso, expanded.has(country.iso));
 }
 
-const activity = activityCalendar(places.filter(p => p.id !== 'grodno'), place => {
-  showTab('map');
-  openCard(place);
-});
-document.querySelector('#places-caption')!.before(activity);
+}
+
+let activity: ReturnType<typeof activityCalendar>|undefined;
+function renderActivity() {
+  const year=activeYear||2026;
+  activity?.dispose();activity?.remove();
+  activity=activityCalendar(places.filter(p=>p.id!=='grodno'&&placeYearMatches(p,year)), place=>{showTab('map');openCard(place);},year);
+  activity.hidden=!places.some(p=>p.id!=='grodno'&&placeYearMatches(p,year));
+  document.querySelector('#places-caption')!.before(activity);
+}
 
 function toggleCountry(iso: string, open: boolean) {
   const { button, panel } = items.get(iso)!;
@@ -493,6 +506,7 @@ function toggleCountry(iso: string, open: boolean) {
 }
 
 function showInList(place: Place) {
+  if(!placeYearMatches(place,activeYear)){activeYear=place.years?.[0]||0;journey!.reset();applyRouteFilters();}
   showTab('list');
   for (const iso of items.keys()) toggleCountry(iso, iso === place.iso);
   for (const [id, button] of placeButtons) button.classList.toggle('is-found', id === place.id);
@@ -550,11 +564,12 @@ function renderAirportIndex() {
   const count=flights.filter(f=>!f.canceled&&(!activeYear||Number(f.date.slice(0,4))===activeYear)).length;
   const canceled=flights.filter(f=>f.canceled&&(!activeYear||Number(f.date.slice(0,4))===activeYear)).length;
   document.querySelector('#summary')!.textContent=`${activeYear||'2016–2026'} · ${plural(count,'перелёт','перелёта','перелётов')} · ${plural(records.length,'аэропорт','аэропорта','аэропортов')}${canceled?' · отменён: '+canceled:''}`;
-  const showPlaces=!activeYear||activeYear===2026;
+  const sourcePlaces=places.filter(p=>p.id!=='grodno'&&placeYearMatches(p,activeYear));
+  const showPlaces=sourcePlaces.length>0;
   document.querySelector<HTMLElement>('#countries')!.hidden=!showPlaces;
   document.querySelector<HTMLElement>('#places-caption')!.hidden=!showPlaces;
-  activity.hidden=!showPlaces;
-  document.querySelector('#places-caption')!.textContent=`Места по фото и хронологии · 2026 · ${countries.length} стран · ${places.filter(p=>p.id!=='grodno').length} мест`;
+  renderActivity();
+  document.querySelector('#places-caption')!.textContent=`Места по фото, истории и личным постам · ${activeYear||'все годы'} · ${plural(new Set(sourcePlaces.map(p=>p.iso)).size,'страна или территория','страны и территории','стран и территорий')} · ${plural(sourcePlaces.length,'место','места','мест')}`;
   document.querySelector<HTMLSelectElement>('#list-year-filter')!.value=String(activeYear);
   const index=document.querySelector<HTMLElement>('#airport-index')!;
   index.replaceChildren(el('h2','','Аэропорты из Flighty'),el('p','airport-explainer','По первому появлению в журнале. Это точки прилёта и вылета; выход в город и наземный маршрут требуют других подтверждений.'));
@@ -575,10 +590,10 @@ document.querySelector('#list-year-filter')!.addEventListener('change',e=>{activ
 function applyRouteFilters() {
   if(!journey) return;
   journey.update(activeMonth,activeRegion,activeYear);
-  renderAirportIndex();
-  visiblePlaces=places.filter(p=>(!activeMonth||p.months.includes(activeMonth))&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
+  renderAirportIndex();renderCountries();
+  visiblePlaces=places.filter(p=>placeMonthMatches(p,activeMonth,activeYear)&&(activeRegion==='all'||p.region===activeRegion)&&journey!.placeMatches(p));
   const ids=new Set(visiblePlaces.map(p=>p.id));
-  for(const [id,copies] of markers) for(const marker of copies) {if(ids.has(id)){if(!nearMarkers.has(marker))nearMarkers.add(marker);}else if(nearMarkers.has(marker))nearMarkers.remove(marker);}
+  for(const [id,copies] of markers) for(const marker of copies) {const p=places.find(p=>p.id===id)!;const tip=document.createElement('span');const title=document.createElement('strong');title.textContent=p.name;tip.append(title,placeDates(p));marker.setTooltipContent(tip);if(ids.has(id)){if(!nearMarkers.has(marker))nearMarkers.add(marker);}else if(nearMarkers.has(marker))nearMarkers.remove(marker);}
   fitAll(false);
 }
 journey=initJourney(map,setInstantly,leaveOverview,()=>{if(overview)fitAll(false);},p=>openCard(p),reset=>{

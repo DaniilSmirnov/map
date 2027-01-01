@@ -2,7 +2,7 @@ import L from 'leaflet';
 import './routes.css';
 import { NearView } from './near';
 import { places, months, type Place, type Region } from './data';
-import { airports, flights, groundLegs, trips, stopDates, node, shortDate, monthMatches, inWindow, flightPath, availableYears, flightYearMatches, flightDestination, flightArrivalDate, placeYearMatches, flightGaps, type Flight, type GroundLeg } from './journey';
+import { airports, flights, groundLegs, trips, stopDates, node, shortDate, monthMatches, inWindow, flightPath, availableYears, flightYearMatches, flightDestination, flightArrivalDate, placeYearMatches, placeMonthMatches, stopYearMatches, flightGaps, type Flight, type GroundLeg } from './journey';
 
 const latlng = (coords: [number,number]): L.LatLngTuple => [coords[1],coords[0]];
 const counted=(n:number,forms:[string,string,string])=>`${n} ${forms[n%100>=11&&n%100<=14?2:n%10===1?0:n%10>=2&&n%10<=4?1:2]}`;
@@ -20,11 +20,11 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   const shell=document.createElement('aside');shell.className='route-panel';shell.id='route-panel';shell.setAttribute('aria-label','Маршруты за всё время');
   shell.innerHTML=`<div class="route-panel-heading"><h2>Маршруты</h2><button id="close-routes" aria-label="Скрыть маршруты" type="button">×</button></div><div class="route-filters"><label class="year-filter">Год<select id="year-filter"><option value="0">За всё время</option>${availableYears.map(y=>`<option value="${y}">${y}</option>`).join('')}</select></label><label>Месяц<select id="month-filter"><option value="0">Весь год</option>${months.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('')}</select></label><label>Регион<select id="region-filter"><option value="all">Все регионы</option>${['Европа','Азия','Америка','Африка','Океания'].map(r=>`<option>${r}</option>`).join('')}</select></label><button type="button" id="reset-filters">Сбросить</button></div>`;
   const strip=document.createElement('div');strip.className='journey-strip';
-  strip.innerHTML=`<label class="trip-filter"><span>Поездка</span><select id="trip-filter"><option value="">Все маршруты</option>${trips.map(t=>`<option value="${t.id}">${t.name} · ${t.from.slice(0,4)}</option>`).join('')}</select></label><div class="layer-switches" role="group" aria-label="Слои маршрута"><label><input type="checkbox" id="show-flights" checked><i class="line-key flight-key"></i>Перелёты</label><label><input type="checkbox" id="show-ground" checked><i class="line-key ground-key"></i>Связи мест</label><label><input type="checkbox" id="show-airports" checked><i class="airport-key"></i>Аэропорты</label><label><input type="checkbox" id="show-review">Предположения</label></div>`;
+  strip.innerHTML=`<label class="trip-filter"><span>Поездка</span><select id="trip-filter"><option value="">Все маршруты</option>${trips.map(t=>`<option value="${t.id}">${t.name} · ${t.from.slice(0,4)}${t.to.slice(0,4)!==t.from.slice(0,4)?'–'+t.to.slice(0,4):''}</option>`).join('')}</select></label><div class="layer-switches" role="group" aria-label="Слои маршрута"><label><input type="checkbox" id="show-flights" checked><i class="line-key flight-key"></i>Перелёты</label><label><input type="checkbox" id="show-ground" checked><i class="line-key ground-key"></i>Связи мест</label><label><input type="checkbox" id="show-airports" checked><i class="airport-key"></i>Аэропорты</label><label><input type="checkbox" id="show-review">Предположения</label></div>`;
   shell.append(strip);
   const panel=document.createElement('section');panel.className='itinerary-section';
-  panel.innerHTML=`<div class="itinerary-heading"><h2>Хронология</h2><span id="itinerary-range"></span></div><div class="itinerary-tabs" role="group" aria-label="Содержимое хронологии"><button data-itinerary-tab="route" aria-pressed="true">Маршрут</button><button data-itinerary-tab="places" aria-pressed="false">Места</button></div><p class="itinerary-help" id="itinerary-help"></p><div class="itinerary-list" id="itinerary-list"></div><details class="quality-details"><summary>Что ещё требует уточнения</summary><p>Гродно в апреле и Ташкент в феврале были распознаны визуально и требуют перепроверки. Дни визитов на Северный Кипр, в Хюэ, Хойан, Халонг и Ниньбинь пока не установлены.</p><p>История местоположений покрывает 3 октября – 31 декабря 2026 года. У неё есть пропуски и ошибки определения транспорта. До октября порядок наземных остановок восстановлен только там, где известны даты фото.</p></details>`;
-  const coverage=document.createElement('p');coverage.className='source-coverage';coverage.textContent='Flighty: 2016–2026. Хронология: октябрь–декабрь 2026. Аэропорт не означает посещение города. Даты и времена в Flighty заполнены не для всех рейсов.';shell.append(coverage);
+  panel.innerHTML=`<div class="itinerary-heading"><h2>Хронология</h2><span id="itinerary-range"></span></div><div class="itinerary-tabs" role="group" aria-label="Содержимое хронологии"><button data-itinerary-tab="route" aria-pressed="true">Маршрут</button><button data-itinerary-tab="places" aria-pressed="false">Места</button></div><p class="itinerary-help" id="itinerary-help"></p><div class="itinerary-list" id="itinerary-list"></div><details class="quality-details"><summary>Что ещё требует уточнения</summary><p>Гродно в апреле и Ташкент в феврале 2026 года требуют перепроверки. Скачанные картинки и конфликтующие геометки (например, псковская крепость с меткой Озерков) не создают посещений. Дни визитов на Северный Кипр, в Хюэ, Хойан, Халонг и Ниньбинь пока не установлены.</p><p>История местоположений покрывает 3 октября – 31 декабря 2026 года. У неё есть пропуски и ошибки определения транспорта. До октября порядок наземных остановок восстановлен только там, где известны даты фото.</p></details>`;
+  const coverage=document.createElement('p');coverage.className='source-coverage';coverage.textContent='Flighty: 2016–2026. Фото: подтверждения с 2018. Telegram: личные рассказы. Хронология: октябрь–декабрь 2026. Аэропорт не означает посещение города. Даты и времена в Flighty заполнены не для всех рейсов.';shell.append(coverage);
   const gaps=document.createElement('details');gaps.className='quality-details';gaps.id='flight-gaps';
   shell.append(panel);shell.append(gaps);document.querySelector('#view-map')!.append(shell);
   const toggle=document.createElement('button');toggle.className='route-toggle-button';toggle.type='button';toggle.textContent='Маршруты';toggle.setAttribute('aria-controls','route-panel');toggle.setAttribute('aria-expanded','true');document.querySelector('#view-map')!.append(toggle);
@@ -37,7 +37,7 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   const footer=document.createElement('div');footer.className='map-route-footer';footer.innerHTML='<span id="route-summary"></span><span>Линии схематичны · точный трек не записан</span>';shell.append(footer);
   const tripSelect=strip.querySelector<HTMLSelectElement>('#trip-filter')!;
   const list=panel.querySelector<HTMLDivElement>('#itinerary-list')!;
-  tripSelect.addEventListener('change',()=>{tripId=tripSelect.value;if(tripId)(shell.querySelector('#year-filter') as HTMLSelectElement).value=currentTrip()!.from.slice(0,4);selected='';shell.scrollTop=0;list.scrollTop=0;changed(true);});
+  tripSelect.addEventListener('change',()=>{tripId=tripSelect.value;if(tripId)(shell.querySelector('#year-filter') as HTMLSelectElement).value=currentTrip()!.from.slice(0,4)===currentTrip()!.to.slice(0,4)?currentTrip()!.from.slice(0,4):'0';selected='';shell.scrollTop=0;list.scrollTop=0;changed(true);});
   shell.querySelector('#year-filter')!.addEventListener('change',()=>{tripId='';tripSelect.value='';selected='';shell.scrollTop=0;changed(true);});
   shell.querySelector('#month-filter')!.addEventListener('change',()=>changed(false));
   shell.querySelector('#region-filter')!.addEventListener('change',()=>changed(false));
@@ -60,8 +60,8 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
   const currentTrip=()=>trips.find(t=>t.id===tripId);
   function withinTrip(from: string,to=from) {const t=currentTrip();return !t || inWindow(from,to,t.from,t.to);}
   function matchesPlace(p: Place) {return placeYearMatches(p,year) && (includeReview || p.id!=='grodno') && (!tripId || currentTrip()!.places.includes(p.id));}
-  function matchingDates(p: Place) {return (stopDates[p.id]||[]).filter(d=>monthMatches(d.from,d.to||d.from,month,year)&&withinTrip(d.from,d.to||d.from));}
-  function matchedPlaces() { return places.filter(p=>(!month||p.months.includes(month))&&(region==='all'||p.region===region)&&matchesPlace(p)); }
+  function matchingDates(p: Place) {return (stopDates[p.id]||[]).filter(d=>stopYearMatches(d,year)&&monthMatches(d.from,d.to||d.from,month,year)&&withinTrip(d.from,d.to||d.from));}
+  function matchedPlaces() { return places.filter(p=>placeMonthMatches(p,month,year)&&(region==='all'||p.region===region)&&matchesPlace(p)); }
   function routePopup(title: string, date: string, text: string, source: string) {
     return `<div class="route-popup"><h3>${escape(title)}</h3><p class="route-popup-date">${escape(date)}</p><p>${escape(text)}</p><small>${escape(source)}</small></div>`;
   }
@@ -99,7 +99,7 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
     if(showGround) for(const l of filteredLegs) {
       const a=node(l.from),b=node(l.to);routeBounds.extend(latlng(a.coords)).extend(latlng(b.coords));
       const title=`${a.name} → ${b.name}`;
-      const lines=[0,-360,360,-720,720].map(shift=>L.polyline([[a.coords[1],a.coords[0]+shift],[b.coords[1],b.coords[0]+shift]],{color:'#218b78',weight:2.2,opacity:.7,dashArray:l.source==='history'?'7 5':'2 7',className:'ground-route'}).bindTooltip(`${shortDate(l.date)} · ${title}`).bindPopup(routePopup(title,shortDate(l.date)+(l.endDate?' – '+shortDate(l.endDate):''),l.note,`${l.source==='history'?'История местоположений':'Датированные фотографии'} · ${l.mode}`),{maxWidth:300,...popupSpace}).on('click',()=>selectRoute(l.id,false)));
+      const lines=[0,-360,360,-720,720].map(shift=>L.polyline([[a.coords[1],a.coords[0]+shift],[b.coords[1],b.coords[0]+shift]],{color:'#218b78',weight:2.2,opacity:.7,dashArray:l.source==='history'?'7 5':'2 7',className:'ground-route'}).bindTooltip(`${shortDate(l.date)} · ${title}`).bindPopup(routePopup(title,shortDate(l.date)+(l.endDate?' – '+shortDate(l.endDate):''),l.note,`${l.source==='history'?'История местоположений':l.source==='telegram'?'Личный рассказ в Telegram':'Датированные фотографии'} · ${l.mode}`),{maxWidth:300,...popupSpace}).on('click',()=>selectRoute(l.id,false)));
       addLines(l.id,lines);
     }
     // Airports remain useful when the flight-line layer is switched off.
@@ -124,12 +124,12 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
     list.replaceChildren();
     document.querySelector('#itinerary-help')!.textContent=tab==='route'?'Выберите участок, чтобы приблизить его на карте. Стрелки в списке задают направление.':'Даты по фото и истории; интервалы перелётов задают границы поездки. Маркеры городов ориентировочные.';
     if(tab==='route') {
-      const items=[...filteredFlights.map((f,i)=>({id:f.id,date:f.date,endDate:flightArrivalDate(f),title:`${airports[f.from].city} → ${airports[flightDestination(f)].city}`,meta:`${f.from} → ${flightDestination(f)} · ${f.flight}`,source:f.divertedTo?'Flighty · уход на '+f.divertedTo:'Flighty',kind:'flight',order:i,enabled:showFlights})),...filteredLegs.map((l,i)=>({id:l.id,date:l.date,endDate:l.endDate||l.date,title:`${node(l.from).name} → ${node(l.to).name}`,meta:l.mode,source:l.source==='history'?'История · связь точек':'Фото · связь точек',kind:'ground',order:100+i,enabled:showGround}))].sort((a,b)=>a.date.localeCompare(b.date)||a.order-b.order);
+      const items=[...filteredFlights.map((f,i)=>({id:f.id,date:f.date,endDate:flightArrivalDate(f),title:`${airports[f.from].city} → ${airports[flightDestination(f)].city}`,meta:`${f.from} → ${flightDestination(f)} · ${f.flight}`,source:f.divertedTo?'Flighty · уход на '+f.divertedTo:'Flighty',kind:'flight',order:i,enabled:showFlights})),...filteredLegs.map((l,i)=>({id:l.id,date:l.date,endDate:l.endDate||l.date,title:`${node(l.from).name} → ${node(l.to).name}`,meta:l.mode,source:l.source==='history'?'История · связь точек':l.source==='telegram'?'Telegram · связь точек':'Фото · связь точек',kind:'ground',order:1000+i,enabled:showGround}))].sort((a,b)=>a.date.localeCompare(b.date)||a.order-b.order);
       let lastMonth='';
       for(const item of items) {
         const key=item.date.slice(0,7);if(key!==lastMonth) {const h=document.createElement('h3');h.className='timeline-month';h.textContent=months[Number(item.date.slice(5,7))-1]+' '+item.date.slice(0,4);list.append(h);lastMonth=key;}
         const b=document.createElement('button');b.type='button';b.className=`timeline-item ${item.kind}`;b.dataset.route=item.id;b.setAttribute('aria-pressed',String(item.id===selected));b.disabled=!item.enabled;
-        b.innerHTML=`<span class="timeline-symbol" aria-hidden="true">${item.kind==='flight'?'✈':'↝'}</span><span><time>${shortDate(item.date)}${item.endDate!==item.date?' – '+shortDate(item.endDate):''}</time><strong>${escape(item.title)}</strong><span class="timeline-meta">${escape(item.meta)}</span><small>${item.source}</small></span>`;
+        b.innerHTML=`<span class="timeline-symbol" aria-hidden="true">${item.kind==='flight'?'✈':'↝'}</span><span><time>${filteredLegs.find(l=>l.id===item.id)?.precision==='window'?'Окно: ':''}${shortDate(item.date)}${item.endDate!==item.date?' – '+shortDate(item.endDate):''}</time><strong>${escape(item.title)}</strong><span class="timeline-meta">${escape(item.meta)}</span><small>${item.source}</small></span>`;
         b.addEventListener('click',()=>selectRoute(item.id));list.append(b);
       }
       if(!items.length) list.innerHTML='<p class="itinerary-empty">Для этого периода нет подходящих перелётов или связей мест. Отменённые рейсы на карту не нанесены.</p>';
@@ -143,10 +143,10 @@ export function initJourney(map: L.Map, setInstantly: (change: ()=>void)=>void, 
     }
   }
   return {
-    update(m: number,r: Region|'all',y=0) {year=y;month=m;region=r;(shell.querySelector('#year-filter') as HTMLSelectElement).value=String(y);for(const option of tripSelect.options){const t=trips.find(t=>t.id===option.value);option.disabled=!!t&&!!year&&Number(t.from.slice(0,4))!==year;}(shell.querySelector('#month-filter') as HTMLSelectElement).value=String(m);(shell.querySelector('#region-filter') as HTMLSelectElement).value=r;draw();},
+    update(m: number,r: Region|'all',y=0) {year=y;month=m;region=r;(shell.querySelector('#year-filter') as HTMLSelectElement).value=String(y);for(const option of tripSelect.options){const t=trips.find(t=>t.id===option.value);option.disabled=!!t&&!!year&&!inWindow(t.from,t.to,`${year}-01-01`,`${year}-12-31`);}(shell.querySelector('#month-filter') as HTMLSelectElement).value=String(m);(shell.querySelector('#region-filter') as HTMLSelectElement).value=r;draw();},
     openAirport(code: string) {if(!showAirports){showAirports=true;strip.querySelector<HTMLInputElement>('#show-airports')!.checked=true;draw();}const a=airports[airports[code].canonicalCode];const marker=nearAirports.all().find(m=>m instanceof L.Marker&&m.options.title===`${a.code} · ${a.city}`) as L.Marker|undefined;if(narrowPanel.matches)showPanel(false);leaveOverview();setInstantly(()=>{map.setView([a.coords[1],a.coords[0]],9,{animate:false});marker?.openPopup();});},
     placeMatches: matchesPlace,
-    monthsFor(p: Place) { const t=currentTrip();return p.months.filter(m=>!t||monthMatches(t.from,t.to,m)); },
+    monthsFor(p: Place) { const t=currentTrip();return p.months.filter(m=>!t||monthMatches(t.from,t.to,m,year)); },
     reset() {tripId='';tripSelect.value='';selected='';},
     bounds:()=>routeBounds,
     hasTrip:()=>!!tripId,

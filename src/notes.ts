@@ -1,8 +1,9 @@
+import historyData from './history.json';
 // Posts copied verbatim from the Telegram channel export; the key is the post number in the channel.
 // Public channel name without @: used for the post links, the channel link and the live avatar.
 export const channelName: string = 'where_is_danechka';
 export const channelUrl = channelName && `https://t.me/${channelName}`;
-export interface Note { date: string; text: string; }
+export interface Note { date: string; text: string; summary?: boolean; }
 export const notes: Record<number, Note> = {
   35: { date: '2022-11-30', text: "🇷🇸  Что глянуть в Белграде можно посмотреть тут\n\nА если вы как админ обожаете братушек с балканов и Белграда вам мало, то можно отправиться на автобусную станцию или аэропорт и отправиться в Ниш\n\nА что же делать в Нише? Посмотреть на башню из черепов, величайший памятник Сербии и истории освобождения балканов от турецкого ига" },
   40: { date: '2022-11-30', text: "🚌 Из Белграда и объятий сербов можно телепортироваться в Софию при помощи автобуса\n\nДля этого путешествия вам понадобится виза Болгарии, Хорватии, Кипра или Шенгенской зоны\n\n🇧🇬  Что делать в Софии? Наслаждаться упоротой схемой метро, прогулками по бульвару Витоша с шикарным видом на одноименную гору (там есть один ресторанчик, админ выражает ему свое почтение), и центру Софии, а затем можно отправиться в Скопье 🇲🇰 или древние города Болгарии" },
@@ -71,3 +72,7 @@ export const countryNotes: Record<string, number[]> = {
   '499': [730],
   '710': [775],
 };
+
+// New archive material uses concise summaries with direct links to the original posts.
+Object.assign(notes,historyData.posts);
+for(const [id,postIds] of Object.entries(historyData.placePosts)) placeNotes[id]=[...new Set([...(placeNotes[id]||[]),...postIds])];
