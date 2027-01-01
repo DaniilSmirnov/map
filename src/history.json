@@ -2520,6 +2520,473 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "confirmed",
       "detail": "21–22 июня 2021: крепость Корела на фото, поездка подтверждена владельцем."
+    },
+    {
+      "id": "stephansdom",
+      "name": "Собор Святого Стефана, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.37313,
+        48.20849
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 и 7 ноября 2022: площадь вечером, на следующий день сам собор и вид с башни."
+    },
+    {
+      "id": "hundertwasserhaus",
+      "name": "Дом Хундертвассера, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.39387,
+        48.2074
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: цветной фасад, аркады и фонтан у входа."
+    },
+    {
+      "id": "st-othmar",
+      "name": "Церковь Святого Отмара, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.39089,
+        48.20964
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: кирпичная церковь в Weißgerberviertel, рядом с домом Хундертвассера."
+    },
+    {
+      "id": "borromaeus-brunnen",
+      "name": "Фонтан Карла Борромея, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.38891,
+        48.20138
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: фонтан с обелиском."
+    },
+    {
+      "id": "suennhof",
+      "name": "Пассаж Зюннхоф, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.38825,
+        48.20361
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: пассаж с разноцветными зонтами."
+    },
+    {
+      "id": "hochstrahlbrunnen",
+      "name": "Фонтан Хохштральбруннен и памятник советским воинам, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.37609,
+        48.19838
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: фонтан, за ним колонна памятника на Шварценбергплац."
+    },
+    {
+      "id": "karlskirche",
+      "name": "Карлскирхе, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.37189,
+        48.19828
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: купол, колонны с рельефами и статуи у входа."
+    },
+    {
+      "id": "staatsoper",
+      "name": "Венская опера",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.36919,
+        48.20329
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: здание оперы с Рингштрассе."
+    },
+    {
+      "id": "maria-theresien-platz",
+      "name": "Площадь Марии Терезии, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.36077,
+        48.20451
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: музеи-близнецы и памятник Марии Терезии."
+    },
+    {
+      "id": "hofburg",
+      "name": "Хофбург и Хельденплац, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.36401,
+        48.20609
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: Новый замок и площадь Героев."
+    },
+    {
+      "id": "austria-parliament",
+      "name": "Парламент Австрии, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.35847,
+        48.20809
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: статуя Афины Паллады перед зданием."
+    },
+    {
+      "id": "vienna-rathaus",
+      "name": "Венская ратуша",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.35657,
+        48.21083
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: башни ратуши из парка и с соседних улиц."
+    },
+    {
+      "id": "votivkirche",
+      "name": "Вотивкирхе, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.35914,
+        48.21542
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: прогулка вокруг церкви."
+    },
+    {
+      "id": "freyung",
+      "name": "Площадь Фрайунг, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.36555,
+        48.21174
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: фонтан «Австрия» на площади."
+    },
+    {
+      "id": "fenster-cafe",
+      "name": "Fenster Café, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.37709,
+        48.21098
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: кофейня с окном на улицу, вывеска с адресом на Fleischmarkt."
+    },
+    {
+      "id": "pestsaeule",
+      "name": "Чумная колонна на Грабене, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.36979,
+        48.20872
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: колонна на улице Грабен."
+    },
+    {
+      "id": "ankeruhr",
+      "name": "Часы Анкерур, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.37368,
+        48.21076
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: часы с фигурами на площади Хоэр-Маркт."
+    },
+    {
+      "id": "donauturm",
+      "name": "Дунайская башня, Вена",
+      "country": "Австрия",
+      "iso": "040",
+      "region": "Европа",
+      "coords": [
+        16.41005,
+        48.24025
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2022: башня в сумерках и вечерний город с её высоты."
+    },
+    {
+      "id": "passeig-de-gracia",
+      "name": "Пасео-де-Грасия, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.16771,
+        41.38969
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2022: дом Рокамора и здание «Ла Унион и эль Феникс»."
+    },
+    {
+      "id": "la-ribera",
+      "name": "Ла-Рибера, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.18287,
+        41.38484
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2022: старые улицы и арка. Район по геометке снимков."
+    },
+    {
+      "id": "casa-batllo",
+      "name": "Дом Бальо, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.1647,
+        41.39154
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2022 фасад, на следующий день комнаты, лестница и крыша."
+    },
+    {
+      "id": "la-pedrera",
+      "name": "Каса-Мила, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.16176,
+        41.3954
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 ноября 2022: фасад дома Гауди."
+    },
+    {
+      "id": "casa-vicens",
+      "name": "Дом Висенс, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.15063,
+        41.40351
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 ноября 2022: фасад и интерьеры первого большого дома Гауди."
+    },
+    {
+      "id": "sant-francesc-de-sales",
+      "name": "Церковь Сан-Франсеск-де-Салес, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.1718,
+        41.39846
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 ноября 2022: кирпичная неоготическая церковь."
+    },
+    {
+      "id": "sagrada-familia",
+      "name": "Саграда-Фамилия, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.17443,
+        41.4035
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 ноября 2022: фасад Страстей. Была и в серии 17–20 августа 2022, точный день тогда не установлен."
+    },
+    {
+      "id": "park-guell",
+      "name": "Парк Гуэль, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.15246,
+        41.41423
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 ноября 2022: дом-музей Гауди, парковые дорожки и вид на город."
+    },
+    {
+      "id": "mnac",
+      "name": "Национальный музей искусства Каталонии, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.15346,
+        41.3686
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 ноября 2022: дворец на Монжуике и вид от него на город."
+    },
+    {
+      "id": "andorra-la-vella",
+      "name": "Андорра-ла-Велья",
+      "country": "Андорра",
+      "iso": "020",
+      "region": "Европа",
+      "coords": [
+        1.52109,
+        42.50779
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "3041563",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 ноября 2022: прогулка по центру после терм Caldea."
+    },
+    {
+      "id": "noblesse-du-temps",
+      "name": "«Благородство времени» Дали, Андорра-ла-Велья",
+      "country": "Андорра",
+      "iso": "020",
+      "region": "Европа",
+      "coords": [
+        1.52949,
+        42.50876
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 ноября 2022: скульптура Сальвадора Дали с часами."
+    },
+    {
+      "id": "palma",
+      "name": "Пальма, Майорка",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.65024,
+        39.56939
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "2512989",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 ноября 2022: старый город и набережная между двумя рейсами одного дня."
+    },
+    {
+      "id": "palma-cathedral",
+      "name": "Кафедральный собор, Пальма",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.64817,
+        39.56747
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 ноября 2022: собор с набережной и из старого города."
     }
   ],
   "visits": [
@@ -3651,17 +4118,19 @@
     },
     {
       "place": "vienna",
-      "from": "2022-11-07",
-      "source": "Геометка в приложении Фото",
+      "from": "2022-11-06",
+      "source": "Узнано на фото + геометка в приложении Фото + Flighty",
       "precision": "day",
-      "note": "Weißgerberviertel, серия 11:15–11:20."
+      "note": "Вечер у собора 6 ноября и прогулка по всему центру 7 ноября.",
+      "to": "2022-11-07"
     },
     {
       "place": "barcelona",
       "from": "2022-11-08",
-      "source": "Геометка в приложении Фото",
+      "source": "Узнано на фото + геометка в приложении Фото",
       "precision": "day",
-      "note": "Eixample и La Ribera, серия 12:25–13:46."
+      "note": "Эшампле и Ла-Рибера 8 ноября, дома Гауди и парк Гуэль 9 ноября.",
+      "to": "2022-11-09"
     },
     {
       "place": "spb",
@@ -4663,6 +5132,252 @@
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
       "note": "Личный кадр в Monster Building после Макао, затем городские парки и пик Виктория."
+    },
+    {
+      "place": "stephansdom",
+      "from": "2022-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер на площади у собора."
+    },
+    {
+      "place": "stephansdom",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Внутри собора и на смотровой площадке башни."
+    },
+    {
+      "place": "hundertwasserhaus",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад, аркады и фонтан."
+    },
+    {
+      "place": "st-othmar",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная неоготическая церковь рядом с домом Хундертвассера."
+    },
+    {
+      "place": "borromaeus-brunnen",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан с обелиском и скульптурами."
+    },
+    {
+      "place": "suennhof",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пассаж с зонтами над улицей."
+    },
+    {
+      "place": "hochstrahlbrunnen",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан и колонна памятника на Шварценбергплац."
+    },
+    {
+      "place": "karlskirche",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол, колонны с рельефами, статуи."
+    },
+    {
+      "place": "staatsoper",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание оперы с Рингштрассе."
+    },
+    {
+      "place": "maria-theresien-platz",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здания музеев и памятник. Посещение музеев не установлено."
+    },
+    {
+      "place": "hofburg",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Новый замок и площадь Героев."
+    },
+    {
+      "place": "austria-parliament",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Афина Паллада перед зданием."
+    },
+    {
+      "place": "vienna-rathaus",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башни ратуши из парка и с соседних улиц."
+    },
+    {
+      "place": "votivkirche",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка вокруг церкви."
+    },
+    {
+      "place": "freyung",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан «Австрия»."
+    },
+    {
+      "place": "fenster-cafe",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска кофейни с адресом."
+    },
+    {
+      "place": "pestsaeule",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна на улице Грабен."
+    },
+    {
+      "place": "ankeruhr",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часы с фигурами на площади Хоэр-Маркт."
+    },
+    {
+      "place": "donauturm",
+      "from": "2022-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня в сумерках и вид на вечерний город сверху."
+    },
+    {
+      "place": "passeig-de-gracia",
+      "from": "2022-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дом Рокамора и здание «Ла Унион и эль Феникс»."
+    },
+    {
+      "place": "la-ribera",
+      "from": "2022-11-08",
+      "source": "Геометка в приложении Фото",
+      "precision": "day",
+      "note": "Старые улицы и арка."
+    },
+    {
+      "place": "casa-batllo",
+      "from": "2022-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад."
+    },
+    {
+      "place": "casa-batllo",
+      "from": "2022-11-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Комнаты, лестница и крыша."
+    },
+    {
+      "place": "la-pedrera",
+      "from": "2022-11-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад. Посещение внутри не установлено."
+    },
+    {
+      "place": "casa-vicens",
+      "from": "2022-11-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад и интерьеры."
+    },
+    {
+      "place": "sant-francesc-de-sales",
+      "from": "2022-11-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная церковь по дороге к Саграда-Фамилии."
+    },
+    {
+      "place": "sagrada-familia",
+      "from": "2022-08-17",
+      "to": "2022-08-20",
+      "source": "Узнано на фото",
+      "precision": "window",
+      "note": "Саграда-Фамилия в серии из Барселоны, точный день не установлен."
+    },
+    {
+      "place": "sagrada-familia",
+      "from": "2022-11-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад Страстей."
+    },
+    {
+      "place": "park-guell",
+      "from": "2022-11-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дом-музей Гауди снаружи, парк и вид на город."
+    },
+    {
+      "place": "mnac",
+      "from": "2022-11-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец на Монжуике и вид на город. Посещение музея не установлено."
+    },
+    {
+      "place": "andorra-la-vella",
+      "from": "2022-11-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по центру после терм."
+    },
+    {
+      "place": "noblesse-du-temps",
+      "from": "2022-11-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптура Сальвадора Дали с часами."
+    },
+    {
+      "place": "palma",
+      "from": "2022-11-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старый город и набережная; прилёт и вылет в тот же день."
+    },
+    {
+      "place": "palma-cathedral",
+      "from": "2022-11-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с набережной и из старого города."
+    },
+    {
+      "place": "barcelona",
+      "from": "2022-11-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Монжуик."
     }
   ],
   "legs": [
@@ -4884,25 +5599,23 @@
     },
     {
       "id": "andorra-1",
-      "to": "escaldes",
-      "date": "2022-11-08",
+      "to": "andorra-la-vella",
+      "date": "2022-11-10",
       "source": "photo",
-      "mode": "Способ переезда не установлен",
+      "mode": "Автобус",
       "precision": "day",
-      "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "barcelona",
-      "endDate": "2022-11-10"
+      "note": "Билет ALSA: отправление в 07:00, прибытие в 10:15. Линия схематична.",
+      "from": "barcelona"
     },
     {
       "id": "andorra-2",
-      "to": "airport:BCN",
+      "to": "barcelona",
       "date": "2022-11-10",
       "source": "photo",
-      "mode": "Способ переезда не установлен",
-      "precision": "window",
-      "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "escaldes",
-      "endDate": "2022-11-11"
+      "mode": "Автобус",
+      "precision": "day",
+      "note": "Билет ALSA: отправление в 19:15, прибытие в 22:30. Линия схематична.",
+      "from": "andorra-la-vella"
     },
     {
       "id": "fr-photo-1",
@@ -5337,7 +6050,8 @@
       "to": "2022-08-20",
       "places": [
         "barcelona",
-        "montserrat"
+        "montserrat",
+        "sagrada-familia"
       ]
     },
     {
@@ -5545,13 +6259,45 @@
     },
     {
       "id": "archive-andorra",
-      "name": "Барселона и Андорра",
-      "to": "2022-11-11",
+      "name": "Вена, Барселона, Андорра и Пальма",
+      "to": "2022-11-12",
       "places": [
+        "vienna",
+        "stephansdom",
+        "hundertwasserhaus",
+        "st-othmar",
+        "borromaeus-brunnen",
+        "suennhof",
+        "hochstrahlbrunnen",
+        "karlskirche",
+        "staatsoper",
+        "maria-theresien-platz",
+        "hofburg",
+        "austria-parliament",
+        "vienna-rathaus",
+        "votivkirche",
+        "freyung",
+        "fenster-cafe",
+        "pestsaeule",
+        "ankeruhr",
+        "donauturm",
         "barcelona",
-        "escaldes"
+        "passeig-de-gracia",
+        "la-ribera",
+        "casa-batllo",
+        "la-pedrera",
+        "casa-vicens",
+        "sant-francesc-de-sales",
+        "sagrada-familia",
+        "park-guell",
+        "escaldes",
+        "andorra-la-vella",
+        "noblesse-du-temps",
+        "palma",
+        "palma-cathedral",
+        "mnac"
       ],
-      "from": "2022-11-08"
+      "from": "2022-11-06"
     },
     {
       "id": "archive-riviera",
