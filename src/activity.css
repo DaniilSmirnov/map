@@ -1,0 +1,42 @@
+.activity { --level-1: #f2907f; --level-2: #e0442c; --level-3: #ab2b17; --level-4: #6b1608; --cell-gap: 3px; position: relative; margin: 0 0 36px; }
+:root[data-theme="dark"] .activity { --level-1: #8a3728; --level-2: #c84d36; --level-3: #ff7a61; --level-4: #ffc2b5; }
+.activity h2 { font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+.activity-halves { display: flex; gap: var(--cell-gap); margin-top: 14px; touch-action: manipulation; }
+/* 53 weeks side by side; the halves are sized so that every cell is equal. */
+.activity-half { display: grid; gap: var(--cell-gap); grid-template-rows: 16px; min-width: 0; }
+.activity-half:first-child { flex: 26 1 24px; grid-template-columns: 21px repeat(26, minmax(0, 1fr)); }
+.activity-half:last-child { flex: 27 1 0; grid-template-columns: repeat(27, minmax(0, 1fr)); }
+.activity-month, .activity-weekday { color: var(--muted); font-size: 11px; line-height: 1; white-space: nowrap; }
+.activity-weekday { align-self: center; height: 0; line-height: 0; }
+.activity-half:last-child .activity-weekday { display: none; }
+.activity-day, .activity-key { display: block; aspect-ratio: 1; border-radius: 3px; background: var(--line); }
+.activity-day[data-level="1"], .activity-key[data-level="1"] { background: var(--level-1); }
+.activity-day[data-level="2"], .activity-key[data-level="2"] { background: var(--level-2); }
+.activity-day[data-level="3"], .activity-key[data-level="3"] { background: var(--level-3); }
+.activity-day[data-level="4"], .activity-key[data-level="4"] { background: var(--level-4); }
+button.activity-day:hover, .activity-day[aria-pressed="true"] { outline: 2px solid var(--text); outline-offset: 1px; }
+button.activity-day:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.activity-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 20px; margin-top: 10px; color: var(--muted); font-size: 13px; }
+.activity-undated { min-height: 40px; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.activity-undated:hover, .activity-undated[aria-pressed="true"] { color: var(--accent-text); }
+.activity-legend { display: flex; align-items: center; gap: 3px; }
+.activity-key { width: 12px; }
+.activity-legend span:first-child { margin-right: 5px; }
+.activity-legend span:last-child { margin-left: 5px; }
+.activity-details { margin-top: 8px; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.activity-details h3 { margin: 0 0 4px; font-size: 15px; font-weight: 600; }
+.activity-details ul { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.activity-details button { min-height: 40px; text-align: left; font-size: 15px; }
+.activity-details button:hover { color: var(--accent-text); }
+.activity-details button span { color: var(--muted); }
+.activity-tip { position: absolute; z-index: 1; pointer-events: none; max-width: 280px; padding: 7px 11px; border-radius: 8px; background: var(--text); color: var(--bg); font-size: 13px; line-height: 1.35; }
+.activity-tip strong { display: block; font-weight: 600; }
+
+/* A phone shows the year as two half-years, one under the other, instead of a sideways scroll. */
+@media (max-width: 720px) {
+  .activity { --cell-gap: 2px; margin-bottom: 28px; }
+  .activity-halves { display: grid; gap: 14px; }
+  .activity-half:first-child, .activity-half:last-child { grid-template-columns: 20px repeat(27, minmax(0, 1fr)); }
+  .activity-half:last-child .activity-weekday { display: block; }
+  .activity-day { border-radius: 2px; }
+}

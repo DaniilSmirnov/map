@@ -1,7 +1,7 @@
 import airportData from './airports.json';
 import flightData from './flights.json';
 import coverageData from './source-coverage.json';
-import { places, type Region } from './data';
+import { places, knownDays, type Place, type Region } from './data';
 
 export type Coordinates = [number, number]; // longitude, latitude
 export interface Airport { code: string; canonicalCode: string; countryIso: string; name: string; city: string; country: string; region: Region; coords: Coordinates; transferOnly: boolean }
@@ -88,6 +88,16 @@ export const stopDates: Record<string, StopDate[]> = {
   capepoint: [{from:'2026-12-22',label:'22 декабря · по геометкам фото',source:'Фото; отдельной точки мыса в истории нет'}],
   muizenberg: [{from:'2026-12-22',label:'22 декабря · точка истории у Мёйзенберга',source:'История + узнаваемые фото'}],
 };
+/** These have a stop date for the route, but the source does not say on which day the place itself was seen. */
+const dayUnknown=new Set(['paphos','karaganda']);
+/** First day of the first confirmed visit, or null when only the month is known. */
+export function firstVisitDay(place: Place): string|null {
+  if(dayUnknown.has(place.id)) return null;
+  const stop=(stopDates[place.id]||[]).find(d=>!d.uncertain);
+  if(stop) return stop.from;
+  const day=knownDays[place.id]?.[0];
+  return day?`2026-${String(day[0]).padStart(2,'0')}-${String(day[1]).padStart(2,'0')}`:null;
+}
 
 export interface GroundLeg { id: string; from: string; to: string; date: string; endDate?: string; source: 'history' | 'photo'; mode: string; note: string }
 const leg = (id: string, from: string, to: string, date: string, source: GroundLeg['source'], mode: string, note: string, endDate?: string): GroundLeg => ({id,from,to,date,endDate,source,mode,note});

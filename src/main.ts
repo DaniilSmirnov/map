@@ -8,6 +8,7 @@ import { stopDates, availableYears, flights, airportSummary, shortDate } from '.
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 import { photos } from './photos';
 import { NearView } from './near';
+import { activityCalendar } from './activity';
 
 interface Country { name: string; iso: string; places: Place[]; months: number[]; }
 
@@ -479,6 +480,12 @@ for (const country of countries) {
   toggleCountry(country.iso, false);
 }
 
+const activity = activityCalendar(places.filter(p => p.id !== 'grodno'), place => {
+  showTab('map');
+  openCard(place);
+});
+document.querySelector('#places-caption')!.before(activity);
+
 function toggleCountry(iso: string, open: boolean) {
   const { button, panel } = items.get(iso)!;
   button.setAttribute('aria-expanded', String(open));
@@ -546,6 +553,7 @@ function renderAirportIndex() {
   const showPlaces=!activeYear||activeYear===2026;
   document.querySelector<HTMLElement>('#countries')!.hidden=!showPlaces;
   document.querySelector<HTMLElement>('#places-caption')!.hidden=!showPlaces;
+  activity.hidden=!showPlaces;
   document.querySelector('#places-caption')!.textContent=`Места по фото и хронологии · 2026 · ${countries.length} стран · ${places.filter(p=>p.id!=='grodno').length} мест`;
   document.querySelector<HTMLSelectElement>('#list-year-filter')!.value=String(activeYear);
   const index=document.querySelector<HTMLElement>('#airport-index')!;

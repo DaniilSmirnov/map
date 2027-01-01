@@ -10,7 +10,7 @@ function load(file) {
   const fallback=m.require.bind(m);m.require=id=>id.startsWith('.')&&fs.existsSync(path.resolve(path.dirname(file),id)+'.ts')?load(path.resolve(path.dirname(file),id)+'.ts'):fallback(id);
   m._compile(ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,esModuleInterop:true,resolveJsonModule:true}}).outputText,file);return m.exports;
 }
-const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates,airportSummary,flightYearMatches,placeYearMatches,flightGaps,sourceCoverage,flightDestination,flightArrivalDate}=load('src/journey.ts');
+const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates,airportSummary,flightYearMatches,placeYearMatches,flightGaps,sourceCoverage,flightDestination,flightArrivalDate,firstVisitDay}=load('src/journey.ts');
 const {places}=load('src/data.ts');
 assert.equal(flights.length,264);assert.equal(Object.keys(airports).length,100);
 assert.equal(flights.filter(f=>!f.canceled).length,263);assert.equal(flights.filter(f=>f.canceled).length,1);
@@ -20,6 +20,8 @@ assert.equal(airportSummary(2020).length,0);
 assert.equal(sourceCoverage.sources.timeline.from,"2026-10-03");assert.equal(sourceCoverage.sources.timeline.to,"2026-12-31");
 assert.equal(new Set(flights.map(f=>f.id)).size,264);
 assert.equal(new Set(places.map(p=>p.id)).size,places.length);
+for(const p of places) {const day=firstVisitDay(p);if(day) {assert.match(day,/^2026-\d\d-\d\d$/);assert.equal(Number(day.slice(5,7)),p.months[0],`${p.id}: first day is outside its first month`);}}
+assert.equal(firstVisitDay(places.find(p=>p.id==='hue')),null);assert.equal(firstVisitDay(places.find(p=>p.id==='tashkent')),'2026-07-11');
 const allowed=['id','date','from','to','flight','canceled','scheduledDeparture','scheduledArrival'].sort();
 for(const f of flights) {
   assert.deepEqual(Object.keys(f).sort(),f.divertedTo?[...allowed,'divertedTo'].sort():allowed,'Unexpected field in public flight data');
