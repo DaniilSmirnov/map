@@ -64,7 +64,7 @@ assert(stopDates.grodno.every(d=>d.uncertain));
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,98);assert.equal(history.visits.length,147);
+assert.equal(history.places.length,99);assert.equal(history.visits.length,149);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -113,3 +113,9 @@ assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('us-niagara-')).map(l=>[l.
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('hk-mo-')).map(l=>[l.from,l.to]),[['hongkong','macau'],['macau','hongkong']]);
 assert(!groundLegs.some(l=>l.from==='nyc'&&l.to==='buffalo'),'Flighty flight must not become an invented ground connection');
 assert.equal(history.posts['214'].date,'2024-04-04');
+
+// Before 2022: old visits stay in their own year and do not leak into 2026.
+const kazan=places.find(p=>p.id==='kazan'),sofia=places.find(p=>p.id==='sofia');
+assert.equal(firstVisitDay(kazan,2020),'2020-07-19');assert.deepEqual(kazan.years,[2020]);assert(!placeMonthMatches(kazan,7,2026));
+assert.equal(firstVisitDay(sofia,2021),'2021-07-15');assert.equal(firstVisitDay(sofia,2026),'2026-01-03');assert(!placeMonthMatches(sofia,7,2026));
+assert(!places.some(p=>p.id==='pskov'),'The Pskov-like fortress photo is geotagged in St Petersburg and stays out until the owner confirms it');
