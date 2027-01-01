@@ -1,7 +1,7 @@
 import historyData from './history.json';
 export type Region = 'Европа' | 'Азия' | 'Америка' | 'Африка' | 'Океания';
 export type Evidence = 'gps' | 'visual' | 'confirmed' | 'history' | 'telegram';
-export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'landmark' | 'approximate'; months: number[]; baseMonths?: number[]; years?: number[]; evidence: Evidence; detail: string; }
+export interface Place { id: string; name: string; country: string; iso: string; region: Region; coords: [number, number]; coordinateAccuracy?: 'exact' | 'landmark' | 'approximate'; coordinateSource?: string; months: number[]; baseMonths?: number[]; years?: number[]; evidence: Evidence; detail: string; }
 export const months = ['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
 export const monthsGenitive = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 export const shortMonths = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
