@@ -9519,6 +9519,741 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "7 ноября 2026. Светлая церковь с мозаикой апостола Луки над входом."
+    },
+    {
+      "id": "drina-house",
+      "name": "Домик на Дрине, Баина-Башта",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        19.56661,
+        43.98433
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 июня 2025. Домик на скале посреди реки."
+    },
+    {
+      "id": "banjska-stena",
+      "name": "Смотровая Баньска-Стена, Тара",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        19.40108,
+        43.95215
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 июня 2025. Вид на каньон Дрины и озеро Перучац."
+    },
+    {
+      "id": "mokra-gora",
+      "name": "Мокра-Гора · станция Шарганской восьмёрки",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        19.50805,
+        43.79266
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 и 8 июня 2025. Вокзал узкоколейки и деревня вечером."
+    },
+    {
+      "id": "sargan-vitasi",
+      "name": "Станция Шарган-Витаси",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        19.54233,
+        43.82998
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Верхняя станция Шарганской восьмёрки."
+    },
+    {
+      "id": "jatare",
+      "name": "Станция Ятаре, Шарганская восьмёрка",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        19.51812,
+        43.80275
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Остановка поезда и смотровая Горне-Ятаре."
+    },
+    {
+      "id": "golubici",
+      "name": "Станция Голубичи, Шарганская восьмёрка",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        19.52112,
+        43.79724
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Старое здание станции."
+    },
+    {
+      "id": "avala-tower",
+      "name": "Авальская башня, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.51441,
+        44.6962
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Башня и вид с неё на Авалу и Белград."
+    },
+    {
+      "id": "belgrade-general-staff",
+      "name": "Генеральный штаб, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.46024,
+        44.80571
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Разрушенное здание Генштаба. Точка поставлена на перекрёстке улиц Кнеза Милоша и Неманьина."
+    },
+    {
+      "id": "belgrade-skc",
+      "name": "Студенческий культурный центр, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.46416,
+        44.80614
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Здание с круглой башней на улице Краля Милана."
+    },
+    {
+      "id": "belgrade-green-tiles",
+      "name": "Дом с зелёной плиткой, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.45551,
+        44.82018
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Фасад с зелёной плиткой на улице Краля Петра. Точка поставлена на перекрёстке с улицей Узун-Миркова."
+    },
+    {
+      "id": "kalemegdan",
+      "name": "Белградская крепость, Калемегдан",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.44976,
+        44.8235
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Сахат-кула, стены и вид на слияние рек."
+    },
+    {
+      "id": "belgrade-military-museum",
+      "name": "Военный музей, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.44981,
+        44.82192
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2025. Танки и пушки под открытым небом у стен крепости."
+    },
+    {
+      "id": "dolphin-tavern",
+      "name": "Паб Dolphin Tavern, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.11769,
+        51.51997
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июня 2025. Вывеска паба в Холборне."
+    },
+    {
+      "id": "st-peters-italian",
+      "name": "Итальянская церковь Святого Петра, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.10905,
+        51.52229
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июня 2025. Фасад с аркадой на Кларкенуэлл-роуд."
+    },
+    {
+      "id": "staple-inn",
+      "name": "Стейпл-Инн, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.11117,
+        51.51747
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июня 2025. Фахверковые дома и памятник Королевским фузилёрам."
+    },
+    {
+      "id": "hatton-garden",
+      "name": "Хаттон-Гарден, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.10837,
+        51.52005
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июня 2025. Дом с табличкой в честь Хайрема Максима. Точка обозначает улицу."
+    },
+    {
+      "id": "inverness-steeple",
+      "name": "Башня Таун-Стипл, Инвернесс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.22519,
+        57.47759
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 и 11 июня 2025. Часовая башня на Хай-стрит."
+    },
+    {
+      "id": "inverness-st-mary",
+      "name": "Церковь Святой Марии, Инвернесс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.2301,
+        57.47795
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 июня 2025. Церковь на берегу реки Несс."
+    },
+    {
+      "id": "urquhart-castle",
+      "name": "Замок Аркарт, Лох-Несс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.44268,
+        57.32448
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 июня 2025. Руины замка, башня и озеро Лох-Несс."
+    },
+    {
+      "id": "drumnadrochit",
+      "name": "Драмнадрохит · центр Лох-Несс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.47787,
+        57.33737
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 июня 2025. Деревня у озера и здание Loch Ness Centre."
+    },
+    {
+      "id": "inverness-castle",
+      "name": "Замок Инвернесс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.22564,
+        57.47643
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 июня 2025. Замок над рекой Несс."
+    },
+    {
+      "id": "ness-islands",
+      "name": "Острова Несс, Инвернесс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.23106,
+        57.46338
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 июня 2025. Белый висячий мост и река."
+    },
+    {
+      "id": "old-man-of-storr",
+      "name": "Олд-Мэн-оф-Сторр, остров Скай",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -6.1568,
+        57.50018
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июня 2025. Скала Старик Сторр. Точка поставлена на смотровой у дороги, не на вершине."
+    },
+    {
+      "id": "lealt-falls",
+      "name": "Водопад Лилт, остров Скай",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -6.15309,
+        57.56664
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июня 2025. Ущелье, водопад и развалины у моря. Точка поставлена у стоянки."
+    },
+    {
+      "id": "kilt-rock",
+      "name": "Килт-Рок и водопад Милт, остров Скай",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -6.17202,
+        57.61087
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июня 2025. Водопад, который падает со скалы в море."
+    },
+    {
+      "id": "inverness-cathedral",
+      "name": "Собор Святого Андрея, Инвернесс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.22911,
+        57.47455
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июня 2025. Собор на набережной и расписное сердце с Несси."
+    },
+    {
+      "id": "inverness-victorian-market",
+      "name": "Викторианский рынок, Инвернесс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.22551,
+        57.47906
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июня 2025. Каменный вход с тремя арками."
+    },
+    {
+      "id": "falcon-square",
+      "name": "Фалкон-сквер, Инвернесс",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -4.22328,
+        57.47896
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 июня 2025. Колонна с единорогом и соколами."
+    },
+    {
+      "id": "islington-tunnel",
+      "name": "Айлингтонский тоннель, Риджентс-канал, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.11546,
+        51.53494
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 июня 2025. Вход в тоннель канала и лодки."
+    },
+    {
+      "id": "london-chinatown",
+      "name": "Чайна-таун, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13182,
+        51.51099
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 и 13 июня 2025. Улица с красными фонариками."
+    },
+    {
+      "id": "crimean-war-memorial",
+      "name": "Памятник Крымской войне, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13324,
+        51.50787
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 июня 2025. Памятник на площади Ватерлоо-плейс."
+    },
+    {
+      "id": "st-james-palace",
+      "name": "Сент-Джеймсский дворец, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13775,
+        51.50453
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 июня 2025. Ворота дворца и мемориал королевы Александры рядом."
+    },
+    {
+      "id": "buckingham-palace",
+      "name": "Букингемский дворец, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.14059,
+        51.50184
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 июня 2025. Дворец, улица Мэлл и мемориал Виктории. Точка поставлена у мемориала."
+    },
+    {
+      "id": "st-james-park",
+      "name": "Сент-Джеймсский парк, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13382,
+        51.50246
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 июня 2025. Озеро в парке."
+    },
+    {
+      "id": "parliament-square",
+      "name": "Парламентская площадь, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12683,
+        51.50061
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 июня 2025. Церковь Святой Маргариты и флаги на площади."
+    },
+    {
+      "id": "covid-memorial-wall",
+      "name": "Стена памяти жертв COVID-19, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12026,
+        51.49913
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 июня 2025. Стена с красными сердцами и вид на парламент через Темзу. Точка обозначает набережную."
+    },
+    {
+      "id": "ali-pasha-mosque",
+      "name": "Мечеть Али-паши, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.41275,
+        43.85796
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Мечеть и двор."
+    },
+    {
+      "id": "sarajevo-children-memorial",
+      "name": "Памятник погибшим детям, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.41642,
+        43.86006
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Цилиндры с именами детей, погибших в осаду. Точка обозначает Велики-парк."
+    },
+    {
+      "id": "sarajevo-st-joseph",
+      "name": "Церковь Святого Иосифа, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.40698,
+        43.85647
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Каменная церковь с башней."
+    },
+    {
+      "id": "sarajevo-railway-station",
+      "name": "Железнодорожный вокзал, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.40012,
+        43.85955
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Зал вокзала с волнистым потолком."
+    },
+    {
+      "id": "sarajevo-law-faculty",
+      "name": "Ректорат и юридический факультет, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.41883,
+        43.85704
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Здание университета на набережной Миляцки."
+    },
+    {
+      "id": "sarajevo-national-theatre",
+      "name": "Национальный театр, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.42073,
+        43.85687
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Фасад театра."
+    },
+    {
+      "id": "latin-bridge",
+      "name": "Латинский мост, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.42887,
+        43.85778
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Мост через Миляцку."
+    },
+    {
+      "id": "sarajevo-1878-museum",
+      "name": "Место убийства Франца Фердинанда, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.42899,
+        43.85798
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Табличка на стене музея «Сараево 1878–1918»."
+    },
+    {
+      "id": "bascarsija",
+      "name": "Башчаршия и фонтан Себиль, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.43131,
+        43.85971
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Деревянный фонтан и лавки старого рынка."
+    },
+    {
+      "id": "kazandziluk",
+      "name": "Улица медников Казанджилук, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.43171,
+        43.85915
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Лавки с медной посудой."
+    },
+    {
+      "id": "sacred-heart-sarajevo",
+      "name": "Собор Святейшего Сердца Иисуса, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.42537,
+        43.85943
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Собор и площадь перед ним."
+    },
+    {
+      "id": "sarajevo-fine-arts",
+      "name": "Академия изящных искусств, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.41781,
+        43.856
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Бывшая евангелическая церковь у реки."
+    },
+    {
+      "id": "sarajevo-parliament",
+      "name": "Парламент Боснии и Герцеговины, Сараево",
+      "country": "Босния и Герцеговина",
+      "iso": "070",
+      "region": "Европа",
+      "coords": [
+        18.40571,
+        43.85454
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 июня 2025. Башня парламента и флаги."
     }
   ],
   "visits": [
@@ -11123,14 +11858,16 @@
       "from": "2025-06-07",
       "source": "Геометка в приложении Фото",
       "precision": "day",
-      "note": "Геометка Rastište, 17:00–17:05."
+      "note": "Геометка Rastište, 17:00–17:05.",
+      "order": "15:57"
     },
     {
       "place": "zaovine",
       "from": "2025-06-07",
       "source": "Геометка в приложении Фото",
       "precision": "day",
-      "note": "Геометка Zaovine, 17:55–17:57."
+      "note": "Геометка Zaovine, 17:55–17:57.",
+      "order": "16:55"
     },
     {
       "place": "dornie",
@@ -11140,7 +11877,8 @@
       "note": "Геометка Dornie, 13:09–13:23; тур описан в посте №396.",
       "postIds": [
         396
-      ]
+      ],
+      "order": "10:27"
     },
     {
       "place": "portree",
@@ -11150,7 +11888,8 @@
       "note": "Геометка Portree, 15:57–15:58.",
       "postIds": [
         396
-      ]
+      ],
+      "order": "13:31"
     },
     {
       "place": "inverness",
@@ -11160,7 +11899,8 @@
       "note": "City Centre, 11:19.",
       "postIds": [
         396
-      ]
+      ],
+      "order": "09:15"
     },
     {
       "place": "london",
@@ -11168,7 +11908,8 @@
       "source": "Геометка в приложении Фото",
       "precision": "day",
       "note": "National Gallery, Westminster, St James’s Park, South Bank.",
-      "to": "2025-06-13"
+      "to": "2025-06-13",
+      "order": "15:00"
     },
     {
       "place": "sarajevo",
@@ -11178,7 +11919,8 @@
       "note": "Stari Grad, серия 13:07–14:42; поездка описана позднее в посте №405.",
       "postIds": [
         405
-      ]
+      ],
+      "order": "08:31"
     },
     {
       "place": "spb",
@@ -16133,6 +16875,518 @@
       "precision": "day",
       "note": "Светлая церковь с мозаикой апостола Луки над входом.",
       "order": "14:19"
+    },
+    {
+      "place": "drina-house",
+      "from": "2025-06-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Домик на скале посреди реки.",
+      "order": "13:47"
+    },
+    {
+      "place": "banjska-stena",
+      "from": "2025-06-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на каньон Дрины и озеро Перучац.",
+      "order": "16:05"
+    },
+    {
+      "place": "mokra-gora",
+      "from": "2025-06-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вокзал узкоколейки и деревня вечером.",
+      "order": "20:41"
+    },
+    {
+      "place": "mokra-gora",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вокзал, паровозный перрон и отправление поезда.",
+      "order": "08:36"
+    },
+    {
+      "place": "sargan-vitasi",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Верхняя станция Шарганской восьмёрки.",
+      "order": "11:17"
+    },
+    {
+      "place": "jatare",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Остановка поезда и смотровая Горне-Ятаре.",
+      "order": "11:58"
+    },
+    {
+      "place": "golubici",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старое здание станции.",
+      "order": "12:27"
+    },
+    {
+      "place": "avala-tower",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня и вид с неё на Авалу и Белград.",
+      "order": "16:11"
+    },
+    {
+      "place": "belgrade-general-staff",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Разрушенное здание Генштаба. Точка поставлена на перекрёстке улиц Кнеза Милоша и Неманьина.",
+      "order": "18:12"
+    },
+    {
+      "place": "belgrade-skc",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с круглой башней на улице Краля Милана.",
+      "order": "18:19"
+    },
+    {
+      "place": "belgrade-green-tiles",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с зелёной плиткой на улице Краля Петра. Точка поставлена на перекрёстке с улицей Узун-Миркова.",
+      "order": "20:01"
+    },
+    {
+      "place": "kalemegdan",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сахат-кула, стены и вид на слияние рек.",
+      "order": "20:13"
+    },
+    {
+      "place": "belgrade-military-museum",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Танки и пушки под открытым небом у стен крепости.",
+      "order": "20:11"
+    },
+    {
+      "place": "belgrade-republic-square",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Национальный музей и памятник князю Михаилу.",
+      "order": "20:49"
+    },
+    {
+      "place": "dolphin-tavern",
+      "from": "2025-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска паба в Холборне.",
+      "order": "18:50"
+    },
+    {
+      "place": "st-peters-italian",
+      "from": "2025-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с аркадой на Кларкенуэлл-роуд.",
+      "order": "18:57"
+    },
+    {
+      "place": "staple-inn",
+      "from": "2025-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фахверковые дома и памятник Королевским фузилёрам.",
+      "order": "19:10"
+    },
+    {
+      "place": "hatton-garden",
+      "from": "2025-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дом с табличкой в честь Хайрема Максима. Точка обозначает улицу.",
+      "order": "19:17"
+    },
+    {
+      "place": "inverness-steeple",
+      "from": "2025-06-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часовая башня на Хай-стрит.",
+      "order": "12:33"
+    },
+    {
+      "place": "inverness-steeple",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часовая башня вечером.",
+      "order": "21:14"
+    },
+    {
+      "place": "inverness-st-mary",
+      "from": "2025-06-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь на берегу реки Несс.",
+      "order": "13:13"
+    },
+    {
+      "place": "urquhart-castle",
+      "from": "2025-06-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Руины замка, башня и озеро Лох-Несс.",
+      "order": "15:09"
+    },
+    {
+      "place": "drumnadrochit",
+      "from": "2025-06-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Деревня у озера и здание Loch Ness Centre.",
+      "order": "16:28"
+    },
+    {
+      "place": "inverness-castle",
+      "from": "2025-06-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Замок над рекой Несс.",
+      "order": "20:25"
+    },
+    {
+      "place": "ness-islands",
+      "from": "2025-06-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белый висячий мост и река.",
+      "order": "21:40"
+    },
+    {
+      "place": "old-man-of-storr",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скала Старик Сторр. Точка поставлена на смотровой у дороги, не на вершине.",
+      "order": "14:57"
+    },
+    {
+      "place": "lealt-falls",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ущелье, водопад и развалины у моря. Точка поставлена у стоянки.",
+      "order": "15:20"
+    },
+    {
+      "place": "kilt-rock",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад, который падает со скалы в море.",
+      "order": "15:54"
+    },
+    {
+      "place": "inverness-cathedral",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор на набережной и расписное сердце с Несси.",
+      "order": "21:00"
+    },
+    {
+      "place": "inverness-victorian-market",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный вход с тремя арками.",
+      "order": "21:23"
+    },
+    {
+      "place": "falcon-square",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна с единорогом и соколами.",
+      "order": "09:19"
+    },
+    {
+      "place": "islington-tunnel",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход в тоннель канала и лодки.",
+      "order": "15:21"
+    },
+    {
+      "place": "st-pancras",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня и фасад вокзала.",
+      "order": "15:40"
+    },
+    {
+      "place": "london-chinatown",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улица с красными фонариками.",
+      "order": "18:58"
+    },
+    {
+      "place": "london-chinatown",
+      "from": "2025-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота Чайна-тауна.",
+      "order": "15:52"
+    },
+    {
+      "place": "trafalgar-square",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна Нельсона и Национальная галерея.",
+      "order": "19:19"
+    },
+    {
+      "place": "trafalgar-square",
+      "from": "2025-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь перед концертом BMW Classics.",
+      "order": "16:05"
+    },
+    {
+      "place": "crimean-war-memorial",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник на площади Ватерлоо-плейс.",
+      "order": "20:13"
+    },
+    {
+      "place": "st-james-palace",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота дворца и мемориал королевы Александры рядом.",
+      "order": "20:18"
+    },
+    {
+      "place": "buckingham-palace",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец, улица Мэлл и мемориал Виктории. Точка поставлена у мемориала.",
+      "order": "20:31"
+    },
+    {
+      "place": "st-james-park",
+      "from": "2025-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Озеро в парке.",
+      "order": "20:33"
+    },
+    {
+      "place": "parliament-square",
+      "from": "2025-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь Святой Маргариты и флаги на площади.",
+      "order": "17:44"
+    },
+    {
+      "place": "big-ben",
+      "from": "2025-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня Виктории, дворец и Биг-Бен.",
+      "order": "18:31"
+    },
+    {
+      "place": "covid-memorial-wall",
+      "from": "2025-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стена с красными сердцами и вид на парламент через Темзу. Точка обозначает набережную.",
+      "order": "18:48"
+    },
+    {
+      "place": "ali-pasha-mosque",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мечеть и двор.",
+      "order": "09:50"
+    },
+    {
+      "place": "sarajevo-children-memorial",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цилиндры с именами детей, погибших в осаду. Точка обозначает Велики-парк.",
+      "order": "09:53"
+    },
+    {
+      "place": "sarajevo-st-joseph",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная церковь с башней.",
+      "order": "09:41"
+    },
+    {
+      "place": "sarajevo-railway-station",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Зал вокзала с волнистым потолком.",
+      "order": "11:17"
+    },
+    {
+      "place": "sarajevo-law-faculty",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание университета на набережной Миляцки.",
+      "order": "11:49"
+    },
+    {
+      "place": "sarajevo-national-theatre",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад театра.",
+      "order": "11:51"
+    },
+    {
+      "place": "latin-bridge",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост через Миляцку.",
+      "order": "12:01"
+    },
+    {
+      "place": "latin-bridge",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снова у моста.",
+      "order": "13:39"
+    },
+    {
+      "place": "sarajevo-1878-museum",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Табличка на стене музея «Сараево 1878–1918».",
+      "order": "12:15"
+    },
+    {
+      "place": "bascarsija",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Деревянный фонтан и лавки старого рынка.",
+      "order": "12:25"
+    },
+    {
+      "place": "kazandziluk",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Лавки с медной посудой.",
+      "order": "12:34"
+    },
+    {
+      "place": "sacred-heart-sarajevo",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор и площадь перед ним.",
+      "order": "13:19"
+    },
+    {
+      "place": "sarajevo-fine-arts",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывшая евангелическая церковь у реки.",
+      "order": "14:10"
+    },
+    {
+      "place": "sarajevo-parliament",
+      "from": "2025-06-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня парламента и флаги.",
+      "order": "14:20"
+    },
+    {
+      "place": "belgrade",
+      "from": "2025-06-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утро в Новом Белграде и выезд в горы.",
+      "order": "10:19"
+    },
+    {
+      "place": "belgrade",
+      "from": "2025-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка от улицы Кнеза Милоша до Калемегдана.",
+      "order": "17:56"
+    },
+    {
+      "place": "london",
+      "from": "2025-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер в Холборне.",
+      "order": "18:45"
+    },
+    {
+      "place": "inverness",
+      "from": "2025-06-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Центр города, набережная и острова Несс.",
+      "order": "12:33"
+    },
+    {
+      "place": "portree",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снова в Портри на обратном пути.",
+      "order": "16:28"
+    },
+    {
+      "place": "inverness",
+      "from": "2025-06-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер после поездки на Скай.",
+      "order": "20:43"
     }
   ],
   "legs": [
@@ -16185,9 +17439,8 @@
       "date": "2025-06-11",
       "source": "photo",
       "mode": "Способ переезда не установлен",
-      "note": "Связь датированных опорных мест по фотографиям. Между ними возможны другие остановки; линия схематична.",
-      "precision": "day",
-      "endDate": "2025-06-12"
+      "note": "Портри 16:28 → Инвернесс 20:43 по фотографиям. Линия схематична.",
+      "precision": "day"
     },
     {
       "id": "uk-dover-1",
@@ -17541,33 +18794,72 @@
       ]
     },
     {
-      "id": "archive-tara",
-      "name": "Сербия · парк Тара",
-      "from": "2025-06-07",
-      "to": "2025-06-07",
-      "places": [
-        "rastiste",
-        "zaovine"
-      ]
-    },
-    {
       "id": "archive-scotland",
-      "name": "Шотландия · Скай и Highlands",
-      "from": "2025-06-10",
-      "to": "2025-06-12",
-      "places": [
-        "dornie",
-        "portree",
-        "inverness"
-      ]
-    },
-    {
-      "id": "archive-sarajevo",
-      "name": "Сараево",
-      "from": "2025-06-15",
+      "name": "Сербия, Шотландия, Лондон и Сараево",
+      "from": "2025-06-06",
       "to": "2025-06-15",
       "places": [
-        "sarajevo"
+        "belgrade",
+        "rastiste",
+        "zaovine",
+        "london",
+        "dornie",
+        "portree",
+        "inverness",
+        "sarajevo",
+        "drina-house",
+        "banjska-stena",
+        "mokra-gora",
+        "sargan-vitasi",
+        "jatare",
+        "golubici",
+        "avala-tower",
+        "belgrade-general-staff",
+        "belgrade-skc",
+        "belgrade-green-tiles",
+        "kalemegdan",
+        "belgrade-military-museum",
+        "belgrade-republic-square",
+        "dolphin-tavern",
+        "st-peters-italian",
+        "staple-inn",
+        "hatton-garden",
+        "inverness-steeple",
+        "inverness-st-mary",
+        "urquhart-castle",
+        "drumnadrochit",
+        "inverness-castle",
+        "ness-islands",
+        "old-man-of-storr",
+        "lealt-falls",
+        "kilt-rock",
+        "inverness-cathedral",
+        "inverness-victorian-market",
+        "falcon-square",
+        "islington-tunnel",
+        "st-pancras",
+        "london-chinatown",
+        "trafalgar-square",
+        "crimean-war-memorial",
+        "st-james-palace",
+        "buckingham-palace",
+        "st-james-park",
+        "parliament-square",
+        "big-ben",
+        "covid-memorial-wall",
+        "ali-pasha-mosque",
+        "sarajevo-children-memorial",
+        "sarajevo-st-joseph",
+        "sarajevo-railway-station",
+        "sarajevo-law-faculty",
+        "sarajevo-national-theatre",
+        "latin-bridge",
+        "sarajevo-1878-museum",
+        "bascarsija",
+        "kazandziluk",
+        "sacred-heart-sarajevo",
+        "sarajevo-fine-arts",
+        "sarajevo-parliament"
       ]
     },
     {
