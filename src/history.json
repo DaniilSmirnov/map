@@ -13212,6 +13212,36 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "gps",
       "detail": "28 декабря 2026. Полёт на вертолёте над побережьем."
+    },
+    {
+      "id": "beenleigh-village",
+      "name": "Исторический музей-деревня, Бинли",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.21338,
+        -27.72306
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 марта 2025. Белая деревянная часовня и полки со старыми жестяными банками. Место подтверждено владельцем."
+    },
+    {
+      "id": "bay-of-islands",
+      "name": "Бэй-оф-Айлендс, Питерборо",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        142.82574,
+        -38.58512
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 марта 2025. Скалы-островки в океане у Великой океанской дороги. Место подтверждено владельцем."
     }
   ],
   "visits": [
@@ -22404,6 +22434,22 @@
       "precision": "day",
       "note": "Разноцветные пляжные домики.",
       "order": "18:00"
+    },
+    {
+      "place": "beenleigh-village",
+      "from": "2025-03-17",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Белая деревянная часовня и полки со старыми жестяными банками.",
+      "order": "12:44"
+    },
+    {
+      "place": "bay-of-islands",
+      "from": "2025-03-24",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Скалы-островки в океане у Великой океанской дороги.",
+      "order": "13:31"
     }
   ],
   "legs": [
@@ -23831,7 +23877,9 @@
         "st-patricks-melbourne",
         "kerferd-pier",
         "queen-victoria-market",
-        "melbourne-zoo"
+        "melbourne-zoo",
+        "beenleigh-village",
+        "bay-of-islands"
       ]
     },
     {
