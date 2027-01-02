@@ -8574,6 +8574,516 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "3 сентября 2022. Бронзовый ребёнок в кепке перед гранитными руинами дома. Точка обозначает Центральный парк, где стоит памятник."
+    },
+    {
+      "id": "trafalgar-square",
+      "name": "Трафальгарская площадь, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12845,
+        51.50845
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: колонна Нельсона и фонтаны."
+    },
+    {
+      "id": "big-ben",
+      "name": "Биг-Бен и Вестминстерский дворец, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12457,
+        51.5007
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: часовая башня и дворец со стороны улицы."
+    },
+    {
+      "id": "westminster-abbey",
+      "name": "Вестминстерское аббатство, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12739,
+        51.4994
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: северный фасад аббатства, снаружи."
+    },
+    {
+      "id": "victoria-tower-gardens",
+      "name": "Сад Виктория-Тауэр, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12493,
+        51.4965
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: сад у башни Виктории, днём и снова вечером."
+    },
+    {
+      "id": "smith-square",
+      "name": "Смит-сквер, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12705,
+        51.49598
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: табличка Smith Square на кирпичном доме."
+    },
+    {
+      "id": "millbank-riverside",
+      "name": "Набережная Миллбанк, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12804,
+        51.48917
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: вид через Темзу на здание МИ-6 на закате; отмечен берег, а не само здание."
+    },
+    {
+      "id": "st-pancras",
+      "name": "Вокзал Сент-Панкрас, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.127,
+        51.53272
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: поезд Eurostar у платформы перед поездкой в Дувр."
+    },
+    {
+      "id": "dover-st-james",
+      "name": "Руины церкви Святого Иакова, Дувр",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.31795,
+        51.12617
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: норманнский портал разрушенной церкви; над городом виден Дуврский замок."
+    },
+    {
+      "id": "south-foreland-lighthouse",
+      "name": "Маяк Саут-Форленд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.37053,
+        51.14038
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: белый маяк на скалах к востоку от Дувра."
+    },
+    {
+      "id": "dover-east-cliff",
+      "name": "Ист-Клиф, Дувр",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.32447,
+        51.12601
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: цветные дома под меловой скалой."
+    },
+    {
+      "id": "canterbury-st-augustine-gate",
+      "name": "Аббатство Святого Августина, Кентербери",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.08832,
+        51.27817
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: большие ворота аббатства, снаружи."
+    },
+    {
+      "id": "canterbury-buttermarket",
+      "name": "Площадь Баттермаркет, Кентербери",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.08124,
+        51.27895
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: площадь с фахверковыми домами у ворот собора."
+    },
+    {
+      "id": "canterbury-cathedral",
+      "name": "Кентерберийский собор",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.08276,
+        51.2798
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: собор с южной стороны."
+    },
+    {
+      "id": "canterbury-blackfriars",
+      "name": "Блэкфрайарс и река Стаур, Кентербери",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.07985,
+        51.28145
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: средневековое здание доминиканского монастыря у воды."
+    },
+    {
+      "id": "paddington",
+      "name": "Вокзал Паддингтон, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.17536,
+        51.51548
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: поезд GWR у платформы перед поездкой в Оксфорд."
+    },
+    {
+      "id": "oxford-cornmarket",
+      "name": "Корнмаркет-стрит, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.258,
+        51.7537
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: старый фахверковый дом на углу Шип-стрит."
+    },
+    {
+      "id": "trinity-college-oxford",
+      "name": "Тринити-колледж, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25645,
+        51.75535
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: корпус с резными фронтонами и лужайка."
+    },
+    {
+      "id": "bodleian",
+      "name": "Бодлианская библиотека, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25469,
+        51.75406
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: двор библиотеки, башня пяти ордеров и зал Богословской школы внутри."
+    },
+    {
+      "id": "radcliffe-camera",
+      "name": "Камера Рэдклиффа, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25399,
+        51.75345
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: площадь с видом на университетскую церковь и Колледж всех душ."
+    },
+    {
+      "id": "bridge-of-sighs-oxford",
+      "name": "Мост вздохов, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25378,
+        51.75449
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: крытый мост над Нью-Колледж-лейн."
+    },
+    {
+      "id": "new-college-oxford",
+      "name": "Новый колледж, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25054,
+        51.75401
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: двор, обеденный зал и сад колледжа."
+    },
+    {
+      "id": "examination-schools",
+      "name": "Экзаменационная школа, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25005,
+        51.75216
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: главный вход с улицы Хай-стрит."
+    },
+    {
+      "id": "gloucester-green",
+      "name": "Глостер-Грин, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.26128,
+        51.7543
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: обед на площади."
+    },
+    {
+      "id": "christ-church-oxford",
+      "name": "Крайст-Чёрч, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25542,
+        51.75043
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: колледж и сад у его стен; вечером корпус Медоу."
+    },
+    {
+      "id": "christ-church-meadow",
+      "name": "Луг Крайст-Чёрч, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25189,
+        51.74658
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: пикник на лугу."
+    },
+    {
+      "id": "oxford-retreat",
+      "name": "Паб The Oxford Retreat, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.2652,
+        51.75334
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: вывеска паба у моста Хайт."
+    },
+    {
+      "id": "victoria-embankment",
+      "name": "Набережная Виктории, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.11928,
+        51.50944
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: вид из-под моста на Вестминстер."
+    },
+    {
+      "id": "st-mary-le-strand",
+      "name": "Церковь Сент-Мэри-ле-Стрэнд, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.11684,
+        51.51219
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: колокольня и портик церкви."
+    },
+    {
+      "id": "college-of-arms",
+      "name": "Геральдическая палата, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.09831,
+        51.51216
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: вход с гербом; точка стоит рядом, на Питерс-Хилл."
+    },
+    {
+      "id": "old-royal-naval-college",
+      "name": "Старый Королевский военно-морской колледж, Гринвич",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00608,
+        51.48291
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: дворы и корпуса колледжа."
+    },
+    {
+      "id": "st-alfege",
+      "name": "Церковь Святого Альфеджа, Гринвич",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00972,
+        51.48048
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: церковь в конце улицы."
+    },
+    {
+      "id": "royal-observatory-greenwich",
+      "name": "Гринвичская обсерватория",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00141,
+        51.47794
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: южное здание обсерватории и вид на Квинс-хаус и Канэри-Уорф."
+    },
+    {
+      "id": "greenwich-park",
+      "name": "Гринвичский парк, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        0.00092,
+        51.47724
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: луг под холмом обсерватории."
+    },
+    {
+      "id": "alexandra-palace",
+      "name": "Александра-палас, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13064,
+        51.59435
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 мая 2025: дворец и парк с видом на город."
     }
   ],
   "visits": [
@@ -10111,25 +10621,25 @@
     },
     {
       "place": "canterbury",
-      "from": "2025-04-30",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Пост №358 от 31 мая описывает предыдущую британскую поездку: Кентербери по дороге к Белым скалам Дувра.",
-      "to": "2025-05-04",
+      "from": "2025-05-01",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Прогулка по центру после Дувра. Поездка описана в посте №358.",
       "postIds": [
         358
-      ]
+      ],
+      "order": "16:06"
     },
     {
       "place": "dover",
-      "from": "2025-04-30",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Пост №358 от 31 мая описывает предыдущую британскую поездку: Кентербери по дороге к Белым скалам Дувра.",
-      "to": "2025-05-04",
+      "from": "2025-05-01",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Белые скалы, тропа к маяку Саут-Форленд. Поездка описана в посте №358.",
       "postIds": [
         358
-      ]
+      ],
+      "order": "12:33"
     },
     {
       "place": "london",
@@ -14646,6 +15156,316 @@
       "precision": "day",
       "note": "Фигура ребёнка и гранитная часть памятника у Кауппакату.",
       "order": "18:17"
+    },
+    {
+      "place": "trafalgar-square",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна Нельсона и фонтаны.",
+      "order": "16:02"
+    },
+    {
+      "place": "big-ben",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часовая башня и дворец со стороны улицы.",
+      "order": "17:27"
+    },
+    {
+      "place": "westminster-abbey",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Северный фасад аббатства, снаружи.",
+      "order": "17:35"
+    },
+    {
+      "place": "victoria-tower-gardens",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сад у башни Виктории, днём и снова вечером.",
+      "order": "17:46"
+    },
+    {
+      "place": "smith-square",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Табличка Smith Square на кирпичном доме.",
+      "order": "18:11"
+    },
+    {
+      "place": "millbank-riverside",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид через Темзу на здание МИ-6 на закате; отмечен берег, а не само здание.",
+      "order": "20:28"
+    },
+    {
+      "place": "st-pancras",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поезд Eurostar у платформы перед поездкой в Дувр.",
+      "order": "10:27"
+    },
+    {
+      "place": "dover-st-james",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Норманнский портал разрушенной церкви; над городом виден Дуврский замок.",
+      "order": "12:18"
+    },
+    {
+      "place": "south-foreland-lighthouse",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белый маяк на скалах к востоку от Дувра.",
+      "order": "13:36"
+    },
+    {
+      "place": "dover-east-cliff",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цветные дома под меловой скалой.",
+      "order": "14:46"
+    },
+    {
+      "place": "canterbury-st-augustine-gate",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большие ворота аббатства, снаружи.",
+      "order": "16:10"
+    },
+    {
+      "place": "canterbury-buttermarket",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с фахверковыми домами у ворот собора.",
+      "order": "16:17"
+    },
+    {
+      "place": "canterbury-cathedral",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с южной стороны.",
+      "order": "16:18"
+    },
+    {
+      "place": "canterbury-blackfriars",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Средневековое здание доминиканского монастыря у воды.",
+      "order": "16:28"
+    },
+    {
+      "place": "paddington",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поезд GWR у платформы перед поездкой в Оксфорд.",
+      "order": "11:57"
+    },
+    {
+      "place": "oxford-cornmarket",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старый фахверковый дом на углу Шип-стрит.",
+      "order": "13:38"
+    },
+    {
+      "place": "trinity-college-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Корпус с резными фронтонами и лужайка.",
+      "order": "14:17"
+    },
+    {
+      "place": "bodleian",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор библиотеки, башня пяти ордеров и зал Богословской школы внутри.",
+      "order": "15:09"
+    },
+    {
+      "place": "radcliffe-camera",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с видом на университетскую церковь и Колледж всех душ.",
+      "order": "15:14"
+    },
+    {
+      "place": "bridge-of-sighs-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крытый мост над Нью-Колледж-лейн.",
+      "order": "15:39"
+    },
+    {
+      "place": "new-college-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор, обеденный зал и сад колледжа.",
+      "order": "15:44"
+    },
+    {
+      "place": "examination-schools",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Главный вход с улицы Хай-стрит.",
+      "order": "16:31"
+    },
+    {
+      "place": "gloucester-green",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Обед на площади.",
+      "order": "17:28"
+    },
+    {
+      "place": "christ-church-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колледж и сад у его стен; вечером корпус Медоу.",
+      "order": "19:02"
+    },
+    {
+      "place": "christ-church-meadow",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пикник на лугу.",
+      "order": "19:08"
+    },
+    {
+      "place": "oxford-retreat",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска паба у моста Хайт.",
+      "order": "20:36"
+    },
+    {
+      "place": "victoria-embankment",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид из-под моста на Вестминстер.",
+      "order": "14:47"
+    },
+    {
+      "place": "st-mary-le-strand",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колокольня и портик церкви.",
+      "order": "15:01"
+    },
+    {
+      "place": "college-of-arms",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход с гербом; точка стоит рядом, на Питерс-Хилл.",
+      "order": "15:28"
+    },
+    {
+      "place": "old-royal-naval-college",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворы и корпуса колледжа.",
+      "order": "17:16"
+    },
+    {
+      "place": "st-alfege",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь в конце улицы.",
+      "order": "17:22"
+    },
+    {
+      "place": "royal-observatory-greenwich",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Южное здание обсерватории и вид на Квинс-хаус и Канэри-Уорф.",
+      "order": "17:32"
+    },
+    {
+      "place": "greenwich-park",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Луг под холмом обсерватории.",
+      "order": "18:13"
+    },
+    {
+      "place": "alexandra-palace",
+      "from": "2025-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец и парк с видом на город.",
+      "order": "15:01"
+    },
+    {
+      "place": "st-pauls-cathedral",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с Питерс-Хилл.",
+      "order": "15:29"
+    },
+    {
+      "place": "tower-of-london",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стены и башни крепости.",
+      "order": "16:02"
+    },
+    {
+      "place": "tower-bridge",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост с берега, с речного трамвая и вечером на самом мосту.",
+      "order": "18:53"
+    },
+    {
+      "place": "london",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сити, Тауэр и Гринвич."
+    },
+    {
+      "place": "london",
+      "from": "2025-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Александра-палас перед вылетом домой."
     }
   ],
   "legs": [
@@ -14705,24 +15525,32 @@
     {
       "id": "uk-dover-1",
       "from": "london",
-      "to": "canterbury",
-      "date": "2025-04-30",
-      "source": "telegram",
-      "mode": "Способ переезда не установлен",
-      "note": "В посте №358 описана поездка из Лондона: Кентербери по дороге к Дувру. Дата публикации 31 мая не является датой переезда.",
-      "precision": "window",
-      "endDate": "2025-05-04"
+      "to": "dover",
+      "date": "2025-05-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Снимок поезда на вокзале Сент-Панкрас утром, Дувр к полудню того же дня. Точная линия не восстановлена."
     },
     {
       "id": "uk-dover-2",
-      "from": "canterbury",
-      "to": "dover",
-      "date": "2025-04-30",
-      "source": "telegram",
+      "from": "dover",
+      "to": "canterbury",
+      "date": "2025-05-01",
+      "source": "photo",
+      "precision": "day",
       "mode": "Способ переезда не установлен",
-      "note": "Кентербери посещён по пути к Белым скалам Дувра, согласно посту №358. Точный день не установлен.",
-      "precision": "window",
-      "endDate": "2025-05-04"
+      "note": "По времени снимков сначала был Дувр, затем Кентербери в тот же день. Точная дорога не восстановлена."
+    },
+    {
+      "id": "uk-oxford-1",
+      "from": "london",
+      "to": "oxford",
+      "date": "2025-05-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Снимок поезда на вокзале Паддингтон, затем Оксфорд в тот же день. Точная линия не восстановлена."
     },
     {
       "id": "kyushu-1",
@@ -15998,14 +16826,51 @@
     },
     {
       "id": "archive-britain",
-      "name": "Лондон, Кентербери, Дувр и Оксфорд",
+      "name": "Лондон, Дувр, Кентербери и Оксфорд",
       "from": "2025-04-30",
       "to": "2025-05-04",
       "places": [
         "london",
-        "canterbury",
         "dover",
-        "oxford"
+        "canterbury",
+        "oxford",
+        "trafalgar-square",
+        "big-ben",
+        "westminster-abbey",
+        "victoria-tower-gardens",
+        "smith-square",
+        "millbank-riverside",
+        "st-pancras",
+        "dover-st-james",
+        "south-foreland-lighthouse",
+        "dover-east-cliff",
+        "canterbury-st-augustine-gate",
+        "canterbury-buttermarket",
+        "canterbury-cathedral",
+        "canterbury-blackfriars",
+        "paddington",
+        "oxford-cornmarket",
+        "trinity-college-oxford",
+        "bodleian",
+        "radcliffe-camera",
+        "bridge-of-sighs-oxford",
+        "new-college-oxford",
+        "examination-schools",
+        "gloucester-green",
+        "christ-church-oxford",
+        "christ-church-meadow",
+        "oxford-retreat",
+        "victoria-embankment",
+        "st-mary-le-strand",
+        "college-of-arms",
+        "old-royal-naval-college",
+        "st-alfege",
+        "royal-observatory-greenwich",
+        "greenwich-park",
+        "alexandra-palace",
+        "st-pauls-cathedral",
+        "tower-of-london",
+        "tower-bridge"
       ]
     },
     {
