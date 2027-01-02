@@ -77,14 +77,14 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1322);assert.equal(history.visits.length,1835);
+assert.equal(history.places.length,1324);assert.equal(history.visits.length,1837);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
 assert(placeMonthMatches(almaty,5,2025));assert(placeMonthMatches(almaty,7,2025));assert(!placeMonthMatches(almaty,8,2025));assert(placeMonthMatches(almaty,8,2022));
 assert(!places.some(p=>['sealand','alishan','kirkenes'].includes(p.id)),'Plans, guest posts and adverts must not create visits');
 for(const p of places) {assert(p.years?.length);assert(p.coords.every(Number.isFinite));assert(Math.abs(p.coords[0])<=180&&Math.abs(p.coords[1])<=85);}
-for(const p of history.places) {assert(p.coordinateSource==='UNESCO'&&p.unescoId==='775'||p.coordinateSource==='OpenStreetMap'||p.coordinateSource==='Official registry'&&p.id==='kirovsk-taina-forest'&&p.coordinateReference?.startsWith('https://minobr.gov-murman.ru/')||p.coordinateSource==='Published page'&&({'hanoi-flag-tower':'https://en.wikipedia.org/wiki/Flag_Tower_of_Hanoi','karaganda-independence':'https://www.komandirovka.ru/sights/karaganda/stella-nezavisimosti/','gde-gde-karaganda':'https://www.komandirovka.ru/sights/karaganda/pamyatnik-fraze-gde-gde-v-karagande/'})[p.id]===p.coordinateReference&&!!p.coordinateReference||p.coordinateSource==='Wikidata'&&/^Q[1-9][0-9]*$/.test(p.wikidataId)||p.gazetteerId&&p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
+for(const p of history.places) {assert(p.coordinateSource==='UNESCO'&&p.unescoId==='775'||p.coordinateSource==='OpenStreetMap'||p.coordinateSource==='Official registry'&&p.id==='kirovsk-taina-forest'&&p.coordinateReference?.startsWith('https://minobr.gov-murman.ru/')||p.coordinateSource==='Published page'&&({'oi-qaragai':'https://2gis.kz/almaty/firm/70000001017492915','hanoi-flag-tower':'https://en.wikipedia.org/wiki/Flag_Tower_of_Hanoi','karaganda-independence':'https://www.komandirovka.ru/sights/karaganda/stella-nezavisimosti/','gde-gde-karaganda':'https://www.komandirovka.ru/sights/karaganda/pamyatnik-fraze-gde-gde-v-karagande/'})[p.id]===p.coordinateReference&&!!p.coordinateReference||p.coordinateSource==='Wikidata'&&/^Q[1-9][0-9]*$/.test(p.wikidataId)||p.gazetteerId&&p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
 const heidelberg=places.find(p=>p.id==='heidelberg-za');assert(heidelberg.coords[0]>20&&heidelberg.coords[0]<22&&heidelberg.coords[1]<-33,'Heidelberg must be in Western Cape, not Gauteng');
 assert(stopDates.barrydale.some(d=>d.from==='2026-12-20'&&!d.uncertain));
 for(const v of history.visits) {assert(places.some(p=>p.id===v.place));assert(v.from<=(v.to||v.from));for(const id of v.postIds||[])assert(history.posts[id]||[369].includes(id));}
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1392);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1394);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -310,9 +310,9 @@ assert.deepEqual(outing('archive-shanghai24').steps.filter(s=>s.kind==='stop'&&s
 // Google Photos, 29 April – 24 May 2026: Kazakhstan, Vietnam and China, one trip in local time.
 const asia=outing('asia'),asiaIds=asia.steps.filter(s=>s.kind==='stop').map(s=>s.place.id);
 assert.deepEqual(asia.flights.map(f=>f.to),['ALA','ALA','KUL','DAD','HAN','TFU','LED']);
-inTrip('asia',['kazpotrebsoyuz','talgar-pass','karaganda-mosque','temirtau-palace','hai-van-pass','hue-ngo-mon','golden-bridge-bana','cu-lao-cham','titov-island','trang-an','hanoi-flag-tower','tran-quoc','medeu','chengdu-panda-base','wangjianglou']);
+inTrip('asia',['oi-qaragai','kazpotrebsoyuz','talgar-pass','karaganda-mosque','temirtau-palace','hai-van-pass','hue-ngo-mon','golden-bridge-bana','cu-lao-cham','titov-island','trang-an','hanoi-flag-tower','tran-quoc','medeu','chengdu-panda-base','wangjianglou']);
 assert.deepEqual(asiaIds.slice(asiaIds.indexOf('hue'),asiaIds.indexOf('hoian')),['hue','phu-van-lau','hue-ngo-mon','hue-the-to-mieu','banahills','golden-bridge-bana','bana-french-village','bana-linh-chua','marblemountains','am-phu-cave','xa-loi-tower']);
-assert.deepEqual(asiaIds.slice(-8),['chongqing','chengdu','chengdu-panda-base','chengdu-peoples-park','chengdu-global-center','chengdu-skp','anshun-bridge','wangjianglou']);
+assert.deepEqual(asiaIds.slice(-9),['chongqing','raffles-city-chongqing','chengdu','chengdu-panda-base','chengdu-peoples-park','chengdu-global-center','chengdu-skp','anshun-bridge','wangjianglou']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='karaganda'),2026),'2026-05-04');
 assert(!outings.some(o=>o.id!=='asia'&&o.from<'2026-05-25'&&o.to>'2026-04-28'),'Nothing of these days is left outside the trip');
 

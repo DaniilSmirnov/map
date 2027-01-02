@@ -20141,6 +20141,37 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Узнано по фотографиям поездки 22–24 февраля 2024 года."
+    },
+    {
+      "id": "oi-qaragai",
+      "name": "Ой-Карагай, горный комплекс под Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.148837,
+        43.226749
+      ],
+      "coordinateSource": "Published page",
+      "coordinateReference": "https://2gis.kz/almaty/firm/70000001017492915",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "confirmed",
+      "detail": "2 мая 2026. Ущелье с горной рекой и еловым лесом; место назвал владелец."
+    },
+    {
+      "id": "raffles-city-chongqing",
+      "name": "Raffles City, Чунцин",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        106.58313,
+        29.56755
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "confirmed",
+      "detail": "22 мая 2026. Торговый центр и вечерняя смотровая площадка; место назвал владелец."
     }
   ],
   "visits": [
@@ -34708,6 +34739,22 @@
       "precision": "day",
       "note": "Здание Национальной библиотеки.",
       "order": "15:55"
+    },
+    {
+      "place": "oi-qaragai",
+      "from": "2026-05-02",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Ущелье с горной рекой и еловым лесом.",
+      "order": "14:04"
+    },
+    {
+      "place": "raffles-city-chongqing",
+      "from": "2026-05-22",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Вечерние снимки со смотровой площадки.",
+      "order": "20:29"
     }
   ],
   "legs": [
