@@ -10256,6 +10256,831 @@
       "detail": "15 июня 2025. Башня парламента и флаги."
     },
     {
+      "id": "brisbane-city-hall",
+      "name": "Городская ратуша, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02375,
+        -27.46878
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 и 16 марта 2025. Ратуша с часовой башней на площади Короля Георга."
+    },
+    {
+      "id": "albert-street-church",
+      "name": "Церковь на Альберт-стрит, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02381,
+        -27.46774
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 марта 2025. Красная кирпичная церковь с белым шпилем рядом с ратушей."
+    },
+    {
+      "id": "queensland-parliament",
+      "name": "Парламент Квинсленда, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02687,
+        -27.4754
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 марта 2025. Здание парламента с подсветкой вечером."
+    },
+    {
+      "id": "brisbane-botanic",
+      "name": "Городской ботанический сад, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.03017,
+        -27.47603
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 марта 2025. Вечерний сад и высотки за ним."
+    },
+    {
+      "id": "south-bank-brisbane",
+      "name": "Парк Саут-Бэнк, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.0224,
+        -27.47756
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 марта 2025. Буквы BRISBANE на набережной и ручей в тропическом парке."
+    },
+    {
+      "id": "neville-bonner-bridge",
+      "name": "Мост Невилла Боннера, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02288,
+        -27.47458
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 марта 2025. Пешеходный мост через реку Брисбен с наклонной опорой."
+    },
+    {
+      "id": "mount-coot-tha",
+      "name": "Маунт-Кут-та, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        152.97073,
+        -27.4714
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 марта 2025. Лес с водопадом; на щите городского совета карта этого леса. Точка у водопадов Джей-Си Слотер."
+    },
+    {
+      "id": "treasury-brisbane",
+      "name": "Здание казначейства, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02359,
+        -27.47164
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 марта 2025. Фасад с аркадами из песчаника на закате."
+    },
+    {
+      "id": "old-government-house",
+      "name": "Старый дом правительства, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02836,
+        -27.47704
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 марта 2025. Особняк с полукруглым портиком и подсветкой."
+    },
+    {
+      "id": "tamborine-mountain",
+      "name": "Гора Тамборин",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.20104,
+        -27.92337
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 марта 2025. Дорога через лес к пещере светлячков; пещера оказалась закрыта. Точка обозначает посёлок."
+    },
+    {
+      "id": "anzac-square-brisbane",
+      "name": "Площадь АНЗАК, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02651,
+        -27.46642
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 марта 2025. Святилище памяти: круглая колоннада и лестница."
+    },
+    {
+      "id": "brisbane-central",
+      "name": "Центральный вокзал, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02584,
+        -27.46585
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 марта 2025. Старое здание вокзала с часовой башней."
+    },
+    {
+      "id": "st-johns-brisbane",
+      "name": "Собор Святого Иоанна, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.03008,
+        -27.46391
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 марта 2025. Каменный неоготический собор."
+    },
+    {
+      "id": "queen-street-mall",
+      "name": "Куин-стрит-молл, Брисбен",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.02356,
+        -27.47096
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 марта 2025. Вечерняя пешеходная улица."
+    },
+    {
+      "id": "juicenet-cafe",
+      "name": "Кафе JuiceNet из сериала «H2O», Голд-Кост",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.40265,
+        -27.90071
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 марта 2025. Здание клуба Gold Coast Game Fish Club, на стене табличка о съёмках сериала. Точка обозначает марину Ранавей-Бей."
+    },
+    {
+      "id": "surfers-paradise",
+      "name": "Пляж Сёрферс-Парадайс, Голд-Кост",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.43083,
+        -28.00316
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 марта 2025. Океанский пляж и ряд небоскрёбов. Точка у спасательного клуба, не по месту съёмки."
+    },
+    {
+      "id": "big-prawn",
+      "name": "Большая креветка, Баллина",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.53258,
+        -28.86374
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 марта 2025. Огромная скульптура креветки у дороги."
+    },
+    {
+      "id": "big-banana",
+      "name": "Большой банан, Кофс-Харбор",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.13389,
+        -30.27479
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Жёлтый банан у шоссе."
+    },
+    {
+      "id": "look-at-me-now",
+      "name": "Мыс Лук-Эт-Ми-Нау",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        153.18905,
+        -30.17711
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Травянистый мыс над океаном, дорожка и дикие кенгуру."
+    },
+    {
+      "id": "koala-hospital",
+      "name": "Больница для коал, Порт-Маккуори",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        152.91952,
+        -31.44306
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Указатель Koala Hospital и коалы."
+    },
+    {
+      "id": "motorcycle-museum-nabiac",
+      "name": "Национальный музей мотоциклов, Набиак",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        152.38361,
+        -32.09463
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Ангар с сотнями старых мотоциклов."
+    },
+    {
+      "id": "newcastle-city-hall",
+      "name": "Ратуша, Ньюкасл",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.77219,
+        -32.92777
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Башня с часами за пальмами."
+    },
+    {
+      "id": "newcastle-cathedral",
+      "name": "Кафедральный собор, Ньюкасл",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.78055,
+        -32.92902
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Красный кирпичный собор на холме."
+    },
+    {
+      "id": "newcastle-post-office",
+      "name": "Старый почтамт, Ньюкасл",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.78138,
+        -32.92655
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Здание с аркадами и зелёным куполом."
+    },
+    {
+      "id": "newcastle-beach",
+      "name": "Пляж Ньюкасла",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.78709,
+        -32.92917
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 марта 2025. Городской пляж и океанский бассейн."
+    },
+    {
+      "id": "woolloomooloo-wharf",
+      "name": "Пристань Вуллумулу, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.22105,
+        -33.86764
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 и 20 марта 2025. Длинный деревянный пирс с яхтами."
+    },
+    {
+      "id": "mrs-macquaries-chair",
+      "name": "Кресло миссис Маккуори, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.22256,
+        -33.85971
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 и 20 марта 2025. Скамья, вырубленная в скале, и вид на Оперу и мост."
+    },
+    {
+      "id": "royal-botanic-sydney",
+      "name": "Королевский ботанический сад, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.21571,
+        -33.86277
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 марта 2025. Пруд и попугаи в саду, за ним высотки центра."
+    },
+    {
+      "id": "sydney-opera-house",
+      "name": "Сиднейская опера",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.21512,
+        -33.8572
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 и 20 марта 2025. Паруса Оперы вблизи."
+    },
+    {
+      "id": "sydney-harbour-bridge",
+      "name": "Мост Харбор-Бридж, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.21078,
+        -33.85212
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 марта 2025. По мосту проехали на машине."
+    },
+    {
+      "id": "archibald-fountain",
+      "name": "Фонтан Арчибальда и Гайд-парк, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.2118,
+        -33.87097
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 марта 2025. Фонтан с Аполлоном и аллея парка."
+    },
+    {
+      "id": "sydney-hospital",
+      "name": "Сиднейский госпиталь",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.21286,
+        -33.86823
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 марта 2025. Старое здание, бронзовый кабан и фонтан во дворе."
+    },
+    {
+      "id": "anzac-memorial-sydney",
+      "name": "Мемориал АНЗАК, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.21095,
+        -33.87575
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 марта 2025. Мемориал у пруда в Гайд-парке."
+    },
+    {
+      "id": "echo-point",
+      "name": "Смотровая Эко-Пойнт и «Три сестры»",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        150.31202,
+        -33.73272
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 марта 2025. Три скалы над долиной Джеймисон."
+    },
+    {
+      "id": "cahills-lookout",
+      "name": "Смотровая Кэхилл, Катумба",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        150.28425,
+        -33.7209
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 марта 2025. Скалы на переднем плане и плато Нэрроу-Нек."
+    },
+    {
+      "id": "glow-worm-tunnel",
+      "name": "Тоннель светлячков, Ньюнс",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        150.22756,
+        -33.24384
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 марта 2025. Грунтовая дорога, ущелье с папоротниками и старый железнодорожный тоннель."
+    },
+    {
+      "id": "australian-museum",
+      "name": "Австралийский музей, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.21326,
+        -33.87435
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 марта 2025. Древнее золото на выставке и местная коллекция."
+    },
+    {
+      "id": "taronga-zoo",
+      "name": "Зоопарк Таронга, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.24138,
+        -33.84383
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 марта 2025. Кенгуру, коалы, ехидны и вид на Оперу через залив."
+    },
+    {
+      "id": "circular-quay",
+      "name": "Сёркьюлар-Ки, Сидней",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        151.2111,
+        -33.8606
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 марта 2025. Прибытие на пароме из зоопарка."
+    },
+    {
+      "id": "flinders-street-station",
+      "name": "Вокзал Флиндерс-стрит, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.96751,
+        -37.81806
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 марта 2025. Жёлтое здание вокзала с куполом."
+    },
+    {
+      "id": "st-pauls-melbourne",
+      "name": "Собор Святого Павла, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.96765,
+        -37.81687
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 марта 2025. Неоготический собор напротив вокзала."
+    },
+    {
+      "id": "forum-melbourne",
+      "name": "Театр «Форум», Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.96937,
+        -37.81644
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 марта 2025. Башня с часами в мавританском стиле."
+    },
+    {
+      "id": "scots-church-melbourne",
+      "name": "Шотландская церковь, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.9685,
+        -37.81455
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 марта 2025. Каменный шпиль на Коллинз-стрит."
+    },
+    {
+      "id": "chinatown-melbourne",
+      "name": "Чайнатаун, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.96726,
+        -37.81234
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 марта 2025. Красные ворота китайского квартала."
+    },
+    {
+      "id": "southbank-melbourne",
+      "name": "Набережная Саутбанк, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.96283,
+        -37.82082
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 и 26 марта 2025. Вид на Ярру и высотки центра."
+    },
+    {
+      "id": "shrine-of-remembrance",
+      "name": "Мемориал памяти, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.97345,
+        -37.83053
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 марта 2025. Монумент с колоннадой и ступенчатой крышей."
+    },
+    {
+      "id": "twelve-apostles",
+      "name": "Двенадцать апостолов",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        143.10458,
+        -38.66591
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 марта 2025. Известняковые столбы в океане."
+    },
+    {
+      "id": "brighton-boxes",
+      "name": "Купальные домики Брайтона, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.98642,
+        -37.91756
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 марта 2025. Ряд цветных домиков на пляже."
+    },
+    {
+      "id": "penguin-parade",
+      "name": "Парад пингвинов, остров Филлип",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        145.14877,
+        -38.50897
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 марта 2025. Пляж Саммерленд на закате и табло Penguin Parade."
+    },
+    {
+      "id": "comedy-theatre-melbourne",
+      "name": "Театр комедии, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.97017,
+        -37.81025
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 марта 2025. Угловое здание театра в испанском стиле."
+    },
+    {
+      "id": "college-of-surgeons",
+      "name": "Королевский колледж хирургов, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.97267,
+        -37.80846
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 марта 2025. Здание с колоннами и названием на фронтоне."
+    },
+    {
+      "id": "st-patricks-melbourne",
+      "name": "Собор Святого Патрика, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.9764,
+        -37.81015
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 марта 2025. Собор с высоким шпилем."
+    },
+    {
+      "id": "kerferd-pier",
+      "name": "Пирс Керферд-роуд, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.95047,
+        -37.8502
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 и 27 марта 2025. Южное сияние над заливом в ночь на 27 марта."
+    },
+    {
+      "id": "queen-victoria-market",
+      "name": "Рынок королевы Виктории, Мельбурн",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.95695,
+        -37.807
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 марта 2025. Торговые ряды с сувенирами."
+    },
+    {
+      "id": "melbourne-zoo",
+      "name": "Зоопарк Мельбурна",
+      "country": "Австралия",
+      "iso": "036",
+      "region": "Океания",
+      "coords": [
+        144.95154,
+        -37.7848
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 марта 2025. Жираф, эму, утконос и бабочки."
+    },
+    {
       "id": "skopje-fortress",
       "name": "Крепость Кале, Скопье",
       "country": "Северная Македония",
@@ -11797,7 +12622,8 @@
       "note": "Геометка заповедника; даты в Фото могут показываться в часовом поясе медиатеки.",
       "postIds": [
         346
-      ]
+      ],
+      "order": "12:10"
     },
     {
       "place": "sydney",
@@ -11807,7 +12633,8 @@
       "note": "Royal Botanic Garden; личный рассказ о Сиднее — пост №351.",
       "postIds": [
         351
-      ]
+      ],
+      "order": "09:40"
     },
     {
       "place": "portcampbell",
@@ -11817,7 +12644,8 @@
       "note": "Геометка национального парка; маркер обозначает туристический район у «Двенадцати апостолов».",
       "postIds": [
         345
-      ]
+      ],
+      "order": "14:20"
     },
     {
       "place": "canterbury",
@@ -12188,56 +13016,64 @@
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Пляж Surfers Paradise и башня Q1.",
-      "from": "2025-03-17"
+      "from": "2025-03-17",
+      "order": "13:20"
     },
     {
       "place": "ballina",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Большая скульптура Big Prawn в личной дорожной серии.",
-      "from": "2025-03-17"
+      "from": "2025-03-17",
+      "order": "17:10"
     },
     {
       "place": "coffs",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Big Banana с читаемой надписью Coffs Harbour. Использован день в заголовке Фото; дата камеры отличается из-за часового пояса.",
-      "from": "2025-03-18"
+      "from": "2025-03-18",
+      "order": "07:49"
     },
     {
       "place": "portmacquarie",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Указатель Koala Hospital и соседняя серия коал.",
-      "from": "2025-03-18"
+      "from": "2025-03-18",
+      "order": "11:30"
     },
     {
       "place": "newcastle-au",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Надпись Civic Theatre и башня ратуши; день подтверждён. Часы разных камер не используются для перестановки остановок.",
-      "from": "2025-03-18"
+      "from": "2025-03-18",
+      "order": "15:36"
     },
     {
       "place": "katoomba",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Три скалы Three Sisters на панораме с Echo Point.",
-      "from": "2025-03-20"
+      "from": "2025-03-20",
+      "order": "11:20"
     },
     {
       "place": "melbourne",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Оригинал вокзала Flinders Street и следующие городские ориентиры.",
-      "from": "2025-03-23"
+      "from": "2025-03-23",
+      "order": "11:09"
     },
     {
       "place": "phillipisland",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Информационное табло Penguin Parade, пляжная серия и пингвины.",
-      "from": "2025-03-25"
+      "from": "2025-03-25",
+      "order": "19:00"
     },
     {
       "place": "hue",
@@ -12306,11 +13142,12 @@
     },
     {
       "place": "melbourne",
-      "precision": "window",
+      "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
-      "note": "Городские кадры после Penguin Parade и перед вылетом MEL 28 марта; точный день возвращения не установлен.",
-      "from": "2025-03-25",
-      "to": "2025-03-28"
+      "note": "Прогулки по городу после острова Филлип, рынок и зоопарк.",
+      "from": "2025-03-26",
+      "to": "2025-03-27",
+      "order": "11:40"
     },
     {
       "place": "chongqing",
@@ -17419,6 +18256,542 @@
       "order": "20:43"
     },
     {
+      "place": "brisbane-city-hall",
+      "from": "2025-03-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ратуша с часовой башней на площади Короля Георга.",
+      "order": "17:51"
+    },
+    {
+      "place": "brisbane-city-hall",
+      "from": "2025-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь перед ратушей, подсветка ко Дню святого Патрика.",
+      "order": "18:11"
+    },
+    {
+      "place": "albert-street-church",
+      "from": "2025-03-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красная кирпичная церковь с белым шпилем рядом с ратушей.",
+      "order": "18:06"
+    },
+    {
+      "place": "queensland-parliament",
+      "from": "2025-03-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание парламента с подсветкой вечером.",
+      "order": "18:51"
+    },
+    {
+      "place": "brisbane-botanic",
+      "from": "2025-03-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерний сад и высотки за ним.",
+      "order": "18:55"
+    },
+    {
+      "place": "south-bank-brisbane",
+      "from": "2025-03-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Буквы BRISBANE на набережной и ручей в тропическом парке.",
+      "order": "21:00"
+    },
+    {
+      "place": "neville-bonner-bridge",
+      "from": "2025-03-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пешеходный мост через реку Брисбен с наклонной опорой.",
+      "order": "21:04"
+    },
+    {
+      "place": "mount-coot-tha",
+      "from": "2025-03-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Лес с водопадом; на щите городского совета карта этого леса. Точка у водопадов Джей-Си Слотер.",
+      "order": "10:33"
+    },
+    {
+      "place": "treasury-brisbane",
+      "from": "2025-03-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с аркадами из песчаника на закате.",
+      "order": "17:53"
+    },
+    {
+      "place": "old-government-house",
+      "from": "2025-03-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Особняк с полукруглым портиком и подсветкой.",
+      "order": "18:33"
+    },
+    {
+      "place": "tamborine-mountain",
+      "from": "2025-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дорога через лес к пещере светлячков; пещера оказалась закрыта. Точка обозначает посёлок.",
+      "order": "15:38"
+    },
+    {
+      "place": "anzac-square-brisbane",
+      "from": "2025-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Святилище памяти: круглая колоннада и лестница.",
+      "order": "17:44"
+    },
+    {
+      "place": "brisbane-central",
+      "from": "2025-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старое здание вокзала с часовой башней.",
+      "order": "17:45"
+    },
+    {
+      "place": "st-johns-brisbane",
+      "from": "2025-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный неоготический собор.",
+      "order": "18:00"
+    },
+    {
+      "place": "queen-street-mall",
+      "from": "2025-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя пешеходная улица.",
+      "order": "18:17"
+    },
+    {
+      "place": "juicenet-cafe",
+      "from": "2025-03-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание клуба Gold Coast Game Fish Club, на стене табличка о съёмках сериала. Точка обозначает марину Ранавей-Бей.",
+      "order": "13:26"
+    },
+    {
+      "place": "surfers-paradise",
+      "from": "2025-03-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Океанский пляж и ряд небоскрёбов. Точка у спасательного клуба, не по месту съёмки.",
+      "order": "13:52"
+    },
+    {
+      "place": "big-prawn",
+      "from": "2025-03-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Огромная скульптура креветки у дороги.",
+      "order": "17:15"
+    },
+    {
+      "place": "big-banana",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтый банан у шоссе.",
+      "order": "07:58"
+    },
+    {
+      "place": "look-at-me-now",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Травянистый мыс над океаном, дорожка и дикие кенгуру.",
+      "order": "08:16"
+    },
+    {
+      "place": "koala-hospital",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Указатель Koala Hospital и коалы.",
+      "order": "11:35"
+    },
+    {
+      "place": "motorcycle-museum-nabiac",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ангар с сотнями старых мотоциклов.",
+      "order": "12:45"
+    },
+    {
+      "place": "newcastle-city-hall",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с часами за пальмами.",
+      "order": "15:44"
+    },
+    {
+      "place": "newcastle-cathedral",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красный кирпичный собор на холме.",
+      "order": "15:55"
+    },
+    {
+      "place": "newcastle-post-office",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с аркадами и зелёным куполом.",
+      "order": "15:58"
+    },
+    {
+      "place": "newcastle-beach",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Городской пляж и океанский бассейн.",
+      "order": "16:05"
+    },
+    {
+      "place": "woolloomooloo-wharf",
+      "from": "2025-03-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Длинный деревянный пирс с яхтами.",
+      "order": "09:43"
+    },
+    {
+      "place": "woolloomooloo-wharf",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Длинный деревянный пирс с яхтами.",
+      "order": "18:16"
+    },
+    {
+      "place": "mrs-macquaries-chair",
+      "from": "2025-03-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скамья, вырубленная в скале, и вид на Оперу и мост.",
+      "order": "09:58"
+    },
+    {
+      "place": "mrs-macquaries-chair",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Закат над Оперой.",
+      "order": "18:30"
+    },
+    {
+      "place": "royal-botanic-sydney",
+      "from": "2025-03-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пруд и попугаи в саду, за ним высотки центра.",
+      "order": "10:22"
+    },
+    {
+      "place": "sydney-opera-house",
+      "from": "2025-03-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Паруса Оперы вблизи.",
+      "order": "10:49"
+    },
+    {
+      "place": "sydney-opera-house",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Паруса Оперы вблизи.",
+      "order": "18:59"
+    },
+    {
+      "place": "sydney-harbour-bridge",
+      "from": "2025-03-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "По мосту проехали на машине.",
+      "order": "15:29"
+    },
+    {
+      "place": "archibald-fountain",
+      "from": "2025-03-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан с Аполлоном и аллея парка.",
+      "order": "11:11"
+    },
+    {
+      "place": "sydney-hospital",
+      "from": "2025-03-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старое здание, бронзовый кабан и фонтан во дворе.",
+      "order": "11:46"
+    },
+    {
+      "place": "anzac-memorial-sydney",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мемориал у пруда в Гайд-парке.",
+      "order": "09:24"
+    },
+    {
+      "place": "echo-point",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Три скалы над долиной Джеймисон.",
+      "order": "11:24"
+    },
+    {
+      "place": "cahills-lookout",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скалы на переднем плане и плато Нэрроу-Нек.",
+      "order": "11:56"
+    },
+    {
+      "place": "glow-worm-tunnel",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Грунтовая дорога, ущелье с папоротниками и старый железнодорожный тоннель.",
+      "order": "13:42"
+    },
+    {
+      "place": "australian-museum",
+      "from": "2025-03-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Древнее золото на выставке и местная коллекция.",
+      "order": "13:01"
+    },
+    {
+      "place": "taronga-zoo",
+      "from": "2025-03-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кенгуру, коалы, ехидны и вид на Оперу через залив.",
+      "order": "16:11"
+    },
+    {
+      "place": "circular-quay",
+      "from": "2025-03-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прибытие на пароме из зоопарка.",
+      "order": "17:24"
+    },
+    {
+      "place": "flinders-street-station",
+      "from": "2025-03-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтое здание вокзала с куполом.",
+      "order": "11:14"
+    },
+    {
+      "place": "st-pauls-melbourne",
+      "from": "2025-03-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Неоготический собор напротив вокзала.",
+      "order": "11:16"
+    },
+    {
+      "place": "forum-melbourne",
+      "from": "2025-03-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с часами в мавританском стиле.",
+      "order": "11:18"
+    },
+    {
+      "place": "scots-church-melbourne",
+      "from": "2025-03-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный шпиль на Коллинз-стрит.",
+      "order": "11:20"
+    },
+    {
+      "place": "chinatown-melbourne",
+      "from": "2025-03-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные ворота китайского квартала.",
+      "order": "11:26"
+    },
+    {
+      "place": "southbank-melbourne",
+      "from": "2025-03-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на Ярру и высотки центра.",
+      "order": "18:51"
+    },
+    {
+      "place": "southbank-melbourne",
+      "from": "2025-03-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на Ярру и высотки центра.",
+      "order": "20:33"
+    },
+    {
+      "place": "shrine-of-remembrance",
+      "from": "2025-03-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Монумент с колоннадой и ступенчатой крышей.",
+      "order": "17:34"
+    },
+    {
+      "place": "twelve-apostles",
+      "from": "2025-03-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Известняковые столбы в океане.",
+      "order": "14:22"
+    },
+    {
+      "place": "brighton-boxes",
+      "from": "2025-03-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ряд цветных домиков на пляже.",
+      "order": "10:30"
+    },
+    {
+      "place": "penguin-parade",
+      "from": "2025-03-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пляж Саммерленд на закате и табло Penguin Parade.",
+      "order": "19:01"
+    },
+    {
+      "place": "comedy-theatre-melbourne",
+      "from": "2025-03-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Угловое здание театра в испанском стиле.",
+      "order": "11:40"
+    },
+    {
+      "place": "college-of-surgeons",
+      "from": "2025-03-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с колоннами и названием на фронтоне.",
+      "order": "11:44"
+    },
+    {
+      "place": "st-patricks-melbourne",
+      "from": "2025-03-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с высоким шпилем.",
+      "order": "12:36"
+    },
+    {
+      "place": "kerferd-pier",
+      "from": "2025-03-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Южное сияние над заливом в ночь на 27 марта.",
+      "order": "21:54"
+    },
+    {
+      "place": "kerferd-pier",
+      "from": "2025-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Южное сияние над заливом в ночь на 27 марта.",
+      "order": "00:21"
+    },
+    {
+      "place": "queen-victoria-market",
+      "from": "2025-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговые ряды с сувенирами.",
+      "order": "10:33"
+    },
+    {
+      "place": "melbourne-zoo",
+      "from": "2025-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жираф, эму, утконос и бабочки.",
+      "order": "12:20"
+    },
+    {
+      "place": "brisbane",
+      "from": "2025-03-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка по центру после прилёта.",
+      "order": "17:10"
+    },
+    {
+      "place": "sydney",
+      "from": "2025-03-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером приехали из Ньюкасла.",
+      "order": "19:17"
+    },
+    {
+      "place": "sydney",
+      "from": "2025-03-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером вернулись из Голубых гор.",
+      "order": "18:10"
+    },
+    {
+      "place": "sydney",
+      "from": "2025-03-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Музей, зоопарк и паром.",
+      "order": "12:42"
+    },
+    {
+      "place": "melbourne",
+      "from": "2025-03-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поздно вечером приехали на машине из Сиднея.",
+      "order": "21:24"
+    },
+    {
+      "place": "melbourne",
+      "from": "2025-03-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером вернулись с Великой океанской дороги.",
+      "order": "18:50"
+    },
+    {
       "place": "skopje-fortress",
       "from": "2026-11-20",
       "to": "2026-11-21",
@@ -17806,13 +19179,12 @@
     {
       "id": "au-coast-1",
       "to": "goldcoast",
-      "date": "2025-03-16",
+      "date": "2025-03-17",
       "source": "photo",
       "mode": "Способ переезда не установлен",
       "precision": "day",
       "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
-      "from": "brisbane",
-      "endDate": "2025-03-17"
+      "from": "brisbane"
     },
     {
       "id": "au-coast-2",
@@ -17863,63 +19235,78 @@
       "mode": "Способ переезда не установлен",
       "precision": "day",
       "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
-      "from": "newcastle-au",
-      "endDate": "2025-03-19"
+      "from": "newcastle-au"
     },
     {
       "id": "au-coast-7",
       "to": "katoomba",
-      "date": "2025-03-19",
-      "source": "photo",
-      "mode": "Способ переезда не установлен",
-      "precision": "day",
-      "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
-      "from": "sydney",
-      "endDate": "2025-03-20"
-    },
-    {
-      "id": "au-coast-8",
-      "to": "melbourne",
       "date": "2025-03-20",
       "source": "photo",
       "mode": "Способ переезда не установлен",
-      "precision": "window",
+      "precision": "day",
       "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
-      "from": "katoomba",
-      "endDate": "2025-03-23"
+      "from": "sydney"
     },
     {
-      "id": "au-coast-9",
-      "to": "portcampbell",
-      "date": "2025-03-23",
+      "id": "au-coast-8",
+      "to": "sydney",
+      "date": "2025-03-20",
       "source": "photo",
       "mode": "Способ переезда не установлен",
       "precision": "day",
       "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
-      "from": "melbourne",
-      "endDate": "2025-03-24"
+      "from": "katoomba"
+    },
+    {
+      "id": "au-coast-9",
+      "to": "melbourne",
+      "date": "2025-03-22",
+      "source": "photo",
+      "mode": "Автомобиль",
+      "precision": "day",
+      "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
+      "from": "sydney"
     },
     {
       "id": "au-coast-10",
-      "to": "phillipisland",
+      "to": "portcampbell",
       "date": "2025-03-24",
       "source": "photo",
       "mode": "Способ переезда не установлен",
       "precision": "day",
       "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
-      "from": "portcampbell",
-      "endDate": "2025-03-25"
+      "from": "melbourne"
     },
     {
       "id": "au-coast-11",
       "to": "melbourne",
+      "date": "2025-03-24",
+      "source": "photo",
+      "mode": "Способ переезда не установлен",
+      "precision": "day",
+      "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
+      "from": "portcampbell"
+    },
+    {
+      "id": "au-coast-12",
+      "to": "phillipisland",
       "date": "2025-03-25",
       "source": "photo",
       "mode": "Способ переезда не установлен",
-      "precision": "window",
+      "precision": "day",
+      "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
+      "from": "melbourne"
+    },
+    {
+      "id": "au-coast-13",
+      "to": "melbourne",
+      "date": "2025-03-25",
+      "source": "photo",
+      "mode": "Способ переезда не установлен",
+      "precision": "day",
       "note": "Последовательность личной дорожной серии и датированных ориентиров; автомобиль виден в пути, но точный трек и каждый промежуточный переезд не восстановлены. Линия схематична.",
       "from": "phillipisland",
-      "endDate": "2025-03-28"
+      "endDate": "2025-03-26"
     },
     {
       "id": "vn-photo-1",
@@ -18787,7 +20174,62 @@
         "katoomba",
         "melbourne",
         "portcampbell",
-        "phillipisland"
+        "phillipisland",
+        "brisbane-city-hall",
+        "albert-street-church",
+        "queensland-parliament",
+        "brisbane-botanic",
+        "south-bank-brisbane",
+        "neville-bonner-bridge",
+        "mount-coot-tha",
+        "treasury-brisbane",
+        "old-government-house",
+        "tamborine-mountain",
+        "anzac-square-brisbane",
+        "brisbane-central",
+        "st-johns-brisbane",
+        "queen-street-mall",
+        "juicenet-cafe",
+        "surfers-paradise",
+        "big-prawn",
+        "big-banana",
+        "look-at-me-now",
+        "koala-hospital",
+        "motorcycle-museum-nabiac",
+        "newcastle-city-hall",
+        "newcastle-cathedral",
+        "newcastle-post-office",
+        "newcastle-beach",
+        "woolloomooloo-wharf",
+        "mrs-macquaries-chair",
+        "royal-botanic-sydney",
+        "sydney-opera-house",
+        "sydney-harbour-bridge",
+        "archibald-fountain",
+        "sydney-hospital",
+        "anzac-memorial-sydney",
+        "echo-point",
+        "cahills-lookout",
+        "glow-worm-tunnel",
+        "australian-museum",
+        "taronga-zoo",
+        "circular-quay",
+        "flinders-street-station",
+        "st-pauls-melbourne",
+        "forum-melbourne",
+        "scots-church-melbourne",
+        "chinatown-melbourne",
+        "southbank-melbourne",
+        "shrine-of-remembrance",
+        "twelve-apostles",
+        "brighton-boxes",
+        "penguin-parade",
+        "comedy-theatre-melbourne",
+        "college-of-surgeons",
+        "st-patricks-melbourne",
+        "kerferd-pier",
+        "queen-victoria-market",
+        "melbourne-zoo"
       ]
     },
     {
