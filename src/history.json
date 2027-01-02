@@ -20051,6 +20051,96 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Каменная церковь со шпилем и соседнее здание. Место подтвердил владелец."
+    },
+    {
+      "id": "brest-station",
+      "name": "Брест-Центральный",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        23.68041,
+        52.10043
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Узнано по фотографиям поездки 22–24 февраля 2024 года."
+    },
+    {
+      "id": "brest-fortress",
+      "name": "Брестская крепость",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        23.65545,
+        52.08266
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Узнано по фотографиям поездки 22–24 февраля 2024 года."
+    },
+    {
+      "id": "minsk-library",
+      "name": "Национальная библиотека Беларуси, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.64623,
+        53.93123
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Узнано по фотографиям поездки 22–24 февраля 2024 года."
+    },
+    {
+      "id": "minsk-circus",
+      "name": "Белорусский государственный цирк, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.56811,
+        53.90391
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Узнано по фотографиям поездки 22–24 февраля 2024 года."
+    },
+    {
+      "id": "minsk-trinity-suburb",
+      "name": "Троицкое предместье, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.55657,
+        53.90833
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Узнано по фотографиям поездки 22–24 февраля 2024 года."
+    },
+    {
+      "id": "minsk-virgin-mary-cathedral",
+      "name": "Архикафедральный собор Пресвятой Девы Марии, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.55466,
+        53.90309
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Узнано по фотографиям поездки 22–24 февраля 2024 года."
     }
   ],
   "visits": [
@@ -21233,28 +21323,6 @@
       "precision": "day",
       "note": "Городская серия и Bur Dubai; есть владелец в кадре.",
       "to": "2023-11-25"
-    },
-    {
-      "place": "brest",
-      "from": "2024-02-01",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Личный рассказ о поездке поездом из Петербурга в Брест, затем Минск; опубликован 24 февраля. День выезда в посте не указан.",
-      "to": "2024-02-24",
-      "postIds": [
-        161
-      ]
-    },
-    {
-      "place": "minsk",
-      "from": "2024-02-01",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Брест и Минск в одной поездке; возвращение MSQ–LED 24 февраля. День выезда в посте не указан.",
-      "to": "2024-02-24",
-      "postIds": [
-        161
-      ]
     },
     {
       "place": "ufa",
@@ -34527,6 +34595,119 @@
       "precision": "day",
       "note": "Каменная церковь со шпилем и соседнее здание.",
       "order": "14:58"
+    },
+    {
+      "place": "dno",
+      "from": "2024-02-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Остановка поезда, снимки на платформе.",
+      "order": "21:39"
+    },
+    {
+      "place": "brest",
+      "from": "2024-02-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прибытие поездом и экскурсия по городу.",
+      "order": "11:58",
+      "postIds": [
+        161
+      ]
+    },
+    {
+      "place": "brest-station",
+      "from": "2024-02-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Железнодорожный вокзал.",
+      "order": "11:58"
+    },
+    {
+      "place": "brest-fortress",
+      "from": "2024-02-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Главный вход, мемориалы и казематы крепости.",
+      "order": "12:47"
+    },
+    {
+      "place": "minsk",
+      "from": "2024-02-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прибытие поездом из Бреста.",
+      "order": "21:47",
+      "postIds": [
+        161
+      ]
+    },
+    {
+      "place": "minsk",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу.",
+      "order": "11:08",
+      "postIds": [
+        161
+      ]
+    },
+    {
+      "place": "minsk-trinity-suburb",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Исторический квартал.",
+      "order": "11:08"
+    },
+    {
+      "place": "minsk-virgin-mary-cathedral",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Католический кафедральный собор.",
+      "order": "11:27"
+    },
+    {
+      "place": "minsk-upper-town",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ратуша и площадь Свободы.",
+      "order": "11:28"
+    },
+    {
+      "place": "minsk-holy-spirit",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кафедральный собор.",
+      "order": "11:35"
+    },
+    {
+      "place": "minsk-circus",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание цирка.",
+      "order": "12:03"
+    },
+    {
+      "place": "minsk-opera",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание театра.",
+      "order": "12:22"
+    },
+    {
+      "place": "minsk-library",
+      "from": "2024-02-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание Национальной библиотеки.",
+      "order": "15:55"
     }
   ],
   "legs": [
@@ -36082,12 +36263,22 @@
     {
       "id": "archive-belarus",
       "name": "Брест и Минск поездом",
-      "from": "2024-02-01",
+      "from": "2024-02-22",
       "to": "2024-02-24",
       "places": [
         "spb",
+        "dno",
         "brest",
-        "minsk"
+        "brest-station",
+        "brest-fortress",
+        "minsk",
+        "minsk-trinity-suburb",
+        "minsk-virgin-mary-cathedral",
+        "minsk-upper-town",
+        "minsk-holy-spirit",
+        "minsk-circus",
+        "minsk-opera",
+        "minsk-library"
       ]
     },
     {
