@@ -20234,6 +20234,68 @@
       "detail": "2026-01-01: Бухта на закате; подтверждено владельцем."
     },
     {
+      "id": "yekaterinburg",
+      "name": "Екатеринбург",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        60.61529,
+        56.85733
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "1486209",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Поездка 10–14 декабря 2022 года, фотографии 11 декабря."
+    },
+    {
+      "id": "yekaterinburg-yeltsin-center",
+      "name": "Ельцин-центр, Екатеринбург",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        60.59143,
+        56.84488
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Поездка 10–14 декабря 2022 года, фотографии 11 декабря."
+    },
+    {
+      "id": "yekaterinburg-sevastyanov",
+      "name": "Дом Севастьянова, Екатеринбург",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        60.6060694,
+        56.8390694
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q4165394",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Поездка 10–14 декабря 2022 года, фотографии 11 декабря."
+    },
+    {
+      "id": "yekaterinburg-church-on-blood",
+      "name": "Храм-на-Крови, Екатеринбург",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        60.60897,
+        56.84439
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Поездка 10–14 декабря 2022 года, фотографии 11 декабря."
+    },
+    {
       "id": "hk-street-opera",
       "name": "Уличная китайская опера у Сентрала, Гонконг",
       "country": "Китай · Гонконг",
@@ -34865,6 +34927,36 @@
       "order": "17:15"
     },
     {
+      "place": "yekaterinburg",
+      "from": "2022-12-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу и поездка к обелиску Европа — Азия на Новомосковском тракте."
+    },
+    {
+      "place": "yekaterinburg-yeltsin-center",
+      "from": "2022-12-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание центра, памятник и экспозиции.",
+      "order": "15:24"
+    },
+    {
+      "place": "yekaterinburg-sevastyanov",
+      "from": "2022-12-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Характерный фасад дома."
+    },
+    {
+      "place": "yekaterinburg-church-on-blood",
+      "from": "2022-12-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерний снимок храма.",
+      "order": "17:46"
+    },
+    {
       "place": "hk-street-opera",
       "from": "2023-09-05",
       "source": "Узнано на фото, район подтверждён владельцем",
@@ -37857,6 +37949,18 @@
       "places": [
         "sochi",
         "sochi-seaport"
+      ]
+    },
+    {
+      "id": "photo-yekaterinburg-2022-12",
+      "name": "Екатеринбург",
+      "from": "2022-12-10",
+      "to": "2022-12-14",
+      "places": [
+        "yekaterinburg",
+        "yekaterinburg-sevastyanov",
+        "yekaterinburg-yeltsin-center",
+        "yekaterinburg-church-on-blood"
       ]
     }
   ],
