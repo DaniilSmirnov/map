@@ -94,7 +94,7 @@ export const knownDays: Record<string, [month: number, from: number, to?: number
   nara: [[6,24]],
   kyoto: [[6,25]],
   yosemite: [[7,3]],
-  belgrade: [[8,13],[10,10]],
+  belgrade: [[8,9,14],[10,10]],
   tirana: [[8,15]],
   vsevolozhsk: [[8,17]],
   simonstown: [[12,12]],
