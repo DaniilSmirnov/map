@@ -3943,7 +3943,7 @@
       "gazetteerId": "1796236",
       "coordinateScope": "Публичный городской маркер, не GPS камеры",
       "evidence": "visual",
-      "detail": "14 и 16 сентября 2024: набережная Бунд, панорама Пудуна, сад Юйюань и храмовая прогулка. Подтверждён город, не только аэропорт PVG."
+      "detail": "14–16 сентября 2024: набережная Бунд, сад Юйюань, этап MXGP, храм Нефритового Будды и Нанкин-роуд. Подтверждён город, не только аэропорт PVG."
     },
     {
       "id": "nanzoin",
@@ -4092,7 +4092,7 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "coordinateAccuracy": "landmark",
       "evidence": "visual",
-      "detail": "Панорама Пудуна с западной набережной, оригинал 14 сентября, 08:22. Это посещение Бунда; визит внутрь Oriental Pearl не утверждается.",
+      "detail": "Панорама Пудуна с западной набережной 14 сентября 2024 днём и на закате, 16 сентября вечером. Это посещение Бунда; визит внутрь Oriental Pearl не утверждается.",
       "gazetteerId": "6619200"
     },
     {
@@ -4109,7 +4109,7 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "coordinateAccuracy": "landmark",
       "evidence": "visual",
-      "detail": "Характерные павильоны, пруд и скальные композиции; оригинал 31/160 от 14 сентября, 10:35. Публичный маркер садового комплекса.",
+      "detail": "Характерные павильоны, пруд и скальные композиции, 14 сентября 2024. Публичный маркер садового комплекса.",
       "wikidataId": "Q1328025"
     },
     {
@@ -15125,6 +15125,1131 @@
       "detail": "Платформа станции с названием и светильниками."
     },
     {
+      "id": "shanghai-maglev",
+      "name": "Шанхайский маглев · станция Лунъянлу",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.55353,
+        31.2047
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-14: Поездка на маглеве из аэропорта Пудун, на табло в вагоне 270 км/ч. Точка стоит на городской конечной станции линии."
+    },
+    {
+      "id": "shanghai-union-building",
+      "name": "Дом № 3 на Бунде (Union Building)",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.48643,
+        31.23609
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-14: Серое здание с угловой башенкой на набережной Бунд, вид снаружи."
+    },
+    {
+      "id": "shanghai-customs-house",
+      "name": "Шанхайская таможня на Бунде",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.48564,
+        31.23864
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-14: Здание таможни с часовой башней на набережной Бунд, вид снаружи."
+    },
+    {
+      "id": "huxinting",
+      "name": "Чайный дом Хусиньтин и мост Девяти поворотов",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.48742,
+        31.22867
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-14: Двухъярусный павильон на пруду у входа в сад Юйюань."
+    },
+    {
+      "id": "yuyuan-bazaar",
+      "name": "Торговый квартал Юйюань",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.48678,
+        31.2285
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-14: Торговые улицы в традиционном стиле рядом с садом Юйюань."
+    },
+    {
+      "id": "shanghai-union-church",
+      "name": "Церковь Синьтяньаньтан (Union Church)",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.48383,
+        31.24513
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-14: Кирпичная церковь со шпилем у реки Сучжоу, вечерний вид снаружи."
+    },
+    {
+      "id": "shanghai-motocross",
+      "name": "Шанхайский кроссодром · этап MXGP",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.51568,
+        30.82469
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-15: Международная трасса для мотокросса в районе Фэнсянь: этап чемпионата мира MXGP, трибуны и заезды."
+    },
+    {
+      "id": "jade-buddha-temple",
+      "name": "Храм Нефритового Будды",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.44033,
+        31.24347
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-16: Внутренние дворы, залы с золотыми статуями и каменный лев."
+    },
+    {
+      "id": "nanjing-road",
+      "name": "Улица Нанкин-роуд",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        121.47495,
+        31.23761
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2024-09-16: Вечерняя пешеходная улица, в кадре башня Shimao."
+    },
+    {
+      "id": "museum-of-future",
+      "name": "Музей будущего, Дубай",
+      "country": "ОАЭ",
+      "iso": "784",
+      "region": "Азия",
+      "coords": [
+        55.28187,
+        25.21916
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Здание-кольцо с арабской каллиграфией снаружи и внутри, рождественская ярмарка у входа."
+    },
+    {
+      "id": "place-republique",
+      "name": "Площадь Республики, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.36396,
+        48.86754
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Монумент Республике в конце улицы."
+    },
+    {
+      "id": "champs-elysees",
+      "name": "Елисейские Поля, Париж",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        2.30428,
+        48.8712
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Проспект с рождественской подсветкой."
+    },
+    {
+      "id": "southwark-cathedral",
+      "name": "Саутваркский собор, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.08962,
+        51.50613
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Башня и южная сторона собора."
+    },
+    {
+      "id": "anchor-bankside",
+      "name": "Паб The Anchor, Бэнксайд, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.09304,
+        51.50726
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Паб у Темзы с вывеской."
+    },
+    {
+      "id": "shakespeares-globe",
+      "name": "Театр «Глобус», Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.09719,
+        51.50812
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Белые стены и соломенная крыша театра."
+    },
+    {
+      "id": "all-hallows-tower",
+      "name": "Церковь Всех Святых у Тауэра, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.0793,
+        51.50939
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Зелёный шпиль на фоне небоскрёба «Рация»."
+    },
+    {
+      "id": "holborn-viaduct",
+      "name": "Холборнский виадук, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.1042,
+        51.51703
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Красный чугунный мост и башня у лестницы."
+    },
+    {
+      "id": "star-of-sea-greenwich",
+      "name": "Церковь Девы Марии Звезды Моря, Гринвич",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00612,
+        51.47626
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Готическая церковь со шпилем на Крумс-Хилл."
+    },
+    {
+      "id": "cutty-sark",
+      "name": "Парусник «Катти Сарк», Гринвич",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00961,
+        51.48293
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Клипер на набережной."
+    },
+    {
+      "id": "greenwich-foot-tunnel",
+      "name": "Гринвичский пешеходный тоннель, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.01015,
+        51.48334
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Лестница, белые плитки и переход под Темзой."
+    },
+    {
+      "id": "island-gardens",
+      "name": "Парк Айленд-Гарденс, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00821,
+        51.487
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вид через Темзу на Гринвич."
+    },
+    {
+      "id": "canary-wharf",
+      "name": "Канэри-Уорф, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.019,
+        51.5049
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Небоскрёбы у воды и поезд DLR на мосту."
+    },
+    {
+      "id": "platform-934",
+      "name": "Платформа 9¾, вокзал Кингс-Кросс, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12391,
+        51.53219
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Кирпичная стена с табличкой Platform 9¾."
+    },
+    {
+      "id": "blackfriar-pub",
+      "name": "Паб The Blackfriar, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.10364,
+        51.51215
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Узкое здание с фигурой монаха и мозаикой."
+    },
+    {
+      "id": "st-matthew-bayswater",
+      "name": "Церковь Святого Матфея, Бейсуотер, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.19117,
+        51.51168
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Церковь со шпилем в вечерней подсветке."
+    },
+    {
+      "id": "carnaby-street",
+      "name": "Карнаби-стрит, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13877,
+        51.51312
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вывеска Carnaby Universe и праздничные огни."
+    },
+    {
+      "id": "windsor",
+      "name": "Виндзор",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.61257,
+        51.48003
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Городские улицы и указатель Welcome to Windsor."
+    },
+    {
+      "id": "windsor-castle",
+      "name": "Виндзорский замок",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.60404,
+        51.48379
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Ворота, стены и башни замка."
+    },
+    {
+      "id": "windsor-long-walk",
+      "name": "Лонг-Уок, Виндзор",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.60401,
+        51.47781
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Прямая аллея от замка."
+    },
+    {
+      "id": "windsor-riverside",
+      "name": "Вокзал Виндзор-энд-Итон-Риверсайд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.60661,
+        51.48566
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Кирпичное здание вокзала с вывеской."
+    },
+    {
+      "id": "windsor-central",
+      "name": "Вокзал Виндзор-энд-Итон-Сентрал",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.61056,
+        51.48327
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Арка вокзала с часами и торговые ряды."
+    },
+    {
+      "id": "windsor-victoria-statue",
+      "name": "Памятник королеве Виктории, Виндзор",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.60749,
+        51.48259
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Памятник и рождественская ёлка у замка."
+    },
+    {
+      "id": "windsor-alexandra-gardens",
+      "name": "Сады Александры, Виндзор",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.61372,
+        51.48456
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Самолёт-памятник среди клумб."
+    },
+    {
+      "id": "eton",
+      "name": "Итон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.60917,
+        51.48854
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Указатель Sun Close и вид на замок через Темзу."
+    },
+    {
+      "id": "richmond-park",
+      "name": "Ричмонд-парк, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.27473,
+        51.43851
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Стадо оленей, есть снимок с Даниилом."
+    },
+    {
+      "id": "kew-gardens",
+      "name": "Сады Кью, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.29689,
+        51.4782
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Оранжереи, бонсай и водонапорная башня."
+    },
+    {
+      "id": "kew-pagoda",
+      "name": "Большая пагода, сады Кью",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.29571,
+        51.47127
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Пагода и драконы на её крышах."
+    },
+    {
+      "id": "oxford-street",
+      "name": "Оксфорд-стрит, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.1508,
+        51.51435
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Праздничная подсветка улицы вечером."
+    },
+    {
+      "id": "new-bond-street",
+      "name": "Нью-Бонд-стрит, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.14454,
+        51.51238
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Подсветка в виде корон и павлиньих перьев."
+    },
+    {
+      "id": "regent-street",
+      "name": "Риджент-стрит, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13817,
+        51.51038
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Светящиеся ангелы над улицей."
+    },
+    {
+      "id": "all-souls-langham",
+      "name": "Церковь Всех Душ, Лэнгем-плейс, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.14303,
+        51.51817
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Круглый портик и ёлка у колонн."
+    },
+    {
+      "id": "fortnum-mason",
+      "name": "Универмаг Fortnum & Mason, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13814,
+        51.50818
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Фасад с цифрами 2024 и часами."
+    },
+    {
+      "id": "burlington-house",
+      "name": "Берлингтон-хаус, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13975,
+        51.509
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Афиша Марины Абрамович и арка Королевской академии."
+    },
+    {
+      "id": "british-museum",
+      "name": "Британский музей, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12671,
+        51.51931
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Большой двор, Розеттский камень и египетский зал."
+    },
+    {
+      "id": "sherlock-museum",
+      "name": "Музей Шерлока Холмса, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.15848,
+        51.52376
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Дом на Бейкер-стрит с очередью у входа."
+    },
+    {
+      "id": "regents-park",
+      "name": "Риджентс-парк, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.15884,
+        51.52744
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Цапля у озера, за деревьями башня BT."
+    },
+    {
+      "id": "chalcot-square",
+      "name": "Чалкот-сквер, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.15572,
+        51.54099
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Разноцветные дома и табличка Chalcot Square."
+    },
+    {
+      "id": "natural-history-museum",
+      "name": "Музей естествознания, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.176,
+        51.49651
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Скелет кита, динозавр в рождественском свитере и срез секвойи."
+    },
+    {
+      "id": "mi6-building",
+      "name": "Здание МИ-6, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12435,
+        51.48727
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Здание у Воксхолла через Темзу."
+    },
+    {
+      "id": "royal-hospital-chelsea",
+      "name": "Королевский госпиталь в Челси, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.15739,
+        51.48738
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Кирпичное крыло и газон."
+    },
+    {
+      "id": "battersea-power-station",
+      "name": "Электростанция Баттерси, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.14458,
+        51.48177
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Трубы снаружи и торговые галереи внутри."
+    },
+    {
+      "id": "edinburgh-castle",
+      "name": "Эдинбургский замок",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.20043,
+        55.94869
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Замок на скале, снят снизу с разных сторон."
+    },
+    {
+      "id": "edinburgh-new-college",
+      "name": "Нью-колледж, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.19496,
+        55.94974
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Двойные башни на холме Маунд."
+    },
+    {
+      "id": "edinburgh-dome",
+      "name": "The Dome, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.19554,
+        55.95346
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Колонны на Джордж-стрит, увитые гирляндами."
+    },
+    {
+      "id": "edinburgh-st-paul-george",
+      "name": "Церковь Святых Павла и Георгия, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.18866,
+        55.95676
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Восьмигранные башенки фасада."
+    },
+    {
+      "id": "edinburgh-balmoral",
+      "name": "Отель «Балморал», Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.18921,
+        55.95284
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Башня с часами."
+    },
+    {
+      "id": "calton-hill",
+      "name": "Калтон-Хилл, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.1828,
+        55.95525
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Национальный монумент, обсерватория и виды на город."
+    },
+    {
+      "id": "scott-monument",
+      "name": "Монумент Скотту, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.19326,
+        55.95236
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Готический монумент днём и с подсветкой."
+    },
+    {
+      "id": "edinburgh-st-giles",
+      "name": "Собор Святого Эгидия, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.19087,
+        55.94949
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Корона на башне и конный памятник рядом."
+    },
+    {
+      "id": "edinburgh-the-hub",
+      "name": "The Hub, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.19516,
+        55.94878
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Высокий чёрный шпиль на Королевской Миле."
+    },
+    {
+      "id": "edinburgh-victoria-street",
+      "name": "Виктория-стрит, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.193,
+        55.94872
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Цветные фасады и балюстрада террасы над улицей."
+    },
+    {
+      "id": "deacon-brodies",
+      "name": "Паб Deacon Brodie's Tavern, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.19295,
+        55.94954
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Паб на Королевской Миле."
+    },
+    {
+      "id": "princes-street-gardens",
+      "name": "Сады Принсес-стрит, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.19769,
+        55.95164
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Рождественская ярмарка и карусель под замком."
+    },
+    {
+      "id": "edinburgh-st-cuthbert",
+      "name": "Церковь Святого Катберта, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.20506,
+        55.94964
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Купол апсиды и башни на закате."
+    },
+    {
+      "id": "ghillie-dhu",
+      "name": "Паб Ghillie Dhu, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.20805,
+        55.9498
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Здание бывшей церкви с вывеской."
+    },
+    {
+      "id": "charlotte-square",
+      "name": "Шарлотт-сквер, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.20765,
+        55.95175
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Купол Уэст-Реджистер-хаус в синих сумерках."
+    },
+    {
+      "id": "edinburgh-st-mary",
+      "name": "Собор Святой Марии, Эдинбург",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -3.21615,
+        55.94861
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Шпили собора в конце улицы вечером."
+    },
+    {
+      "id": "aeroscopia",
+      "name": "Музей «Аэроскопия», Тулуза",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        1.35971,
+        43.65985
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "«Конкорды», кабины самолётов и бейдж экскурсии Let's visit Airbus."
+    },
+    {
+      "id": "toulouse-cathedral",
+      "name": "Собор Сент-Этьен, Тулуза",
+      "country": "Франция",
+      "iso": "250",
+      "region": "Европа",
+      "coords": [
+        1.45066,
+        43.59989
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Кирпичный фасад, портал и окно-роза."
+    },
+    {
+      "id": "beurs-van-berlage",
+      "name": "Биржа Берлаге, Амстердам",
+      "country": "Нидерланды",
+      "iso": "528",
+      "region": "Европа",
+      "coords": [
+        4.89627,
+        52.37502
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Площадь Бёрсплейн с ёлкой."
+    },
+    {
+      "id": "zuiderkerk",
+      "name": "Церковь Зёйдеркерк, Амстердам",
+      "country": "Нидерланды",
+      "iso": "528",
+      "region": "Европа",
+      "coords": [
+        4.8998,
+        52.37029
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Колокольня над каналом."
+    },
+    {
+      "id": "de-waag",
+      "name": "Весовая палата на Ниумаркт, Амстердам",
+      "country": "Нидерланды",
+      "iso": "528",
+      "region": "Европа",
+      "coords": [
+        4.90034,
+        52.37277
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Средневековые ворота с башнями."
+    },
+    {
+      "id": "rijksmuseum",
+      "name": "Рейксмюсеум, Амстердам",
+      "country": "Нидерланды",
+      "iso": "528",
+      "region": "Европа",
+      "coords": [
+        4.88504,
+        52.35984
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Кирпичный фасад с башней и витражами."
+    },
+    {
+      "id": "amsterdam-st-nicholas",
+      "name": "Базилика Святого Николая, Амстердам",
+      "country": "Нидерланды",
+      "iso": "528",
+      "region": "Европа",
+      "coords": [
+        4.90116,
+        52.37643
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Две башни и купол у воды."
+    },
+    {
+      "id": "amsterdam-centraal",
+      "name": "Вокзал Амстердам-Центральный",
+      "country": "Нидерланды",
+      "iso": "528",
+      "region": "Европа",
+      "coords": [
+        4.90058,
+        52.3789
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Фасад и башня с часами в закатном свете."
+    },
+    {
       "id": "abudhabi",
       "name": "Абу-Даби",
       "country": "ОАЭ",
@@ -17313,51 +18438,6 @@
       "to": "2023-11-25"
     },
     {
-      "place": "edinburgh",
-      "from": "2024-01-01",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Поездка в Эдинбург в рассказе о начале года; не поездка в ноябре, когда вышел пост.",
-      "to": "2024-01-06",
-      "postIds": [
-        276
-      ]
-    },
-    {
-      "place": "london",
-      "from": "2024-01-01",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Личный ретроспективный рассказ №260 относит Лондон к началу 2024 года. Точный день городских прогулок не установлен.",
-      "to": "2024-01-06",
-      "postIds": [
-        260,
-        267
-      ]
-    },
-    {
-      "place": "toulouse",
-      "from": "2024-01-06",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Посещение Airbus и музея, затем Амстердам; ретроспектива №285/289.",
-      "to": "2024-01-07",
-      "postIds": [
-        285,
-        289
-      ]
-    },
-    {
-      "place": "amsterdam",
-      "from": "2024-01-07",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "day",
-      "note": "Короткий выход в город перед рейсом AMS–TMP; Тампере далее описан только как пересадка.",
-      "postIds": [
-        292
-      ]
-    },
-    {
       "place": "brest",
       "from": "2024-02-01",
       "source": "Личный рассказ в Telegram + Flighty",
@@ -19142,15 +20222,17 @@
       "place": "shanghai-bund",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
-      "note": "Панорама Пудуна с западной набережной, оригинал 14 сентября, 08:22. Это посещение Бунда; визит внутрь Oriental Pearl не утверждается.",
-      "from": "2024-09-14"
+      "note": "Панорама Пудуна с западной набережной днём, затем на закате. Время местное: часы камеры отставали от него на 5 часов 20 минут. Визит внутрь Oriental Pearl не утверждается.",
+      "from": "2024-09-14",
+      "order": "13:42"
     },
     {
       "place": "yuyuan-garden",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
-      "note": "Характерные павильоны, пруд и скальные композиции; оригинал 31/160 от 14 сентября, 10:35. Публичный маркер садового комплекса.",
-      "from": "2024-09-14"
+      "note": "Характерные павильоны, пруд и скальные композиции. Время местное.",
+      "from": "2024-09-14",
+      "order": "15:51"
     },
     {
       "place": "shinchi-chinatown",
@@ -26814,6 +27896,955 @@
       "order": "09:17"
     },
     {
+      "place": "shanghai-maglev",
+      "from": "2024-09-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поездка на маглеве из аэропорта Пудун, на табло в вагоне 270 км/ч. Точка стоит на городской конечной станции линии.",
+      "order": "08:24"
+    },
+    {
+      "place": "shanghai-union-building",
+      "from": "2024-09-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Серое здание с угловой башенкой на набережной Бунд, вид снаружи.",
+      "order": "14:14"
+    },
+    {
+      "place": "shanghai-customs-house",
+      "from": "2024-09-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание таможни с часовой башней на набережной Бунд, вид снаружи.",
+      "order": "14:34"
+    },
+    {
+      "place": "huxinting",
+      "from": "2024-09-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двухъярусный павильон на пруду у входа в сад Юйюань.",
+      "order": "16:09"
+    },
+    {
+      "place": "yuyuan-bazaar",
+      "from": "2024-09-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговые улицы в традиционном стиле рядом с садом Юйюань.",
+      "order": "16:25"
+    },
+    {
+      "place": "shanghai-union-church",
+      "from": "2024-09-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная церковь со шпилем у реки Сучжоу, вечерний вид снаружи.",
+      "order": "18:29"
+    },
+    {
+      "place": "shanghai-motocross",
+      "from": "2024-09-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Международная трасса для мотокросса в районе Фэнсянь: этап чемпионата мира MXGP, трибуны и заезды.",
+      "order": "10:08"
+    },
+    {
+      "place": "jade-buddha-temple",
+      "from": "2024-09-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Внутренние дворы, залы с золотыми статуями и каменный лев.",
+      "order": "15:45"
+    },
+    {
+      "place": "nanjing-road",
+      "from": "2024-09-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя пешеходная улица, в кадре башня Shimao.",
+      "order": "18:05"
+    },
+    {
+      "place": "shanghai",
+      "from": "2024-09-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День на этапе MXGP в районе Фэнсянь, затем возвращение в город.",
+      "order": "16:18"
+    },
+    {
+      "place": "shanghai-bund",
+      "from": "2024-09-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя набережная и огни Пудуна.",
+      "order": "20:01"
+    },
+    {
+      "place": "dubai",
+      "from": "2023-12-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Музей будущего и виды города."
+    },
+    {
+      "place": "museum-of-future",
+      "from": "2023-12-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание-кольцо с арабской каллиграфией снаружи и внутри, рождественская ярмарка у входа.",
+      "order": "19:45"
+    },
+    {
+      "place": "dubai",
+      "from": "2023-12-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Конюшня утром и торговый центр днём, названия не установлены."
+    },
+    {
+      "place": "paris",
+      "from": "2023-12-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка от моста Александра III к Елисейским Полям."
+    },
+    {
+      "place": "pont-alexandre",
+      "from": "2023-12-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна моста и набережная.",
+      "order": "14:21"
+    },
+    {
+      "place": "eiffel-tower",
+      "from": "2023-12-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на башню с соседних улиц, вечером с Сены.",
+      "order": "15:13"
+    },
+    {
+      "place": "arc-de-triomphe",
+      "from": "2023-12-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка в сумерках.",
+      "order": "17:12"
+    },
+    {
+      "place": "champs-elysees",
+      "from": "2023-12-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Проспект с рождественской подсветкой.",
+      "order": "17:21"
+    },
+    {
+      "place": "paris",
+      "from": "2023-12-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утро перед вылетом в Лондон."
+    },
+    {
+      "place": "place-republique",
+      "from": "2023-12-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Монумент Республике в конце улицы.",
+      "order": "10:41"
+    },
+    {
+      "place": "london",
+      "from": "2023-12-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прилёт в Лутон и вечер в Чайна-тауне."
+    },
+    {
+      "place": "london-chinatown",
+      "from": "2023-12-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота и фонарики вечером.",
+      "order": "18:17"
+    },
+    {
+      "place": "london",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тауэр, южный берег Темзы и Холборн."
+    },
+    {
+      "place": "tower-of-london",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белая башня и стены, вид с моста и набережной.",
+      "order": "14:30"
+    },
+    {
+      "place": "tower-bridge",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост с проезжей части и с берега.",
+      "order": "14:31"
+    },
+    {
+      "place": "all-hallows-tower",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Зелёный шпиль на фоне небоскрёба «Рация».",
+      "order": "14:24"
+    },
+    {
+      "place": "southwark-cathedral",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня и южная сторона собора.",
+      "order": "15:00"
+    },
+    {
+      "place": "anchor-bankside",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Паб у Темзы с вывеской.",
+      "order": "15:04"
+    },
+    {
+      "place": "st-pauls-cathedral",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол через Темзу.",
+      "order": "15:07"
+    },
+    {
+      "place": "shakespeares-globe",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белые стены и соломенная крыша театра.",
+      "order": "15:09"
+    },
+    {
+      "place": "holborn-viaduct",
+      "from": "2023-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красный чугунный мост и башня у лестницы.",
+      "order": "15:30"
+    },
+    {
+      "place": "london",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Гринвич, Канэри-Уорф и Кингс-Кросс."
+    },
+    {
+      "place": "greenwich-park",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Аллеи и павильон.",
+      "order": "12:45"
+    },
+    {
+      "place": "royal-observatory-greenwich",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часы, нулевой меридиан и телескоп.",
+      "order": "12:58"
+    },
+    {
+      "place": "star-of-sea-greenwich",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Готическая церковь со шпилем на Крумс-Хилл.",
+      "order": "13:34"
+    },
+    {
+      "place": "old-royal-naval-college",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол колледжа.",
+      "order": "13:56"
+    },
+    {
+      "place": "st-alfege",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня над улицей.",
+      "order": "13:58"
+    },
+    {
+      "place": "cutty-sark",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Клипер на набережной.",
+      "order": "14:02"
+    },
+    {
+      "place": "greenwich-foot-tunnel",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Лестница, белые плитки и переход под Темзой.",
+      "order": "14:05"
+    },
+    {
+      "place": "island-gardens",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид через Темзу на Гринвич.",
+      "order": "14:11"
+    },
+    {
+      "place": "canary-wharf",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Небоскрёбы у воды и поезд DLR на мосту.",
+      "order": "14:51"
+    },
+    {
+      "place": "st-pancras",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня вокзала в сумерках.",
+      "order": "16:27"
+    },
+    {
+      "place": "platform-934",
+      "from": "2023-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная стена с табличкой Platform 9¾.",
+      "order": "16:30"
+    },
+    {
+      "place": "london",
+      "from": "2023-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сити, Вестминстер, Бейсуотер и Карнаби."
+    },
+    {
+      "place": "blackfriar-pub",
+      "from": "2023-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Узкое здание с фигурой монаха и мозаикой.",
+      "order": "13:25"
+    },
+    {
+      "place": "big-ben",
+      "from": "2023-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с часами.",
+      "order": "13:58"
+    },
+    {
+      "place": "westminster-abbey",
+      "from": "2023-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Северный фасад и западные башни.",
+      "order": "14:02"
+    },
+    {
+      "place": "st-matthew-bayswater",
+      "from": "2023-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь со шпилем в вечерней подсветке.",
+      "order": "16:14"
+    },
+    {
+      "place": "carnaby-street",
+      "from": "2023-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска Carnaby Universe и праздничные огни.",
+      "order": "17:36"
+    },
+    {
+      "place": "windsor",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поездка на день из Лондона с пересадкой в Слау."
+    },
+    {
+      "place": "windsor-castle",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота, стены и башни замка.",
+      "order": "11:28"
+    },
+    {
+      "place": "windsor-long-walk",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прямая аллея от замка.",
+      "order": "11:51"
+    },
+    {
+      "place": "windsor-central",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка вокзала с часами и торговые ряды.",
+      "order": "12:29"
+    },
+    {
+      "place": "windsor-riverside",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичное здание вокзала с вывеской.",
+      "order": "12:35"
+    },
+    {
+      "place": "eton",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Указатель Sun Close и вид на замок через Темзу.",
+      "order": "13:22"
+    },
+    {
+      "place": "windsor-victoria-statue",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник и рождественская ёлка у замка.",
+      "order": "13:36"
+    },
+    {
+      "place": "windsor-alexandra-gardens",
+      "from": "2023-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Самолёт-памятник среди клумб.",
+      "order": "14:01"
+    },
+    {
+      "place": "london",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ричмонд-парк, сады Кью и вечерние улицы Вест-Энда."
+    },
+    {
+      "place": "richmond-park",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стадо оленей, есть снимок с Даниилом.",
+      "order": "11:36"
+    },
+    {
+      "place": "kew-pagoda",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пагода и драконы на её крышах.",
+      "order": "13:10"
+    },
+    {
+      "place": "kew-gardens",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Оранжереи, бонсай и водонапорная башня.",
+      "order": "13:19"
+    },
+    {
+      "place": "oxford-street",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Праздничная подсветка улицы вечером.",
+      "order": "19:18"
+    },
+    {
+      "place": "new-bond-street",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подсветка в виде корон и павлиньих перьев.",
+      "order": "19:20"
+    },
+    {
+      "place": "regent-street",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Светящиеся ангелы над улицей.",
+      "order": "19:27"
+    },
+    {
+      "place": "all-souls-langham",
+      "from": "2023-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Круглый портик и ёлка у колонн.",
+      "order": "19:34"
+    },
+    {
+      "place": "london",
+      "from": "2024-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вестминстер, Пикадилли и Чайна-таун.",
+      "postIds": [
+        260,
+        267
+      ]
+    },
+    {
+      "place": "big-ben",
+      "from": "2024-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снимки у Темзы, на них Даниил.",
+      "order": "14:18"
+    },
+    {
+      "place": "buckingham-palace",
+      "from": "2024-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад дворца.",
+      "order": "14:52"
+    },
+    {
+      "place": "fortnum-mason",
+      "from": "2024-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с цифрами 2024 и часами.",
+      "order": "15:19"
+    },
+    {
+      "place": "burlington-house",
+      "from": "2024-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Афиша Марины Абрамович и арка Королевской академии.",
+      "order": "15:22"
+    },
+    {
+      "place": "london-chinatown",
+      "from": "2024-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Телефонная будка под фонариками.",
+      "order": "15:42"
+    },
+    {
+      "place": "st-pancras",
+      "from": "2024-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня вокзала.",
+      "order": "15:59"
+    },
+    {
+      "place": "london",
+      "from": "2024-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тауэр и поездка по Темзе."
+    },
+    {
+      "place": "tower-of-london",
+      "from": "2024-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Внутри крепости: Белая башня, часовня, караул и сокровищница.",
+      "order": "13:24"
+    },
+    {
+      "place": "tower-bridge",
+      "from": "2024-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост с речного трамвая.",
+      "order": "15:39"
+    },
+    {
+      "place": "canary-wharf",
+      "from": "2024-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поезд DLR на мосту среди небоскрёбов.",
+      "order": "16:02"
+    },
+    {
+      "place": "london",
+      "from": "2024-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Британский музей, Бейкер-стрит и Примроуз-Хилл."
+    },
+    {
+      "place": "british-museum",
+      "from": "2024-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большой двор, Розеттский камень и египетский зал.",
+      "order": "12:35"
+    },
+    {
+      "place": "sherlock-museum",
+      "from": "2024-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дом на Бейкер-стрит с очередью у входа.",
+      "order": "13:57"
+    },
+    {
+      "place": "regents-park",
+      "from": "2024-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цапля у озера, за деревьями башня BT.",
+      "order": "14:03"
+    },
+    {
+      "place": "primrose-hill",
+      "from": "2024-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Панорама Сити с холма.",
+      "order": "14:25"
+    },
+    {
+      "place": "chalcot-square",
+      "from": "2024-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Разноцветные дома и табличка Chalcot Square.",
+      "order": "14:34"
+    },
+    {
+      "place": "platform-934",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Табличка рано утром перед поездом в Эдинбург.",
+      "order": "05:19"
+    },
+    {
+      "place": "edinburgh",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поездка на день поездом из Лондона.",
+      "postIds": [
+        276
+      ]
+    },
+    {
+      "place": "edinburgh-castle",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Замок на скале, снят снизу с разных сторон.",
+      "order": "10:28"
+    },
+    {
+      "place": "edinburgh-new-college",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двойные башни на холме Маунд.",
+      "order": "10:30"
+    },
+    {
+      "place": "edinburgh-dome",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонны на Джордж-стрит, увитые гирляндами.",
+      "order": "10:41"
+    },
+    {
+      "place": "edinburgh-balmoral",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с часами.",
+      "order": "10:51"
+    },
+    {
+      "place": "edinburgh-st-paul-george",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Восьмигранные башенки фасада.",
+      "order": "10:53"
+    },
+    {
+      "place": "scott-monument",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Готический монумент днём и с подсветкой.",
+      "order": "11:33"
+    },
+    {
+      "place": "edinburgh-the-hub",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Высокий чёрный шпиль на Королевской Миле.",
+      "order": "11:51"
+    },
+    {
+      "place": "edinburgh-st-giles",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Корона на башне и конный памятник рядом.",
+      "order": "11:52"
+    },
+    {
+      "place": "edinburgh-victoria-street",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цветные фасады и балюстрада террасы над улицей.",
+      "order": "12:06"
+    },
+    {
+      "place": "deacon-brodies",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Паб на Королевской Миле.",
+      "order": "12:18"
+    },
+    {
+      "place": "calton-hill",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Национальный монумент, обсерватория и виды на город.",
+      "order": "14:34"
+    },
+    {
+      "place": "princes-street-gardens",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рождественская ярмарка и карусель под замком.",
+      "order": "15:37"
+    },
+    {
+      "place": "edinburgh-st-cuthbert",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол апсиды и башни на закате.",
+      "order": "15:42"
+    },
+    {
+      "place": "ghillie-dhu",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание бывшей церкви с вывеской.",
+      "order": "15:55"
+    },
+    {
+      "place": "charlotte-square",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол Уэст-Реджистер-хаус в синих сумерках.",
+      "order": "16:44"
+    },
+    {
+      "place": "edinburgh-st-mary",
+      "from": "2024-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Шпили собора в конце улицы вечером.",
+      "order": "16:51"
+    },
+    {
+      "place": "london",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Музей естествознания, Вестминстер и Баттерси."
+    },
+    {
+      "place": "natural-history-museum",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скелет кита, динозавр в рождественском свитере и срез секвойи.",
+      "order": "11:30"
+    },
+    {
+      "place": "buckingham-palace",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец и мемориал Виктории.",
+      "order": "13:46"
+    },
+    {
+      "place": "big-ben",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Циферблат крупно и вид через реку.",
+      "order": "14:02"
+    },
+    {
+      "place": "covid-memorial-wall",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стена с красными сердцами.",
+      "order": "14:17"
+    },
+    {
+      "place": "mi6-building",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание у Воксхолла через Темзу.",
+      "order": "14:35"
+    },
+    {
+      "place": "royal-hospital-chelsea",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичное крыло и газон.",
+      "order": "15:07"
+    },
+    {
+      "place": "battersea-power-station",
+      "from": "2024-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Трубы снаружи и торговые галереи внутри.",
+      "order": "15:34"
+    },
+    {
+      "place": "aeroscopia",
+      "from": "2024-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "«Конкорды», кабины самолётов и бейдж экскурсии Let's visit Airbus.",
+      "order": "15:29"
+    },
+    {
+      "place": "toulouse",
+      "from": "2024-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Экскурсия Airbus днём, вечером прогулка по центру. Рассказ в постах №285 и 289.",
+      "postIds": [
+        285,
+        289
+      ]
+    },
+    {
+      "place": "toulouse-cathedral",
+      "from": "2024-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичный фасад, портал и окно-роза.",
+      "order": "17:22"
+    },
+    {
+      "place": "amsterdam",
+      "from": "2024-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по центру и каналам между рейсами; Тампере далее только пересадка.",
+      "postIds": [
+        292
+      ]
+    },
+    {
+      "place": "beurs-van-berlage",
+      "from": "2024-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь Бёрсплейн с ёлкой.",
+      "order": "09:06"
+    },
+    {
+      "place": "zuiderkerk",
+      "from": "2024-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колокольня над каналом.",
+      "order": "09:24"
+    },
+    {
+      "place": "de-waag",
+      "from": "2024-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Средневековые ворота с башнями.",
+      "order": "09:29"
+    },
+    {
+      "place": "rijksmuseum",
+      "from": "2024-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичный фасад с башней и витражами.",
+      "order": "10:49"
+    },
+    {
+      "place": "amsterdam-st-nicholas",
+      "from": "2024-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Две башни и купол у воды.",
+      "order": "15:51"
+    },
+    {
+      "place": "amsterdam-centraal",
+      "from": "2024-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад и башня с часами в закатном свете.",
+      "order": "15:52"
+    },
+    {
       "place": "abudhabi",
       "from": "2025-11-10",
       "source": "Узнано на фото",
@@ -28632,6 +30663,46 @@
       "precision": "day",
       "mode": "Автомобиль",
       "note": "Возвращение вечером того же дня, точная дорога не восстановлена."
+    },
+    {
+      "id": "newyear24-windsor-1",
+      "from": "london",
+      "to": "windsor",
+      "date": "2023-12-30",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Снимки станций утром и билет на поезд; пересадка была в Слау. Точная линия не восстановлена."
+    },
+    {
+      "id": "newyear24-windsor-2",
+      "from": "windsor",
+      "to": "london",
+      "date": "2023-12-30",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Табло поезда в сторону Лондона в 14:19, к 15:18 снимок на станции в Лондоне. Линия схематична."
+    },
+    {
+      "id": "newyear24-edinburgh-1",
+      "from": "london",
+      "to": "edinburgh",
+      "date": "2024-01-04",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Билет Кингс-Кросс – Эдинбург на 4 января и снимки из окна поезда. Точная линия не восстановлена."
+    },
+    {
+      "id": "newyear24-edinburgh-2",
+      "from": "edinburgh",
+      "to": "london",
+      "date": "2024-01-04",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Снимки вагона вечером 4 января, днём 5 января уже Лондон. Точная линия не восстановлена."
     }
   ],
   "trips": [
@@ -28718,14 +30789,99 @@
     },
     {
       "id": "archive-newyear",
-      "name": "Лондон, Эдинбург, Тулуза, Амстердам",
-      "from": "2023-12-26",
+      "name": "Дубай, Париж, Лондон, Эдинбург, Тулуза, Амстердам",
+      "from": "2023-12-22",
       "to": "2024-01-07",
       "places": [
+        "dubai",
+        "museum-of-future",
+        "paris",
+        "pont-alexandre",
+        "eiffel-tower",
+        "arc-de-triomphe",
+        "champs-elysees",
+        "place-republique",
         "london",
+        "london-chinatown",
+        "tower-of-london",
+        "tower-bridge",
+        "all-hallows-tower",
+        "southwark-cathedral",
+        "anchor-bankside",
+        "st-pauls-cathedral",
+        "shakespeares-globe",
+        "holborn-viaduct",
+        "greenwich-park",
+        "royal-observatory-greenwich",
+        "star-of-sea-greenwich",
+        "old-royal-naval-college",
+        "st-alfege",
+        "cutty-sark",
+        "greenwich-foot-tunnel",
+        "island-gardens",
+        "canary-wharf",
+        "st-pancras",
+        "platform-934",
+        "blackfriar-pub",
+        "big-ben",
+        "westminster-abbey",
+        "st-matthew-bayswater",
+        "carnaby-street",
+        "windsor",
+        "windsor-castle",
+        "windsor-long-walk",
+        "windsor-central",
+        "windsor-riverside",
+        "eton",
+        "windsor-victoria-statue",
+        "windsor-alexandra-gardens",
+        "richmond-park",
+        "kew-pagoda",
+        "kew-gardens",
+        "oxford-street",
+        "new-bond-street",
+        "regent-street",
+        "all-souls-langham",
+        "buckingham-palace",
+        "fortnum-mason",
+        "burlington-house",
+        "british-museum",
+        "sherlock-museum",
+        "regents-park",
+        "primrose-hill",
+        "chalcot-square",
         "edinburgh",
+        "edinburgh-castle",
+        "edinburgh-new-college",
+        "edinburgh-dome",
+        "edinburgh-balmoral",
+        "edinburgh-st-paul-george",
+        "scott-monument",
+        "edinburgh-the-hub",
+        "edinburgh-st-giles",
+        "edinburgh-victoria-street",
+        "deacon-brodies",
+        "calton-hill",
+        "princes-street-gardens",
+        "edinburgh-st-cuthbert",
+        "ghillie-dhu",
+        "charlotte-square",
+        "edinburgh-st-mary",
+        "natural-history-museum",
+        "covid-memorial-wall",
+        "mi6-building",
+        "royal-hospital-chelsea",
+        "battersea-power-station",
+        "aeroscopia",
         "toulouse",
-        "amsterdam"
+        "toulouse-cathedral",
+        "amsterdam",
+        "beurs-van-berlage",
+        "zuiderkerk",
+        "de-waag",
+        "rijksmuseum",
+        "amsterdam-st-nicholas",
+        "amsterdam-centraal"
       ]
     },
     {
@@ -29786,7 +31942,16 @@
       "places": [
         "shanghai",
         "shanghai-bund",
-        "yuyuan-garden"
+        "yuyuan-garden",
+        "shanghai-maglev",
+        "shanghai-union-building",
+        "shanghai-customs-house",
+        "huxinting",
+        "yuyuan-bazaar",
+        "shanghai-union-church",
+        "shanghai-motocross",
+        "jade-buddha-temple",
+        "nanjing-road"
       ]
     },
     {

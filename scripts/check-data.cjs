@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1055);assert.equal(history.visits.length,1439);
+assert.equal(history.places.length,1130);assert.equal(history.visits.length,1554);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -93,7 +93,7 @@ assert(history.visits.filter(v=>v.place==='london').every(v=>!v.from.startsWith(
 const {notes,placeNotes}=load('src/notes.ts');for(const ids of Object.values(placeNotes))for(const id of ids)assert(notes[id]);
 console.log(`Validated ${history.places.length} added places, ${history.visits.length} visit records, ${history.legs.length} new connections and ${Object.keys(history.posts).length} linked summaries.`);
 
-assert.equal(firstVisitDay(tokyo,2023),'2023-05-03');assert.equal(firstVisitDay(places.find(p=>p.id==='london'),2024),'2024-05-09','The January date window must not count as an exact calendar day');
+assert.equal(firstVisitDay(tokyo,2023),'2023-05-03');assert.equal(firstVisitDay(places.find(p=>p.id==='london'),2024),'2024-01-01','Days in January 2024 are known from photos');
 
 // Second pass: precise photo days replace broad windows; route detours must survive.
 assert.equal(firstVisitDay(places.find(p=>p.id==='narva'),2022),'2022-05-01');
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1125);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1200);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -303,3 +303,11 @@ assert.deepEqual(bulgaria25.flights.map(f=>f.to),['IST','VAR','SOF','SAW','LED']
 inTrip('bulgaria-oct25',['sunnybeach','burgas-pier','nesebar-stephen','varna-cathedral','sofia-serdica','sofia-library']);
 {const order=bulgaria25.steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id);assert(order.indexOf('VAR')<order.indexOf('burgas')&&order.indexOf('varna-st-nicholas')<order.indexOf('SOF')&&order.indexOf('SOF')<order.indexOf('sofia')&&order.indexOf('sofia-library')<order.indexOf('SAW'));}
 assert.equal(firstVisitDay(sofia,2025),'2025-10-12');
+
+// Google Photos, 14–16 September 2024: sights inside Shanghai, in local time.
+assert.deepEqual(outing('archive-shanghai24').steps.filter(s=>s.kind==='stop'&&s.place.id!=='shanghai').map(s=>s.place.id),['shanghai-maglev','shanghai-bund','shanghai-union-building','shanghai-customs-house','yuyuan-garden','huxinting','yuyuan-bazaar','shanghai-union-church','shanghai-motocross','jade-buddha-temple','nanjing-road','shanghai-bund']);
+
+// Google Photos, 23 December 2023 – 7 January 2024: one New Year trip across Dubai, Paris, Britain, Toulouse and Amsterdam.
+inTrip('archive-newyear',['dubai','museum-of-future','paris','champs-elysees','london','cutty-sark','windsor-castle','eton','kew-gardens','british-museum','edinburgh','calton-hill','toulouse','aeroscopia','amsterdam','rijksmuseum']);
+assert.deepEqual(outing('archive-newyear').flights.map(f=>f.to),['DXB','CDG','LTN','TLS','AMS','TMP','TLL']);
+assert.equal(firstVisitDay(places.find(p=>p.id==='edinburgh'),2024),'2024-01-04');assert.equal(firstVisitDay(places.find(p=>p.id==='toulouse'),2024),'2024-01-06');
