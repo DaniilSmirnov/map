@@ -18037,6 +18037,1180 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "24 мая 2026. Башня над рекой, бамбук и пруд."
+    },
+    {
+      "id": "topkapi",
+      "name": "Дворец Топкапы, Стамбул",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Европа",
+      "coords": [
+        28.98406,
+        41.01298
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-20: Гарем, павильоны и вид на Босфор."
+    },
+    {
+      "id": "hagia-irene",
+      "name": "Церковь Святой Ирины, Стамбул",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Европа",
+      "coords": [
+        28.98106,
+        41.00975
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-20: Кирпичная церковь в первом дворе Топкапы, снаружи."
+    },
+    {
+      "id": "ahmed-fountain",
+      "name": "Фонтан Ахмеда III, Стамбул",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Европа",
+      "coords": [
+        28.98126,
+        41.00825
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-20: Фонтан перед воротами Топкапы."
+    },
+    {
+      "id": "nesebar-pantocrator",
+      "name": "Церковь Христа Пантократора, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.73333,
+        42.65871
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-24: Вечером, узорная кладка стены."
+    },
+    {
+      "id": "nesebar-john-baptist",
+      "name": "Церковь Иоанна Крестителя, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.73407,
+        42.65905
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-24: Вечером, с подсветкой."
+    },
+    {
+      "id": "burgas-troikata",
+      "name": "Площадь Тройката, Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.4716,
+        42.49635
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-21: Рождественский базар."
+    },
+    {
+      "id": "burgas-cathedral",
+      "name": "Собор Кирилла и Мефодия, Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.47411,
+        42.49621
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-21: Фасад собора."
+    },
+    {
+      "id": "burgas-pantheon",
+      "name": "Пантеон, Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.48212,
+        42.50129
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-21: Мемориал в Морском саду."
+    },
+    {
+      "id": "sofia-lions-bridge",
+      "name": "Львов мост, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32377,
+        42.70565
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-27: Бронзовые львы."
+    },
+    {
+      "id": "sofia-ndk",
+      "name": "Национальный дворец культуры, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.31894,
+        42.68476
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-27: Вечером, рождественский базар рядом."
+    },
+    {
+      "id": "sofia-market-hall",
+      "name": "Центральный рынок, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32184,
+        42.69984
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-28: Здание рынка."
+    },
+    {
+      "id": "sofia-petka",
+      "name": "Церковь Святой Петки, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32218,
+        42.69787
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-28: Каменная церковь у Ларго."
+    },
+    {
+      "id": "sofia-banya-bashi",
+      "name": "Мечеть Баня-баши, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32257,
+        42.6995
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-28: Вид от раскопок Сердики."
+    },
+    {
+      "id": "sofia-mineral-baths",
+      "name": "Центральная минеральная баня, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32365,
+        42.69933
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-28: Сейчас музей истории Софии."
+    },
+    {
+      "id": "sofia-russian-church",
+      "name": "Русская церковь Святого Николая, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32894,
+        42.69569
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-28: Золотые купола и зелёный шатёр."
+    },
+    {
+      "id": "sofia-rotunda",
+      "name": "Ротонда Святого Георгия, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32285,
+        42.69691
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-28: Раннехристианская ротонда во дворе."
+    },
+    {
+      "id": "limassol",
+      "name": "Лимасол",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.03794,
+        34.68406
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "146384",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-28: Улицы старого города."
+    },
+    {
+      "id": "limassol-town-hall",
+      "name": "Мэрия, Лимасол",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.04404,
+        34.67479
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-29: Вечером, с новогодней ёлкой."
+    },
+    {
+      "id": "limassol-ayia-napa",
+      "name": "Собор Айя-Напа, Лимасол",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.0444,
+        34.67374
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-30: Белый фасад с двумя башнями."
+    },
+    {
+      "id": "limassol-castle",
+      "name": "Средневековый замок, Лимасол",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.04167,
+        34.67225
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-30: Стена замка и апельсиновые деревья."
+    },
+    {
+      "id": "limassol-molos",
+      "name": "Набережная Молос, Лимасол",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.04838,
+        34.67535
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-30: Пирсы и море."
+    },
+    {
+      "id": "nicosia",
+      "name": "Никосия",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.3642,
+        35.17531
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "146268",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-30: Старый город у буферной зоны ООН."
+    },
+    {
+      "id": "nicosia-chrysaliniotissa",
+      "name": "Квартал Хрисалиньотисса, Никосия",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.37024,
+        35.17644
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-12-30: Пост UN75 и старые дома у «зелёной линии»."
+    },
+    {
+      "id": "rizokarpaso",
+      "name": "Ризокарпасо (Дипкарпаз)",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        34.37916,
+        35.59719
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "146105",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-01: Село на полуострове Карпас."
+    },
+    {
+      "id": "rizokarpaso-synesios",
+      "name": "Церковь Святого Синесия, Ризокарпасо",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        34.3801,
+        35.59864
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-01: Каменная церковь с колокольней."
+    },
+    {
+      "id": "cape-apostolos-andreas",
+      "name": "Мыс Апостола Андрея",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        34.58741,
+        35.69447
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-01: Восточный край острова, скалы и флаги у дома."
+    },
+    {
+      "id": "larnaca",
+      "name": "Ларнака",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.6233,
+        34.92291
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "146400",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-01: Вечерняя прогулка."
+    },
+    {
+      "id": "larnaca-lazarus",
+      "name": "Церковь Святого Лазаря, Ларнака",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.63483,
+        34.91151
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-01: Вечером, с новогодней ёлкой."
+    },
+    {
+      "id": "larnaca-district-office",
+      "name": "Окружная администрация, Ларнака",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        33.63752,
+        34.91747
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-02: Колониальное здание с аркадой, вывеска на фасаде."
+    },
+    {
+      "id": "petra-tou-romiou",
+      "name": "Скала Афродиты (Петра-ту-Ромиу)",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        32.62707,
+        34.66409
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-02: Пляж и скалы в море."
+    },
+    {
+      "id": "edro-iii",
+      "name": "Корабль «Эдро III», Пейя",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        32.33933,
+        34.87306
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-02: Сухогруз на мели, закат."
+    },
+    {
+      "id": "paphos-sea-caves",
+      "name": "Морские пещеры, Пейя",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        32.34077,
+        34.87345
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-02: Белые скалы и гроты."
+    },
+    {
+      "id": "berlin-treptow-memorial",
+      "name": "Мемориал в Трептов-парке, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.46882,
+        52.48766
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: Воин-освободитель, снег."
+    },
+    {
+      "id": "berlin-world-clock",
+      "name": "Часы мира на Александерплац, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.4133,
+        52.52116
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: Александерплац."
+    },
+    {
+      "id": "berlin-red-town-hall",
+      "name": "Красная ратуша, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.40783,
+        52.51827
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: Башня с часами."
+    },
+    {
+      "id": "berlin-cathedral",
+      "name": "Берлинский кафедральный собор",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.40109,
+        52.51908
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: 3 января снаружи, 4 января и внутри."
+    },
+    {
+      "id": "berlin-bebelplatz",
+      "name": "Бебельплац, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.39514,
+        52.51735
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: Вечером, под снегом."
+    },
+    {
+      "id": "berlin-russian-embassy",
+      "name": "Посольство России, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.38341,
+        52.51615
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: Унтер-ден-Линден, снаружи."
+    },
+    {
+      "id": "berlin-brandenburg-gate",
+      "name": "Бранденбургские ворота, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.37771,
+        52.51627
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: Парижская площадь."
+    },
+    {
+      "id": "berlin-reichstag",
+      "name": "Рейхстаг, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.3761,
+        52.51865
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-03: 6 января подъём в купол."
+    },
+    {
+      "id": "berlin-tv-tower",
+      "name": "Телебашня, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.40942,
+        52.52082
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Снаружи."
+    },
+    {
+      "id": "berlin-marienkirche",
+      "name": "Мариенкирхе, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.40718,
+        52.52055
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Церковь у телебашни."
+    },
+    {
+      "id": "berlin-nikolaikirche",
+      "name": "Николайкирхе, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.40751,
+        52.51682
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Квартал Николая."
+    },
+    {
+      "id": "berlin-maerkisches-museum",
+      "name": "Бранденбургский музей, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.41461,
+        52.51353
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Вид от Шпрее."
+    },
+    {
+      "id": "berlin-east-side-gallery",
+      "name": "Ист-Сайд-Гэллери, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.44084,
+        52.50445
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Берлинская стена и «Братский поцелуй»."
+    },
+    {
+      "id": "berlin-oberbaum",
+      "name": "Мост Обербаумбрюкке, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.44573,
+        52.50173
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Кирпичные башни моста."
+    },
+    {
+      "id": "berlin-checkpoint-charlie",
+      "name": "Чекпойнт Чарли, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.39038,
+        52.50743
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Будка и знак границы секторов."
+    },
+    {
+      "id": "berlin-topography-terror",
+      "name": "Топография террора, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.38415,
+        52.50621
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Участок стены на Нидеркирхнерштрассе."
+    },
+    {
+      "id": "berlin-gropius-bau",
+      "name": "Гропиус-Бау, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.38195,
+        52.50662
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Фасад."
+    },
+    {
+      "id": "berlin-abgeordnetenhaus",
+      "name": "Палата депутатов, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.3815,
+        52.50787
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Фасад и флаги."
+    },
+    {
+      "id": "berlin-potsdamer-platz",
+      "name": "Потсдамская площадь, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.37559,
+        52.5098
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Высотки площади."
+    },
+    {
+      "id": "berlin-holocaust-memorial",
+      "name": "Мемориал убитым евреям Европы, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.37874,
+        52.51387
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Бетонные стелы под снегом."
+    },
+    {
+      "id": "berlin-admiralspalast",
+      "name": "Адмиралспаласт, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.3889,
+        52.52077
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Фасад театра."
+    },
+    {
+      "id": "berlin-ensemble",
+      "name": "Берлинер ансамбль, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.38566,
+        52.52214
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Здание театра."
+    },
+    {
+      "id": "berlin-state-library",
+      "name": "Государственная библиотека, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.39152,
+        52.51822
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Двор на Унтер-ден-Линден."
+    },
+    {
+      "id": "berlin-altes-museum",
+      "name": "Старый музей, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.39879,
+        52.51946
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-04: Колоннада у Люстгартена."
+    },
+    {
+      "id": "berlin-charlottenburg",
+      "name": "Дворец Шарлоттенбург, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.2957,
+        52.52098
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-05: Дворец и заснеженный парк."
+    },
+    {
+      "id": "berlin-charlottenburg-town-hall",
+      "name": "Ратуша Шарлоттенбург, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.3088,
+        52.51758
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-05: Башня ратуши."
+    },
+    {
+      "id": "berlin-karl-marx-allee",
+      "name": "Карл-Маркс-аллее, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.44182,
+        52.51748
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-05: Колоннада с часами."
+    },
+    {
+      "id": "berlin-gedaechtniskirche",
+      "name": "Мемориальная церковь кайзера Вильгельма, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.33461,
+        52.5049
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-05: Руина и синие витражи вечером."
+    },
+    {
+      "id": "berlin-friedrichswerder",
+      "name": "Фридрихсвердерская церковь, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.39752,
+        52.51589
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Портал с архангелом."
+    },
+    {
+      "id": "berlin-tiergarten-memorial",
+      "name": "Советский мемориал в Тиргартене, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.37192,
+        52.51669
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Солдат и колоннада."
+    },
+    {
+      "id": "berlin-stasi-museum",
+      "name": "Музей Штази, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.48748,
+        52.51451
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Бывшая штаб-квартира, залы музея."
+    },
+    {
+      "id": "berlin-glaubenskirche",
+      "name": "Глаубенскирхе (коптская церковь), Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.48962,
+        52.5149
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Две башни в Лихтенберге."
+    },
+    {
+      "id": "berlin-lichtenberg-court",
+      "name": "Суд Лихтенберга, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.48948,
+        52.51434
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Фасад суда."
+    },
+    {
+      "id": "bucharest-cec",
+      "name": "Дворец CEC, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09665,
+        44.43199
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Стеклянный купол на Каля Викторией."
+    },
+    {
+      "id": "bucharest-caru-cu-bere",
+      "name": "Ресторан Caru’ cu Bere, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09811,
+        44.432
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Ужин в зале с витражами."
+    },
+    {
+      "id": "bucharest-stavropoleos",
+      "name": "Монастырь Ставрополеос, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09883,
+        44.43178
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-06: Церковь и дворик."
+    },
+    {
+      "id": "bucharest-national-bank",
+      "name": "Национальный банк Румынии, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09943,
+        44.43258
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Фасад старого здания."
+    },
+    {
+      "id": "bucharest-zlatari",
+      "name": "Церковь Злэтари, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09765,
+        44.43231
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Каля Викторией."
+    },
+    {
+      "id": "bucharest-military-circle",
+      "name": "Национальный военный клуб, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09709,
+        44.43509
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Фасад."
+    },
+    {
+      "id": "bucharest-continental",
+      "name": "Гранд-отель «Континенталь», Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09797,
+        44.43703
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Угловая башня, снаружи."
+    },
+    {
+      "id": "bucharest-university-library",
+      "name": "Университетская библиотека Кароля I, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.0976,
+        44.4398
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Библиотека и памятник Каролю I."
+    },
+    {
+      "id": "bucharest-athenaeum",
+      "name": "Румынский Атенеум, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09736,
+        44.44136
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Купол и колоннада."
+    },
+    {
+      "id": "bucharest-kretzulescu",
+      "name": "Дворец Крецулеску, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.08872,
+        44.43954
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Фасад у сада Чишмиджиу."
+    },
+    {
+      "id": "bucharest-parliament",
+      "name": "Дворец Парламента, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.08725,
+        44.42751
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: В тумане."
+    },
+    {
+      "id": "bucharest-macca-vilacrosse",
+      "name": "Пассаж Макка-Вилакросс, Бухарест",
+      "country": "Румыния",
+      "iso": "642",
+      "region": "Европа",
+      "coords": [
+        26.09897,
+        44.43299
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-07: Жёлтая стеклянная крыша."
+    },
+    {
+      "id": "duden-lower",
+      "name": "Нижний водопад Дюден, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.78314,
+        36.85089
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-01-10: Водопад в море, вечером и на следующий день."
     }
   ],
   "visits": [
@@ -30875,6 +32049,958 @@
       "precision": "day",
       "note": "Вид на фасад по дороге с вокзала.",
       "order": "06:33"
+    },
+    {
+      "place": "topkapi",
+      "from": "2025-12-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Гарем, павильоны и вид на Босфор.",
+      "order": "12:12"
+    },
+    {
+      "place": "hagia-irene",
+      "from": "2025-12-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная церковь в первом дворе Топкапы, снаружи.",
+      "order": "12:01"
+    },
+    {
+      "place": "ahmed-fountain",
+      "from": "2025-12-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан перед воротами Топкапы.",
+      "order": "11:54"
+    },
+    {
+      "place": "nesebar-pantocrator",
+      "from": "2025-12-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, узорная кладка стены.",
+      "order": "17:51"
+    },
+    {
+      "place": "nesebar-john-baptist",
+      "from": "2025-12-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, с подсветкой.",
+      "order": "17:52"
+    },
+    {
+      "place": "burgas-troikata",
+      "from": "2025-12-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рождественский базар.",
+      "order": "12:41"
+    },
+    {
+      "place": "burgas-cathedral",
+      "from": "2025-12-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад собора.",
+      "order": "13:02"
+    },
+    {
+      "place": "burgas-pantheon",
+      "from": "2025-12-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мемориал в Морском саду.",
+      "order": "13:35"
+    },
+    {
+      "place": "sofia-lions-bridge",
+      "from": "2025-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бронзовые львы.",
+      "order": "16:09"
+    },
+    {
+      "place": "sofia-ndk",
+      "from": "2025-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, рождественский базар рядом.",
+      "order": "17:42"
+    },
+    {
+      "place": "sofia-market-hall",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание рынка.",
+      "order": "10:58"
+    },
+    {
+      "place": "sofia-petka",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная церковь у Ларго.",
+      "order": "11:02"
+    },
+    {
+      "place": "sofia-banya-bashi",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид от раскопок Сердики.",
+      "order": "11:03"
+    },
+    {
+      "place": "sofia-mineral-baths",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сейчас музей истории Софии.",
+      "order": "11:06"
+    },
+    {
+      "place": "sofia-russian-church",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Золотые купола и зелёный шатёр.",
+      "order": "11:37"
+    },
+    {
+      "place": "sofia-rotunda",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Раннехристианская ротонда во дворе.",
+      "order": "11:50"
+    },
+    {
+      "place": "limassol",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улицы старого города.",
+      "order": "23:53"
+    },
+    {
+      "place": "limassol",
+      "from": "2025-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улицы старого города.",
+      "order": "17:29"
+    },
+    {
+      "place": "limassol",
+      "from": "2025-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улицы старого города.",
+      "order": "10:35"
+    },
+    {
+      "place": "limassol",
+      "from": "2025-12-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улицы старого города.",
+      "order": "12:35"
+    },
+    {
+      "place": "limassol-town-hall",
+      "from": "2025-12-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, с новогодней ёлкой.",
+      "order": "18:22"
+    },
+    {
+      "place": "limassol-ayia-napa",
+      "from": "2025-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белый фасад с двумя башнями.",
+      "order": "10:52"
+    },
+    {
+      "place": "limassol-castle",
+      "from": "2025-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стена замка и апельсиновые деревья.",
+      "order": "10:48"
+    },
+    {
+      "place": "limassol-molos",
+      "from": "2025-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пирсы и море.",
+      "order": "10:58"
+    },
+    {
+      "place": "nicosia",
+      "from": "2025-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старый город у буферной зоны ООН.",
+      "order": "15:17"
+    },
+    {
+      "place": "nicosia-chrysaliniotissa",
+      "from": "2025-12-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пост UN75 и старые дома у «зелёной линии».",
+      "order": "16:48"
+    },
+    {
+      "place": "rizokarpaso",
+      "from": "2026-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Село на полуострове Карпас.",
+      "order": "15:47"
+    },
+    {
+      "place": "rizokarpaso-synesios",
+      "from": "2026-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная церковь с колокольней.",
+      "order": "15:47"
+    },
+    {
+      "place": "cape-apostolos-andreas",
+      "from": "2026-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Восточный край острова, скалы и флаги у дома.",
+      "order": "16:35"
+    },
+    {
+      "place": "larnaca",
+      "from": "2026-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка.",
+      "order": "19:06"
+    },
+    {
+      "place": "larnaca",
+      "from": "2026-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка.",
+      "order": "18:25"
+    },
+    {
+      "place": "larnaca-lazarus",
+      "from": "2026-01-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, с новогодней ёлкой.",
+      "order": "19:06"
+    },
+    {
+      "place": "larnaca-district-office",
+      "from": "2026-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колониальное здание с аркадой, вывеска на фасаде.",
+      "order": "18:25"
+    },
+    {
+      "place": "petra-tou-romiou",
+      "from": "2026-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пляж и скалы в море.",
+      "order": "13:42"
+    },
+    {
+      "place": "edro-iii",
+      "from": "2026-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сухогруз на мели, закат.",
+      "order": "16:06"
+    },
+    {
+      "place": "paphos-sea-caves",
+      "from": "2026-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белые скалы и гроты.",
+      "order": "16:09"
+    },
+    {
+      "place": "berlin-treptow-memorial",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Воин-освободитель, снег.",
+      "order": "12:24"
+    },
+    {
+      "place": "berlin-world-clock",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Александерплац.",
+      "order": "17:26"
+    },
+    {
+      "place": "berlin-world-clock",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Александерплац.",
+      "order": "09:22"
+    },
+    {
+      "place": "berlin-red-town-hall",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с часами.",
+      "order": "17:37"
+    },
+    {
+      "place": "berlin-red-town-hall",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с часами.",
+      "order": "09:25"
+    },
+    {
+      "place": "berlin-cathedral",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "3 января снаружи, 4 января и внутри.",
+      "order": "17:43"
+    },
+    {
+      "place": "berlin-cathedral",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "3 января снаружи, 4 января и внутри.",
+      "order": "15:34"
+    },
+    {
+      "place": "berlin-bebelplatz",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, под снегом.",
+      "order": "17:56"
+    },
+    {
+      "place": "berlin-russian-embassy",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Унтер-ден-Линден, снаружи.",
+      "order": "18:05"
+    },
+    {
+      "place": "berlin-russian-embassy",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Унтер-ден-Линден, снаружи.",
+      "order": "15:19"
+    },
+    {
+      "place": "berlin-brandenburg-gate",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парижская площадь.",
+      "order": "18:08"
+    },
+    {
+      "place": "berlin-brandenburg-gate",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парижская площадь.",
+      "order": "12:12"
+    },
+    {
+      "place": "berlin-brandenburg-gate",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парижская площадь.",
+      "order": "10:58"
+    },
+    {
+      "place": "berlin-reichstag",
+      "from": "2026-01-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "6 января подъём в купол.",
+      "order": "18:14"
+    },
+    {
+      "place": "berlin-reichstag",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "6 января подъём в купол.",
+      "order": "12:20"
+    },
+    {
+      "place": "berlin-reichstag",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "6 января подъём в купол.",
+      "order": "11:22"
+    },
+    {
+      "place": "berlin-tv-tower",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снаружи.",
+      "order": "09:21"
+    },
+    {
+      "place": "berlin-marienkirche",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь у телебашни.",
+      "order": "09:26"
+    },
+    {
+      "place": "berlin-nikolaikirche",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Квартал Николая.",
+      "order": "09:36"
+    },
+    {
+      "place": "berlin-maerkisches-museum",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид от Шпрее.",
+      "order": "09:45"
+    },
+    {
+      "place": "berlin-east-side-gallery",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Берлинская стена и «Братский поцелуй».",
+      "order": "10:06"
+    },
+    {
+      "place": "berlin-oberbaum",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичные башни моста.",
+      "order": "10:31"
+    },
+    {
+      "place": "berlin-checkpoint-charlie",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Будка и знак границы секторов.",
+      "order": "11:30"
+    },
+    {
+      "place": "berlin-topography-terror",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Участок стены на Нидеркирхнерштрассе.",
+      "order": "11:49"
+    },
+    {
+      "place": "berlin-gropius-bau",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад.",
+      "order": "11:51"
+    },
+    {
+      "place": "berlin-abgeordnetenhaus",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад и флаги.",
+      "order": "11:52"
+    },
+    {
+      "place": "berlin-potsdamer-platz",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Высотки площади.",
+      "order": "11:57"
+    },
+    {
+      "place": "berlin-holocaust-memorial",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бетонные стелы под снегом.",
+      "order": "12:04"
+    },
+    {
+      "place": "berlin-admiralspalast",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад театра.",
+      "order": "14:50"
+    },
+    {
+      "place": "berlin-ensemble",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание театра.",
+      "order": "15:00"
+    },
+    {
+      "place": "berlin-state-library",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор на Унтер-ден-Линден.",
+      "order": "15:27"
+    },
+    {
+      "place": "berlin-altes-museum",
+      "from": "2026-01-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колоннада у Люстгартена.",
+      "order": "15:35"
+    },
+    {
+      "place": "berlin-charlottenburg",
+      "from": "2026-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец и заснеженный парк.",
+      "order": "10:48"
+    },
+    {
+      "place": "berlin-charlottenburg-town-hall",
+      "from": "2026-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня ратуши.",
+      "order": "11:27"
+    },
+    {
+      "place": "berlin-karl-marx-allee",
+      "from": "2026-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колоннада с часами.",
+      "order": "12:21"
+    },
+    {
+      "place": "berlin-gedaechtniskirche",
+      "from": "2026-01-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Руина и синие витражи вечером.",
+      "order": "19:04"
+    },
+    {
+      "place": "berlin-friedrichswerder",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Портал с архангелом.",
+      "order": "10:41"
+    },
+    {
+      "place": "berlin-tiergarten-memorial",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Солдат и колоннада.",
+      "order": "11:11"
+    },
+    {
+      "place": "berlin-stasi-museum",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывшая штаб-квартира, залы музея.",
+      "order": "12:32"
+    },
+    {
+      "place": "berlin-glaubenskirche",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Две башни в Лихтенберге.",
+      "order": "13:28"
+    },
+    {
+      "place": "berlin-lichtenberg-court",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад суда.",
+      "order": "13:29"
+    },
+    {
+      "place": "bucharest-cec",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стеклянный купол на Каля Викторией.",
+      "order": "21:14"
+    },
+    {
+      "place": "bucharest-cec",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стеклянный купол на Каля Викторией.",
+      "order": "09:55"
+    },
+    {
+      "place": "bucharest-caru-cu-bere",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ужин в зале с витражами.",
+      "order": "21:28"
+    },
+    {
+      "place": "bucharest-stavropoleos",
+      "from": "2026-01-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь и дворик.",
+      "order": "22:25"
+    },
+    {
+      "place": "bucharest-stavropoleos",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь и дворик.",
+      "order": "11:59"
+    },
+    {
+      "place": "bucharest-national-bank",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад старого здания.",
+      "order": "09:53"
+    },
+    {
+      "place": "bucharest-zlatari",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каля Викторией.",
+      "order": "10:02"
+    },
+    {
+      "place": "bucharest-military-circle",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад.",
+      "order": "10:06"
+    },
+    {
+      "place": "bucharest-continental",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Угловая башня, снаружи.",
+      "order": "10:10"
+    },
+    {
+      "place": "bucharest-university-library",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Библиотека и памятник Каролю I.",
+      "order": "10:13"
+    },
+    {
+      "place": "bucharest-athenaeum",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол и колоннада.",
+      "order": "10:22"
+    },
+    {
+      "place": "bucharest-kretzulescu",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад у сада Чишмиджиу.",
+      "order": "10:48"
+    },
+    {
+      "place": "bucharest-parliament",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "В тумане.",
+      "order": "11:11"
+    },
+    {
+      "place": "bucharest-macca-vilacrosse",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтая стеклянная крыша.",
+      "order": "12:27"
+    },
+    {
+      "place": "duden-lower",
+      "from": "2026-01-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад в море, вечером и на следующий день.",
+      "order": "22:46"
+    },
+    {
+      "place": "duden-lower",
+      "from": "2026-01-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад в море, вечером и на следующий день.",
+      "order": "12:24"
+    },
+    {
+      "place": "istanbul",
+      "from": "2025-12-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День между рейсом и автобусом в Болгарию.",
+      "order": "11:34"
+    },
+    {
+      "place": "nesebar",
+      "from": "2025-12-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер, новогодние огни.",
+      "order": "20:25"
+    },
+    {
+      "place": "nesebar",
+      "from": "2025-12-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер, новогодние огни.",
+      "order": "17:23"
+    },
+    {
+      "place": "nesebar-stephen",
+      "from": "2025-12-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, с подсветкой.",
+      "order": "17:40"
+    },
+    {
+      "place": "nesebar-sofia",
+      "from": "2025-12-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечером, с подсветкой.",
+      "order": "17:49"
+    },
+    {
+      "place": "burgas",
+      "from": "2025-12-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:41"
+    },
+    {
+      "place": "burgas-seagarden",
+      "from": "2025-12-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "13:30"
+    },
+    {
+      "place": "burgas-pier",
+      "from": "2025-12-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "13:25"
+    },
+    {
+      "place": "sunnybeach",
+      "from": "2025-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утро на пляже и автобус в Софию.",
+      "order": "08:05"
+    },
+    {
+      "place": "burgas-station",
+      "from": "2025-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Остановка автобуса по дороге в Софию.",
+      "order": "11:04"
+    },
+    {
+      "place": "sofia",
+      "from": "2025-12-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "16:01"
+    },
+    {
+      "place": "sofia",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "10:46"
+    },
+    {
+      "place": "sofia-party-house",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "11:13"
+    },
+    {
+      "place": "sofia-council-ministers",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "11:12"
+    },
+    {
+      "place": "sofia-basilica",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "11:24"
+    },
+    {
+      "place": "sofia-nevsky",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "11:25"
+    },
+    {
+      "place": "sofia-vazov-theatre",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "11:46"
+    },
+    {
+      "place": "sofia-nedelya",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "11:52"
+    },
+    {
+      "place": "sofia-vitosha",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "13:22"
+    },
+    {
+      "place": "sofia-tsar-liberator",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:26"
+    },
+    {
+      "place": "sofia-national-assembly",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:27"
+    },
+    {
+      "place": "sofia-academy",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:28"
+    },
+    {
+      "place": "sofia-library",
+      "from": "2025-12-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:37"
+    },
+    {
+      "place": "paphos",
+      "from": "2026-01-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Обед в Пафосе.",
+      "order": "14:45"
+    },
+    {
+      "place": "belgrade",
+      "from": "2026-01-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер под снегом между рейсами.",
+      "order": "21:11"
+    },
+    {
+      "place": "duden-upper",
+      "from": "2026-01-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад и грот за ним.",
+      "order": "13:34"
     }
   ],
   "legs": [
@@ -32023,6 +34149,147 @@
       "precision": "day",
       "mode": "Поезд",
       "note": "Снимки вагона вечером 4 января, днём 5 января уже Лондон. Точная линия не восстановлена."
+    },
+    {
+      "id": "winter-1",
+      "from": "istanbul",
+      "to": "nesebar",
+      "date": "2025-12-20",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Автобус Стамбул — Варна и отметки о границе есть на фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-2",
+      "from": "nesebar",
+      "to": "burgas",
+      "date": "2025-12-21",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Наземный переезд",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-3",
+      "from": "sunnybeach",
+      "to": "burgas",
+      "date": "2025-12-27",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Автобус Святой Влас — София виден на фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-4",
+      "from": "burgas",
+      "to": "sofia",
+      "date": "2025-12-27",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Автобус Святой Влас — София виден на фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-5",
+      "from": "airport:LCA",
+      "to": "limassol",
+      "date": "2025-12-28",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-6",
+      "from": "limassol",
+      "to": "nicosia",
+      "date": "2025-12-30",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-7",
+      "from": "nicosia",
+      "to": "limassol",
+      "date": "2025-12-30",
+      "source": "photo",
+      "precision": "window",
+      "mode": "Наземный переезд",
+      "note": "На следующий день снимки снова из Лимасола. Час возвращения и точная дорога не установлены.",
+      "endDate": "2025-12-31"
+    },
+    {
+      "id": "winter-8",
+      "from": "limassol",
+      "to": "rizokarpaso",
+      "date": "2026-01-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото из машины. Место выезда взято по снимкам накануне, точная дорога не установлена."
+    },
+    {
+      "id": "winter-9",
+      "from": "rizokarpaso",
+      "to": "cape-apostolos-andreas",
+      "date": "2026-01-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-10",
+      "from": "cape-apostolos-andreas",
+      "to": "larnaca",
+      "date": "2026-01-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-11",
+      "from": "petra-tou-romiou",
+      "to": "paphos",
+      "date": "2026-01-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-12",
+      "from": "paphos",
+      "to": "edro-iii",
+      "date": "2026-01-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-13",
+      "from": "edro-iii",
+      "to": "larnaca",
+      "date": "2026-01-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-14",
+      "from": "larnaca",
+      "to": "airport:LCA",
+      "date": "2026-01-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Наземный переезд",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
     }
   ],
   "trips": [

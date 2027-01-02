@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1182);assert.equal(history.visits.length,1620);
+assert.equal(history.places.length,1260);assert.equal(history.visits.length,1739);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1252);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1330);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -247,7 +247,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='dover'),2025),'2025-05-01');as
 // Google Photos, 9–16 August 2026: sights inside Belgrade and Tirana join their trip, in the order of the photos.
 assert.deepEqual(outing('balkans').flights.map(f=>f.to),['SAW','BEG','TIA','SAW','LED']);
 assert.deepEqual(outing('balkans').steps.filter(s=>s.kind==='stop').map(s=>s.place.id).filter(id=>!['belgrade','tirana','vsevolozhsk'].includes(id)),['belgrade-drama-theatre','saint-sava','belgrade-railways','zeleni-venac','belgrade-republic-square','gardos-tower','zemun-nicholas-church','galerija-belgrade','tirana-history-museum','skanderbeg-square','bunkart-2','tirana-orthodox-cathedral','tanners-bridge','namazgah-mosque','tirana-pyramid','postbllok','air-albania-stadium','hoxha-villa','house-of-leaves','dajti','pazari-i-ri']);
-assert.equal(firstVisitDay(places.find(p=>p.id==='belgrade'),2026),'2026-08-09');
+assert.equal(firstVisitDay(places.find(p=>p.id==='belgrade'),2026),'2026-01-07');
 
 // Google Photos, 6–15 June 2025: one trip from Belgrade to Sarajevo through London and Scotland.
 const june25=outing('archive-scotland');
@@ -320,3 +320,11 @@ assert(!outings.some(o=>o.id!=='asia'&&o.from<'2026-05-25'&&o.to>'2026-04-28'),'
 inTrip('archive-newyear',['dubai','museum-of-future','paris','champs-elysees','london','cutty-sark','windsor-castle','eton','kew-gardens','british-museum','edinburgh','calton-hill','toulouse','aeroscopia','amsterdam','rijksmuseum']);
 assert.deepEqual(outing('archive-newyear').flights.map(f=>f.to),['DXB','CDG','LTN','TLS','AMS','TMP','TLL']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='edinburgh'),2024),'2024-01-04');assert.equal(firstVisitDay(places.find(p=>p.id==='toulouse'),2024),'2024-01-06');
+
+// Google Photos, 20 December 2025 – 12 January 2026: one winter trip from Istanbul to Antalya.
+const winter=outing('winter');
+assert.deepEqual(winter.flights.map(f=>f.to),['IST','LCA','SOF','BER','OTP','BEG','ESB','AYT','SAW','LED']);
+inTrip('winter',['topkapi','nesebar-pantocrator','burgas-cathedral','sofia-rotunda','limassol-castle','nicosia-chrysaliniotissa','cape-apostolos-andreas','larnaca-lazarus','petra-tou-romiou','edro-iii','berlin-reichstag','berlin-stasi-museum','bucharest-stavropoleos','belgrade','duden-upper','duden-lower']);
+{const order=winter.steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id),route=['IST','istanbul','nesebar','burgas-cathedral','sofia-ndk','LCA','limassol','nicosia','cape-apostolos-andreas','larnaca-lazarus','paphos','edro-iii','BER','berlin-cathedral','OTP','bucharest-cec','BEG','belgrade','AYT','duden-upper','duden-lower','SAW','LED'];
+  route.reduce((at,id)=>{const next=order.indexOf(id);assert(next>at,'Winter trip: '+id+' is out of order');return next;},-1);}
+assert.equal(firstVisitDay(places.find(p=>p.id==='paphos'),2026),'2026-01-02');assert.equal(firstVisitDay(places.find(p=>p.id==='north-cyprus'),2026),'2026-01-01');
