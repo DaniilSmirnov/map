@@ -24041,6 +24041,86 @@
       "precision": "day",
       "note": "Прогулка по городу.",
       "order": "13:50"
+    },
+    {
+      "place": "volgograd",
+      "from": "2023-10-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу.",
+      "order": "12:15"
+    },
+    {
+      "place": "volgograd-pavlov",
+      "from": "2023-10-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мемориальная стена Дома Павлова.",
+      "order": "12:42"
+    },
+    {
+      "place": "volgograd-mill",
+      "from": "2023-10-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Руины мельницы.",
+      "order": "12:46"
+    },
+    {
+      "place": "volgograd-panorama",
+      "from": "2023-10-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Экспозиция и панорама музея.",
+      "order": "13:01"
+    },
+    {
+      "place": "volgograd-station",
+      "from": "2023-10-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание вокзала на фото с фонтаном.",
+      "order": "14:13"
+    },
+    {
+      "place": "volgograd-barmaley",
+      "from": "2023-10-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан перед вокзалом.",
+      "order": "14:13"
+    },
+    {
+      "place": "volgograd",
+      "from": "2023-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утренняя прогулка.",
+      "order": "09:40"
+    },
+    {
+      "place": "volgograd-motherland",
+      "from": "2023-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мамаев курган, скульптуры и зал воинской славы.",
+      "order": "09:40"
+    },
+    {
+      "place": "volgograd-station",
+      "from": "2023-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание вокзала.",
+      "order": "11:19"
+    },
+    {
+      "place": "volgograd-barmaley",
+      "from": "2023-10-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан перед вокзалом.",
+      "order": "11:19"
     }
   ],
   "legs": [
@@ -26286,6 +26366,21 @@
         "minsk-victory-square",
         "minsk-loshitsa-manor",
         "minsk-opera"
+      ]
+    },
+    {
+      "id": "volgograd-oct-2023",
+      "name": "Волгоград",
+      "from": "2023-10-21",
+      "to": "2023-10-22",
+      "places": [
+        "volgograd",
+        "volgograd-pavlov",
+        "volgograd-mill",
+        "volgograd-panorama",
+        "volgograd-station",
+        "volgograd-barmaley",
+        "volgograd-motherland"
       ]
     }
   ],
