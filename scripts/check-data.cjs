@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1325);assert.equal(history.visits.length,1838);
+assert.equal(history.places.length,1329);assert.equal(history.visits.length,1842);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1395);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1399);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -325,7 +325,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='edinburgh'),2024),'2024-01-04'
 const winter=outing('winter');
 assert.deepEqual(winter.flights.map(f=>f.to),['IST','LCA','SOF','BER','OTP','BEG','ESB','AYT','SAW','LED']);
 inTrip('winter',['topkapi','nesebar-pantocrator','burgas-cathedral','sofia-rotunda','limassol-castle','nicosia-chrysaliniotissa','cape-apostolos-andreas','larnaca-lazarus','petra-tou-romiou','edro-iii','berlin-reichstag','berlin-stasi-museum','bucharest-stavropoleos','belgrade','duden-upper','duden-lower']);
-{const order=winter.steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id),route=['IST','istanbul','nesebar','burgas-cathedral','sofia-ndk','LCA','limassol','nicosia','cape-apostolos-andreas','larnaca-lazarus','paphos','edro-iii','BER','berlin-cathedral','OTP','bucharest-cec','BEG','belgrade','AYT','duden-upper','duden-lower','SAW','LED'];
+{const order=winter.steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id),route=['IST','istanbul','nesebar','burgas-cathedral','sofia-ndk','LCA','limassol','nicosia','cape-apostolos-andreas','karpas-golden-beach','larnaca-lazarus','paphos','edro-iii','BER','berlin-cathedral','berlin-pfingstkirche','OTP','bucharest-cec','BEG','belgrade','AYT','duden-upper','candir-river','karacaoren','duden-lower','SAW','LED'];
   route.reduce((at,id)=>{const next=order.indexOf(id);assert(next>at,'Winter trip: '+id+' is out of order');return next;},-1);}
 assert.equal(firstVisitDay(places.find(p=>p.id==='paphos'),2026),'2026-01-02');assert.equal(firstVisitDay(places.find(p=>p.id==='north-cyprus'),2026),'2026-01-01');
 

@@ -20174,6 +20174,66 @@
       "detail": "22 мая 2026. Торговый центр и вечерняя смотровая площадка; место назвал владелец."
     },
     {
+      "id": "candir-river",
+      "name": "Русло реки Чандыр, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.52377,
+        36.84184
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "confirmed",
+      "detail": "2026-01-10: Каменистое русло под горами; подтверждено владельцем."
+    },
+    {
+      "id": "karacaoren",
+      "name": "Водохранилище Каракаорен",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.81696,
+        37.32105
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "confirmed",
+      "detail": "2026-01-10: Скалы, вода и длинный мост; подтверждено владельцем."
+    },
+    {
+      "id": "berlin-pfingstkirche",
+      "name": "Пфингсткирхе, Берлин",
+      "country": "Германия",
+      "iso": "276",
+      "region": "Европа",
+      "coords": [
+        13.44972,
+        52.52102
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "confirmed",
+      "detail": "2026-01-05: Кирпичная церковь на Петерсбургер-плац; подтверждено владельцем."
+    },
+    {
+      "id": "karpas-golden-beach",
+      "name": "Золотой пляж, Карпас",
+      "country": "Кипр",
+      "iso": "196",
+      "region": "Европа",
+      "coords": [
+        34.53155,
+        35.63813
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "confirmed",
+      "detail": "2026-01-01: Бухта на закате; подтверждено владельцем."
+    },
+    {
       "id": "hk-street-opera",
       "name": "Уличная китайская опера у Сентрала, Гонконг",
       "country": "Китай · Гонконг",
@@ -34773,6 +34833,38 @@
       "order": "20:29"
     },
     {
+      "place": "candir-river",
+      "from": "2026-01-10",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Каменистое русло под горами.",
+      "order": "14:13"
+    },
+    {
+      "place": "karacaoren",
+      "from": "2026-01-10",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Скалы, вода и длинный мост.",
+      "order": "17:03"
+    },
+    {
+      "place": "berlin-pfingstkirche",
+      "from": "2026-01-05",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Кирпичная церковь на Петерсбургер-плац.",
+      "order": "12:46"
+    },
+    {
+      "place": "karpas-golden-beach",
+      "from": "2026-01-01",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Бухта на закате.",
+      "order": "17:15"
+    },
+    {
       "place": "hk-street-opera",
       "from": "2023-09-05",
       "source": "Узнано на фото, район подтверждён владельцем",
@@ -36020,8 +36112,18 @@
       "note": "Порядок и день видны по фото. Точная дорога не установлена."
     },
     {
-      "id": "winter-10",
+      "id": "winter-9b",
       "from": "cape-apostolos-andreas",
+      "to": "karpas-golden-beach",
+      "date": "2026-01-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "На машине",
+      "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "winter-10",
+      "from": "karpas-golden-beach",
       "to": "larnaca",
       "date": "2026-01-01",
       "source": "photo",
