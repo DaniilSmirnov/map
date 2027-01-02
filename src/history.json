@@ -303,7 +303,7 @@
       "gazetteerId": "3128760",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "gps",
-      "detail": "Eixample и La Ribera, серия 12:25–13:46. Саграда-Фамилия, город и серия Монсеррата. Дни отдельных наземных остановок пока не установлены. Публичная координата города или объекта, не GPS камеры."
+      "detail": "Eixample и La Ribera, серия 12:25–13:46. 17–18 августа 2022: Эшампле, Саграда-Фамилия, Рамбла и море. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "plovdiv",
@@ -319,11 +319,11 @@
       "gazetteerId": "728193",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "visual",
-      "detail": "Старый город и Хисар-Капия в болгарской серии. Точный день кадра пока не установлен. Публичная координата города или объекта, не GPS камеры."
+      "detail": "14 августа 2022: прогулка по Старому городу. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "montserrat",
-      "name": "Монсеррат",
+      "name": "Монсеррат · в пути",
       "country": "Испания",
       "iso": "724",
       "region": "Европа",
@@ -335,7 +335,7 @@
       "gazetteerId": "7602063",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "visual",
-      "detail": "Саграда-Фамилия, город и серия Монсеррата. Дни отдельных наземных остановок пока не установлены. Публичная координата города или объекта, не GPS камеры."
+      "detail": "19 августа 2022: горы сняты из окна автобуса из Барселоны в Андорру, остановка не установлена. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "medeu",
@@ -2902,7 +2902,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "8 ноября 2022 фасад, на следующий день комнаты, лестница и крыша."
+      "detail": "8 ноября 2022 фасад, на следующий день комнаты, лестница и крыша. 17 августа 2022 фасад, 18 августа внутри и на крыше."
     },
     {
       "id": "la-pedrera",
@@ -2962,7 +2962,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "9 ноября 2022: фасад Страстей. Была и в серии 17–20 августа 2022, точный день тогда не установлен."
+      "detail": "9 ноября 2022: фасад Страстей. 17 августа 2022: фасад Рождества и витражи внутри."
     },
     {
       "id": "park-guell",
@@ -3008,7 +3008,7 @@
       "gazetteerId": "3041563",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "visual",
-      "detail": "10 ноября 2022: прогулка по центру после терм Caldea."
+      "detail": "10 ноября 2022: прогулка по центру после терм Caldea. 19 августа 2022: поездка на день из Барселоны."
     },
     {
       "id": "noblesse-du-temps",
@@ -3023,7 +3023,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "10 ноября 2022: скульптура Сальвадора Дали с часами."
+      "detail": "10 ноября 2022: скульптура Сальвадора Дали с часами. 19 августа 2022: та же скульптура."
     },
     {
       "id": "palma",
@@ -3084,7 +3084,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "confirmed",
-      "detail": "12 ноября 2022: вечер на пляже, дракон из песка."
+      "detail": "12 ноября 2022: вечер на пляже, дракон из песка. 18 августа 2022: берег и набережная."
     },
     {
       "id": "tallinn-raekoja",
@@ -3159,7 +3159,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "3 мая 2022: две башни ворот. 30 июля 2022: башни ворот утром. 9 июня 2024: башни ворот, утром и ещё раз под дождём."
+      "detail": "3 мая 2022: две башни ворот. 30 июля 2022: башни ворот утром. 9 июня 2024: башни ворот, утром и ещё раз под дождём. 20 августа 2022: башни ворот."
     },
     {
       "id": "kohtuotsa",
@@ -3219,7 +3219,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "2 мая 2022: цветные дома на главной площади Гамла-Стана."
+      "detail": "2 мая 2022: цветные дома на главной площади Гамла-Стана. 8 августа 2022: та же площадь днём."
     },
     {
       "id": "nationalmuseum-sto",
@@ -3309,7 +3309,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "2 мая 2022: сине-белые росписи на сводах станции."
+      "detail": "2 мая 2022: сине-белые росписи на сводах станции. 8 августа 2022: снова росписи на сводах."
     },
     {
       "id": "tour-saint-jacques",
@@ -14641,7 +14641,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "10 октября 2025: перрон и зал вокзала с деревянными панелями."
+      "detail": "10 октября 2025: перрон и зал вокзала с деревянными панелями. 16 августа 2022: здание утром."
     },
     {
       "id": "varna-cathedral",
@@ -20552,6 +20552,441 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "31 июля 2022. Выход к автобусам на автовокзале под торговым центром."
+    },
+    {
+      "id": "riddarhuset",
+      "name": "Дворянское собрание, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.06572,
+        59.32593
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: фасад со стороны канала, заросшего кувшинками."
+    },
+    {
+      "id": "riddarholmskyrkan",
+      "name": "Церковь Риддархольмен, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.0646,
+        59.32468
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: церковь с ажурным шпилем на острове Риддархольмен."
+    },
+    {
+      "id": "wrangelska",
+      "name": "Дворец Врангеля, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.06278,
+        59.32509
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: круглая башня дворца."
+    },
+    {
+      "id": "stadion-sto",
+      "name": "Станция метро Stadion, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.08045,
+        59.34229
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: радуга на голубых сводах станции."
+    },
+    {
+      "id": "runestone-u53",
+      "name": "Рунный камень U 53, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.06974,
+        59.32472
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: рунный камень, вмурованный в угол дома в Гамла-Стане."
+    },
+    {
+      "id": "nobel-museum",
+      "name": "Нобелевский музей, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.07083,
+        59.32522
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: фасад здания Биржи. Посещение музея не установлено."
+    },
+    {
+      "id": "mariaberget",
+      "name": "Мариабергет, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.06358,
+        59.32035
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: старый подъёмник Мариахиссен и улица, спускающаяся к воде."
+    },
+    {
+      "id": "nordiska-museet",
+      "name": "Музей Северных стран, Стокгольм",
+      "country": "Швеция",
+      "iso": "752",
+      "region": "Европа",
+      "coords": [
+        18.09389,
+        59.32915
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 августа 2022: здание музея на острове Юргорден. Посещение музея не установлено."
+    },
+    {
+      "id": "vacha-dam",
+      "name": "Плотина Въча, Родопы",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.44637,
+        41.9407
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2022: плотина и вид на водохранилище в Родопах."
+    },
+    {
+      "id": "devils-throat",
+      "name": "Пещера Дьявольское горло, Триград",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.37913,
+        41.61488
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2022: внутри пещеры."
+    },
+    {
+      "id": "trigrad-gorge",
+      "name": "Триградское ущелье",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.37849,
+        41.61886
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2022: отвесные скалы над рекой."
+    },
+    {
+      "id": "trigrad",
+      "name": "Триград",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.37784,
+        41.59911
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2022: вечерняя прогулка по селу и утро следующего дня."
+    },
+    {
+      "id": "plovdiv-theatre",
+      "name": "Античный театр, Пловдив",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.7511,
+        42.14691
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 августа 2022: трибуны и колонны сцены."
+    },
+    {
+      "id": "nebet-tepe",
+      "name": "Холм Небет-тепе, Пловдив",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.75224,
+        42.15109
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 августа 2022: вид на город с холма."
+    },
+    {
+      "id": "plovdiv-ethnographic",
+      "name": "Этнографический музей, Пловдив",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.75321,
+        42.14999
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 августа 2022: тёмный фасад с белым орнаментом. Посещение музея не установлено."
+    },
+    {
+      "id": "hisar-kapia",
+      "name": "Ворота Хисар-Капия, Пловдив",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.75315,
+        42.14978
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 августа 2022: каменные ворота Старого города."
+    },
+    {
+      "id": "georgiadi-house",
+      "name": "Дом Георгиади, Пловдив",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        24.75339,
+        42.1498
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 августа 2022: терракотовый фасад с росписью."
+    },
+    {
+      "id": "sofia-zad-kanala",
+      "name": "Малый городской театр «Зад канала», София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.34741,
+        42.69638
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 августа 2022: вход в театр вечером."
+    },
+    {
+      "id": "placa-catalunya",
+      "name": "Площадь Каталонии, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.17008,
+        41.38688
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 августа 2022: здание Банка Испании на площади."
+    },
+    {
+      "id": "casa-elizalde",
+      "name": "Дом Элисальде, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.16588,
+        41.39447
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 августа 2022: фасад культурного центра на улице Валенсия."
+    },
+    {
+      "id": "betlem-church",
+      "name": "Церковь Вифлеемской Богоматери, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.17129,
+        41.3831
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 августа 2022: витые колонны и статуя на фасаде."
+    },
+    {
+      "id": "boqueria",
+      "name": "Рынок Бокерия, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.17155,
+        41.38174
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 августа 2022: ряды с фруктами и хамоном."
+    },
+    {
+      "id": "carrer-sant-pau",
+      "name": "Улица Сант-Пау, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.17201,
+        41.37908
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 августа 2022: старая вывеска аптеки доктора Роига."
+    },
+    {
+      "id": "columbus-monument-bcn",
+      "name": "Памятник Колумбу, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.17777,
+        41.3758
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 августа 2022: колонна со статуей у порта."
+    },
+    {
+      "id": "cap-de-barcelona",
+      "name": "«Голова Барселоны» Лихтенштейна, Барселона",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.18247,
+        41.38092
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 августа 2022: скульптура Роя Лихтенштейна."
+    },
+    {
+      "id": "barcelona-nord",
+      "name": "Автовокзал Барселона-Норд",
+      "country": "Испания",
+      "iso": "724",
+      "region": "Европа",
+      "coords": [
+        2.1828,
+        41.39453
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 августа 2022: мозаика с солнцем в зале: утренний автобус в Андорру и возвращение вечером."
+    },
+    {
+      "id": "sant-esteve-andorra",
+      "name": "Церковь Святого Стефана, Андорра-ла-Велья",
+      "country": "Андорра",
+      "iso": "020",
+      "region": "Европа",
+      "coords": [
+        1.52169,
+        42.50718
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 августа 2022: каменная колокольня."
+    },
+    {
+      "id": "casa-de-la-vall",
+      "name": "Каса-де-ла-Валь, Андорра-ла-Велья",
+      "country": "Андорра",
+      "iso": "020",
+      "region": "Европа",
+      "coords": [
+        1.52051,
+        42.50661
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 августа 2022: бывшее здание парламента с флагом Андорры."
+    },
+    {
+      "id": "set-poetes",
+      "name": "«Семь поэтов» Пленсы, Андорра-ла-Велья",
+      "country": "Андорра",
+      "iso": "020",
+      "region": "Европа",
+      "coords": [
+        1.52112,
+        42.5063
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 августа 2022: светящиеся фигуры Жауме Пленсы на столбах."
     }
   ],
   "visits": [
@@ -21592,38 +22027,6 @@
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
       "precision": "day",
       "note": "Оригинал со станцией Stadion (радужный свод) открыт и датирован 8 августа. Посещение города 9 августа отдельно не утверждается."
-    },
-    {
-      "place": "plovdiv",
-      "from": "2022-08-09",
-      "source": "Фото: узнаваемая серия + Flighty",
-      "precision": "window",
-      "note": "Старый город и Хисар-Капия в болгарской серии. Точный день кадра пока не установлен.",
-      "to": "2022-08-17"
-    },
-    {
-      "place": "sofia",
-      "from": "2022-08-09",
-      "source": "Фото: узнаваемая серия + Flighty",
-      "precision": "window",
-      "note": "Городские кадры и метро в болгарской серии; точный день не установлен.",
-      "to": "2022-08-17"
-    },
-    {
-      "place": "barcelona",
-      "from": "2022-08-17",
-      "source": "Фото: узнаваемая серия + Flighty",
-      "precision": "window",
-      "note": "Саграда-Фамилия, город и серия Монсеррата. Дни отдельных наземных остановок пока не установлены.",
-      "to": "2022-08-20"
-    },
-    {
-      "place": "montserrat",
-      "from": "2022-08-17",
-      "source": "Фото: узнаваемая серия + Flighty",
-      "precision": "window",
-      "note": "Саграда-Фамилия, город и серия Монсеррата. Дни отдельных наземных остановок пока не установлены.",
-      "to": "2022-08-20"
     },
     {
       "place": "repino",
@@ -22784,14 +23187,6 @@
       "source": "Узнано на фото",
       "precision": "day",
       "note": "Кирпичная церковь по дороге к Саграда-Фамилии."
-    },
-    {
-      "place": "sagrada-familia",
-      "from": "2022-08-17",
-      "to": "2022-08-20",
-      "source": "Узнано на фото",
-      "precision": "window",
-      "note": "Саграда-Фамилия в серии из Барселоны, точный день не установлен."
     },
     {
       "place": "sagrada-familia",
@@ -35386,6 +35781,408 @@
       "precision": "day",
       "note": "Крыши старого города, Олевисте и море.",
       "order": "09:37"
+    },
+    {
+      "place": "riddarhuset",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад со стороны канала, заросшего кувшинками.",
+      "order": "10:50"
+    },
+    {
+      "place": "riddarholmskyrkan",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь с ажурным шпилем на острове Риддархольмен.",
+      "order": "10:49"
+    },
+    {
+      "place": "wrangelska",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Круглая башня дворца.",
+      "order": "10:49"
+    },
+    {
+      "place": "t-centralen",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сине-белые росписи на сводах станции.",
+      "order": "11:15"
+    },
+    {
+      "place": "stadion-sto",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Радуга на голубых сводах станции.",
+      "order": "12:10"
+    },
+    {
+      "place": "stortorget",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цветные дома на главной площади Гамла-Стана.",
+      "order": "12:46"
+    },
+    {
+      "place": "runestone-u53",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рунный камень, вмурованный в угол дома в Гамла-Стане.",
+      "order": "12:46"
+    },
+    {
+      "place": "nobel-museum",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад здания Биржи. Посещение музея не установлено.",
+      "order": "12:47"
+    },
+    {
+      "place": "mariaberget",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старый подъёмник Мариахиссен и улица, спускающаяся к воде.",
+      "order": "13:11"
+    },
+    {
+      "place": "nordiska-museet",
+      "from": "2022-08-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание музея на острове Юргорден. Посещение музея не установлено.",
+      "order": "16:54"
+    },
+    {
+      "place": "burgas",
+      "from": "2022-08-09",
+      "source": "Flighty",
+      "precision": "day",
+      "note": "Ночной прилёт из Стокгольма.",
+      "order": "04:10"
+    },
+    {
+      "place": "vacha-dam",
+      "from": "2022-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Плотина и вид на водохранилище в Родопах.",
+      "order": "14:58"
+    },
+    {
+      "place": "devils-throat",
+      "from": "2022-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Внутри пещеры.",
+      "order": "17:17"
+    },
+    {
+      "place": "trigrad-gorge",
+      "from": "2022-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Отвесные скалы над рекой.",
+      "order": "17:42"
+    },
+    {
+      "place": "trigrad",
+      "from": "2022-08-13",
+      "to": "2022-08-14",
+      "source": "Узнано на фото + виджет погоды",
+      "precision": "day",
+      "note": "Вечерняя прогулка по селу и утро следующего дня.",
+      "order": "18:34"
+    },
+    {
+      "place": "plovdiv",
+      "from": "2022-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по Старому городу по дороге из Триграда.",
+      "order": "13:11"
+    },
+    {
+      "place": "plovdiv-theatre",
+      "from": "2022-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Трибуны и колонны сцены.",
+      "order": "13:16"
+    },
+    {
+      "place": "nebet-tepe",
+      "from": "2022-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на город с холма.",
+      "order": "13:40"
+    },
+    {
+      "place": "plovdiv-ethnographic",
+      "from": "2022-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тёмный фасад с белым орнаментом. Посещение музея не установлено.",
+      "order": "13:53"
+    },
+    {
+      "place": "hisar-kapia",
+      "from": "2022-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменные ворота Старого города.",
+      "order": "13:57"
+    },
+    {
+      "place": "georgiadi-house",
+      "from": "2022-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Терракотовый фасад с росписью.",
+      "order": "13:59"
+    },
+    {
+      "place": "nesebar",
+      "from": "2022-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная стена и деревянный дом в старом городе.",
+      "order": "12:51"
+    },
+    {
+      "place": "burgas-station",
+      "from": "2022-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание вокзала утром, перед автобусом в Софию.",
+      "order": "07:38"
+    },
+    {
+      "place": "sofia",
+      "from": "2022-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День в городе перед утренним вылетом в Барселону.",
+      "order": "14:48"
+    },
+    {
+      "place": "sofia-vitosha",
+      "from": "2022-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пешеходный бульвар с видом на гору.",
+      "order": "15:31"
+    },
+    {
+      "place": "sofia-zad-kanala",
+      "from": "2022-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход в театр вечером.",
+      "order": "19:23"
+    },
+    {
+      "place": "barcelona",
+      "from": "2022-08-17",
+      "to": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прилёт из Софии; Эшампле и Саграда-Фамилия 17 августа, дом Бальо, Рамбла и море 18 августа.",
+      "order": "09:49"
+    },
+    {
+      "place": "placa-catalunya",
+      "from": "2022-08-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание Банка Испании на площади.",
+      "order": "09:49"
+    },
+    {
+      "place": "passeig-de-gracia",
+      "from": "2022-08-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня дома Рокамора.",
+      "order": "09:58"
+    },
+    {
+      "place": "casa-batllo",
+      "from": "2022-08-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад.",
+      "order": "10:48"
+    },
+    {
+      "place": "casa-elizalde",
+      "from": "2022-08-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад культурного центра на улице Валенсия.",
+      "order": "10:55"
+    },
+    {
+      "place": "sant-francesc-de-sales",
+      "from": "2022-08-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь по дороге к Саграда-Фамилии.",
+      "order": "16:34"
+    },
+    {
+      "place": "sagrada-familia",
+      "from": "2022-08-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад Рождества, витражи внутри и вид от пруда.",
+      "order": "16:45"
+    },
+    {
+      "place": "casa-batllo",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Лестница, зал с окнами на бульвар, световой двор и крыша.",
+      "order": "10:30"
+    },
+    {
+      "place": "passeig-de-gracia",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание «Ла Унион и эль Феникс».",
+      "order": "11:21"
+    },
+    {
+      "place": "betlem-church",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Витые колонны и статуя на фасаде.",
+      "order": "11:43"
+    },
+    {
+      "place": "boqueria",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ряды с фруктами и хамоном.",
+      "order": "11:51"
+    },
+    {
+      "place": "carrer-sant-pau",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старая вывеска аптеки доктора Роига.",
+      "order": "12:05"
+    },
+    {
+      "place": "columbus-monument-bcn",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна со статуей у порта.",
+      "order": "12:38"
+    },
+    {
+      "place": "cap-de-barcelona",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптура Роя Лихтенштейна.",
+      "order": "12:48"
+    },
+    {
+      "place": "barceloneta",
+      "from": "2022-08-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Берег, море и набережная.",
+      "order": "13:09"
+    },
+    {
+      "place": "barcelona-nord",
+      "from": "2022-08-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мозаика с солнцем в зале: утренний автобус в Андорру и возвращение вечером.",
+      "order": "09:55"
+    },
+    {
+      "place": "montserrat",
+      "from": "2022-08-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Горы сняты из окна автобуса по дороге в Андорру. Остановка не установлена.",
+      "order": "11:30"
+    },
+    {
+      "place": "andorra-la-vella",
+      "from": "2022-08-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поездка на день из Барселоны.",
+      "order": "15:28"
+    },
+    {
+      "place": "noblesse-du-temps",
+      "from": "2022-08-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптура Дали и буквы с названием города рядом.",
+      "order": "15:29"
+    },
+    {
+      "place": "sant-esteve-andorra",
+      "from": "2022-08-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная колокольня.",
+      "order": "16:17"
+    },
+    {
+      "place": "casa-de-la-vall",
+      "from": "2022-08-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывшее здание парламента с флагом Андорры.",
+      "order": "16:19"
+    },
+    {
+      "place": "set-poetes",
+      "from": "2022-08-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Светящиеся фигуры Жауме Пленсы на столбах.",
+      "order": "16:27"
+    },
+    {
+      "place": "tallinn",
+      "from": "2022-08-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прилёт из Барселоны и несколько часов до вечернего автобуса.",
+      "order": "12:33"
+    },
+    {
+      "place": "viru-gate",
+      "from": "2022-08-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башни ворот.",
+      "order": "12:33"
     }
   ],
   "legs": [
@@ -36765,6 +37562,56 @@
       "precision": "day",
       "mode": "Наземный переезд",
       "note": "Утром Умэда, затем мост к аэропорту Кансай перед рейсом в Гонконг. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "bg22-1",
+      "from": "vacha-dam",
+      "to": "devils-throat",
+      "date": "2022-08-13",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Кадры с дороги вдоль водохранилищ, затем пещера. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "bg22-2",
+      "from": "trigrad",
+      "to": "plovdiv",
+      "date": "2022-08-14",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Утром Триград, указатель на Смолян по дороге, в 13:11 Пловдив. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "bg22-3",
+      "from": "burgas-station",
+      "to": "sofia",
+      "date": "2022-08-16",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Билет на утренний автобус и кадры из окна. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "ad22-1",
+      "from": "barcelona-nord",
+      "to": "andorra-la-vella",
+      "date": "2022-08-19",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Мозаика автовокзала, горы из окна и указатель Андорры. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "ad22-2",
+      "from": "andorra-la-vella",
+      "to": "barcelona-nord",
+      "date": "2022-08-19",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Горы из окна вечером, в 21:06 снова автовокзал. Линия схематична, точная дорога не восстановлена."
     }
   ],
   "trips": [
@@ -36814,24 +37661,59 @@
     },
     {
       "id": "archive-stockholm",
-      "name": "Стокгольм и Болгария",
+      "name": "Стокгольм, Болгария, Барселона и Андорра",
       "from": "2022-08-08",
-      "to": "2022-08-17",
-      "places": [
-        "stockholm",
-        "plovdiv",
-        "sofia"
-      ]
-    },
-    {
-      "id": "archive-catalonia",
-      "name": "Барселона и Монсеррат",
-      "from": "2022-08-17",
       "to": "2022-08-20",
       "places": [
+        "stockholm",
+        "riddarhuset",
+        "riddarholmskyrkan",
+        "wrangelska",
+        "t-centralen",
+        "stadion-sto",
+        "stortorget",
+        "runestone-u53",
+        "nobel-museum",
+        "mariaberget",
+        "nordiska-museet",
+        "burgas",
+        "vacha-dam",
+        "devils-throat",
+        "trigrad-gorge",
+        "trigrad",
+        "plovdiv",
+        "plovdiv-theatre",
+        "nebet-tepe",
+        "plovdiv-ethnographic",
+        "hisar-kapia",
+        "georgiadi-house",
+        "nesebar",
+        "burgas-station",
+        "sofia",
+        "sofia-vitosha",
+        "sofia-zad-kanala",
         "barcelona",
+        "placa-catalunya",
+        "passeig-de-gracia",
+        "casa-batllo",
+        "casa-elizalde",
+        "sant-francesc-de-sales",
+        "sagrada-familia",
+        "betlem-church",
+        "boqueria",
+        "carrer-sant-pau",
+        "columbus-monument-bcn",
+        "cap-de-barcelona",
+        "barceloneta",
+        "barcelona-nord",
         "montserrat",
-        "sagrada-familia"
+        "andorra-la-vella",
+        "noblesse-du-temps",
+        "sant-esteve-andorra",
+        "casa-de-la-vall",
+        "set-poetes",
+        "tallinn",
+        "viru-gate"
       ]
     },
     {
