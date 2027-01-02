@@ -13561,6 +13561,204 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "2025-10-05: место узнано на фотографиях."
+    },
+    {
+      "id": "krasnoyarsk-paraskeva",
+      "name": "Часовня Параскевы Пятницы, Красноярск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        92.85968,
+        56.02363
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-02: место узнано на фотографиях."
+    },
+    {
+      "id": "tsar-fish-viewpoint",
+      "name": "Смотровая площадка «Царь-рыба»",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        92.6124,
+        55.96028
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-03: место узнано на фотографиях."
+    },
+    {
+      "id": "krasnoyarsk-dam",
+      "name": "Красноярская ГЭС",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        92.29556,
+        55.935
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "1502024",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-03: место узнано на фотографиях."
+    },
+    {
+      "id": "nizhny-avtozavodskaya",
+      "name": "Метро Автозаводская, Нижний Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        43.90137,
+        56.25724
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-10: место узнано на фотографиях."
+    },
+    {
+      "id": "nizhny-nevsky",
+      "name": "Собор Александра Невского, Нижний Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        43.97141,
+        56.33369
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-10: место узнано на фотографиях."
+    },
+    {
+      "id": "nizhny-moskovskaya",
+      "name": "Метро Московская, Нижний Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        43.94711,
+        56.32098
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-11: место узнано на фотографиях."
+    },
+    {
+      "id": "nizhny-dmitrievskaya",
+      "name": "Дмитриевская башня, Нижний Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.00568,
+        56.32705
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-11: место узнано на фотографиях."
+    },
+    {
+      "id": "nizhny-state-bank",
+      "name": "Здание Государственного банка, Нижний Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        43.999714,
+        56.320075
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q4146786",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-11: место узнано на фотографиях."
+    },
+    {
+      "id": "nizhny-fedorovsky",
+      "name": "Набережная Федоровского, Нижний Новгород",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        43.98319,
+        56.325948
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q97198026",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-11: место узнано на фотографиях."
+    },
+    {
+      "id": "kazan-old-tatar",
+      "name": "Старо-Татарская слобода, Казань",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        49.11804,
+        55.77909
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-16: место узнано на фотографиях."
+    },
+    {
+      "id": "kazan-marjani",
+      "name": "Мечеть Марджани, Казань",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        49.11778,
+        55.77977
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-16: место узнано на фотографиях."
+    },
+    {
+      "id": "kazan-epiphany",
+      "name": "Колокольня Богоявленского собора, Казань",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        49.11945,
+        55.78824
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-16: место узнано на фотографиях."
+    },
+    {
+      "id": "kazan-suyumbike",
+      "name": "Башня Сююмбике, Казань",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        49.10518,
+        55.80048
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-16: место узнано на фотографиях."
     }
   ],
   "visits": [
@@ -22945,6 +23143,171 @@
       "postIds": [
         425
       ]
+    },
+    {
+      "place": "krasnoyarsk-paraskeva",
+      "from": "2025-08-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "21:09"
+    },
+    {
+      "place": "tsar-fish-viewpoint",
+      "from": "2025-08-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "19:15"
+    },
+    {
+      "place": "krasnoyarsk-dam",
+      "from": "2025-08-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "20:27"
+    },
+    {
+      "place": "nizhny-avtozavodskaya",
+      "from": "2025-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "13:30"
+    },
+    {
+      "place": "nizhny-nevsky",
+      "from": "2025-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "14:32"
+    },
+    {
+      "place": "nizhny-moskovskaya",
+      "from": "2025-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "12:07"
+    },
+    {
+      "place": "nizhny-dmitrievskaya",
+      "from": "2025-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "12:12"
+    },
+    {
+      "place": "nizhny-state-bank",
+      "from": "2025-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "13:56"
+    },
+    {
+      "place": "nizhny-fedorovsky",
+      "from": "2025-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "15:49"
+    },
+    {
+      "place": "kazan-old-tatar",
+      "from": "2025-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "10:42"
+    },
+    {
+      "place": "kazan-marjani",
+      "from": "2025-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "10:50"
+    },
+    {
+      "place": "kazan-epiphany",
+      "from": "2025-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "12:26"
+    },
+    {
+      "place": "kazan-suyumbike",
+      "from": "2025-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "13:30"
+    },
+    {
+      "place": "nizhny",
+      "from": "2025-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "12:45"
+    },
+    {
+      "place": "nizhny-kremlin",
+      "from": "2025-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "21:48"
+    },
+    {
+      "place": "nizhny",
+      "from": "2025-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "nizhny-kremlin",
+      "from": "2025-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "12:12"
+    },
+    {
+      "place": "tolyatti",
+      "from": "2025-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "kazan",
+      "from": "2025-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "kazan-kremlin",
+      "from": "2025-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "12:16"
+    },
+    {
+      "place": "kulsharif",
+      "from": "2025-08-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "13:11"
     }
   ],
   "legs": [
@@ -24514,7 +24877,10 @@
       "places": [
         "krasnoyarsk",
         "stolby",
-        "stolby-perya"
+        "stolby-perya",
+        "krasnoyarsk-paraskeva",
+        "tsar-fish-viewpoint",
+        "krasnoyarsk-dam"
       ]
     },
     {
@@ -25146,6 +25512,30 @@
       "to": "2025-10-17",
       "places": [
         "pskov"
+      ]
+    },
+    {
+      "id": "nizhny-kazan-aug25",
+      "name": "Нижний Новгород, Тольятти и Казань",
+      "from": "2025-08-10",
+      "to": "2025-08-16",
+      "places": [
+        "nizhny",
+        "nizhny-avtozavodskaya",
+        "nizhny-nevsky",
+        "nizhny-kremlin",
+        "nizhny-moskovskaya",
+        "nizhny-dmitrievskaya",
+        "nizhny-state-bank",
+        "nizhny-fedorovsky",
+        "tolyatti",
+        "kazan",
+        "kazan-old-tatar",
+        "kazan-marjani",
+        "kazan-epiphany",
+        "kazan-kremlin",
+        "kulsharif",
+        "kazan-suyumbike"
       ]
     }
   ],

@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,885);assert.equal(history.visits.length,1190);
+assert.equal(history.places.length,898);assert.equal(history.visits.length,1211);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -129,7 +129,7 @@ assert.equal(history.posts['214'].date,'2024-04-04');
 
 // Before 2022: old visits stay in their own year and do not leak into 2026.
 const kazan=places.find(p=>p.id==='kazan'),sofia=places.find(p=>p.id==='sofia');
-assert.equal(firstVisitDay(kazan,2020),'2020-07-19');assert.deepEqual(kazan.years,[2020,2021]);assert(!placeMonthMatches(kazan,7,2026));
+assert.equal(firstVisitDay(kazan,2020),'2020-07-19');assert.deepEqual(kazan.years,[2020,2021,2025]);assert(!placeMonthMatches(kazan,7,2026));
 assert.equal(firstVisitDay(sofia,2021),'2021-07-15');assert.equal(firstVisitDay(sofia,2026),'2026-01-03');assert(!placeMonthMatches(sofia,7,2026));
 assert.equal(firstVisitDay(places.find(p=>p.id==='pskov'),2021),'2021-02-13');
 
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,956);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,969);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -283,3 +283,8 @@ assert.deepEqual(outing('subotica').steps.filter(s=>s.kind==='stop'&&!['belgrade
 inTrip('volgograd-oct25',['volgograd','volgograd-motherland','volgograd-pavlov','volgograd-mill','volgograd-panorama','volgograd-station','volgograd-barmaley','volgograd-planetarium']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='stolby'),2025),'2025-08-03');
 assert.equal(firstVisitDay(places.find(p=>p.id==='pskov'),2025),'2025-10-17');
+
+// Photo review, August 2025: Krasnoyarsk and the Volga cities.
+inTrip('archive-stolby',['krasnoyarsk-paraskeva','stolby-perya','tsar-fish-viewpoint','krasnoyarsk-dam']);
+inTrip('nizhny-kazan-aug25',['nizhny','nizhny-avtozavodskaya','nizhny-kremlin','nizhny-state-bank','tolyatti','kazan','kazan-old-tatar','kazan-marjani','kazan-kremlin','kulsharif','kazan-suyumbike']);
+assert.equal(firstVisitDay(places.find(p=>p.id==='kazan'),2025),'2025-08-16');
