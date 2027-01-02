@@ -15034,6 +15034,97 @@
       "detail": "12 октября 2025: Национальная библиотека и памятник Кириллу и Мефодию."
     },
     {
+      "id": "novosibirsk",
+      "name": "Новосибирск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        82.93175,
+        55.02259
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "1496747",
+      "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25–26 мая 2024: прогулки по городу и конференция CodeFest 14."
+    },
+    {
+      "id": "novosibirsk-station",
+      "name": "Вокзал Новосибирск-Главный",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        82.89503,
+        55.03521
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Фасад вокзала."
+    },
+    {
+      "id": "novosibirsk-garin-metro",
+      "name": "Метро «Площадь Гарина-Михайловского», Новосибирск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        82.89883,
+        55.0354
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Металлический горельеф в вестибюле."
+    },
+    {
+      "id": "novosibirsk-puppet-theatre",
+      "name": "Новосибирский областной театр кукол",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        82.90945,
+        55.02941
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Фасад с декоративными часами."
+    },
+    {
+      "id": "novosibirsk-opera",
+      "name": "Новосибирский театр оперы и балета",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        82.92451,
+        55.03043
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Фасад и купол театра."
+    },
+    {
+      "id": "novosibirsk-lenin-metro",
+      "name": "Метро «Площадь Ленина», Новосибирск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        82.9205,
+        55.03011
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Платформа станции с названием и светильниками."
+    },
+    {
       "id": "shanghai-maglev",
       "name": "Шанхайский маглев · станция Лунъянлу",
       "country": "Китай",
@@ -25791,6 +25882,62 @@
       "order": "15:04"
     },
     {
+      "place": "novosibirsk-station",
+      "from": "2024-05-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад вокзала.",
+      "order": "09:02"
+    },
+    {
+      "place": "novosibirsk-garin-metro",
+      "from": "2024-05-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Металлический горельеф в вестибюле.",
+      "order": "09:22"
+    },
+    {
+      "place": "novosibirsk-puppet-theatre",
+      "from": "2024-05-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с декоративными часами.",
+      "order": "09:24"
+    },
+    {
+      "place": "novosibirsk-opera",
+      "from": "2024-05-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад и купол театра.",
+      "order": "10:10"
+    },
+    {
+      "place": "novosibirsk-lenin-metro",
+      "from": "2024-05-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Платформа станции с названием и светильниками.",
+      "order": "10:12"
+    },
+    {
+      "place": "novosibirsk",
+      "from": "2024-05-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу и CodeFest 14.",
+      "order": "09:02"
+    },
+    {
+      "place": "novosibirsk",
+      "from": "2024-05-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утренняя прогулка по городу и CodeFest 14.",
+      "order": "09:17"
+    },
+    {
       "place": "shanghai-maglev",
       "from": "2024-09-14",
       "source": "Узнано на фото",
@@ -28312,6 +28459,20 @@
         "sofia-national-assembly",
         "sofia-academy",
         "sofia-library"
+      ]
+    },
+    {
+      "id": "novosibirsk-may-2024",
+      "name": "Новосибирск",
+      "from": "2024-05-24",
+      "to": "2024-05-27",
+      "places": [
+        "novosibirsk",
+        "novosibirsk-station",
+        "novosibirsk-garin-metro",
+        "novosibirsk-puppet-theatre",
+        "novosibirsk-opera",
+        "novosibirsk-lenin-metro"
       ]
     }
   ],
