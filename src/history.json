@@ -36755,6 +36755,14 @@
       "precision": "day",
       "note": "Замок в сумерках.",
       "order": "20:01"
+    },
+    {
+      "place": "burgas-pier",
+      "from": "2022-04-02",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Море и чайки у белых перил.",
+      "order": "14:47"
     }
   ],
   "legs": [
@@ -39922,6 +39930,7 @@
         "nesebar-mig21",
         "nesebar-babata-dunes",
         "burgas",
+        "burgas-pier",
         "burgas-mechanical-school",
         "burgas-alyosha",
         "nesebar-fortress-wall",
