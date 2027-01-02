@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,922);assert.equal(history.visits.length,1236);
+assert.equal(history.places.length,923);assert.equal(history.visits.length,1237);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,992);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,993);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -252,7 +252,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='belgrade'),2026),'2026-08-09')
 // Google Photos, 6–15 June 2025: one trip from Belgrade to Sarajevo through London and Scotland.
 const june25=outing('archive-scotland');
 assert.deepEqual(june25.flights.map(f=>f.to),['BEG','LHR','INV','LTN','SJJ','SAW','LED']);
-inTrip('archive-scotland',['drina-house','banjska-stena','mokra-gora','avala-tower','kalemegdan','staple-inn','urquhart-castle','old-man-of-storr','kilt-rock','falcon-square','st-pancras','covid-memorial-wall','latin-bridge','sarajevo-parliament']);
+inTrip('archive-scotland',['drina-house','vrelo-perucac','banjska-stena','mokra-gora','avala-tower','kalemegdan','staple-inn','urquhart-castle','old-man-of-storr','kilt-rock','falcon-square','st-pancras','covid-memorial-wall','latin-bridge','sarajevo-parliament']);
 assert(june25.steps.every(s=>s.date&&!s.loose));
 const june25Flight=code=>june25.steps.findIndex(s=>s.kind==='flight'&&s.flight.to===code),june25Stop=(id,last)=>june25.steps[last?'findLastIndex':'findIndex'](s=>s.kind==='stop'&&s.place.id===id);
 assert(june25Stop('belgrade-republic-square')<june25Flight('LHR')&&june25Flight('INV')<june25Stop('urquhart-castle')&&june25Stop('falcon-square')<june25Flight('LTN')&&june25Flight('LTN')<june25Stop('st-pancras')&&june25Stop('sarajevo-parliament')<june25Flight('SAW'));
