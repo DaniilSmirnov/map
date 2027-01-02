@@ -14220,6 +14220,68 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Фасад театра и площадь."
+    },
+    {
+      "id": "ufa-soviet-square",
+      "name": "Советская площадь, Уфа",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        55.948056,
+        54.721667
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q4426360",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Конный памятник Шаймуратову и арка площади."
+    },
+    {
+      "id": "ufa-toratau",
+      "name": "Конгресс-холл «Торатау», Уфа",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        55.928669,
+        54.720939
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q4230442",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Фасад с башкирским орнаментом."
+    },
+    {
+      "id": "ufa-salavat",
+      "name": "Памятник Салавату Юлаеву, Уфа",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        55.92585,
+        54.71848
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Конная статуя на холме."
+    },
+    {
+      "id": "ufa-lala-tulpan",
+      "name": "Мечеть Ляля-Тюльпан, Уфа",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        56.05586,
+        54.81956
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Два минарета с красными завершениями."
     }
   ],
   "visits": [
@@ -24121,6 +24183,51 @@
       "precision": "day",
       "note": "Фонтан перед вокзалом.",
       "order": "11:19"
+    },
+    {
+      "place": "ufa-soviet-square",
+      "from": "2024-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Конный памятник Шаймуратову и арка площади.",
+      "order": "16:23"
+    },
+    {
+      "place": "ufa-toratau",
+      "from": "2024-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с башкирским орнаментом.",
+      "order": "17:35"
+    },
+    {
+      "place": "ufa-salavat",
+      "from": "2024-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Конная статуя на холме.",
+      "order": "17:44"
+    },
+    {
+      "place": "ufa-lala-tulpan",
+      "from": "2024-03-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Два минарета с красными завершениями."
+    },
+    {
+      "place": "ufa",
+      "from": "2024-03-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по центру."
+    },
+    {
+      "place": "ufa",
+      "from": "2024-03-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу."
     }
   ],
   "legs": [
@@ -26381,6 +26488,19 @@
         "volgograd-station",
         "volgograd-barmaley",
         "volgograd-motherland"
+      ]
+    },
+    {
+      "id": "ufa-mar-2024",
+      "name": "Уфа",
+      "from": "2024-03-15",
+      "to": "2024-03-17",
+      "places": [
+        "ufa",
+        "ufa-soviet-square",
+        "ufa-toratau",
+        "ufa-salavat",
+        "ufa-lala-tulpan"
       ]
     }
   ],
