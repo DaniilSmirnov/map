@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,524);assert.equal(history.visits.length,743);
+assert.equal(history.places.length,526);assert.equal(history.visits.length,745);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,595);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,597);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -219,3 +219,7 @@ assert(!groundLegs.some(l=>l.from==='downey'&&l.to==='sanfrancisco'),'Sequoia an
 inTrip('archive-kyushu',['hiroshima-peace-boulevard','senjokaku','momijidani','shishiiwa','ohori-park','fukuoka-castle','tenjin','dazaifu-tenmangu','tenkai-inari','ohana','okinohata-suitengu','hakushu-birthplace','nagasaki-peace-park','nagasaki-hypocenter','nagasaki-bomb-museum','sanno-torii','dejima','oranda-zaka','higashiyamate-13','nagasaki-confucius','inasayama','fuchi-shrine','hamanomachi','unzen-jigoku','myokendake','oshidorinoike','unzen-onsen-shrine','kagoshima-ferry','tsukiyomi-sakurajima','sakurajima-visitor-center','nagisa-lava-park','midosuji','zhengyangmen-tower','qianmen-street']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='dejima'),2024),'2024-12-06');assert.equal(firstVisitDay(places.find(p=>p.id==='hiroshima-peace-boulevard'),2024),'2024-12-02');
 assert.deepEqual(outing('archive-kyushu').flights.map(f=>f.to),['PKX','KIX','ITM','PEK','SVO']);
+
+// Niš, 7–8 November 2026: sights known from the trip photos, without an exact day.
+assert.deepEqual(outing('nis').flights.map(f=>f.to),['INI','BEG']);
+for(const id of ['nis','nis-fortress','skull-tower']) assert.equal(outingsOf(places.find(p=>p.id===id),2026)[0],outing('nis'),id);
