@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,533);assert.equal(history.visits.length,752);
+assert.equal(history.places.length,553);assert.equal(history.visits.length,772);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,604);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,624);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -227,3 +227,8 @@ for(const id of ['nis','nis-fortress','skull-tower']) assert.equal(outingsOf(pla
 // Google Photos, 20–21 November 2026: sights inside Skopje join its trip, in the order of the photos.
 assert.deepEqual(outing('skopje').steps.filter(s=>s.kind==='stop').map(s=>s.place.id),['skopje','macedonia-square','skopje-constantine-helena','skopje-old-station','mother-teresa-house','porta-macedonia','skopje-stone-bridge','skopje-post-office']);
 assert.deepEqual(outing('skopje').flights.map(f=>f.to),['SKP','BEG']);assert.equal(firstVisitDay(places.find(p=>p.id==='porta-macedonia'),2026),'2026-11-21');
+
+// Google Photos, 9–16 August 2026: sights inside Belgrade and Tirana join their trip, in the order of the photos.
+assert.deepEqual(outing('balkans').flights.map(f=>f.to),['SAW','BEG','TIA','SAW','LED']);
+assert.deepEqual(outing('balkans').steps.filter(s=>s.kind==='stop').map(s=>s.place.id).filter(id=>!['belgrade','tirana','vsevolozhsk'].includes(id)),['belgrade-drama-theatre','saint-sava','belgrade-railways','zeleni-venac','belgrade-republic-square','gardos-tower','zemun-nicholas-church','galerija-belgrade','tirana-history-museum','skanderbeg-square','bunkart-2','tirana-orthodox-cathedral','tanners-bridge','namazgah-mosque','tirana-pyramid','postbllok','air-albania-stadium','hoxha-villa','house-of-leaves','dajti']);
+assert.equal(firstVisitDay(places.find(p=>p.id==='belgrade'),2026),'2026-08-09');

@@ -8274,6 +8274,306 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "21 ноября 2026. Бетонное здание почты с круглыми окнами и граффити. С набережной видна крепость Кале."
+    },
+    {
+      "id": "belgrade-drama-theatre",
+      "name": "Белградский драматический театр",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.48613,
+        44.79704
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 августа 2026. Фасад с вывеской и скульптура у входа."
+    },
+    {
+      "id": "saint-sava",
+      "name": "Храм Святого Саввы, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.46919,
+        44.79805
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 августа 2026. Храм с зелёным куполом на Врачаре. 10 августа снят ещё раз с соседних улиц."
+    },
+    {
+      "id": "belgrade-railways",
+      "name": "Здание Железных дорог Сербии, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.45893,
+        44.80627
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 августа 2026. Здание с часовой башней на улице Неманьиной, в вечерней подсветке."
+    },
+    {
+      "id": "zeleni-venac",
+      "name": "Рынок Зелени-Венац, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.45745,
+        44.81335
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 августа 2026. Жёлтые лестницы перехода у рынка, ночью."
+    },
+    {
+      "id": "belgrade-republic-square",
+      "name": "Площадь Республики, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.45964,
+        44.81679
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 августа 2026. Народный музей и памятник князю Михаилу. Точка стоит у музея."
+    },
+    {
+      "id": "gardos-tower",
+      "name": "Башня Гардош, Земун",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.40973,
+        44.84832
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2026. Башня на холме, виды на крыши Земуна и Дунай на закате."
+    },
+    {
+      "id": "zemun-nicholas-church",
+      "name": "Николаевская церковь, Земун",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.41185,
+        44.84775
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2026. Жёлтая колокольня над крышами, снята с улиц под холмом Гардош."
+    },
+    {
+      "id": "galerija-belgrade",
+      "name": "Торговый центр «Галерия», Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.44529,
+        44.8026
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 августа 2026. Сеанс в кинотеатре Cineplexx вечером перед вылетом в Тирану."
+    },
+    {
+      "id": "tirana-history-museum",
+      "name": "Национальный исторический музей, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81668,
+        41.32943
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Фасад с мозаикой «Албанцы»."
+    },
+    {
+      "id": "skanderbeg-square",
+      "name": "Площадь Скандербега, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81856,
+        41.32775
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Конный памятник Скандербегу, мечеть Эфем-бея и часовая башня. Вечером был здесь ещё раз. Точка стоит у памятника."
+    },
+    {
+      "id": "bunkart-2",
+      "name": "Музей Bunk’Art 2, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81955,
+        41.32702
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Экспозиция о полиции и тайной службе в подземном бункере."
+    },
+    {
+      "id": "tirana-orthodox-cathedral",
+      "name": "Собор Воскресения Христова, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81741,
+        41.3265
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Православный собор и его колокольня."
+    },
+    {
+      "id": "tanners-bridge",
+      "name": "Мост Кожевников, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82616,
+        41.32648
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Каменный арочный мост османского времени."
+    },
+    {
+      "id": "namazgah-mosque",
+      "name": "Мечеть Намазгях, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82424,
+        41.32572
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Большая мечеть Тираны."
+    },
+    {
+      "id": "tirana-pyramid",
+      "name": "Пирамида Тираны",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82159,
+        41.32302
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Пирамида со ступенями на склонах, виды на город сверху."
+    },
+    {
+      "id": "postbllok",
+      "name": "Мемориал «Постблок», Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82015,
+        41.32096
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Фрагмент Берлинской стены в парке."
+    },
+    {
+      "id": "air-albania-stadium",
+      "name": "Стадион Air Albania, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82393,
+        41.31839
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Чёрно-красная башня стадиона и двуглавый орёл на крыше рядом. Снято снаружи."
+    },
+    {
+      "id": "hoxha-villa",
+      "name": "Вилла Энвера Ходжи, квартал Блоку, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.8172,
+        41.32107
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Вилла с балконами, снята с улицы."
+    },
+    {
+      "id": "house-of-leaves",
+      "name": "Дом с листьями, музей слежки, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81633,
+        41.32647
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Музей тайной слежки. Рядом снят бункер, внутри которого устроена часовня."
+    },
+    {
+      "id": "dajti",
+      "name": "Гора Дайти",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.90517,
+        41.36779
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Мини-гольф на горе и вид на равнину у Тираны."
     }
   ],
   "visits": [
@@ -14145,6 +14445,166 @@
       "precision": "day",
       "note": "Бетонное здание почты с круглыми окнами и граффити. С набережной видна крепость Кале.",
       "order": "12:06"
+    },
+    {
+      "place": "belgrade-drama-theatre",
+      "from": "2026-08-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с вывеской и скульптура у входа.",
+      "order": "18:59"
+    },
+    {
+      "place": "saint-sava",
+      "from": "2026-08-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Храм с зелёным куполом на Врачаре. 10 августа снят ещё раз с соседних улиц.",
+      "order": "19:10"
+    },
+    {
+      "place": "belgrade-railways",
+      "from": "2026-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с часовой башней на улице Неманьиной, в вечерней подсветке.",
+      "order": "20:54"
+    },
+    {
+      "place": "zeleni-venac",
+      "from": "2026-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтые лестницы перехода у рынка, ночью.",
+      "order": "21:27"
+    },
+    {
+      "place": "belgrade-republic-square",
+      "from": "2026-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Народный музей и памятник князю Михаилу. Точка стоит у музея.",
+      "order": "18:40"
+    },
+    {
+      "place": "gardos-tower",
+      "from": "2026-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня на холме, виды на крыши Земуна и Дунай на закате.",
+      "order": "19:34"
+    },
+    {
+      "place": "zemun-nicholas-church",
+      "from": "2026-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтая колокольня над крышами, снята с улиц под холмом Гардош.",
+      "order": "19:43"
+    },
+    {
+      "place": "galerija-belgrade",
+      "from": "2026-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сеанс в кинотеатре Cineplexx вечером перед вылетом в Тирану.",
+      "order": "18:33"
+    },
+    {
+      "place": "tirana-history-museum",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с мозаикой «Албанцы».",
+      "order": "11:39"
+    },
+    {
+      "place": "skanderbeg-square",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Конный памятник Скандербегу, мечеть Эфем-бея и часовая башня. Вечером был здесь ещё раз. Точка стоит у памятника.",
+      "order": "11:54"
+    },
+    {
+      "place": "bunkart-2",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Экспозиция о полиции и тайной службе в подземном бункере.",
+      "order": "12:13"
+    },
+    {
+      "place": "tirana-orthodox-cathedral",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Православный собор и его колокольня.",
+      "order": "12:42"
+    },
+    {
+      "place": "tanners-bridge",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный арочный мост османского времени.",
+      "order": "13:17"
+    },
+    {
+      "place": "namazgah-mosque",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большая мечеть Тираны.",
+      "order": "13:22"
+    },
+    {
+      "place": "tirana-pyramid",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пирамида со ступенями на склонах, виды на город сверху.",
+      "order": "13:36"
+    },
+    {
+      "place": "postbllok",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фрагмент Берлинской стены в парке.",
+      "order": "13:56"
+    },
+    {
+      "place": "air-albania-stadium",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Чёрно-красная башня стадиона и двуглавый орёл на крыше рядом. Снято снаружи.",
+      "order": "14:08"
+    },
+    {
+      "place": "hoxha-villa",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вилла с балконами, снята с улицы.",
+      "order": "14:11"
+    },
+    {
+      "place": "house-of-leaves",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Музей тайной слежки. Рядом снят бункер, внутри которого устроена часовня.",
+      "order": "14:33"
+    },
+    {
+      "place": "dajti",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мини-гольф на горе и вид на равнину у Тираны.",
+      "order": "16:42"
     }
   ],
   "legs": [
