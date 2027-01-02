@@ -7569,6 +7569,21 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "27 июля 2024: стена с надписью Silverlake Queer Joy и блошиный рынок."
+    },
+    {
+      "id": "big-almaty-gorge",
+      "name": "Большое Алматинское ущелье",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.9474,
+        43.10073
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 октября 2024: горная река, ельник и жёлтые берёзы у дороги. Точка ущелья обобщена."
     }
   ],
   "visits": [
@@ -12997,6 +13012,14 @@
       "precision": "day",
       "note": "Вид на Даунтаун из машины в день вылета.",
       "order": "14:09"
+    },
+    {
+      "place": "big-almaty-gorge",
+      "from": "2024-10-06",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Прогулка вдоль реки Большая Алматинка.",
+      "order": "12:10"
     }
   ],
   "legs": [
@@ -14925,6 +14948,7 @@
         "shymbulak",
         "issyk-lake",
         "medvezhy-falls",
+        "big-almaty-gorge",
         "ascension-cathedral",
         "glory-memorial",
         "zhambyl-monument",
