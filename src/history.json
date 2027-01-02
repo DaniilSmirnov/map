@@ -14145,6 +14145,81 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "confirmed",
       "detail": "2025-02-08: Арт-парк со световыми инсталляциями; подтверждено владельцем."
+    },
+    {
+      "id": "minsk-holy-spirit",
+      "name": "Свято-Духов кафедральный собор, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.55619,
+        53.90503
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Собор с двумя белыми башнями."
+    },
+    {
+      "id": "minsk-gorky-park",
+      "name": "Парк Горького, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.57358,
+        53.90343
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Колоннада входа в парк."
+    },
+    {
+      "id": "minsk-victory-square",
+      "name": "Площадь Победы, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.57475,
+        53.90849
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Монумент Победы и мемориал в подземном переходе."
+    },
+    {
+      "id": "minsk-loshitsa-manor",
+      "name": "Лошицкая усадьба, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.57758,
+        53.85107
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Усадебный дом и прогулка по парку."
+    },
+    {
+      "id": "minsk-opera",
+      "name": "Большой театр оперы и балета, Минск",
+      "country": "Беларусь",
+      "iso": "112",
+      "region": "Европа",
+      "coords": [
+        27.56176,
+        53.91053
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Фасад театра и площадь."
     }
   ],
   "visits": [
@@ -23902,6 +23977,70 @@
       "precision": "day",
       "note": "Кафедральный собор на острове Канта.",
       "order": "21:07"
+    },
+    {
+      "place": "minsk-holy-spirit",
+      "from": "2022-05-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с двумя белыми башнями.",
+      "order": "19:43"
+    },
+    {
+      "place": "minsk-gorky-park",
+      "from": "2022-05-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колоннада входа в парк.",
+      "order": "20:12"
+    },
+    {
+      "place": "minsk-victory-square",
+      "from": "2022-05-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Монумент Победы и мемориал в подземном переходе.",
+      "order": "14:16"
+    },
+    {
+      "place": "minsk-loshitsa-manor",
+      "from": "2022-05-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Усадебный дом и прогулка по парку.",
+      "order": "16:18"
+    },
+    {
+      "place": "minsk-opera",
+      "from": "2022-05-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад театра и площадь.",
+      "order": "19:52"
+    },
+    {
+      "place": "minsk",
+      "from": "2022-05-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка в центре.",
+      "order": "19:43"
+    },
+    {
+      "place": "minsk-upper-town",
+      "from": "2022-05-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Верхний город.",
+      "order": "19:43"
+    },
+    {
+      "place": "minsk",
+      "from": "2022-05-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу.",
+      "order": "13:50"
     }
   ],
   "legs": [
@@ -26132,6 +26271,21 @@
         "kazan-kremlin",
         "kulsharif",
         "kazan-suyumbike"
+      ]
+    },
+    {
+      "id": "minsk-may-2022",
+      "name": "Минск",
+      "from": "2022-05-21",
+      "to": "2022-05-23",
+      "places": [
+        "minsk",
+        "minsk-upper-town",
+        "minsk-holy-spirit",
+        "minsk-gorky-park",
+        "minsk-victory-square",
+        "minsk-loshitsa-manor",
+        "minsk-opera"
       ]
     }
   ],
