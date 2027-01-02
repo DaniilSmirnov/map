@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1315);assert.equal(history.visits.length,1823);
+assert.equal(history.places.length,1316);assert.equal(history.visits.length,1824);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1385);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1386);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -305,7 +305,7 @@ inTrip('bulgaria-oct25',['sunnybeach','burgas-pier','nesebar-stephen','varna-cat
 assert.equal(firstVisitDay(sofia,2025),'2025-10-12');
 
 // Google Photos, 14–16 September 2024: sights inside Shanghai, in local time.
-assert.deepEqual(outing('archive-shanghai24').steps.filter(s=>s.kind==='stop'&&s.place.id!=='shanghai').map(s=>s.place.id),['shanghai-maglev','shanghai-bund','shanghai-union-building','shanghai-customs-house','yuyuan-garden','huxinting','yuyuan-bazaar','shanghai-union-church','shanghai-motocross','jade-buddha-temple','nanjing-road','shanghai-bund']);
+assert.deepEqual(outing('archive-shanghai24').steps.filter(s=>s.kind==='stop'&&s.place.id!=='shanghai'&&s.place.id!=='tianshan-tea-city').map(s=>s.place.id),['shanghai-maglev','shanghai-bund','shanghai-union-building','shanghai-customs-house','yuyuan-garden','huxinting','yuyuan-bazaar','shanghai-union-church','shanghai-motocross','jade-buddha-temple','nanjing-road','shanghai-bund']);
 
 // Google Photos, 29 April – 24 May 2026: Kazakhstan, Vietnam and China, one trip in local time.
 const asia=outing('asia'),asiaIds=asia.steps.filter(s=>s.kind==='stop').map(s=>s.place.id);
@@ -334,3 +334,4 @@ const china23=outing('archive-china-hk23'),china23Ids=china23.steps.filter(s=>s.
 assert.deepEqual(china23.flights.map(f=>f.to),['PEK','HKG','NRT','HKG','PEK','LED']);assert.equal(outing('archive-hk-macau23'),undefined);
 inTrip('archive-china-hk23',['mao-mausoleum','hk-tst-promenade','hk-monster-building','sensoji','tokyo-tower','osaka-castle','fushimi-inari','kiyomizudera','take-no-michi','kobe-oji-zoo','nara-park','osaka-tempozan','macau-st-paul','macau-tower','hk-statue-square']);
 assert.deepEqual(china23Ids.filter(id=>['tokyo','osaka','kyoto','muko','kobe','nara','macau'].includes(id)),['tokyo','osaka','kyoto','muko','osaka','kobe','nara','macau']);
+inTrip('archive-shanghai24',['tianshan-tea-city']);assert.equal(firstVisitDay(places.find(p=>p.id==='tianshan-tea-city'),2024),'2024-09-16');
