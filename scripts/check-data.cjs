@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,870);assert.equal(history.visits.length,1173);
+assert.equal(history.places.length,875);assert.equal(history.visits.length,1178);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,941);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,946);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -275,3 +275,6 @@ inTrip('south-africa',['metropolitan-methodist-cpt','bo-kaap','maidens-cove','va
 assert.deepEqual(outing('south-africa').flights.map(f=>f.to),['IST','CPT','IST','BEG']);
 {const day=outing('south-africa').steps.filter(s=>s.kind==='stop'&&s.date==='2026-12-20').map(s=>s.place.id);assert.deepEqual(day.slice(day.indexOf('huisrivier-pass')),['huisrivier-pass','ladismith','barrydale','tradouw-pass','suurbraak','swellendam']);}
 assert.equal(firstVisitDay(places.find(p=>p.id==='boulders-beach'),2026),'2026-12-12');
+
+// Subotica, 4 November 2026: sights from the trip photos, in the order of the photos.
+assert.deepEqual(outing('subotica').steps.filter(s=>s.kind==='stop'&&!['belgrade','subotica'].includes(s.place.id)).map(s=>s.place.id),['raichle-palace','subotica-korzo','subotica-city-hall','subotica-synagogue','subotica-library']);
