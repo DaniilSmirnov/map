@@ -5310,6 +5310,36 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "10 мая 2024: пляж, цветные дома и церковь."
+    },
+    {
+      "id": "shinjuku",
+      "name": "Синдзюку, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.7007,
+        35.69026
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вечер 27 марта 2024, перед автобусом к Фудзи."
+    },
+    {
+      "id": "zoravor-yerevan",
+      "name": "Церковь Зоравор, Ереван",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.5096,
+        40.18613
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Двор церкви и часовня 29 апреля 2024."
     }
   ],
   "visits": [
@@ -9169,6 +9199,22 @@
       "precision": "day",
       "note": "Пляж, цветные дома и церковь.",
       "order": "17:27"
+    },
+    {
+      "place": "shinjuku",
+      "from": "2024-03-27",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Вечер 27 марта 2024, перед автобусом к Фудзи.",
+      "order": "17:32"
+    },
+    {
+      "place": "zoravor-yerevan",
+      "from": "2024-04-29",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Двор церкви и часовня 29 апреля 2024.",
+      "order": "18:04"
     }
   ],
   "legs": [
@@ -10309,6 +10355,7 @@
       "to": "2024-04-07",
       "places": [
         "tokyo",
+        "shinjuku",
         "fujiyoshida",
         "kawaguchiko",
         "chureito-pagoda",
@@ -10372,6 +10419,7 @@
         "cascade-yerevan",
         "republic-square-yerevan",
         "katoghike-yerevan",
+        "zoravor-yerevan",
         "sevan",
         "charents-arch",
         "garni",
