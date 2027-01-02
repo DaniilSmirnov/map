@@ -181,7 +181,7 @@ export const trips: Trip[] = [
   trip('samara','Самара · аэропорт KUF','2026-09-06','2026-09-10',[]),
   trip('montenegro','Черногория через Белград','2026-09-18','2026-09-27',['belgrade','hotel-moskva-belgrade','tivat','porto-montenegro','kavac','trojica-kotor','skaljari','kotor','gurdic-gate','kotor-sea-gate','kotor-clock-tower','kotor-st-mary','kotor-st-nicholas','kotor-st-tryphon','karampana','kotor-river-gate','dobrota','perast','perast-st-nicholas','kalimanj']),
   trip('novisad','Нови-Сад','2026-10-17','2026-10-17',['belgrade','novisad']),
-  trip('subotica','Суботица','2026-11-04','2026-11-04',['belgrade','subotica']),
+  trip('subotica','Суботица','2026-11-04','2026-11-04',['belgrade','subotica','raichle-palace','subotica-korzo','subotica-city-hall','subotica-synagogue','subotica-library']),
   trip('nis','Ниш','2026-11-07','2026-11-08',['nis','nis-liberators','nis-court','skull-tower','bubanj-fists','nis-obrenoviceva','nisava-quay','nis-fortress','bali-bey-mosque','nis-city-hall','nis-teachers-house','nis-saint-luke']),
   trip('skopje','Скопье','2026-11-20','2026-11-21',['skopje','macedonia-square','skopje-constantine-helena','skopje-old-station','mother-teresa-house','porta-macedonia','skopje-stone-bridge','skopje-post-office','skopje-fortress','mustafa-pasha-mosque']),
   trip('garden-route','Garden Route · 14–21 декабря','2026-12-14','2026-12-21',['capetown','bettysbay','hermanus','agulhas','bredasdorp','swellendam','riversdale','mosselbay','wilderness','knysna','thecrags','plettenberg','keurboom','oudtshoorn','ladismith','barrydale']),
