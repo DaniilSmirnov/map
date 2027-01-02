@@ -8276,6 +8276,1116 @@
       "detail": "21 ноября 2026. Бетонное здание почты с круглыми окнами и граффити. С набережной видна крепость Кале."
     },
     {
+      "id": "hotel-moskva-belgrade",
+      "name": "Отель «Москва», Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.46042,
+        44.81287
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 сентября 2026. Ночной фасад отеля на Теразие с вывеской на крыше."
+    },
+    {
+      "id": "porto-montenegro",
+      "name": "Порто-Монтенегро, Тиват",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.69015,
+        42.43357
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 сентября 2026. Марина с яхтами, арка жилого квартала и набережная с пальмами."
+    },
+    {
+      "id": "kavac",
+      "name": "Кавач",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.7407,
+        42.41682
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Село на пешем пути из Тивата в Котор, указатель на въезде."
+    },
+    {
+      "id": "trojica-kotor",
+      "name": "Троица, над Котором",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.76299,
+        42.40307
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Серпантин на перевале между Тиватом и Котором; с дороги ниже открывается вид на Которский залив."
+    },
+    {
+      "id": "skaljari",
+      "name": "Шкаляри",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.76586,
+        42.41773
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Село над Котором, каменные церкви у дороги."
+    },
+    {
+      "id": "gurdic-gate",
+      "name": "Ворота Гурдича, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.77174,
+        42.42226
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Южный бастион старого города над водой."
+    },
+    {
+      "id": "kotor-sea-gate",
+      "name": "Морские ворота, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.7697,
+        42.42474
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Главный вход в старый город."
+    },
+    {
+      "id": "kotor-clock-tower",
+      "name": "Часовая башня, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.77056,
+        42.42484
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Башня с часами на площади Оружия."
+    },
+    {
+      "id": "kotor-st-mary",
+      "name": "Церковь Святой Марии, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.77198,
+        42.42596
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Каменный купол за аркой в переулке старого города."
+    },
+    {
+      "id": "kotor-st-nicholas",
+      "name": "Церковь Святого Николая, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.77088,
+        42.42578
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Православная церковь с двумя башнями, на фасаде памятная плита с датой 1909."
+    },
+    {
+      "id": "kotor-st-tryphon",
+      "name": "Собор Святого Трифона, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.77154,
+        42.42417
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Колокольня собора на фоне горы."
+    },
+    {
+      "id": "karampana",
+      "name": "Карампана, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.77121,
+        42.42513
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Старинный колодец с чугунным насосом на маленькой площади."
+    },
+    {
+      "id": "kotor-river-gate",
+      "name": "Речные ворота, Котор",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.77216,
+        42.42625
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Северная стена старого города и река Шкурда."
+    },
+    {
+      "id": "dobrota",
+      "name": "Доброта",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.76696,
+        42.45624
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Посёлок на берегу залива к северу от Котора, указатель на въезде."
+    },
+    {
+      "id": "perast-st-nicholas",
+      "name": "Церковь Святого Николая, Пераст",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.69864,
+        42.48617
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Колокольня над крышами Пераста и островок в заливе."
+    },
+    {
+      "id": "kalimanj",
+      "name": "Бухта Калиман, Тиват",
+      "country": "Черногория",
+      "iso": "499",
+      "region": "Европа",
+      "coords": [
+        18.70096,
+        42.4279
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 сентября 2026. Гавань с небольшими лодками вечером."
+    },
+    {
+      "id": "tasihin-house",
+      "name": "Дом Тасихина, Лаппеэнранта",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        28.18467,
+        61.06036
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 сентября 2022. Деревянный дом на каменном цоколе, Кауппакату, 25; табличка с адресом есть в кадре."
+    },
+    {
+      "id": "linnoitus-lappeenranta",
+      "name": "Крепость Линнойтус, Лаппеэнранта",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        28.18295,
+        61.06571
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 сентября 2022. Тантамареска с драгуном у красного кирпичного здания и мощёная улица. Точка обозначает крепость целиком."
+    },
+    {
+      "id": "kissamies-mural",
+      "name": "Роспись «Кис-кис, Киссамиес», Лаппеэнранта",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        28.18977,
+        61.05722
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 сентября 2022. Котята с рюкзаками на стене у въезда под улицу Кирккокату, роспись Леены Пукки 2019 года."
+    },
+    {
+      "id": "sotaorvot-lappeenranta",
+      "name": "Памятник военным сиротам, Лаппеэнранта",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        28.18736,
+        61.05734
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 сентября 2022. Бронзовый ребёнок в кепке перед гранитными руинами дома. Точка обозначает Центральный парк, где стоит памятник."
+    },
+    {
+      "id": "trafalgar-square",
+      "name": "Трафальгарская площадь, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12845,
+        51.50845
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: колонна Нельсона и фонтаны."
+    },
+    {
+      "id": "big-ben",
+      "name": "Биг-Бен и Вестминстерский дворец, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12457,
+        51.5007
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: часовая башня и дворец со стороны улицы."
+    },
+    {
+      "id": "westminster-abbey",
+      "name": "Вестминстерское аббатство, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12739,
+        51.4994
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: северный фасад аббатства, снаружи."
+    },
+    {
+      "id": "victoria-tower-gardens",
+      "name": "Сад Виктория-Тауэр, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12493,
+        51.4965
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: сад у башни Виктории, днём и снова вечером."
+    },
+    {
+      "id": "smith-square",
+      "name": "Смит-сквер, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12705,
+        51.49598
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: табличка Smith Square на кирпичном доме."
+    },
+    {
+      "id": "millbank-riverside",
+      "name": "Набережная Миллбанк, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.12804,
+        51.48917
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2025: вид через Темзу на здание МИ-6 на закате; отмечен берег, а не само здание."
+    },
+    {
+      "id": "st-pancras",
+      "name": "Вокзал Сент-Панкрас, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.127,
+        51.53272
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: поезд Eurostar у платформы перед поездкой в Дувр."
+    },
+    {
+      "id": "dover-st-james",
+      "name": "Руины церкви Святого Иакова, Дувр",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.31795,
+        51.12617
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: норманнский портал разрушенной церкви; над городом виден Дуврский замок."
+    },
+    {
+      "id": "south-foreland-lighthouse",
+      "name": "Маяк Саут-Форленд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.37053,
+        51.14038
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: белый маяк на скалах к востоку от Дувра."
+    },
+    {
+      "id": "dover-east-cliff",
+      "name": "Ист-Клиф, Дувр",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.32447,
+        51.12601
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: цветные дома под меловой скалой."
+    },
+    {
+      "id": "canterbury-st-augustine-gate",
+      "name": "Аббатство Святого Августина, Кентербери",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.08832,
+        51.27817
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: большие ворота аббатства, снаружи."
+    },
+    {
+      "id": "canterbury-buttermarket",
+      "name": "Площадь Баттермаркет, Кентербери",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.08124,
+        51.27895
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: площадь с фахверковыми домами у ворот собора."
+    },
+    {
+      "id": "canterbury-cathedral",
+      "name": "Кентерберийский собор",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.08276,
+        51.2798
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: собор с южной стороны."
+    },
+    {
+      "id": "canterbury-blackfriars",
+      "name": "Блэкфрайарс и река Стаур, Кентербери",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        1.07985,
+        51.28145
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2025: средневековое здание доминиканского монастыря у воды."
+    },
+    {
+      "id": "paddington",
+      "name": "Вокзал Паддингтон, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.17536,
+        51.51548
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: поезд GWR у платформы перед поездкой в Оксфорд."
+    },
+    {
+      "id": "oxford-cornmarket",
+      "name": "Корнмаркет-стрит, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.258,
+        51.7537
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: старый фахверковый дом на углу Шип-стрит."
+    },
+    {
+      "id": "trinity-college-oxford",
+      "name": "Тринити-колледж, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25645,
+        51.75535
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: корпус с резными фронтонами и лужайка."
+    },
+    {
+      "id": "bodleian",
+      "name": "Бодлианская библиотека, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25469,
+        51.75406
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: двор библиотеки, башня пяти ордеров и зал Богословской школы внутри."
+    },
+    {
+      "id": "radcliffe-camera",
+      "name": "Камера Рэдклиффа, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25399,
+        51.75345
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: площадь с видом на университетскую церковь и Колледж всех душ."
+    },
+    {
+      "id": "bridge-of-sighs-oxford",
+      "name": "Мост вздохов, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25378,
+        51.75449
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: крытый мост над Нью-Колледж-лейн."
+    },
+    {
+      "id": "new-college-oxford",
+      "name": "Новый колледж, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25054,
+        51.75401
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: двор, обеденный зал и сад колледжа."
+    },
+    {
+      "id": "examination-schools",
+      "name": "Экзаменационная школа, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25005,
+        51.75216
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: главный вход с улицы Хай-стрит."
+    },
+    {
+      "id": "gloucester-green",
+      "name": "Глостер-Грин, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.26128,
+        51.7543
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: обед на площади."
+    },
+    {
+      "id": "christ-church-oxford",
+      "name": "Крайст-Чёрч, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25542,
+        51.75043
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: колледж и сад у его стен; вечером корпус Медоу."
+    },
+    {
+      "id": "christ-church-meadow",
+      "name": "Луг Крайст-Чёрч, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.25189,
+        51.74658
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: пикник на лугу."
+    },
+    {
+      "id": "oxford-retreat",
+      "name": "Паб The Oxford Retreat, Оксфорд",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -1.2652,
+        51.75334
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2025: вывеска паба у моста Хайт."
+    },
+    {
+      "id": "victoria-embankment",
+      "name": "Набережная Виктории, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.11928,
+        51.50944
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: вид из-под моста на Вестминстер."
+    },
+    {
+      "id": "st-mary-le-strand",
+      "name": "Церковь Сент-Мэри-ле-Стрэнд, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.11684,
+        51.51219
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: колокольня и портик церкви."
+    },
+    {
+      "id": "college-of-arms",
+      "name": "Геральдическая палата, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.09831,
+        51.51216
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: вход с гербом; точка стоит рядом, на Питерс-Хилл."
+    },
+    {
+      "id": "old-royal-naval-college",
+      "name": "Старый Королевский военно-морской колледж, Гринвич",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00608,
+        51.48291
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: дворы и корпуса колледжа."
+    },
+    {
+      "id": "st-alfege",
+      "name": "Церковь Святого Альфеджа, Гринвич",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00972,
+        51.48048
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: церковь в конце улицы."
+    },
+    {
+      "id": "royal-observatory-greenwich",
+      "name": "Гринвичская обсерватория",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.00141,
+        51.47794
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: южное здание обсерватории и вид на Квинс-хаус и Канэри-Уорф."
+    },
+    {
+      "id": "greenwich-park",
+      "name": "Гринвичский парк, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        0.00092,
+        51.47724
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 мая 2025: луг под холмом обсерватории."
+    },
+    {
+      "id": "alexandra-palace",
+      "name": "Александра-палас, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13064,
+        51.59435
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 мая 2025: дворец и парк с видом на город."
+    },
+    {
+      "id": "belgrade-drama-theatre",
+      "name": "Белградский драматический театр",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.48613,
+        44.79704
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 августа 2026. Фасад с вывеской и скульптура у входа."
+    },
+    {
+      "id": "saint-sava",
+      "name": "Храм Святого Саввы, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.46919,
+        44.79805
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 августа 2026. Храм с зелёным куполом на Врачаре. 10 августа снят ещё раз с соседних улиц."
+    },
+    {
+      "id": "belgrade-railways",
+      "name": "Здание Железных дорог Сербии, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.45893,
+        44.80627
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 августа 2026. Здание с часовой башней на улице Неманьиной, в вечерней подсветке."
+    },
+    {
+      "id": "zeleni-venac",
+      "name": "Рынок Зелени-Венац, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.45745,
+        44.81335
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 августа 2026. Жёлтые лестницы перехода у рынка, ночью."
+    },
+    {
+      "id": "belgrade-republic-square",
+      "name": "Площадь Республики, Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.45964,
+        44.81679
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 августа 2026. Народный музей и памятник князю Михаилу. Точка стоит у музея."
+    },
+    {
+      "id": "gardos-tower",
+      "name": "Башня Гардош, Земун",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.40973,
+        44.84832
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2026. Башня на холме, виды на крыши Земуна и Дунай на закате."
+    },
+    {
+      "id": "zemun-nicholas-church",
+      "name": "Николаевская церковь, Земун",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.41185,
+        44.84775
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 августа 2026. Жёлтая колокольня над крышами, снята с улиц под холмом Гардош."
+    },
+    {
+      "id": "galerija-belgrade",
+      "name": "Торговый центр «Галерия», Белград",
+      "country": "Сербия",
+      "iso": "688",
+      "region": "Европа",
+      "coords": [
+        20.44529,
+        44.8026
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 августа 2026. Сеанс в кинотеатре Cineplexx вечером перед вылетом в Тирану."
+    },
+    {
+      "id": "tirana-history-museum",
+      "name": "Национальный исторический музей, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81668,
+        41.32943
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Фасад с мозаикой «Албанцы»."
+    },
+    {
+      "id": "skanderbeg-square",
+      "name": "Площадь Скандербега, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81856,
+        41.32775
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Конный памятник Скандербегу, мечеть Эфем-бея и часовая башня. Вечером был здесь ещё раз. Точка стоит у памятника."
+    },
+    {
+      "id": "bunkart-2",
+      "name": "Музей Bunk’Art 2, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81955,
+        41.32702
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Экспозиция о полиции и тайной службе в подземном бункере."
+    },
+    {
+      "id": "tirana-orthodox-cathedral",
+      "name": "Собор Воскресения Христова, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81741,
+        41.3265
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Православный собор и его колокольня."
+    },
+    {
+      "id": "tanners-bridge",
+      "name": "Мост Кожевников, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82616,
+        41.32648
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Каменный арочный мост османского времени."
+    },
+    {
+      "id": "namazgah-mosque",
+      "name": "Мечеть Намазгях, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82424,
+        41.32572
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Большая мечеть Тираны."
+    },
+    {
+      "id": "tirana-pyramid",
+      "name": "Пирамида Тираны",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82159,
+        41.32302
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Пирамида со ступенями на склонах, виды на город сверху."
+    },
+    {
+      "id": "postbllok",
+      "name": "Мемориал «Постблок», Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82015,
+        41.32096
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Фрагмент Берлинской стены в парке."
+    },
+    {
+      "id": "air-albania-stadium",
+      "name": "Стадион Air Albania, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.82393,
+        41.31839
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Чёрно-красная башня стадиона и двуглавый орёл на крыше рядом. Снято снаружи."
+    },
+    {
+      "id": "hoxha-villa",
+      "name": "Вилла Энвера Ходжи, квартал Блоку, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.8172,
+        41.32107
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Вилла с балконами, снята с улицы."
+    },
+    {
+      "id": "house-of-leaves",
+      "name": "Дом с листьями, музей слежки, Тирана",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.81633,
+        41.32647
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Музей тайной слежки. Рядом снят бункер, внутри которого устроена часовня."
+    },
+    {
+      "id": "dajti",
+      "name": "Гора Дайти",
+      "country": "Албания",
+      "iso": "008",
+      "region": "Европа",
+      "coords": [
+        19.90517,
+        41.36779
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 августа 2026. Мини-гольф на горе и вид на равнину у Тираны."
+    },
+    {
       "id": "drina-house",
       "name": "Домик на Дрине, Баина-Башта",
       "country": "Сербия",
@@ -8393,7 +9503,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "8 июня 2025. Разрушенное здание Генштаба. Точка поставлена на перекрёстке улиц Кнеза Милоша и Неманина."
+      "detail": "8 июня 2025. Разрушенное здание Генштаба. Точка поставлена на перекрёстке улиц Кнеза Милоша и Неманьина."
     },
     {
       "id": "belgrade-skc",
@@ -8454,21 +9564,6 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "8 июня 2025. Танки и пушки под открытым небом у стен крепости."
-    },
-    {
-      "id": "belgrade-republic-square",
-      "name": "Площадь Республики, Белград",
-      "country": "Сербия",
-      "iso": "688",
-      "region": "Европа",
-      "coords": [
-        20.46064,
-        44.81591
-      ],
-      "coordinateSource": "OpenStreetMap",
-      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
-      "evidence": "visual",
-      "detail": "8 июня 2025. Национальный музей и памятник князю Михаилу."
     },
     {
       "id": "dolphin-tavern",
@@ -8726,21 +9821,6 @@
       "detail": "12 июня 2025. Вход в тоннель канала и лодки."
     },
     {
-      "id": "st-pancras",
-      "name": "Вокзал Сент-Панкрас, Лондон",
-      "country": "Великобритания",
-      "iso": "826",
-      "region": "Европа",
-      "coords": [
-        -0.1258,
-        51.5299
-      ],
-      "coordinateSource": "OpenStreetMap",
-      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
-      "evidence": "visual",
-      "detail": "12 июня 2025. Башня и фасад вокзала."
-    },
-    {
       "id": "london-chinatown",
       "name": "Чайна-таун, Лондон",
       "country": "Великобритания",
@@ -8754,21 +9834,6 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "12 и 13 июня 2025. Улица с красными фонариками."
-    },
-    {
-      "id": "trafalgar-square",
-      "name": "Трафальгарская площадь, Лондон",
-      "country": "Великобритания",
-      "iso": "826",
-      "region": "Европа",
-      "coords": [
-        -0.12793,
-        51.50776
-      ],
-      "coordinateSource": "OpenStreetMap",
-      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
-      "evidence": "visual",
-      "detail": "12 и 13 июня 2025. Колонна Нельсона и Национальная галерея."
     },
     {
       "id": "crimean-war-memorial",
@@ -8844,21 +9909,6 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "13 июня 2025. Церковь Святой Маргариты и флаги на площади."
-    },
-    {
-      "id": "palace-of-westminster",
-      "name": "Вестминстерский дворец и Биг-Бен, Лондон",
-      "country": "Великобритания",
-      "iso": "826",
-      "region": "Европа",
-      "coords": [
-        -0.12457,
-        51.5007
-      ],
-      "coordinateSource": "OpenStreetMap",
-      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
-      "evidence": "visual",
-      "detail": "13 июня 2025. Башня Виктории, дворец и Биг-Бен."
     },
     {
       "id": "covid-memorial-wall",
@@ -10182,7 +11232,8 @@
       "from": "2022-09-03",
       "source": "Геометка в приложении Фото",
       "precision": "day",
-      "note": "Серия с владельцем, 16:42–19:37 как показано в Фото."
+      "note": "Серия с владельцем, 16:42–19:37 как показано в Фото.",
+      "order": "15:23"
     },
     {
       "place": "spb",
@@ -10605,25 +11656,25 @@
     },
     {
       "place": "canterbury",
-      "from": "2025-04-30",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Пост №358 от 31 мая описывает предыдущую британскую поездку: Кентербери по дороге к Белым скалам Дувра.",
-      "to": "2025-05-04",
+      "from": "2025-05-01",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Прогулка по центру после Дувра. Поездка описана в посте №358.",
       "postIds": [
         358
-      ]
+      ],
+      "order": "16:06"
     },
     {
       "place": "dover",
-      "from": "2025-04-30",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Пост №358 от 31 мая описывает предыдущую британскую поездку: Кентербери по дороге к Белым скалам Дувра.",
-      "to": "2025-05-04",
+      "from": "2025-05-01",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Белые скалы, тропа к маяку Саут-Форленд. Поездка описана в посте №358.",
       "postIds": [
         358
-      ]
+      ],
+      "order": "12:33"
     },
     {
       "place": "london",
@@ -14949,6 +16000,676 @@
       "order": "12:06"
     },
     {
+      "place": "belgrade",
+      "from": "2026-09-18",
+      "to": "2026-09-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снимки в городе каждый день с 18 по 25 сентября, вечером 25 сентября вылет в Тиват."
+    },
+    {
+      "place": "hotel-moskva-belgrade",
+      "from": "2026-09-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночной фасад отеля на Теразие с вывеской на крыше.",
+      "order": "21:24"
+    },
+    {
+      "place": "porto-montenegro",
+      "from": "2026-09-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Марина с яхтами, арка жилого квартала и набережная с пальмами.",
+      "order": "20:41"
+    },
+    {
+      "place": "kavac",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Село на пешем пути из Тивата в Котор, указатель на въезде.",
+      "order": "09:44"
+    },
+    {
+      "place": "trojica-kotor",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Серпантин на перевале между Тиватом и Котором; с дороги ниже открывается вид на Которский залив.",
+      "order": "10:33"
+    },
+    {
+      "place": "skaljari",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Село над Котором, каменные церкви у дороги.",
+      "order": "10:52"
+    },
+    {
+      "place": "gurdic-gate",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Южный бастион старого города над водой.",
+      "order": "11:24"
+    },
+    {
+      "place": "kotor-sea-gate",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Главный вход в старый город.",
+      "order": "11:28"
+    },
+    {
+      "place": "kotor-clock-tower",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с часами на площади Оружия.",
+      "order": "11:29"
+    },
+    {
+      "place": "kotor-st-mary",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный купол за аркой в переулке старого города.",
+      "order": "11:37"
+    },
+    {
+      "place": "kotor-st-nicholas",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Православная церковь с двумя башнями, на фасаде памятная плита с датой 1909.",
+      "order": "11:41"
+    },
+    {
+      "place": "kotor-st-tryphon",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колокольня собора на фоне горы.",
+      "order": "11:51"
+    },
+    {
+      "place": "karampana",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старинный колодец с чугунным насосом на маленькой площади.",
+      "order": "11:52"
+    },
+    {
+      "place": "kotor-river-gate",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Северная стена старого города и река Шкурда.",
+      "order": "12:00"
+    },
+    {
+      "place": "dobrota",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Посёлок на берегу залива к северу от Котора, указатель на въезде.",
+      "order": "12:48"
+    },
+    {
+      "place": "perast-st-nicholas",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колокольня над крышами Пераста и островок в заливе.",
+      "order": "13:59"
+    },
+    {
+      "place": "kalimanj",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Гавань с небольшими лодками вечером.",
+      "order": "19:13"
+    },
+    {
+      "place": "kotor",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пешком из Тивата через Кавач и Шкаляри, прогулка по старому городу.",
+      "order": "11:24"
+    },
+    {
+      "place": "perast",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Набережная и вид на острова в заливе.",
+      "order": "14:09"
+    },
+    {
+      "place": "kotor",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение из Пераста, набережная и марина.",
+      "order": "16:19"
+    },
+    {
+      "place": "porto-montenegro",
+      "from": "2026-09-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка вдоль яхт и у отеля «Регент».",
+      "order": "18:54"
+    },
+    {
+      "place": "tasihin-house",
+      "from": "2022-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Деревянный дом с табличкой Kauppakatu 25; геометка: Лаппеэнранта.",
+      "order": "16:24"
+    },
+    {
+      "place": "linnoitus-lappeenranta",
+      "from": "2022-09-03",
+      "source": "Узнано на фото, геометка в Google Фото",
+      "precision": "day",
+      "note": "Красное кирпичное здание и мощёная улица с вывеской Yle; геометка указывает на крепость.",
+      "order": "16:42"
+    },
+    {
+      "place": "kissamies-mural",
+      "from": "2022-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Котята в лесу на подпорной стене у проезжей части.",
+      "order": "17:44"
+    },
+    {
+      "place": "sotaorvot-lappeenranta",
+      "from": "2022-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фигура ребёнка и гранитная часть памятника у Кауппакату.",
+      "order": "18:17"
+    },
+    {
+      "place": "trafalgar-square",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна Нельсона и фонтаны.",
+      "order": "16:02"
+    },
+    {
+      "place": "big-ben",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часовая башня и дворец со стороны улицы.",
+      "order": "17:27"
+    },
+    {
+      "place": "westminster-abbey",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Северный фасад аббатства, снаружи.",
+      "order": "17:35"
+    },
+    {
+      "place": "victoria-tower-gardens",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сад у башни Виктории, днём и снова вечером.",
+      "order": "17:46"
+    },
+    {
+      "place": "smith-square",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Табличка Smith Square на кирпичном доме.",
+      "order": "18:11"
+    },
+    {
+      "place": "millbank-riverside",
+      "from": "2025-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид через Темзу на здание МИ-6 на закате; отмечен берег, а не само здание.",
+      "order": "20:28"
+    },
+    {
+      "place": "st-pancras",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поезд Eurostar у платформы перед поездкой в Дувр.",
+      "order": "10:27"
+    },
+    {
+      "place": "dover-st-james",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Норманнский портал разрушенной церкви; над городом виден Дуврский замок.",
+      "order": "12:18"
+    },
+    {
+      "place": "south-foreland-lighthouse",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белый маяк на скалах к востоку от Дувра.",
+      "order": "13:36"
+    },
+    {
+      "place": "dover-east-cliff",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цветные дома под меловой скалой.",
+      "order": "14:46"
+    },
+    {
+      "place": "canterbury-st-augustine-gate",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большие ворота аббатства, снаружи.",
+      "order": "16:10"
+    },
+    {
+      "place": "canterbury-buttermarket",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с фахверковыми домами у ворот собора.",
+      "order": "16:17"
+    },
+    {
+      "place": "canterbury-cathedral",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с южной стороны.",
+      "order": "16:18"
+    },
+    {
+      "place": "canterbury-blackfriars",
+      "from": "2025-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Средневековое здание доминиканского монастыря у воды.",
+      "order": "16:28"
+    },
+    {
+      "place": "paddington",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поезд GWR у платформы перед поездкой в Оксфорд.",
+      "order": "11:57"
+    },
+    {
+      "place": "oxford-cornmarket",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старый фахверковый дом на углу Шип-стрит.",
+      "order": "13:38"
+    },
+    {
+      "place": "trinity-college-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Корпус с резными фронтонами и лужайка.",
+      "order": "14:17"
+    },
+    {
+      "place": "bodleian",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор библиотеки, башня пяти ордеров и зал Богословской школы внутри.",
+      "order": "15:09"
+    },
+    {
+      "place": "radcliffe-camera",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с видом на университетскую церковь и Колледж всех душ.",
+      "order": "15:14"
+    },
+    {
+      "place": "bridge-of-sighs-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крытый мост над Нью-Колледж-лейн.",
+      "order": "15:39"
+    },
+    {
+      "place": "new-college-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор, обеденный зал и сад колледжа.",
+      "order": "15:44"
+    },
+    {
+      "place": "examination-schools",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Главный вход с улицы Хай-стрит.",
+      "order": "16:31"
+    },
+    {
+      "place": "gloucester-green",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Обед на площади.",
+      "order": "17:28"
+    },
+    {
+      "place": "christ-church-oxford",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колледж и сад у его стен; вечером корпус Медоу.",
+      "order": "19:02"
+    },
+    {
+      "place": "christ-church-meadow",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пикник на лугу.",
+      "order": "19:08"
+    },
+    {
+      "place": "oxford-retreat",
+      "from": "2025-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска паба у моста Хайт.",
+      "order": "20:36"
+    },
+    {
+      "place": "victoria-embankment",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид из-под моста на Вестминстер.",
+      "order": "14:47"
+    },
+    {
+      "place": "st-mary-le-strand",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колокольня и портик церкви.",
+      "order": "15:01"
+    },
+    {
+      "place": "college-of-arms",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход с гербом; точка стоит рядом, на Питерс-Хилл.",
+      "order": "15:28"
+    },
+    {
+      "place": "old-royal-naval-college",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворы и корпуса колледжа.",
+      "order": "17:16"
+    },
+    {
+      "place": "st-alfege",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь в конце улицы.",
+      "order": "17:22"
+    },
+    {
+      "place": "royal-observatory-greenwich",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Южное здание обсерватории и вид на Квинс-хаус и Канэри-Уорф.",
+      "order": "17:32"
+    },
+    {
+      "place": "greenwich-park",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Луг под холмом обсерватории.",
+      "order": "18:13"
+    },
+    {
+      "place": "alexandra-palace",
+      "from": "2025-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец и парк с видом на город.",
+      "order": "15:01"
+    },
+    {
+      "place": "st-pauls-cathedral",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с Питерс-Хилл.",
+      "order": "15:29"
+    },
+    {
+      "place": "tower-of-london",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стены и башни крепости.",
+      "order": "16:02"
+    },
+    {
+      "place": "tower-bridge",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост с берега, с речного трамвая и вечером на самом мосту.",
+      "order": "18:53"
+    },
+    {
+      "place": "london",
+      "from": "2025-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сити, Тауэр и Гринвич."
+    },
+    {
+      "place": "london",
+      "from": "2025-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Александра-палас перед вылетом домой."
+    },
+    {
+      "place": "belgrade-drama-theatre",
+      "from": "2026-08-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с вывеской и скульптура у входа.",
+      "order": "18:59"
+    },
+    {
+      "place": "saint-sava",
+      "from": "2026-08-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Храм с зелёным куполом на Врачаре. 10 августа снят ещё раз с соседних улиц.",
+      "order": "19:10"
+    },
+    {
+      "place": "belgrade-railways",
+      "from": "2026-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с часовой башней на улице Неманьиной, в вечерней подсветке.",
+      "order": "20:54"
+    },
+    {
+      "place": "zeleni-venac",
+      "from": "2026-08-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтые лестницы перехода у рынка, ночью.",
+      "order": "21:27"
+    },
+    {
+      "place": "belgrade-republic-square",
+      "from": "2026-08-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Народный музей и памятник князю Михаилу. Точка стоит у музея.",
+      "order": "18:40"
+    },
+    {
+      "place": "gardos-tower",
+      "from": "2026-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня на холме, виды на крыши Земуна и Дунай на закате.",
+      "order": "19:34"
+    },
+    {
+      "place": "zemun-nicholas-church",
+      "from": "2026-08-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтая колокольня над крышами, снята с улиц под холмом Гардош.",
+      "order": "19:43"
+    },
+    {
+      "place": "galerija-belgrade",
+      "from": "2026-08-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сеанс в кинотеатре Cineplexx вечером перед вылетом в Тирану.",
+      "order": "18:33"
+    },
+    {
+      "place": "tirana-history-museum",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с мозаикой «Албанцы».",
+      "order": "11:39"
+    },
+    {
+      "place": "skanderbeg-square",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Конный памятник Скандербегу, мечеть Эфем-бея и часовая башня. Вечером был здесь ещё раз. Точка стоит у памятника.",
+      "order": "11:54"
+    },
+    {
+      "place": "bunkart-2",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Экспозиция о полиции и тайной службе в подземном бункере.",
+      "order": "12:13"
+    },
+    {
+      "place": "tirana-orthodox-cathedral",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Православный собор и его колокольня.",
+      "order": "12:42"
+    },
+    {
+      "place": "tanners-bridge",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный арочный мост османского времени.",
+      "order": "13:17"
+    },
+    {
+      "place": "namazgah-mosque",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большая мечеть Тираны.",
+      "order": "13:22"
+    },
+    {
+      "place": "tirana-pyramid",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пирамида со ступенями на склонах, виды на город сверху.",
+      "order": "13:36"
+    },
+    {
+      "place": "postbllok",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фрагмент Берлинской стены в парке.",
+      "order": "13:56"
+    },
+    {
+      "place": "air-albania-stadium",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Чёрно-красная башня стадиона и двуглавый орёл на крыше рядом. Снято снаружи.",
+      "order": "14:08"
+    },
+    {
+      "place": "hoxha-villa",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вилла с балконами, снята с улицы.",
+      "order": "14:11"
+    },
+    {
+      "place": "house-of-leaves",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Музей тайной слежки. Рядом снят бункер, внутри которого устроена часовня.",
+      "order": "14:33"
+    },
+    {
+      "place": "dajti",
+      "from": "2026-08-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мини-гольф на горе и вид на равнину у Тираны.",
+      "order": "16:42"
+    },
+    {
       "place": "drina-house",
       "from": "2025-06-07",
       "source": "Узнано на фото",
@@ -15017,7 +16738,7 @@
       "from": "2025-06-08",
       "source": "Узнано на фото",
       "precision": "day",
-      "note": "Разрушенное здание Генштаба. Точка поставлена на перекрёстке улиц Кнеза Милоша и Неманина.",
+      "note": "Разрушенное здание Генштаба. Точка поставлена на перекрёстке улиц Кнеза Милоша и Неманьина.",
       "order": "18:12"
     },
     {
@@ -15285,7 +17006,7 @@
       "order": "17:44"
     },
     {
-      "place": "palace-of-westminster",
+      "place": "big-ben",
       "from": "2025-06-13",
       "source": "Узнано на фото",
       "precision": "day",
@@ -15517,24 +17238,32 @@
     {
       "id": "uk-dover-1",
       "from": "london",
-      "to": "canterbury",
-      "date": "2025-04-30",
-      "source": "telegram",
-      "mode": "Способ переезда не установлен",
-      "note": "В посте №358 описана поездка из Лондона: Кентербери по дороге к Дувру. Дата публикации 31 мая не является датой переезда.",
-      "precision": "window",
-      "endDate": "2025-05-04"
+      "to": "dover",
+      "date": "2025-05-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Снимок поезда на вокзале Сент-Панкрас утром, Дувр к полудню того же дня. Точная линия не восстановлена."
     },
     {
       "id": "uk-dover-2",
-      "from": "canterbury",
-      "to": "dover",
-      "date": "2025-04-30",
-      "source": "telegram",
+      "from": "dover",
+      "to": "canterbury",
+      "date": "2025-05-01",
+      "source": "photo",
+      "precision": "day",
       "mode": "Способ переезда не установлен",
-      "note": "Кентербери посещён по пути к Белым скалам Дувра, согласно посту №358. Точный день не установлен.",
-      "precision": "window",
-      "endDate": "2025-05-04"
+      "note": "По времени снимков сначала был Дувр, затем Кентербери в тот же день. Точная дорога не восстановлена."
+    },
+    {
+      "id": "uk-oxford-1",
+      "from": "london",
+      "to": "oxford",
+      "date": "2025-05-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Снимок поезда на вокзале Паддингтон, затем Оксфорд в тот же день. Точная линия не восстановлена."
     },
     {
       "id": "kyushu-1",
@@ -16810,14 +18539,51 @@
     },
     {
       "id": "archive-britain",
-      "name": "Лондон, Кентербери, Дувр и Оксфорд",
+      "name": "Лондон, Дувр, Кентербери и Оксфорд",
       "from": "2025-04-30",
       "to": "2025-05-04",
       "places": [
         "london",
-        "canterbury",
         "dover",
-        "oxford"
+        "canterbury",
+        "oxford",
+        "trafalgar-square",
+        "big-ben",
+        "westminster-abbey",
+        "victoria-tower-gardens",
+        "smith-square",
+        "millbank-riverside",
+        "st-pancras",
+        "dover-st-james",
+        "south-foreland-lighthouse",
+        "dover-east-cliff",
+        "canterbury-st-augustine-gate",
+        "canterbury-buttermarket",
+        "canterbury-cathedral",
+        "canterbury-blackfriars",
+        "paddington",
+        "oxford-cornmarket",
+        "trinity-college-oxford",
+        "bodleian",
+        "radcliffe-camera",
+        "bridge-of-sighs-oxford",
+        "new-college-oxford",
+        "examination-schools",
+        "gloucester-green",
+        "christ-church-oxford",
+        "christ-church-meadow",
+        "oxford-retreat",
+        "victoria-embankment",
+        "st-mary-le-strand",
+        "college-of-arms",
+        "old-royal-naval-college",
+        "st-alfege",
+        "royal-observatory-greenwich",
+        "greenwich-park",
+        "alexandra-palace",
+        "st-pauls-cathedral",
+        "tower-of-london",
+        "tower-bridge"
       ]
     },
     {
@@ -16872,7 +18638,7 @@
         "buckingham-palace",
         "st-james-park",
         "parliament-square",
-        "palace-of-westminster",
+        "big-ben",
         "covid-memorial-wall",
         "ali-pasha-mosque",
         "sarajevo-children-memorial",
@@ -17478,6 +19244,19 @@
       "to": "2022-12-30",
       "places": [
         "astana"
+      ]
+    },
+    {
+      "id": "lappeenranta-2022",
+      "name": "Лаппеэнранта · сентябрь 2022",
+      "from": "2022-09-03",
+      "to": "2022-09-03",
+      "places": [
+        "lappeenranta",
+        "tasihin-house",
+        "linnoitus-lappeenranta",
+        "kissamies-mural",
+        "sotaorvot-lappeenranta"
       ]
     }
   ],
