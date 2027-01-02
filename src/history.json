@@ -767,7 +767,7 @@
       "gazetteerId": "1854383",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "telegram",
-      "detail": "Личный рассказ и фото из Окаямы опубликованы 6 апреля, после весенней поездки; точный день требует проверки. Публичная координата города или объекта, не GPS камеры."
+      "detail": "Личный рассказ и фото из Окаямы опубликованы 6 апреля, после весенней поездки. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "hiroshima",
@@ -783,7 +783,7 @@
       "gazetteerId": "1862415",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "telegram",
-      "detail": "Личный рассказ №302 от 3 декабря; осенняя серия в Хиросиме. Весенняя поездка, рассказ опубликован 1 апреля. Точный день городских снимков не уточнён. Публичная координата города или объекта, не GPS камеры."
+      "detail": "Личный рассказ №302 от 3 декабря; осенняя серия в Хиросиме. Весенняя поездка, рассказ опубликован 1 апреля. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "itsukushima",
@@ -799,7 +799,7 @@
       "gazetteerId": "11978837",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "telegram",
-      "detail": "Личный рассказ о Миядзиме и храме Ицукусима, опубликованный 2 апреля. День визита отдельно не установлен. Публичная координата города или объекта, не GPS камеры."
+      "detail": "Личный рассказ о Миядзиме и храме Ицукусима, опубликованный 2 апреля. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "fukuoka",
@@ -911,7 +911,7 @@
       "gazetteerId": "616052",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "telegram",
-      "detail": "Армянская поездка, городской рассказ и снимки Севана; даты ограничены EVN. Публичная координата города или объекта, не GPS камеры."
+      "detail": "Армянская поездка, городской рассказ и снимки Севана. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "gibraltar",
@@ -4230,6 +4230,1086 @@
       "evidence": "visual",
       "detail": "Городская серия с Abu Dhabi Plaza 26 декабря 2022; подтверждён выход в город, отдельно от аэропорта NQZ. Маркер города.",
       "gazetteerId": "1526273"
+    },
+    {
+      "id": "kawaguchiko",
+      "name": "Озеро Кавагутико",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        138.76457,
+        35.51174
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 марта 2024: берег озера и катера у причала."
+    },
+    {
+      "id": "chureito-pagoda",
+      "name": "Пагода Тюрэйто, Фудзиёсида",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        138.80143,
+        35.50145
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 марта 2024: красная пагода и вид на город сверху."
+    },
+    {
+      "id": "kanadorii",
+      "name": "Ворота Канадории, Фудзиёсида",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        138.79881,
+        35.48318
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 марта 2024: бронзовые тории над главной улицей."
+    },
+    {
+      "id": "kitaguchi-hongu",
+      "name": "Святилище Китагути Хонгу Фудзи Сэнгэн, Фудзиёсида",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        138.79264,
+        35.47101
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 марта 2024: тории, кедровая аллея и главный зал."
+    },
+    {
+      "id": "oshino-hakkai",
+      "name": "Осино Хаккай",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        138.83271,
+        35.46024
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 марта 2024: пруды и дом с водяным колесом в сумерках."
+    },
+    {
+      "id": "omotecho",
+      "name": "Торговая улица Омотетё, Окаяма",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        133.92942,
+        34.66413
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "29 марта 2024: крытая улица поздним вечером."
+    },
+    {
+      "id": "nishigawa",
+      "name": "Парк у канала Нисигава, Окаяма",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        133.92292,
+        34.65717
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "29 марта 2024: вечер у канала. 30 марта 2024: сакура над водой."
+    },
+    {
+      "id": "korakuen",
+      "name": "Сад Коракуэн, Окаяма",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        133.93739,
+        34.66633
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 марта 2024: чайный дом у пруда и вид на замок."
+    },
+    {
+      "id": "hiroshima-castle",
+      "name": "Замок Хиросима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.45954,
+        34.40215
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 марта 2024: ворота второго двора, главная башня и музей внутри."
+    },
+    {
+      "id": "hiroshima-gokoku",
+      "name": "Святилище Гококу, Хиросима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.45887,
+        34.4011
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 марта 2024: двор святилища рядом с замком."
+    },
+    {
+      "id": "hiroshima-peace-park",
+      "name": "Парк и музей мира, Хиросима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.45211,
+        34.39181
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 марта 2024: памятник детям, сакура и залы музея."
+    },
+    {
+      "id": "hiroshima-hypocenter",
+      "name": "Памятник в эпицентре взрыва, Хиросима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.4548,
+        34.39479
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 апреля 2024: плита у клиники Сима."
+    },
+    {
+      "id": "shukkeien",
+      "name": "Сад Сюккэйэн, Хиросима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.46745,
+        34.40034
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 апреля 2024: каменный мост, пруд и чайный дом."
+    },
+    {
+      "id": "eba",
+      "name": "Район Эба, Хиросима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.43361,
+        34.37052
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 апреля 2024: тоннель под горой Сараяма и старый трамвай."
+    },
+    {
+      "id": "itsukushima-torii",
+      "name": "Большие тории и святилище Ицукусима, Миядзима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.31813,
+        34.2973
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 марта 2024: тории на воде днём и во время отлива, галереи святилища."
+    },
+    {
+      "id": "daishoin",
+      "name": "Храм Дайсё-ин, Миядзима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.31858,
+        34.29173
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 марта 2024: статуи дзидзо в красных шапках."
+    },
+    {
+      "id": "goju-no-to",
+      "name": "Пятиярусная пагода, Миядзима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.32068,
+        34.29725
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 марта 2024: пагода над крышами городка."
+    },
+    {
+      "id": "misen",
+      "name": "Гора Мисэн, Миядзима",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        132.31965,
+        34.2797
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 марта 2024: тропа, храмы у вершины и вид на Внутреннее море."
+    },
+    {
+      "id": "taipei-zoo",
+      "name": "Зоопарк Тайбэя",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.58615,
+        24.99535
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 апреля 2024: коала, орангутан и птицы-носороги."
+    },
+    {
+      "id": "maokong",
+      "name": "Маокун, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.58817,
+        24.96914
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 апреля 2024: канатная дорога над холмами и чайные плантации."
+    },
+    {
+      "id": "sun-yat-sen-hall",
+      "name": "Мемориал Сунь Ятсена, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.56029,
+        25.03999
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 апреля 2024: здание и пруд вечером."
+    },
+    {
+      "id": "taipei-101",
+      "name": "Небоскрёб Тайбэй 101",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.56446,
+        25.03383
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 апреля 2024: башня с вечерней подсветкой. 4 апреля 2024: площадь у подножия и торговый центр."
+    },
+    {
+      "id": "jiufen-shengming",
+      "name": "Храм Шэнмин, Цзюфэнь",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.84425,
+        25.10789
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2024: фасад и крыша с драконами."
+    },
+    {
+      "id": "jiufen-qingyun",
+      "name": "Храм Цинъюнь, Цзюфэнь",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.84159,
+        25.11613
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2024: вывеска храма и дракон над входом."
+    },
+    {
+      "id": "cks-memorial",
+      "name": "Мемориал Чан Кайши, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.52178,
+        25.03457
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2024: мемориал, площадь Свободы и Национальный театр."
+    },
+    {
+      "id": "taiwan-presidential-office",
+      "name": "Президентский дворец, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.51199,
+        25.04001
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2024: башня дворца и соседний Судебный юань."
+    },
+    {
+      "id": "peace-park-228",
+      "name": "Парк мира 28 февраля, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.51504,
+        25.04162
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2024: павильон и каменный мост у пруда."
+    },
+    {
+      "id": "red-house-ximen",
+      "name": "Красный дом и Симэньдин, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.50628,
+        25.04214
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2024: здание старого рынка вечером."
+    },
+    {
+      "id": "longshan-temple",
+      "name": "Храм Луншань, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.49988,
+        25.03728
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 апреля 2024: водопад у входа и двор храма."
+    },
+    {
+      "id": "bopiliao",
+      "name": "Исторический квартал Бопиляо, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.50227,
+        25.03684
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 апреля 2024: кирпичная аркада и старые дома."
+    },
+    {
+      "id": "xiaonanmen",
+      "name": "Малые южные ворота, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.51081,
+        25.0359
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 апреля 2024: старые городские ворота среди домов."
+    },
+    {
+      "id": "elephant-mountain",
+      "name": "Слоновая гора, Тайбэй",
+      "country": "Тайвань",
+      "iso": "158",
+      "region": "Азия",
+      "coords": [
+        121.57417,
+        25.02687
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 апреля 2024: смотровые площадки с видом на Тайбэй 101."
+    },
+    {
+      "id": "nakameguro",
+      "name": "Река Мэгуро, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.69889,
+        35.64419
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 апреля 2024: сакура над рекой в Накамэгуро."
+    },
+    {
+      "id": "gotokuji",
+      "name": "Храм Готокудзи, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.64727,
+        35.6485
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 апреля 2024: фигурки манэки-нэко."
+    },
+    {
+      "id": "shibuya-crossing",
+      "name": "Перекрёсток Сибуя, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.70063,
+        35.65906
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 апреля 2024: площадь у станции вечером. 6 апреля 2024: перекрёсток и улица Сэнтагай."
+    },
+    {
+      "id": "ginza",
+      "name": "Гиндза, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.76504,
+        35.67122
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 апреля 2024: ночная улица с часами Вако."
+    },
+    {
+      "id": "akihabara",
+      "name": "Акихабара, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.77437,
+        35.70189
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 апреля 2024: вывески района ночью."
+    },
+    {
+      "id": "ebisu-yokocho",
+      "name": "Эбису, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.70942,
+        35.64753
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 апреля 2024: улица у Эбису Ёкотё."
+    },
+    {
+      "id": "odaiba",
+      "name": "Одайба, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.77185,
+        35.62786
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 апреля 2024: гандам, статуя Свободы и Радужный мост."
+    },
+    {
+      "id": "sensoji",
+      "name": "Храм Сэнсодзи и Асакуса, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.79553,
+        35.7134
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 апреля 2024: пагода и улицы Асакусы вечером."
+    },
+    {
+      "id": "skytree",
+      "name": "Токийское небесное дерево, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.81071,
+        35.71005
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 апреля 2024: башня с ночной подсветкой."
+    },
+    {
+      "id": "nihonbashi",
+      "name": "Нихомбаси, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.77481,
+        35.68382
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 апреля 2024: старые автомобили у моста и аллея сакуры."
+    },
+    {
+      "id": "mother-armenia",
+      "name": "Мать-Армения, Ереван",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.52468,
+        40.19516
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 апреля 2024: монумент в парке Победы."
+    },
+    {
+      "id": "cascade-yerevan",
+      "name": "Каскад, Ереван",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.51559,
+        40.19148
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 апреля 2024: лестница вечером."
+    },
+    {
+      "id": "republic-square-yerevan",
+      "name": "Площадь Республики, Ереван",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.51404,
+        40.1779
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 апреля 2024: площадь вечером. 29 апреля 2024: здания площади днём. 1 мая 2024: фонтаны и Дом правительства."
+    },
+    {
+      "id": "katoghike-yerevan",
+      "name": "Церкви Катогике и Святой Анны, Ереван",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.51913,
+        40.1844
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "29 апреля 2024: старая часовня и новая церковь рядом."
+    },
+    {
+      "id": "charents-arch",
+      "name": "Арка Чаренца",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.63665,
+        40.17357
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2024: вид на долину через арку."
+    },
+    {
+      "id": "garni",
+      "name": "Храм Гарни",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.73022,
+        40.11234
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2024: языческий храм с колоннами."
+    },
+    {
+      "id": "symphony-of-stones",
+      "name": "Симфония камней, Гарни",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.74023,
+        40.11453
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2024: базальтовые столбы в ущелье."
+    },
+    {
+      "id": "sevanavank",
+      "name": "Монастырь Севанаванк",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        45.01081,
+        40.56398
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2024: церкви на полуострове над озером."
+    },
+    {
+      "id": "kecharis",
+      "name": "Монастырь Кечарис, Цахкадзор",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.71621,
+        40.53379
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2024: церковь и хачкары во дворе."
+    },
+    {
+      "id": "tsaghkadzor-ropeway",
+      "name": "Канатная дорога в Цахкадзоре",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.69703,
+        40.53462
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 апреля 2024: кресельный подъёмник над городом."
+    },
+    {
+      "id": "aznavour-square",
+      "name": "Площадь Шарля Азнавура, Ереван",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.51686,
+        40.18164
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2024: фонтан и старая гостиница."
+    },
+    {
+      "id": "blue-mosque-yerevan",
+      "name": "Голубая мечеть, Ереван",
+      "country": "Армения",
+      "iso": "051",
+      "region": "Азия",
+      "coords": [
+        44.50556,
+        40.17788
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 мая 2024: двор, купол и изразцы."
+    },
+    {
+      "id": "tower-of-london",
+      "name": "Лондонский Тауэр",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.07619,
+        51.50822
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2024: стены и ров крепости."
+    },
+    {
+      "id": "tower-bridge",
+      "name": "Тауэрский мост, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.07536,
+        51.50552
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2024: мост и набережная Темзы."
+    },
+    {
+      "id": "london-bridge-station",
+      "name": "Район станции Лондон-Бридж",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.0887,
+        51.50541
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2024: паб Shipwrights Arms и платформа станции."
+    },
+    {
+      "id": "st-pauls-cathedral",
+      "name": "Собор Святого Павла, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.09845,
+        51.51379
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 мая 2024: собор с северной стороны и с улицы Ладгейт-Хилл."
+    },
+    {
+      "id": "clerkenwell",
+      "name": "Церковь Святого Иакова, Кларкенуэлл, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.10561,
+        51.52357
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 мая 2024: шпиль церкви у площади Кларкенуэлл-Грин."
+    },
+    {
+      "id": "primrose-hill",
+      "name": "Примроуз-Хилл, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.15521,
+        51.54112
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 мая 2024: цветные дома у площади Чалкот."
+    },
+    {
+      "id": "regents-canal",
+      "name": "Риджентс-канал и церковь Святого Марка, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.15222,
+        51.53788
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 мая 2024: церковь у моста и канал."
+    },
+    {
+      "id": "mornington-crescent",
+      "name": "Станция Морнингтон-Кресент, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.13809,
+        51.53406
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 мая 2024: красный фасад станции метро."
+    },
+    {
+      "id": "casemates",
+      "name": "Ворота Касемейтс, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.35321,
+        36.14458
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2024: ворота вечером. 10 мая 2024: ворота утром."
+    },
+    {
+      "id": "the-convent",
+      "name": "Конвент · резиденция губернатора, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.35332,
+        36.1371
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2024: кирпичный фасад вечером. 10 мая 2024: фасад днём."
+    },
+    {
+      "id": "moorish-castle",
+      "name": "Мавританский замок, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.34991,
+        36.14391
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2024: башня в сумерках. 10 мая 2024: башня по пути со скалы."
+    },
+    {
+      "id": "cross-of-sacrifice-gib",
+      "name": "Крест памяти, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.34895,
+        36.14883
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2024: памятник ночью."
+    },
+    {
+      "id": "rock-of-gibraltar",
+      "name": "Гибралтарская скала",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.34591,
+        36.13269
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2024: гребень скалы, смотровые площадки и макаки."
+    },
+    {
+      "id": "st-michaels-cave",
+      "name": "Пещера Святого Михаила, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.34554,
+        36.12609
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2024: сталактиты с цветной подсветкой."
+    },
+    {
+      "id": "gib-ww2-tunnels",
+      "name": "Тоннели Второй мировой войны, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.34901,
+        36.14435
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2024: тоннели и балкон Джока."
+    },
+    {
+      "id": "commonwealth-park",
+      "name": "Парк Содружества, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.35522,
+        36.13878
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2024: пруд и газоны."
+    },
+    {
+      "id": "europa-point",
+      "name": "Мыс Европа, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.34594,
+        36.1098
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2024: маяк и мечеть Ибрагима аль-Ибрагима."
+    },
+    {
+      "id": "catalan-bay",
+      "name": "Каталан-Бей, Гибралтар",
+      "country": "Гибралтар",
+      "iso": "292",
+      "region": "Европа",
+      "coords": [
+        -5.3414,
+        36.13962
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2024: пляж, цветные дома и церковь."
     }
   ],
   "visits": [
@@ -5492,33 +6572,30 @@
     },
     {
       "place": "hiroshima",
-      "from": "2024-03-27",
-      "to": "2024-04-02",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Весенняя поездка, рассказ опубликован 1 апреля. Точный день городских снимков не уточнён.",
+      "from": "2024-03-30",
+      "source": "Личный рассказ в Telegram + узнано на фото",
+      "precision": "day",
+      "note": "Замок, Парк мира и вечерний город.",
       "postIds": [
         190
       ]
     },
     {
       "place": "itsukushima",
-      "from": "2024-03-27",
-      "to": "2024-04-02",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Личный рассказ о Миядзиме и храме Ицукусима, опубликованный 2 апреля. День визита отдельно не установлен.",
+      "from": "2024-03-31",
+      "source": "Личный рассказ в Telegram + узнано на фото",
+      "precision": "day",
+      "note": "Целый день на острове: святилище, храмы и гора Мисэн.",
       "postIds": [
         196
       ]
     },
     {
       "place": "okayama",
-      "from": "2024-03-27",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Личный рассказ и фото из Окаямы опубликованы 6 апреля, после весенней поездки; точный день требует проверки.",
-      "to": "2024-04-02",
+      "from": "2024-03-29",
+      "source": "Личный рассказ в Telegram + узнано на фото",
+      "precision": "day",
+      "note": "Вечер у замка и на торговой улице Омотетё.",
       "postIds": [
         227
       ]
@@ -5526,10 +6603,9 @@
     {
       "place": "yerevan",
       "from": "2024-04-28",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Армянская поездка, городской рассказ и снимки Севана; даты ограничены EVN.",
-      "to": "2024-05-01",
+      "source": "Личный рассказ в Telegram + узнано на фото",
+      "precision": "day",
+      "note": "Прилёт и вечер в центре города.",
       "postIds": [
         235
       ]
@@ -5539,15 +6615,15 @@
       "from": "2024-04-30",
       "source": "Геометка в приложении Фото",
       "precision": "day",
-      "note": "Серия с владельцем и геометкой национального парка Севан; точка района Севанаванка обобщена."
+      "note": "Серия с владельцем и геометкой национального парка Севан; точка района Севанаванка обобщена.",
+      "order": "14:29"
     },
     {
       "place": "gibraltar",
       "from": "2024-05-09",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Личный рассказ о скале, городе и автобусах; пост опубликован 13 мая.",
-      "to": "2024-05-10",
+      "source": "Личный рассказ в Telegram + узнано на фото",
+      "precision": "day",
+      "note": "Прилёт и вечерний город: взлётная полоса, Касемейтс и Мейн-стрит.",
       "postIds": [
         244
       ]
@@ -6287,7 +7363,8 @@
       "note": "Личный кадр у A-Mei Tea House и серия старого города. Это Цзюфэнь у северного побережья, не одноимённые населённые пункты южнее.",
       "postIds": [
         214
-      ]
+      ],
+      "order": "11:30"
     },
     {
       "place": "taipei",
@@ -7314,28 +8391,7 @@
       "from": "2024-03-28",
       "precision": "day",
       "source": "Оригинал без GPS проверен в приложении Фото",
-      "note": "Пагода Тюрэйто и вид на город: оригинал 33 из 528, заголовок 28 марта 2024, 05:58:29. AX показывает предыдущий день; использован день заголовка. Точная координата пагоды пока не добавлена."
-    },
-    {
-      "place": "okayama-castle",
-      "from": "2024-03-29",
-      "precision": "day",
-      "source": "Оригинал без GPS проверен в приложении Фото",
-      "note": "Оригинал 135/528: 29 марта 2024, 12:19:39. Замок Окаяма, не Мацумото; название уточнено по архитектуре и соседней городской серии."
-    },
-    {
-      "place": "okayama",
-      "from": "2024-03-29",
-      "precision": "day",
-      "source": "Оригинал без GPS проверен в приложении Фото",
-      "note": "Подтверждён оригиналом замка Окаяма 135/528; прежнее широкое окно сохранено для возможных других дней."
-    },
-    {
-      "place": "genbaku-dome",
-      "from": "2024-03-30",
-      "precision": "day",
-      "source": "Оригинал без GPS проверен в приложении Фото",
-      "note": "Оригинал 22/135 за 30 марта: заголовок 10:09:43; мемориал крупным планом."
+      "note": "День у горы Фудзи: пагода, святилища и старые ворота города."
     },
     {
       "place": "genbaku-dome",
@@ -7345,25 +8401,774 @@
       "note": "Оригинал 150/798 декабрьской серии, проверенный в четвёртом проходе: 3 декабря, 17:25:13."
     },
     {
-      "place": "hiroshima",
-      "from": "2024-03-30",
-      "precision": "day",
-      "source": "Оригинал без GPS проверен в приложении Фото",
-      "note": "Атомный купол, оригинал 22/135, 10:09:43. Прежнее окно весенней поездки сохранено."
-    },
-    {
-      "place": "itsukushima",
-      "from": "2024-03-31",
-      "precision": "day",
-      "source": "Оригинал без GPS проверен в приложении Фото",
-      "note": "Тории Ицукусимы, оригинал 5/108 за 31 марта: 06:26:23. Прежнее окно весенней поездки сохранено."
-    },
-    {
       "place": "astana",
       "from": "2022-12-26",
       "precision": "day",
       "source": "Оригинал без GPS проверен в приложении Фото",
       "note": "Оригинал 55/56 разрешённой выборки 2 ноября – 31 декабря: заголовок 26 декабря, 05:45:06, RAW с узнаваемым Abu Dhabi Plaza."
+    },
+    {
+      "place": "okayama",
+      "from": "2024-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утро в саду и у канала, затем поезд в Хиросиму."
+    },
+    {
+      "place": "hiroshima",
+      "from": "2024-03-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Трамвай утром и вечер после Миядзимы."
+    },
+    {
+      "place": "hiroshima",
+      "from": "2024-04-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сад Сюккэйэн, центр и район Эба."
+    },
+    {
+      "place": "tokyo",
+      "from": "2024-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прилёт и центр города перед автобусом к Фудзи."
+    },
+    {
+      "place": "tokyo",
+      "from": "2024-04-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение из Тайбэя: цветение сакуры и вечерний город."
+    },
+    {
+      "place": "tokyo",
+      "from": "2024-04-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День и вечер в разных районах города."
+    },
+    {
+      "place": "tokyo",
+      "from": "2024-04-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утро в Нихомбаси перед вылетом."
+    },
+    {
+      "place": "kawaguchiko",
+      "from": "2024-03-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Берег озера и катера у причала.",
+      "order": "10:40"
+    },
+    {
+      "place": "chureito-pagoda",
+      "from": "2024-03-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красная пагода и вид на город сверху.",
+      "order": "12:00"
+    },
+    {
+      "place": "kanadorii",
+      "from": "2024-03-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бронзовые тории над главной улицей.",
+      "order": "13:46"
+    },
+    {
+      "place": "kitaguchi-hongu",
+      "from": "2024-03-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тории, кедровая аллея и главный зал.",
+      "order": "15:40"
+    },
+    {
+      "place": "oshino-hakkai",
+      "from": "2024-03-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пруды и дом с водяным колесом в сумерках.",
+      "order": "17:44"
+    },
+    {
+      "place": "okayama-castle",
+      "from": "2024-03-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Чёрный замок с вечерней подсветкой.",
+      "order": "18:37"
+    },
+    {
+      "place": "omotecho",
+      "from": "2024-03-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крытая улица поздним вечером.",
+      "order": "19:17"
+    },
+    {
+      "place": "nishigawa",
+      "from": "2024-03-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер у канала.",
+      "order": "20:28"
+    },
+    {
+      "place": "nishigawa",
+      "from": "2024-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сакура над водой.",
+      "order": "10:45"
+    },
+    {
+      "place": "korakuen",
+      "from": "2024-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Чайный дом у пруда и вид на замок.",
+      "order": "09:36"
+    },
+    {
+      "place": "hiroshima-castle",
+      "from": "2024-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота второго двора, главная башня и музей внутри.",
+      "order": "15:16"
+    },
+    {
+      "place": "hiroshima-gokoku",
+      "from": "2024-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор святилища рядом с замком.",
+      "order": "15:07"
+    },
+    {
+      "place": "genbaku-dome",
+      "from": "2024-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол и набережная реки.",
+      "order": "16:17"
+    },
+    {
+      "place": "genbaku-dome",
+      "from": "2024-04-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на купол с моста.",
+      "order": "12:34"
+    },
+    {
+      "place": "hiroshima-peace-park",
+      "from": "2024-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник детям, сакура и залы музея.",
+      "order": "16:48"
+    },
+    {
+      "place": "hiroshima-hypocenter",
+      "from": "2024-04-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Плита у клиники Сима.",
+      "order": "12:27"
+    },
+    {
+      "place": "shukkeien",
+      "from": "2024-04-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный мост, пруд и чайный дом.",
+      "order": "10:45"
+    },
+    {
+      "place": "eba",
+      "from": "2024-04-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тоннель под горой Сараяма и старый трамвай.",
+      "order": "17:32"
+    },
+    {
+      "place": "itsukushima-torii",
+      "from": "2024-03-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тории на воде днём и во время отлива, галереи святилища.",
+      "order": "11:10"
+    },
+    {
+      "place": "daishoin",
+      "from": "2024-03-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Статуи дзидзо в красных шапках.",
+      "order": "12:26"
+    },
+    {
+      "place": "goju-no-to",
+      "from": "2024-03-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пагода над крышами городка.",
+      "order": "11:47"
+    },
+    {
+      "place": "misen",
+      "from": "2024-03-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тропа, храмы у вершины и вид на Внутреннее море.",
+      "order": "14:13"
+    },
+    {
+      "place": "taipei-zoo",
+      "from": "2024-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Коала, орангутан и птицы-носороги.",
+      "order": "15:34"
+    },
+    {
+      "place": "maokong",
+      "from": "2024-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Канатная дорога над холмами и чайные плантации.",
+      "order": "17:30"
+    },
+    {
+      "place": "sun-yat-sen-hall",
+      "from": "2024-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание и пруд вечером.",
+      "order": "20:19"
+    },
+    {
+      "place": "taipei-101",
+      "from": "2024-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с вечерней подсветкой.",
+      "order": "20:16"
+    },
+    {
+      "place": "taipei-101",
+      "from": "2024-04-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь у подножия и торговый центр.",
+      "order": "14:27"
+    },
+    {
+      "place": "jiufen-shengming",
+      "from": "2024-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад и крыша с драконами.",
+      "order": "10:51"
+    },
+    {
+      "place": "jiufen-qingyun",
+      "from": "2024-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска храма и дракон над входом.",
+      "order": "12:35"
+    },
+    {
+      "place": "cks-memorial",
+      "from": "2024-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мемориал, площадь Свободы и Национальный театр.",
+      "order": "16:16"
+    },
+    {
+      "place": "taiwan-presidential-office",
+      "from": "2024-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня дворца и соседний Судебный юань.",
+      "order": "17:35"
+    },
+    {
+      "place": "peace-park-228",
+      "from": "2024-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Павильон и каменный мост у пруда.",
+      "order": "17:48"
+    },
+    {
+      "place": "red-house-ximen",
+      "from": "2024-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание старого рынка вечером.",
+      "order": "18:29"
+    },
+    {
+      "place": "longshan-temple",
+      "from": "2024-04-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад у входа и двор храма.",
+      "order": "11:06"
+    },
+    {
+      "place": "bopiliao",
+      "from": "2024-04-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная аркада и старые дома.",
+      "order": "11:18"
+    },
+    {
+      "place": "xiaonanmen",
+      "from": "2024-04-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старые городские ворота среди домов.",
+      "order": "12:10"
+    },
+    {
+      "place": "elephant-mountain",
+      "from": "2024-04-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Смотровые площадки с видом на Тайбэй 101.",
+      "order": "16:48"
+    },
+    {
+      "place": "nakameguro",
+      "from": "2024-04-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сакура над рекой в Накамэгуро.",
+      "order": "16:24"
+    },
+    {
+      "place": "gotokuji",
+      "from": "2024-04-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фигурки манэки-нэко.",
+      "order": "15:12"
+    },
+    {
+      "place": "shibuya-crossing",
+      "from": "2024-04-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь у станции вечером.",
+      "order": "17:35"
+    },
+    {
+      "place": "shibuya-crossing",
+      "from": "2024-04-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Перекрёсток и улица Сэнтагай.",
+      "order": "17:12"
+    },
+    {
+      "place": "ginza",
+      "from": "2024-04-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночная улица с часами Вако.",
+      "order": "21:40"
+    },
+    {
+      "place": "akihabara",
+      "from": "2024-04-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывески района ночью.",
+      "order": "22:33"
+    },
+    {
+      "place": "ebisu-yokocho",
+      "from": "2024-04-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улица у Эбису Ёкотё.",
+      "order": "16:11"
+    },
+    {
+      "place": "odaiba",
+      "from": "2024-04-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Гандам, статуя Свободы и Радужный мост.",
+      "order": "18:57"
+    },
+    {
+      "place": "sensoji",
+      "from": "2024-04-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пагода и улицы Асакусы вечером.",
+      "order": "20:33"
+    },
+    {
+      "place": "skytree",
+      "from": "2024-04-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с ночной подсветкой.",
+      "order": "23:08"
+    },
+    {
+      "place": "nihonbashi",
+      "from": "2024-04-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старые автомобили у моста и аллея сакуры.",
+      "order": "09:49"
+    },
+    {
+      "place": "yerevan",
+      "from": "2024-04-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Весь день в центре: храмы, старые кварталы и площадь Республики."
+    },
+    {
+      "place": "yerevan",
+      "from": "2024-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер после поездки к Гарни и Севану.",
+      "order": "20:17"
+    },
+    {
+      "place": "yerevan",
+      "from": "2024-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по центру перед вылетом."
+    },
+    {
+      "place": "mother-armenia",
+      "from": "2024-04-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Монумент в парке Победы.",
+      "order": "17:26"
+    },
+    {
+      "place": "cascade-yerevan",
+      "from": "2024-04-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Лестница вечером.",
+      "order": "19:30"
+    },
+    {
+      "place": "republic-square-yerevan",
+      "from": "2024-04-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь вечером.",
+      "order": "20:21"
+    },
+    {
+      "place": "republic-square-yerevan",
+      "from": "2024-04-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здания площади днём.",
+      "order": "15:36"
+    },
+    {
+      "place": "republic-square-yerevan",
+      "from": "2024-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтаны и Дом правительства.",
+      "order": "10:42"
+    },
+    {
+      "place": "katoghike-yerevan",
+      "from": "2024-04-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старая часовня и новая церковь рядом.",
+      "order": "10:47"
+    },
+    {
+      "place": "charents-arch",
+      "from": "2024-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на долину через арку.",
+      "order": "10:15"
+    },
+    {
+      "place": "garni",
+      "from": "2024-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Языческий храм с колоннами.",
+      "order": "10:42"
+    },
+    {
+      "place": "symphony-of-stones",
+      "from": "2024-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Базальтовые столбы в ущелье.",
+      "order": "12:28"
+    },
+    {
+      "place": "sevanavank",
+      "from": "2024-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церкви на полуострове над озером.",
+      "order": "15:46"
+    },
+    {
+      "place": "kecharis",
+      "from": "2024-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь и хачкары во дворе.",
+      "order": "16:36"
+    },
+    {
+      "place": "tsaghkadzor-ropeway",
+      "from": "2024-04-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кресельный подъёмник над городом.",
+      "order": "17:28"
+    },
+    {
+      "place": "aznavour-square",
+      "from": "2024-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан и старая гостиница.",
+      "order": "11:09"
+    },
+    {
+      "place": "blue-mosque-yerevan",
+      "from": "2024-05-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор, купол и изразцы.",
+      "order": "14:04"
+    },
+    {
+      "place": "london",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу перед вылетом в Гибралтар."
+    },
+    {
+      "place": "london",
+      "from": "2024-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Центр города и Кларкенуэлл."
+    },
+    {
+      "place": "london",
+      "from": "2024-05-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Примроуз-Хилл и Камден."
+    },
+    {
+      "place": "tower-of-london",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стены и ров крепости.",
+      "order": "12:31"
+    },
+    {
+      "place": "tower-bridge",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост и набережная Темзы.",
+      "order": "12:37"
+    },
+    {
+      "place": "london-bridge-station",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Паб Shipwrights Arms и платформа станции.",
+      "order": "12:50"
+    },
+    {
+      "place": "st-pauls-cathedral",
+      "from": "2024-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с северной стороны и с улицы Ладгейт-Хилл.",
+      "order": "17:03"
+    },
+    {
+      "place": "clerkenwell",
+      "from": "2024-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Шпиль церкви у площади Кларкенуэлл-Грин.",
+      "order": "19:22"
+    },
+    {
+      "place": "primrose-hill",
+      "from": "2024-05-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Цветные дома у площади Чалкот.",
+      "order": "16:21"
+    },
+    {
+      "place": "regents-canal",
+      "from": "2024-05-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь у моста и канал.",
+      "order": "16:30"
+    },
+    {
+      "place": "mornington-crescent",
+      "from": "2024-05-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красный фасад станции метро.",
+      "order": "16:46"
+    },
+    {
+      "place": "gibraltar",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Весь день на скале и вокруг неё, вечером вылет."
+    },
+    {
+      "place": "casemates",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота вечером.",
+      "order": "21:30"
+    },
+    {
+      "place": "casemates",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота утром.",
+      "order": "08:47"
+    },
+    {
+      "place": "the-convent",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичный фасад вечером.",
+      "order": "21:47"
+    },
+    {
+      "place": "the-convent",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад днём.",
+      "order": "10:00"
+    },
+    {
+      "place": "moorish-castle",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня в сумерках.",
+      "order": "22:06"
+    },
+    {
+      "place": "moorish-castle",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня по пути со скалы.",
+      "order": "13:17"
+    },
+    {
+      "place": "cross-of-sacrifice-gib",
+      "from": "2024-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник ночью.",
+      "order": "22:51"
+    },
+    {
+      "place": "rock-of-gibraltar",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Гребень скалы, смотровые площадки и макаки.",
+      "order": "10:09"
+    },
+    {
+      "place": "st-michaels-cave",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сталактиты с цветной подсветкой.",
+      "order": "11:10"
+    },
+    {
+      "place": "gib-ww2-tunnels",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тоннели и балкон Джока.",
+      "order": "13:24"
+    },
+    {
+      "place": "commonwealth-park",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пруд и газоны.",
+      "order": "15:07"
+    },
+    {
+      "place": "europa-point",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Маяк и мечеть Ибрагима аль-Ибрагима.",
+      "order": "16:35"
+    },
+    {
+      "place": "catalan-bay",
+      "from": "2024-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пляж, цветные дома и церковь.",
+      "order": "17:27"
     }
   ],
   "legs": [
@@ -8302,37 +10107,94 @@
       "from": "shanghai-bund"
     },
     {
-      "id": "spring24-photo-1",
+      "id": "jp24-1",
+      "from": "tokyo",
+      "to": "fujiyoshida",
+      "date": "2024-03-27",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Снимки из вечернего автобуса. Линия связывает города, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp24-2",
       "from": "fujiyoshida",
       "to": "okayama",
-      "date": "2024-03-28",
-      "endDate": "2024-03-29",
+      "date": "2024-03-29",
       "source": "photo",
-      "precision": "window",
+      "precision": "day",
       "mode": "Способ переезда не установлен",
-      "note": "Порядок опорных точек по оригиналам. Линия схематична, фактический путь и время не восстановлены."
+      "note": "Утром следующего дня после Фудзи, вечером уже у замка Окаяма."
     },
     {
-      "id": "spring24-photo-2",
+      "id": "jp24-3",
       "from": "okayama",
       "to": "hiroshima",
-      "date": "2024-03-29",
-      "endDate": "2024-03-30",
+      "date": "2024-03-30",
       "source": "photo",
-      "precision": "window",
-      "mode": "Способ переезда не установлен",
-      "note": "Порядок опорных точек по оригиналам. Линия схематична, фактический путь и время не восстановлены."
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Синкансэн Hello Kitty: платформы и салон на снимках."
     },
     {
-      "id": "spring24-photo-3",
+      "id": "jp24-4",
       "from": "hiroshima",
       "to": "itsukushima",
-      "date": "2024-03-30",
-      "endDate": "2024-03-31",
+      "date": "2024-03-31",
       "source": "photo",
-      "precision": "window",
-      "mode": "Способ переезда не установлен",
-      "note": "Порядок опорных точек по оригиналам. Линия схематична, фактический путь и время не восстановлены."
+      "precision": "day",
+      "mode": "Паром",
+      "note": "Поездка на остров, вид на тории с воды."
+    },
+    {
+      "id": "jp24-5",
+      "from": "itsukushima",
+      "to": "hiroshima",
+      "date": "2024-03-31",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Паром",
+      "note": "Возвращение с острова вечером того же дня."
+    },
+    {
+      "id": "am24-1",
+      "from": "yerevan",
+      "to": "garni",
+      "date": "2024-04-30",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Снимки из машины по дороге в тот же день, точная дорога не восстановлена."
+    },
+    {
+      "id": "am24-2",
+      "from": "garni",
+      "to": "sevan",
+      "date": "2024-04-30",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Снимки из машины по дороге в тот же день, точная дорога не восстановлена."
+    },
+    {
+      "id": "am24-3",
+      "from": "sevan",
+      "to": "kecharis",
+      "date": "2024-04-30",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Снимки из машины по дороге в тот же день, точная дорога не восстановлена."
+    },
+    {
+      "id": "am24-4",
+      "from": "kecharis",
+      "to": "yerevan",
+      "date": "2024-04-30",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Возвращение вечером того же дня, точная дорога не восстановлена."
     }
   ],
   "trips": [
@@ -8442,16 +10304,61 @@
     },
     {
       "id": "archive-spring-japan",
-      "name": "Весенняя Япония · уточнённые остановки",
+      "name": "Весенние Япония и Тайвань",
       "from": "2024-03-27",
-      "to": "2024-04-02",
+      "to": "2024-04-07",
       "places": [
+        "tokyo",
         "fujiyoshida",
+        "kawaguchiko",
+        "chureito-pagoda",
+        "kanadorii",
+        "kitaguchi-hongu",
+        "oshino-hakkai",
         "okayama",
         "okayama-castle",
+        "omotecho",
+        "nishigawa",
         "hiroshima",
+        "korakuen",
+        "hiroshima-castle",
+        "hiroshima-gokoku",
         "genbaku-dome",
-        "itsukushima"
+        "hiroshima-peace-park",
+        "itsukushima",
+        "itsukushima-torii",
+        "daishoin",
+        "goju-no-to",
+        "misen",
+        "hiroshima-hypocenter",
+        "shukkeien",
+        "eba",
+        "taipei",
+        "taipei-zoo",
+        "maokong",
+        "sun-yat-sen-hall",
+        "taipei-101",
+        "jiufen",
+        "jiufen-shengming",
+        "jiufen-qingyun",
+        "cks-memorial",
+        "taiwan-presidential-office",
+        "peace-park-228",
+        "red-house-ximen",
+        "longshan-temple",
+        "bopiliao",
+        "xiaonanmen",
+        "elephant-mountain",
+        "nakameguro",
+        "gotokuji",
+        "shibuya-crossing",
+        "ginza",
+        "akihabara",
+        "ebisu-yokocho",
+        "odaiba",
+        "sensoji",
+        "skytree",
+        "nihonbashi"
       ]
     },
     {
@@ -8461,16 +10368,47 @@
       "to": "2024-05-01",
       "places": [
         "yerevan",
-        "sevan"
+        "mother-armenia",
+        "cascade-yerevan",
+        "republic-square-yerevan",
+        "katoghike-yerevan",
+        "sevan",
+        "charents-arch",
+        "garni",
+        "symphony-of-stones",
+        "sevanavank",
+        "kecharis",
+        "tsaghkadzor-ropeway",
+        "aznavour-square",
+        "blue-mosque-yerevan"
       ]
     },
     {
       "id": "archive-gibraltar",
-      "name": "Гибралтар",
+      "name": "Лондон и Гибралтар",
       "from": "2024-05-09",
-      "to": "2024-05-10",
+      "to": "2024-05-12",
       "places": [
-        "gibraltar"
+        "london",
+        "gibraltar",
+        "tower-of-london",
+        "tower-bridge",
+        "london-bridge-station",
+        "casemates",
+        "the-convent",
+        "moorish-castle",
+        "cross-of-sacrifice-gib",
+        "rock-of-gibraltar",
+        "st-michaels-cave",
+        "gib-ww2-tunnels",
+        "commonwealth-park",
+        "europa-point",
+        "catalan-bay",
+        "st-pauls-cathedral",
+        "clerkenwell",
+        "primrose-hill",
+        "regents-canal",
+        "mornington-crescent"
       ]
     },
     {
@@ -8726,16 +10664,6 @@
         "tokyo"
       ],
       "from": "2023-08-28"
-    },
-    {
-      "id": "archive-taiwan24",
-      "name": "Тайбэй и Цзюфэнь",
-      "from": "2024-04-02",
-      "to": "2024-04-05",
-      "places": [
-        "taipei",
-        "jiufen"
-      ]
     },
     {
       "id": "archive-usa25",

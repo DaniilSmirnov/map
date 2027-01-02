@@ -87,7 +87,7 @@ function stepsOf(draft: Draft, own: Flight[], known: GroundLeg[]): Step[] {
   const stops = draft.places.flatMap((place): Extract<Step, { kind: 'stop' }>[] => {
     const dated = (stopDates[place.id] || []).filter(stop => !stop.uncertain && inWindow(stop.from, lastDay(stop), draft.from, draft.to));
     return dated.length ? dated.map(stop => ({
-      kind: 'stop', place, loose: stop.precision === 'window', time: stop.label.match(/\b(\d{1,2}:\d{2})\b/)?.[1].padStart(5, '0'),
+      kind: 'stop', place, loose: stop.precision === 'window', time: stop.order || stop.label.match(/\b(\d{1,2}:\d{2})\b/)?.[1].padStart(5, '0'),
       date: stop.from < draft.from ? draft.from : stop.from, to: lastDay(stop) > draft.to ? draft.to : lastDay(stop),
     })) : [{ kind: 'stop', place, date: '', to: '', loose: true }];
   });

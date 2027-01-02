@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,264);assert.equal(history.visits.length,413);
+assert.equal(history.places.length,336);assert.equal(history.visits.length,505);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -93,7 +93,7 @@ assert(history.visits.filter(v=>v.place==='london').every(v=>!v.from.startsWith(
 const {notes,placeNotes}=load('src/notes.ts');for(const ids of Object.values(placeNotes))for(const id of ids)assert(notes[id]);
 console.log(`Validated ${history.places.length} added places, ${history.visits.length} visit records, ${history.legs.length} new connections and ${Object.keys(history.posts).length} linked summaries.`);
 
-assert.equal(firstVisitDay(tokyo,2023),'2023-05-03');assert.equal(firstVisitDay(places.find(p=>p.id==='london'),2024),null,'Date windows must not count as exact calendar days');
+assert.equal(firstVisitDay(tokyo,2023),'2023-05-03');assert.equal(firstVisitDay(places.find(p=>p.id==='london'),2024),'2024-05-09','The January date window must not count as an exact calendar day');
 
 // Second pass: precise photo days replace broad windows; route detours must survive.
 assert.equal(firstVisitDay(places.find(p=>p.id==='narva'),2022),'2022-05-01');
@@ -178,10 +178,11 @@ assert(!groundLegs.some(l=>l.from==='osaka'&&l.to==='beijing'),'International fl
 // Fourth pass city detail shares the curated trip and keeps uncertain dates as windows.
 inTrip('archive-california24',['santa-monica-pier','venice-canals','hollywood-walk-of-fame','chinese-theatre','alamo-square']);
 inTrip('archive-shanghai24',['shanghai-bund','yuyuan-garden']);inTrip('archive-kyushu',['shimabara-castle','shinchi-chinatown','tenmonkan','dotonbori-glico']);
+inTrip('archive-spring-japan',['tokyo','chureito-pagoda','okayama-castle','hiroshima','genbaku-dome','misen','taipei','jiufen','longshan-temple','sensoji']);inTrip('archive-armenia',['yerevan','garni','sevan','kecharis']);inTrip('archive-gibraltar',['london','tower-bridge','gibraltar','st-michaels-cave','primrose-hill']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),null);
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,335);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,407);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
