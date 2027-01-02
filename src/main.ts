@@ -346,7 +346,7 @@ function fillCard(place: Place, trip: Outing | null) {
   evidence.append(el('p','note-date','Как восстановлено место'));
   if(!activeYear||(activeYear===2026&&place.baseMonths?.length)) evidence.append(el('p','',place.detail));
   for(const d of (stopDates[place.id]||[]).filter(d=>stopYearMatches(d,activeYear))) evidence.append(el('p','route-source',(!activeYear&&!d.label.includes(d.from.slice(0,4))?d.from.slice(0,4)+' · ':'')+d.label+' · '+d.source+(d.note?' · '+d.note:'')+(d.uncertain?' · требует перепроверки':'')));
-  evidence.append(el('p','route-source',place.coordinateAccuracy==='landmark'?'Координата достопримечательности из вашей карты поездки. Это не GPS-точка камеры.':place.coordinateSource==='OpenStreetMap'?'Точка места или района по OpenStreetMap. Это не GPS-точка камеры.':'Маркер ориентировочный: центр города или туристического района.'));
+  evidence.append(el('p','route-source',place.coordinateAccuracy==='landmark'?(place.coordinateSource?'Публичная координата достопримечательности. Это не GPS-точка камеры.':'Координата достопримечательности из вашей карты поездки. Это не GPS-точка камеры.'):place.coordinateSource==='OpenStreetMap'?'Точка места или района по OpenStreetMap. Это не GPS-точка камеры.':'Маркер ориентировочный: центр города или туристического района.'));
   cardBody.append(evidence);
   const own = placeNotes[place.id];
   const linked=(stopDates[place.id]||[]).filter(d=>stopYearMatches(d,activeYear)).flatMap(d=>d.postIds||[]);
@@ -625,3 +625,4 @@ const showHash = () => showTab(location.hash === '#list' ? 'list' : 'map');
 showHash();
 window.addEventListener('hashchange', showHash);
 new ResizeObserver(resizeMap).observe(mapElement);
+
