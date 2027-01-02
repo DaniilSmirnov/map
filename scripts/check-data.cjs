@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,448);assert.equal(history.visits.length,657);
+assert.equal(history.places.length,486);assert.equal(history.visits.length,699);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -162,7 +162,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='belgorod'),2021),'2021-06-12')
 
 
 // Fourth photo pass: dated stops, timezone windows and corrected Kyushu chronology.
-assert.equal(firstVisitDay(places.find(p=>p.id==='sanfrancisco'),2024),null,'Camera timezone uncertainty must not become an exact day');
+assert.equal(firstVisitDay(places.find(p=>p.id==='sanfrancisco'),2024),'2024-07-23','Camera clock ran on Moscow time: 24 July 00:00 is 23 July 14:00 in California');
 assert(placeMonthMatches(places.find(p=>p.id==='sanfrancisco'),7,2024));
 assert(!placeMonthMatches(places.find(p=>p.id==='sanfrancisco'),7,2026));
 assert.equal(firstVisitDay(places.find(p=>p.id==='shanghai'),2024),'2024-09-14');
@@ -179,10 +179,10 @@ assert(!groundLegs.some(l=>l.from==='osaka'&&l.to==='beijing'),'International fl
 inTrip('archive-california24',['santa-monica-pier','venice-canals','hollywood-walk-of-fame','chinese-theatre','alamo-square']);
 inTrip('archive-shanghai24',['shanghai-bund','yuyuan-garden']);inTrip('archive-kyushu',['shimabara-castle','shinchi-chinatown','tenmonkan','dotonbori-glico']);
 inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chureito-pagoda','kawaguchiko','imjingak','dora-observatory','tashkent','hazrati-imam']);inTrip('archive-spring-japan',['tokyo','chureito-pagoda','okayama-castle','hiroshima','genbaku-dome','misen','taipei','jiufen','longshan-temple','sensoji']);inTrip('archive-armenia',['yerevan','garni','sevan','kecharis']);inTrip('archive-gibraltar',['london','tower-bridge','gibraltar','st-michaels-cave','primrose-hill']);
-assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),null);
+assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,519);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,557);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -205,3 +205,11 @@ for(const id of ['lyon','grenoble','nice','monaco','ventimiglia','fourviere-thea
 // Google Photos, 1–9 June 2024: one trip from Baku to Narva, with sights in every city.
 inTrip('archive-europe24',['baku','maiden-tower-baku','budapest','hungarian-parliament','charles-bridge','spilberk','warsaw-old-town','tallinn-raekoja','narva']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='charles-bridge'),2024),'2024-06-03');assert.deepEqual(outing('archive-europe24').flights.map(f=>f.to),['GYD','BUD','WAW','TLL']);
+
+// Google Photos, 19–28 July 2024: the road from Los Angeles to San Francisco and back.
+const california=outing('archive-california24');
+assert.deepEqual(california.flights.map(f=>f.to),['IST','LAX','IST','LED']);
+const californiaCities=['santamonica','downey','fresno','cupertino','mountainview','sanfrancisco','santaclara','monterey','pacificgrove','carmel'];
+assert.deepEqual([...new Set(california.steps.filter(s=>s.kind==='stop').map(s=>s.place.id))].filter(id=>californiaCities.includes(id)),californiaCities);
+assert(california.steps.every(s=>s.date&&!s.loose));
+assert(!groundLegs.some(l=>l.from==='downey'&&l.to==='sanfrancisco'),'Sequoia and Fresno lie between Downey and San Francisco');
