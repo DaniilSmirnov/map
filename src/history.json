@@ -3099,7 +3099,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "1 мая 2022: площадь днём. 3 мая 2022: площадь после возвращения из Стокгольма. 13 июня 2022: вечер на площади."
+      "detail": "1 мая 2022: площадь днём. 3 мая 2022: площадь после возвращения из Стокгольма. 13 июня 2022: вечер на площади. 9 июня 2024: рынок на площади и дома вокруг."
     },
     {
       "id": "tallinn-nevsky",
@@ -3114,7 +3114,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "1 мая 2022: купола собора на Тоомпеа."
+      "detail": "1 мая 2022: купола собора на Тоомпеа. 9 июня 2024: собор в Верхнем городе."
     },
     {
       "id": "toompea-castle",
@@ -3129,7 +3129,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "1 мая 2022: башня Длинный Герман."
+      "detail": "1 мая 2022: башня Длинный Герман. 9 июня 2024: розовый фасад парламента и Длинный Герман."
     },
     {
       "id": "oleviste",
@@ -3159,7 +3159,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "3 мая 2022: две башни ворот."
+      "detail": "3 мая 2022: две башни ворот. 9 июня 2024: башни ворот, утром и ещё раз под дождём."
     },
     {
       "id": "kohtuotsa",
@@ -3174,7 +3174,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "13 июня 2022: закат над старым городом."
+      "detail": "13 июня 2022: закат над старым городом. 9 июня 2024: вид на крыши, Олевисте и порт."
     },
     {
       "id": "dramaten",
@@ -5354,7 +5354,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "4 января 2025: каменные лестницы и улочки старого города."
+      "detail": "4 января 2025: каменные лестницы и улочки старого города. 1 июня 2024: вечерние улицы старого города и крепостные ворота."
     },
     {
       "id": "baku-boulevard",
@@ -5369,7 +5369,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "4 января 2025: аллея бульвара с видом на Пламенные башни."
+      "detail": "4 января 2025: аллея бульвара с видом на Пламенные башни. 1 июня 2024: ночная набережная с видом на Пламенные башни."
     },
     {
       "id": "little-venice-baku",
@@ -6242,6 +6242,756 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "10 мая 2023: фонтаны и арка с птицами."
+    },
+    {
+      "id": "maiden-tower-baku",
+      "name": "Девичья башня, Баку",
+      "country": "Азербайджан",
+      "iso": "031",
+      "region": "Азия",
+      "coords": [
+        49.83723,
+        40.36615
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 июня 2024: башня вечером и ещё раз ночью с подсветкой."
+    },
+    {
+      "id": "baku-city-hall",
+      "name": "Бакинская мэрия",
+      "country": "Азербайджан",
+      "iso": "031",
+      "region": "Азия",
+      "coords": [
+        49.83163,
+        40.36683
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 июня 2024: подсвеченное здание с часовой башней на улице Истиглалият."
+    },
+    {
+      "id": "chain-bridge",
+      "name": "Цепной мост Сечени, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.04365,
+        47.49898
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: мост и набережная Дуная ранним утром. 7 июня 2024: ночной мост и Будайская крепость через Дунай."
+    },
+    {
+      "id": "budapest-basilica",
+      "name": "Базилика Святого Иштвана, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.05402,
+        47.50079
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: пустая площадь перед базиликой утром."
+    },
+    {
+      "id": "budapest-opera",
+      "name": "Венгерская опера, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.05816,
+        47.50287
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: фасад оперы на проспекте Андраши. 7 июня 2024: вход в оперу и дом Дрекслера напротив."
+    },
+    {
+      "id": "vajdahunyad",
+      "name": "Замок Вайдахуняд, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.08187,
+        47.51536
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: замок, пруд и парк Варошлигет."
+    },
+    {
+      "id": "szechenyi-baths",
+      "name": "Купальни Сечени, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.08252,
+        47.51844
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: открытые бассейны и жёлтые корпуса купален."
+    },
+    {
+      "id": "buda-castle",
+      "name": "Будайская крепость, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.0398,
+        47.49599
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: вид на Цепной мост и Дунай, фонтан короля Матьяша."
+    },
+    {
+      "id": "matthias-church",
+      "name": "Церковь Матьяша, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.03421,
+        47.50201
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: церковь и площадь Святой Троицы."
+    },
+    {
+      "id": "fishermans-bastion",
+      "name": "Рыбацкий бастион, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.0347,
+        47.5023
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: башни бастиона и вид на парламент."
+    },
+    {
+      "id": "hungarian-parliament",
+      "name": "Парламент Венгрии, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.04592,
+        47.50705
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: здание вблизи и мемориал «Обувь на набережной Дуная» рядом. 7 июня 2024: парламент с ночной подсветкой."
+    },
+    {
+      "id": "szabadsag-ter",
+      "name": "Площадь Свободы, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.04998,
+        47.50469
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июня 2024: памятник советским воинам на площади."
+    },
+    {
+      "id": "anker-palace",
+      "name": "Дом Анкер, Будапешт",
+      "country": "Венгрия",
+      "iso": "348",
+      "region": "Европа",
+      "coords": [
+        19.05587,
+        47.49815
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: фасад дома у площади Деака перед вылетом в Варшаву."
+    },
+    {
+      "id": "kampa-prague",
+      "name": "Остров Кампа, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.40766,
+        50.08387
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 июня 2024: парк, младенцы Давида Черни и протока Чертовка. 4 июня 2024: площадь На Кампе с Карлова моста."
+    },
+    {
+      "id": "charles-bridge",
+      "name": "Карлов мост, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.41015,
+        50.08662
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 июня 2024: скульптуры моста и Малостранская мостовая башня. 4 июня 2024: виды на Влтаву и Староместская мостовая башня."
+    },
+    {
+      "id": "malostranske-namesti",
+      "name": "Малостранская площадь, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.40458,
+        50.08847
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 июня 2024: площадь и церковь Святого Николая. 4 июня 2024: площадь и церковь Святого Фомы. 5 июня 2024: площадь и церковь Святого Николая днём."
+    },
+    {
+      "id": "dancing-house",
+      "name": "Танцующий дом, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.41417,
+        50.07543
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: здание с набережной Влтавы."
+    },
+    {
+      "id": "new-town-hall-prague",
+      "name": "Новоместская ратуша, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.42131,
+        50.07815
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: башня ратуши из сквера на Карловой площади."
+    },
+    {
+      "id": "st-stephen-prague",
+      "name": "Церковь Святого Штепана, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.42484,
+        50.07636
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: башня церкви в Новом городе."
+    },
+    {
+      "id": "national-museum-prague",
+      "name": "Национальный музей, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.43097,
+        50.07892
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: здание музея снаружи."
+    },
+    {
+      "id": "st-vitus",
+      "name": "Собор Святого Вита, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.40057,
+        50.09087
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: собор и третий двор Пражского Града."
+    },
+    {
+      "id": "hradcanske-namesti",
+      "name": "Градчанская площадь, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.39727,
+        50.08971
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: архиепископский дворец и вид на город."
+    },
+    {
+      "id": "prague-orloj",
+      "name": "Староместские куранты, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.42071,
+        50.08698
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: астрономические часы на ратуше."
+    },
+    {
+      "id": "tyn-church",
+      "name": "Тынский храм, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.42269,
+        50.08772
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: башни храма над Староместской площадью."
+    },
+    {
+      "id": "st-gall-prague",
+      "name": "Церковь Святого Гавела, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.42237,
+        50.08564
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: фасад церкви в Старом городе."
+    },
+    {
+      "id": "smetanovo-nabrezi",
+      "name": "Набережная Сметаны, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.41327,
+        50.08346
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июня 2024: табличка с названием набережной и виды через Влтаву."
+    },
+    {
+      "id": "vysehrad",
+      "name": "Вышеград, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.41739,
+        50.06442
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: базилика Петра и Павла и вид на Влтаву."
+    },
+    {
+      "id": "old-town-square-prague",
+      "name": "Староместская площадь, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.42107,
+        50.08704
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: площадь днём перед отъездом в Брно."
+    },
+    {
+      "id": "st-anthony-prague",
+      "name": "Церковь Святого Антония, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.43509,
+        50.09873
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июня 2024: церковь на Штроссмайеровой площади в Голешовице."
+    },
+    {
+      "id": "zizkov-tower",
+      "name": "Жижковская телебашня, Прага",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        14.45106,
+        50.08102
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июня 2024: башня с младенцами Давида Черни."
+    },
+    {
+      "id": "zelny-trh",
+      "name": "Зелный рынок, Брно",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        16.60883,
+        49.19236
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: колонна Святой Троицы на площади."
+    },
+    {
+      "id": "brno-cathedral",
+      "name": "Собор Петра и Павла, Брно",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        16.60747,
+        49.19101
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: собор на холме Петров."
+    },
+    {
+      "id": "st-michael-brno",
+      "name": "Церковь Святого Михаила, Брно",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        16.60658,
+        49.19357
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: башни церкви на Доминиканской площади."
+    },
+    {
+      "id": "spilberk",
+      "name": "Крепость Шпильберк, Брно",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        16.59935,
+        49.1945
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: крепость и вид на город."
+    },
+    {
+      "id": "svobody-brno",
+      "name": "Площадь Свободы, Брно",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        16.60861,
+        49.19448
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: чумной столб на вечерней площади."
+    },
+    {
+      "id": "old-town-hall-brno",
+      "name": "Старая ратуша, Брно",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        16.60867,
+        49.19311
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июня 2024: башня ратуши вечером."
+    },
+    {
+      "id": "new-town-hall-brno",
+      "name": "Новая ратуша, Брно",
+      "country": "Чехия",
+      "iso": "203",
+      "region": "Европа",
+      "coords": [
+        16.60616,
+        49.19379
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июня 2024: ратуша утром перед отъездом в Прагу."
+    },
+    {
+      "id": "visitationist-church",
+      "name": "Костёл визиток, Варшава",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.01732,
+        52.24118
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: барочный фасад на Краковском Предместье."
+    },
+    {
+      "id": "presidential-palace-warsaw",
+      "name": "Президентский дворец, Варшава",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.01517,
+        52.24302
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: дворец и памятник Понятовскому."
+    },
+    {
+      "id": "holy-cross-warsaw",
+      "name": "Костёл Святого Креста, Варшава",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.01676,
+        52.23874
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: фасад и башня костёла."
+    },
+    {
+      "id": "warsaw-old-town",
+      "name": "Старый город, Варшава",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.01224,
+        52.24952
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: улицы и цветные дома Старого города."
+    },
+    {
+      "id": "warsaw-barbican",
+      "name": "Варшавский барбакан",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.01002,
+        52.25059
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: крепостная стена и дома за ней."
+    },
+    {
+      "id": "warsaw-royal-castle",
+      "name": "Королевский замок, Варшава",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.01528,
+        52.2479
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: замок и дорога под Замковой площадью."
+    },
+    {
+      "id": "warsaw-palm",
+      "name": "Пальма на площади де Голля, Варшава",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.02086,
+        52.23185
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: искусственная пальма посреди перекрёстка."
+    },
+    {
+      "id": "palace-of-culture",
+      "name": "Дворец культуры и науки, Варшава",
+      "country": "Польша",
+      "iso": "616",
+      "region": "Европа",
+      "coords": [
+        21.0058,
+        52.23177
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июня 2024: высотка из сквера перед ней."
+    },
+    {
+      "id": "niguliste",
+      "name": "Церковь Нигулисте, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.74277,
+        59.43592
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июня 2024: башня церкви в Старом городе."
+    },
+    {
+      "id": "pikk-jalg",
+      "name": "Ворота Пикк-Ялг, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.74233,
+        59.43736
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июня 2024: башня ворот в начале улицы Длинная Нога."
+    },
+    {
+      "id": "olympic-park-seoul",
+      "name": "Олимпийский парк, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        127.12172,
+        37.51927
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 мая 2023: прогулка перед башней Lotte, на фото белый тигрёнок."
+    },
+    {
+      "id": "tashkent-plov-centre",
+      "name": "Центр плова, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.28532,
+        41.34779
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2023: плов рядом с телебашней."
+    },
+    {
+      "id": "tashkent-exhibition-hall",
+      "name": "Центральный выставочный зал, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.26637,
+        41.30896
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вечер 10 мая 2023: белый фасад с арками и голубым узором."
     },
     {
       "id": "fresno",
@@ -8661,42 +9411,48 @@
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Рыбацкий бастион с видом на парламент; владелец в кадре.",
-      "from": "2024-06-02"
+      "from": "2024-06-02",
+      "order": "06:17"
     },
     {
       "place": "prague",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Карлов мост и Малостранская мостовая башня в личной серии.",
-      "from": "2024-06-03"
+      "from": "2024-06-03",
+      "order": "18:29"
     },
     {
       "place": "brno",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Оригинал собора Петра и Павла на Петрове и соседние городские фотографии.",
-      "from": "2024-06-05"
+      "from": "2024-06-05",
+      "order": "18:22"
     },
     {
       "place": "prague",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Жижковская телебашня после серии Брно.",
-      "from": "2024-06-06"
+      "from": "2024-06-06",
+      "order": "15:11"
     },
     {
       "place": "budapest",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Владелец у подсвеченного парламента вечером; возвращение в город.",
-      "from": "2024-06-07"
+      "from": "2024-06-07",
+      "order": "20:01"
     },
     {
       "place": "warsaw",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Памятник Понятовскому у Президентского дворца; городская прогулка между рейсами.",
-      "from": "2024-06-08"
+      "from": "2024-06-08",
+      "order": "15:01"
     },
     {
       "place": "goldcoast",
@@ -8805,19 +9561,19 @@
     },
     {
       "place": "baku",
-      "precision": "window",
+      "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
-      "note": "Девичья башня, Ичери-шехер и Пламенные башни в начале серии. День отдельных кадров не открыт; окно по рейсам.",
+      "note": "Вечерняя пересадка: Ичери-шехер, Девичья башня и бульвар с видом на Пламенные башни.",
       "from": "2024-06-01",
-      "to": "2024-06-02"
+      "order": "19:28"
     },
     {
       "place": "tallinn",
-      "precision": "window",
+      "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
-      "note": "Вируские ворота и городские виды после Варшавы; день кадра не уточнён.",
-      "from": "2024-06-08",
-      "to": "2024-06-09"
+      "note": "Прогулка по Старому городу после ночного прилёта из Варшавы.",
+      "from": "2024-06-09",
+      "order": "10:29"
     },
     {
       "place": "melbourne",
@@ -11387,6 +12143,526 @@
       "order": "17:49"
     },
     {
+      "place": "maiden-tower-baku",
+      "from": "2024-06-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня вечером и ещё раз ночью с подсветкой.",
+      "order": "20:11"
+    },
+    {
+      "place": "baku-city-hall",
+      "from": "2024-06-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подсвеченное здание с часовой башней на улице Истиглалият.",
+      "order": "20:24"
+    },
+    {
+      "place": "chain-bridge",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост и набережная Дуная ранним утром.",
+      "order": "06:27"
+    },
+    {
+      "place": "chain-bridge",
+      "from": "2024-06-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночной мост и Будайская крепость через Дунай.",
+      "order": "22:03"
+    },
+    {
+      "place": "budapest-basilica",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пустая площадь перед базиликой утром.",
+      "order": "06:42"
+    },
+    {
+      "place": "budapest-opera",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад оперы на проспекте Андраши.",
+      "order": "06:49"
+    },
+    {
+      "place": "budapest-opera",
+      "from": "2024-06-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход в оперу и дом Дрекслера напротив.",
+      "order": "20:14"
+    },
+    {
+      "place": "vajdahunyad",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Замок, пруд и парк Варошлигет.",
+      "order": "07:31"
+    },
+    {
+      "place": "szechenyi-baths",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Открытые бассейны и жёлтые корпуса купален.",
+      "order": "08:28"
+    },
+    {
+      "place": "buda-castle",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на Цепной мост и Дунай, фонтан короля Матьяша.",
+      "order": "11:58"
+    },
+    {
+      "place": "matthias-church",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь и площадь Святой Троицы.",
+      "order": "12:36"
+    },
+    {
+      "place": "fishermans-bastion",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башни бастиона и вид на парламент.",
+      "order": "12:40"
+    },
+    {
+      "place": "hungarian-parliament",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание вблизи и мемориал «Обувь на набережной Дуная» рядом.",
+      "order": "15:04"
+    },
+    {
+      "place": "hungarian-parliament",
+      "from": "2024-06-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парламент с ночной подсветкой.",
+      "order": "22:22"
+    },
+    {
+      "place": "szabadsag-ter",
+      "from": "2024-06-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник советским воинам на площади.",
+      "order": "15:20"
+    },
+    {
+      "place": "anker-palace",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад дома у площади Деака перед вылетом в Варшаву.",
+      "order": "09:47"
+    },
+    {
+      "place": "kampa-prague",
+      "from": "2024-06-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парк, младенцы Давида Черни и протока Чертовка.",
+      "order": "18:52"
+    },
+    {
+      "place": "kampa-prague",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь На Кампе с Карлова моста.",
+      "order": "16:54"
+    },
+    {
+      "place": "charles-bridge",
+      "from": "2024-06-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптуры моста и Малостранская мостовая башня.",
+      "order": "19:01"
+    },
+    {
+      "place": "charles-bridge",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Виды на Влтаву и Староместская мостовая башня.",
+      "order": "16:56"
+    },
+    {
+      "place": "malostranske-namesti",
+      "from": "2024-06-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь и церковь Святого Николая.",
+      "order": "19:09"
+    },
+    {
+      "place": "malostranske-namesti",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь и церковь Святого Фомы.",
+      "order": "16:50"
+    },
+    {
+      "place": "malostranske-namesti",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь и церковь Святого Николая днём.",
+      "order": "12:07"
+    },
+    {
+      "place": "dancing-house",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с набережной Влтавы.",
+      "order": "10:46"
+    },
+    {
+      "place": "new-town-hall-prague",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня ратуши из сквера на Карловой площади.",
+      "order": "10:54"
+    },
+    {
+      "place": "st-stephen-prague",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня церкви в Новом городе.",
+      "order": "11:01"
+    },
+    {
+      "place": "national-museum-prague",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание музея снаружи.",
+      "order": "12:16"
+    },
+    {
+      "place": "st-vitus",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор и третий двор Пражского Града.",
+      "order": "16:16"
+    },
+    {
+      "place": "hradcanske-namesti",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Архиепископский дворец и вид на город.",
+      "order": "16:27"
+    },
+    {
+      "place": "prague-orloj",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Астрономические часы на ратуше.",
+      "order": "17:12"
+    },
+    {
+      "place": "tyn-church",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башни храма над Староместской площадью.",
+      "order": "17:13"
+    },
+    {
+      "place": "st-gall-prague",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад церкви в Старом городе.",
+      "order": "17:16"
+    },
+    {
+      "place": "smetanovo-nabrezi",
+      "from": "2024-06-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Табличка с названием набережной и виды через Влтаву.",
+      "order": "17:26"
+    },
+    {
+      "place": "vysehrad",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Базилика Петра и Павла и вид на Влтаву.",
+      "order": "10:32"
+    },
+    {
+      "place": "old-town-square-prague",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь днём перед отъездом в Брно.",
+      "order": "13:18"
+    },
+    {
+      "place": "st-anthony-prague",
+      "from": "2024-06-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь на Штроссмайеровой площади в Голешовице.",
+      "order": "17:16"
+    },
+    {
+      "place": "zizkov-tower",
+      "from": "2024-06-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с младенцами Давида Черни.",
+      "order": "17:46"
+    },
+    {
+      "place": "zelny-trh",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна Святой Троицы на площади.",
+      "order": "19:03"
+    },
+    {
+      "place": "brno-cathedral",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор на холме Петров.",
+      "order": "19:06"
+    },
+    {
+      "place": "st-michael-brno",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башни церкви на Доминиканской площади.",
+      "order": "19:12"
+    },
+    {
+      "place": "spilberk",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крепость и вид на город.",
+      "order": "19:31"
+    },
+    {
+      "place": "svobody-brno",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Чумной столб на вечерней площади.",
+      "order": "21:06"
+    },
+    {
+      "place": "old-town-hall-brno",
+      "from": "2024-06-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня ратуши вечером.",
+      "order": "21:13"
+    },
+    {
+      "place": "new-town-hall-brno",
+      "from": "2024-06-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ратуша утром перед отъездом в Прагу.",
+      "order": "10:01"
+    },
+    {
+      "place": "visitationist-church",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Барочный фасад на Краковском Предместье.",
+      "order": "15:09"
+    },
+    {
+      "place": "presidential-palace-warsaw",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец и памятник Понятовскому.",
+      "order": "15:12"
+    },
+    {
+      "place": "holy-cross-warsaw",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад и башня костёла.",
+      "order": "15:07"
+    },
+    {
+      "place": "warsaw-old-town",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улицы и цветные дома Старого города.",
+      "order": "15:31"
+    },
+    {
+      "place": "warsaw-barbican",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крепостная стена и дома за ней.",
+      "order": "15:50"
+    },
+    {
+      "place": "warsaw-royal-castle",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Замок и дорога под Замковой площадью.",
+      "order": "16:17"
+    },
+    {
+      "place": "warsaw-palm",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Искусственная пальма посреди перекрёстка.",
+      "order": "16:24"
+    },
+    {
+      "place": "palace-of-culture",
+      "from": "2024-06-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Высотка из сквера перед ней.",
+      "order": "18:20"
+    },
+    {
+      "place": "niguliste",
+      "from": "2024-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня церкви в Старом городе.",
+      "order": "10:46"
+    },
+    {
+      "place": "pikk-jalg",
+      "from": "2024-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня ворот в начале улицы Длинная Нога.",
+      "order": "10:55"
+    },
+    {
+      "place": "icherisheher",
+      "from": "2024-06-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерние улицы старого города и крепостные ворота.",
+      "order": "20:13"
+    },
+    {
+      "place": "baku-boulevard",
+      "from": "2024-06-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночная набережная с видом на Пламенные башни.",
+      "order": "22:19"
+    },
+    {
+      "place": "viru-gate",
+      "from": "2024-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башни ворот, утром и ещё раз под дождём.",
+      "order": "10:42"
+    },
+    {
+      "place": "tallinn-raekoja",
+      "from": "2024-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рынок на площади и дома вокруг.",
+      "order": "10:45"
+    },
+    {
+      "place": "tallinn-nevsky",
+      "from": "2024-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор в Верхнем городе.",
+      "order": "11:37"
+    },
+    {
+      "place": "kohtuotsa",
+      "from": "2024-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на крыши, Олевисте и порт.",
+      "order": "11:40"
+    },
+    {
+      "place": "toompea-castle",
+      "from": "2024-06-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Розовый фасад парламента и Длинный Герман.",
+      "order": "11:47"
+    },
+    {
+      "place": "narva",
+      "from": "2024-06-09",
+      "source": "Билет на автобус и памятка о переходе границы на фото",
+      "precision": "day",
+      "note": "Автобус из Таллина и пеший переход границы в Ивангород.",
+      "order": "18:00"
+    },
+    {
+      "place": "olympic-park-seoul",
+      "from": "2023-05-08",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "8 мая 2023: прогулка перед башней Lotte, на фото белый тигрёнок.",
+      "order": "17:42"
+    },
+    {
+      "place": "tashkent-plov-centre",
+      "from": "2023-05-10",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "10 мая 2023: плов рядом с телебашней.",
+      "order": "15:34"
+    },
+    {
+      "place": "tashkent-exhibition-hall",
+      "from": "2023-05-10",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Вечер 10 мая 2023: белый фасад с арками и голубым узором.",
+      "order": "18:13"
+    },
+    {
       "place": "fresno",
       "from": "2024-07-22",
       "source": "Узнано на фото",
@@ -12047,46 +13323,42 @@
     {
       "id": "central-europe-1",
       "to": "prague",
-      "date": "2024-06-02",
+      "date": "2024-06-03",
       "source": "photo",
-      "mode": "Способ переезда не установлен",
+      "mode": "Автобус",
       "precision": "day",
-      "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "budapest",
-      "endDate": "2024-06-03"
+      "note": "Утренний FlixBus и виды Братиславы и Брно из окна на фото. Линия схематична.",
+      "from": "budapest"
     },
     {
       "id": "central-europe-2",
       "to": "brno",
-      "date": "2024-06-03",
+      "date": "2024-06-05",
       "source": "photo",
-      "mode": "Способ переезда не установлен",
+      "mode": "Автобус",
       "precision": "day",
-      "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "prague",
-      "endDate": "2024-06-05"
+      "note": "Билет FlixBus Прага – Брно на этот день. Время рейса не указано: вечером он был в Брно раньше, чем в билете. Линия схематична.",
+      "from": "prague"
     },
     {
       "id": "central-europe-3",
       "to": "prague",
-      "date": "2024-06-05",
+      "date": "2024-06-06",
       "source": "photo",
-      "mode": "Способ переезда не установлен",
+      "mode": "Автобус",
       "precision": "day",
-      "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "brno",
-      "endDate": "2024-06-06"
+      "note": "Билет FlixBus: отправление в 11:40, прибытие в 14:15. Линия схематична.",
+      "from": "brno"
     },
     {
       "id": "central-europe-4",
       "to": "budapest",
-      "date": "2024-06-06",
+      "date": "2024-06-07",
       "source": "photo",
       "mode": "Способ переезда не установлен",
       "precision": "day",
-      "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "prague",
-      "endDate": "2024-06-07"
+      "note": "Дорога снята из окна днём 7 июня, вечером он уже в Будапеште. Линия схематична.",
+      "from": "prague"
     },
     {
       "id": "au-coast-1",
@@ -13262,7 +14534,10 @@
         "tashkent-tower",
         "hazrati-imam",
         "navoi-metro",
-        "mustaqillik"
+        "mustaqillik",
+        "olympic-park-seoul",
+        "tashkent-plov-centre",
+        "tashkent-exhibition-hall"
       ],
       "from": "2023-05-02"
     },
@@ -13276,7 +14551,62 @@
         "prague",
         "brno",
         "warsaw",
-        "tallinn"
+        "tallinn",
+        "maiden-tower-baku",
+        "baku-city-hall",
+        "chain-bridge",
+        "budapest-basilica",
+        "budapest-opera",
+        "vajdahunyad",
+        "szechenyi-baths",
+        "buda-castle",
+        "matthias-church",
+        "fishermans-bastion",
+        "hungarian-parliament",
+        "szabadsag-ter",
+        "anker-palace",
+        "kampa-prague",
+        "charles-bridge",
+        "malostranske-namesti",
+        "dancing-house",
+        "new-town-hall-prague",
+        "st-stephen-prague",
+        "national-museum-prague",
+        "st-vitus",
+        "hradcanske-namesti",
+        "prague-orloj",
+        "tyn-church",
+        "st-gall-prague",
+        "smetanovo-nabrezi",
+        "vysehrad",
+        "old-town-square-prague",
+        "st-anthony-prague",
+        "zizkov-tower",
+        "zelny-trh",
+        "brno-cathedral",
+        "st-michael-brno",
+        "spilberk",
+        "svobody-brno",
+        "old-town-hall-brno",
+        "new-town-hall-brno",
+        "visitationist-church",
+        "presidential-palace-warsaw",
+        "holy-cross-warsaw",
+        "warsaw-old-town",
+        "warsaw-barbican",
+        "warsaw-royal-castle",
+        "warsaw-palm",
+        "palace-of-culture",
+        "niguliste",
+        "pikk-jalg",
+        "icherisheher",
+        "baku-boulevard",
+        "viru-gate",
+        "tallinn-raekoja",
+        "tallinn-nevsky",
+        "kohtuotsa",
+        "toompea-castle",
+        "narva"
       ],
       "from": "2024-06-01"
     },
