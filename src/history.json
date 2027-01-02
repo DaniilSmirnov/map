@@ -15123,6 +15123,1012 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Платформа станции с названием и светильниками."
+    },
+    {
+      "id": "abudhabi",
+      "name": "Абу-Даби",
+      "country": "ОАЭ",
+      "iso": "784",
+      "region": "Азия",
+      "coords": [
+        54.39696,
+        24.45118
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "292968",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 ноября 2025: день между рейсами из Чикаго и в Петербург: пляж, крепость и мечеть шейха Зайда."
+    },
+    {
+      "id": "central-park-zoo",
+      "name": "Зоопарк Центрального парка, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97188,
+        40.76761
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 ноября 2025: морские львы в бассейне и пингвины."
+    },
+    {
+      "id": "bethesda-fountain",
+      "name": "Терраса и фонтан Бетесда, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97083,
+        40.77431
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 ноября 2025: фонтан и озеро с террасы."
+    },
+    {
+      "id": "amnh",
+      "name": "Музей естественной истории, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97424,
+        40.7811
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 ноября 2025: фасад, динозавры, зал африканских млекопитающих."
+    },
+    {
+      "id": "statue-of-liberty",
+      "name": "Статуя Свободы, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.04454,
+        40.68925
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 ноября 2025: вид с борта прогулочного судна."
+    },
+    {
+      "id": "charging-bull",
+      "name": "Атакующий бык, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01344,
+        40.70556
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: бронзовый бык и толпа вокруг него."
+    },
+    {
+      "id": "wall-street",
+      "name": "Уолл-стрит, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01068,
+        40.70712
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: указатель Wall St и вид на Церковь Троицы."
+    },
+    {
+      "id": "museum-911",
+      "name": "Музей 11 сентября, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01267,
+        40.71145
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: стальные опоры башен, последняя колонна, пожарная машина."
+    },
+    {
+      "id": "33-thomas-street",
+      "name": "Небоскрёб без окон на Томас-стрит, 33, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.0059,
+        40.71652
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: бетонная башня без окон."
+    },
+    {
+      "id": "ghostbusters-firehouse",
+      "name": "Пожарная часть из «Охотников за привидениями», Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.00662,
+        40.71955
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: красные ворота и эмблема с привидением."
+    },
+    {
+      "id": "madison-square-park",
+      "name": "Мэдисон-сквер-парк, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98796,
+        40.7422
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: парк и башня MetLife с часами."
+    },
+    {
+      "id": "washington-mews",
+      "name": "Вашингтон-Мьюз, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.99514,
+        40.73121
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: мощёный переулок с белыми домиками."
+    },
+    {
+      "id": "manhattan-bridge-arch",
+      "name": "Арка Манхэттенского моста, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.99557,
+        40.71598
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 ноября 2025: каменная арка у въезда на мост со стороны Чайна-тауна."
+    },
+    {
+      "id": "brighton-beach",
+      "name": "Брайтон-Бич, Бруклин",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.96138,
+        40.57762
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: русские вывески, книжные развалы, пляж и станция метро."
+    },
+    {
+      "id": "empire-state-building",
+      "name": "Эмпайр-стейт-билдинг, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98566,
+        40.74844
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: снаружи днём; вечером с красно-синей подсветкой. 5 ноября 2025: снаружи, снизу вверх."
+    },
+    {
+      "id": "macys-herald-square",
+      "name": "Универмаг Macy’s на Геральд-сквер, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98926,
+        40.75089
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: рождественские украшения на фасаде. 5 ноября 2025: витрины и вход с часами."
+    },
+    {
+      "id": "edge-nyc",
+      "name": "Смотровая площадка Edge, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.00067,
+        40.75395
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: стеклянный пол и закат над Манхэттеном."
+    },
+    {
+      "id": "vessel-nyc",
+      "name": "Vessel, Хадсон-Ярдс, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.002,
+        40.7538
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: медные лестницы вечером."
+    },
+    {
+      "id": "high-line-plinth",
+      "name": "Хай-Лайн, площадка Plinth, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.00091,
+        40.75208
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: скульптура огромного голубя."
+    },
+    {
+      "id": "marble-collegiate-church",
+      "name": "Мраморная коллегиальная церковь, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98715,
+        40.74568
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: шпиль вечером."
+    },
+    {
+      "id": "harry-potter-store-nyc",
+      "name": "Магазин Harry Potter, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98977,
+        40.74062
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 ноября 2025: красная телефонная будка с плакатами о розыске."
+    },
+    {
+      "id": "grand-central",
+      "name": "Центральный вокзал, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97725,
+        40.75269
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: фасад с часами и главный зал."
+    },
+    {
+      "id": "saint-thomas-nyc",
+      "name": "Церковь Святого Фомы, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97627,
+        40.76086
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: портал и круглое окно на Пятой авеню."
+    },
+    {
+      "id": "wollman-rink",
+      "name": "Каток Уолман, Центральный парк, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97447,
+        40.76772
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: катание на коньках."
+    },
+    {
+      "id": "sesame-street-nyc",
+      "name": "Улица Сезам, 63-я улица, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98236,
+        40.77128
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: указатель Sesame Street. Точка у перекрёстка с Бродвеем."
+    },
+    {
+      "id": "men-in-black-hq",
+      "name": "Штаб-квартира «Людей в чёрном», Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01521,
+        40.70516
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: вентиляционная башня тоннеля Бруклин — Бэттери."
+    },
+    {
+      "id": "battery-control-house",
+      "name": "Старый павильон метро «Боулинг-Грин», Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01409,
+        40.70451
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: кирпичный павильон с часами на фронтоне."
+    },
+    {
+      "id": "battery-park",
+      "name": "Бэттери-парк, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01577,
+        40.70279
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: силуэт статуи Свободы с набережной."
+    },
+    {
+      "id": "roosevelt-island-tram",
+      "name": "Канатная дорога на остров Рузвельт, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.95409,
+        40.75732
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: видео из кабины над Ист-Ривер."
+    },
+    {
+      "id": "roosevelt-island",
+      "name": "Остров Рузвельт, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.95028,
+        40.76134
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: красные буквы RI, мост Куинсборо и закат."
+    },
+    {
+      "id": "blackwell-house",
+      "name": "Дом Блэкуэллов, остров Рузвельт, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.95113,
+        40.76033
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: белый деревянный дом с верандой."
+    },
+    {
+      "id": "smallpox-hospital",
+      "name": "Руины оспенной больницы, остров Рузвельт, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.95961,
+        40.75159
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: стены в плюще."
+    },
+    {
+      "id": "central-synagogue-nyc",
+      "name": "Центральная синагога, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97056,
+        40.7596
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 ноября 2025: два купола на фоне небоскрёбов."
+    },
+    {
+      "id": "buffalo-city-hall",
+      "name": "Мэрия Буффало",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -78.87926,
+        42.88671
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: башня в стиле ар-деко; рядом здание федерального суда."
+    },
+    {
+      "id": "buffalo-electric-tower",
+      "name": "Электрическая башня, Буффало",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -78.87185,
+        42.88862
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: белая башня с цветной подсветкой."
+    },
+    {
+      "id": "buffalo-savings-bank",
+      "name": "Сберегательный банк с золотым куполом, Буффало",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -78.8731,
+        42.88877
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: золотой купол и вход с вывеской M&T Bank."
+    },
+    {
+      "id": "buffalo-liberty-building",
+      "name": "Либерти-билдинг, Буффало",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -78.87502,
+        42.88561
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: копии статуи Свободы на крыше."
+    },
+    {
+      "id": "buffalo-county-hall",
+      "name": "Старая ратуша округа Эри, Буффало",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -78.87807,
+        42.88424
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: часовая башня в зелёной подсветке."
+    },
+    {
+      "id": "buffalo-old-post-office",
+      "name": "Старый почтамт, Буффало",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -78.87304,
+        42.88185
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: неоготическое здание с высокой башней."
+    },
+    {
+      "id": "buffalo-lafayette-square",
+      "name": "Площадь Лафайет, Буффало",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -78.87383,
+        42.88567
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: памятник солдатам и морякам."
+    },
+    {
+      "id": "niagara-terrapin-point",
+      "name": "Террапин-Пойнт у водопада Подкова, Ниагара",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -79.07443,
+        43.08008
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: край водопада Подкова с американского берега."
+    },
+    {
+      "id": "cave-of-the-winds",
+      "name": "Пещера ветров, Ниагара",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -79.07084,
+        43.0822
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: красные мостки у подножия водопада, жёлтый дождевик."
+    },
+    {
+      "id": "niagara-balloon",
+      "name": "Воздушный шар над Ниагарой",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -79.06199,
+        43.09008
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: подъём на привязном шаре: вид на мост Рейнбоу и водопады. Точка у остановки рядом."
+    },
+    {
+      "id": "niagara-prospect-point",
+      "name": "Проспект-Пойнт, Ниагара",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -79.0697,
+        43.08614
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 ноября 2025: Американский водопад на закате и в цветной подсветке."
+    },
+    {
+      "id": "tribune-tower",
+      "name": "Трибьюн-тауэр, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.6237,
+        41.89038
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: неоготический вход и башня."
+    },
+    {
+      "id": "wrigley-building",
+      "name": "Ригли-билдинг, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62482,
+        41.8895
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: вход и переход между корпусами; позже башня с воды."
+    },
+    {
+      "id": "dusable-bridge",
+      "name": "Мост Дюсейбла, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62468,
+        41.8885
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: мост и река Чикаго перед прогулкой по воде. 8 ноября 2025: развод мостов: поднятое крыло на фоне Ригли-билдинг."
+    },
+    {
+      "id": "marina-city",
+      "name": "Марина-Сити, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62881,
+        41.88787
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: круглые башни-«кукурузы», снято с воды."
+    },
+    {
+      "id": "ping-tom-park",
+      "name": "Парк Пин Тома, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.63491,
+        41.85696
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: китайский павильон на берегу, снято с воды."
+    },
+    {
+      "id": "willis-tower",
+      "name": "Уиллис-тауэр, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.63588,
+        41.8785
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: вид снизу, с воды."
+    },
+    {
+      "id": "jewelers-building",
+      "name": "Джуэлерс-билдинг, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62679,
+        41.88653
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: башня с куполом над рекой."
+    },
+    {
+      "id": "brat-2-bench",
+      "name": "Скамейка из «Брата 2», Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62685,
+        41.8872
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 ноября 2025: каменная скамья с фонарями у реки. Точка у соседнего памятника на Хилд-сквер."
+    },
+    {
+      "id": "chicago-cultural-center",
+      "name": "Чикагский культурный центр",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.6248,
+        41.88386
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: арка входа с венком."
+    },
+    {
+      "id": "cloud-gate",
+      "name": "Cloud Gate, «Боб», Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62334,
+        41.88269
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: зеркальная скульптура в Миллениум-парке."
+    },
+    {
+      "id": "chicago-orchestra-hall",
+      "name": "Оркестр-холл, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62509,
+        41.87898
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: фасад с именем Вагнера и табличкой Theodore Thomas Orchestra Hall."
+    },
+    {
+      "id": "art-institute-chicago",
+      "name": "Чикагский институт искусств",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62307,
+        41.87961
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: «Стога» Моне, «Американская готика», гравюры Хиросигэ и львы у входа."
+    },
+    {
+      "id": "van-buren-station",
+      "name": "Парижский вход на станцию Ван-Бюрен, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62394,
+        41.87701
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: павильон в стиле парижского метро."
+    },
+    {
+      "id": "harold-washington-library",
+      "name": "Библиотека Гарольда Вашингтона, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62821,
+        41.87628
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: красное здание с зелёными фигурами на крыше."
+    },
+    {
+      "id": "wicker-park",
+      "name": "Уикер-Парк, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.67761,
+        41.90984
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: эстакада у станции Дэймен, магазин Supreme и тыквы на крыльце."
+    },
+    {
+      "id": "ukrainian-village-chicago",
+      "name": "Украинская деревня, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.68193,
+        41.89584
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: ресторан «Старий Львів»."
+    },
+    {
+      "id": "volodymyr-olha-church",
+      "name": "Церковь Святых Владимира и Ольги, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.68378,
+        41.89514
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: мозаика крещения Руси над входом."
+    },
+    {
+      "id": "marshall-field-building",
+      "name": "Универмаг Marshall Field, Чикаго",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62706,
+        41.88386
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: часы на углу и табличка Marshall Field and Company."
+    },
+    {
+      "id": "chicago-theatre",
+      "name": "Чикагский театр",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -87.62719,
+        41.8855
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 ноября 2025: светящаяся вывеска CHICAGO."
+    },
+    {
+      "id": "abu-dhabi-corniche-beach",
+      "name": "Пляж Корниш, Абу-Даби",
+      "country": "ОАЭ",
+      "iso": "784",
+      "region": "Азия",
+      "coords": [
+        54.33802,
+        24.47235
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 ноября 2025: пляж и вид на Марину."
+    },
+    {
+      "id": "qasr-al-hosn",
+      "name": "Каср-аль-Хосн, Абу-Даби",
+      "country": "ОАЭ",
+      "iso": "784",
+      "region": "Азия",
+      "coords": [
+        54.35467,
+        24.48236
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 ноября 2025: белая крепость и сторожевая башня."
+    },
+    {
+      "id": "abu-dhabi-cultural-foundation",
+      "name": "Культурный фонд, Абу-Даби",
+      "country": "ОАЭ",
+      "iso": "784",
+      "region": "Азия",
+      "coords": [
+        54.35713,
+        24.48283
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 ноября 2025: дворик со скульптурой из рыб рядом с крепостью."
+    },
+    {
+      "id": "sheikh-zayed-mosque",
+      "name": "Мечеть шейха Зайда, Абу-Даби",
+      "country": "ОАЭ",
+      "iso": "784",
+      "region": "Азия",
+      "coords": [
+        54.47427,
+        24.41245
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 ноября 2025: вечер: двор, галереи и молитвенный зал с люстрами."
     }
   ],
   "visits": [
@@ -16780,7 +17786,8 @@
       "from": "2025-11-04",
       "source": "Геометка в приложении Фото",
       "precision": "day",
-      "note": "Бруклин / Brighton Beach, серия 21:01–21:26."
+      "note": "Бруклин / Brighton Beach, серия 21:01–21:26.",
+      "order": "10:38"
     },
     {
       "place": "grootbrak",
@@ -17157,42 +18164,48 @@
       "from": "2025-11-02",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "Личный кадр на Times Square; подтверждён городской визит, не только аэропорт JFK."
+      "note": "Личный кадр на Times Square; подтверждён городской визит, не только аэропорт JFK.",
+      "order": "10:20"
     },
     {
       "place": "nyc",
       "from": "2025-11-04",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "Личный кадр с панорамой Манхэттена на смотровой площадке. Дата 4 ноября взята из заголовка Фото; EXIF/фильтр показывают иной часовой пояс."
+      "note": "Личный кадр с панорамой Манхэттена на смотровой площадке. Дата 4 ноября взята из заголовка Фото; EXIF/фильтр показывают иной часовой пояс.",
+      "order": "10:38"
     },
     {
       "place": "buffalo",
       "from": "2025-11-06",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "City Hall утром и старый County Hall вечером: подтверждён город и возвращение после Ниагары в тот же день."
+      "note": "City Hall утром и старый County Hall вечером: подтверждён город и возвращение после Ниагары в тот же день.",
+      "order": "09:19"
     },
     {
       "place": "niagara-us",
       "from": "2025-11-06",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "Личные фото с американской стороны, Niagara Falls State Park / New York State Parks и Cave of the Winds. Указатели перехода в Канаду сами по себе не подтверждают пересечение границы."
+      "note": "Личные фото с американской стороны, Niagara Falls State Park / New York State Parks и Cave of the Winds. Указатели перехода в Канаду сами по себе не подтверждают пересечение границы.",
+      "order": "10:35"
     },
     {
       "place": "winnetka",
       "from": "2025-11-07",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "Личная серия в Виннетке с экстерьером дома из «Один дома», после железнодорожных кадров. Координата относится к центру города, без частного адреса."
+      "note": "Личная серия в Виннетке с экстерьером дома из «Один дома», после железнодорожных кадров. Координата относится к центру города, без частного адреса.",
+      "order": "11:11"
     },
     {
       "place": "chicago",
       "from": "2025-11-07",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "После Виннетки: река Чикаго, мосты и небоскрёбы, оригинал с днём 7 ноября."
+      "note": "После Виннетки: река Чикаго, мосты и небоскрёбы, оригинал с днём 7 ноября.",
+      "order": "13:10"
     },
     {
       "place": "hongkong",
@@ -25799,6 +26812,718 @@
       "precision": "day",
       "note": "Утренняя прогулка по городу и CodeFest 14.",
       "order": "09:17"
+    },
+    {
+      "place": "abudhabi",
+      "from": "2025-11-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День между рейсами: пляж Корниш, Каср-аль-Хосн и мечеть шейха Зайда.",
+      "order": "14:10"
+    },
+    {
+      "place": "central-park-zoo",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Морские львы в бассейне и пингвины.",
+      "order": "11:04"
+    },
+    {
+      "place": "bethesda-fountain",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонтан и озеро с террасы.",
+      "order": "11:53"
+    },
+    {
+      "place": "amnh",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад, динозавры, зал африканских млекопитающих.",
+      "order": "12:13"
+    },
+    {
+      "place": "statue-of-liberty",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид с борта прогулочного судна.",
+      "order": "16:10"
+    },
+    {
+      "place": "charging-bull",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бронзовый бык и толпа вокруг него.",
+      "order": "10:27"
+    },
+    {
+      "place": "wall-street",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Указатель Wall St и вид на Церковь Троицы.",
+      "order": "10:32"
+    },
+    {
+      "place": "museum-911",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стальные опоры башен, последняя колонна, пожарная машина.",
+      "order": "11:05"
+    },
+    {
+      "place": "33-thomas-street",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бетонная башня без окон.",
+      "order": "12:02"
+    },
+    {
+      "place": "ghostbusters-firehouse",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные ворота и эмблема с привидением.",
+      "order": "12:10"
+    },
+    {
+      "place": "madison-square-park",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парк и башня MetLife с часами.",
+      "order": "15:00"
+    },
+    {
+      "place": "washington-mews",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мощёный переулок с белыми домиками.",
+      "order": "15:27"
+    },
+    {
+      "place": "manhattan-bridge-arch",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная арка у въезда на мост со стороны Чайна-тауна.",
+      "order": "16:12"
+    },
+    {
+      "place": "brighton-beach",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Русские вывески, книжные развалы, пляж и станция метро.",
+      "order": "11:50"
+    },
+    {
+      "place": "empire-state-building",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снаружи днём; вечером с красно-синей подсветкой.",
+      "order": "14:54"
+    },
+    {
+      "place": "empire-state-building",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снаружи, снизу вверх.",
+      "order": "14:50"
+    },
+    {
+      "place": "macys-herald-square",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рождественские украшения на фасаде.",
+      "order": "14:57"
+    },
+    {
+      "place": "macys-herald-square",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Витрины и вход с часами.",
+      "order": "10:49"
+    },
+    {
+      "place": "edge-nyc",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стеклянный пол и закат над Манхэттеном.",
+      "order": "16:10"
+    },
+    {
+      "place": "vessel-nyc",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Медные лестницы вечером.",
+      "order": "17:35"
+    },
+    {
+      "place": "high-line-plinth",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптура огромного голубя.",
+      "order": "17:41"
+    },
+    {
+      "place": "marble-collegiate-church",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Шпиль вечером.",
+      "order": "17:52"
+    },
+    {
+      "place": "harry-potter-store-nyc",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красная телефонная будка с плакатами о розыске.",
+      "order": "18:13"
+    },
+    {
+      "place": "grand-central",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с часами и главный зал.",
+      "order": "11:17"
+    },
+    {
+      "place": "saint-thomas-nyc",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Портал и круглое окно на Пятой авеню.",
+      "order": "11:43"
+    },
+    {
+      "place": "wollman-rink",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Катание на коньках.",
+      "order": "12:28"
+    },
+    {
+      "place": "sesame-street-nyc",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Указатель Sesame Street. Точка у перекрёстка с Бродвеем.",
+      "order": "13:04"
+    },
+    {
+      "place": "men-in-black-hq",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вентиляционная башня тоннеля Бруклин — Бэттери.",
+      "order": "15:28"
+    },
+    {
+      "place": "battery-control-house",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичный павильон с часами на фронтоне.",
+      "order": "15:31"
+    },
+    {
+      "place": "battery-park",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Силуэт статуи Свободы с набережной.",
+      "order": "15:37"
+    },
+    {
+      "place": "roosevelt-island-tram",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Видео из кабины над Ист-Ривер.",
+      "order": "16:23"
+    },
+    {
+      "place": "roosevelt-island",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные буквы RI, мост Куинсборо и закат.",
+      "order": "16:27"
+    },
+    {
+      "place": "blackwell-house",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белый деревянный дом с верандой.",
+      "order": "16:32"
+    },
+    {
+      "place": "smallpox-hospital",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стены в плюще.",
+      "order": "16:48"
+    },
+    {
+      "place": "central-synagogue-nyc",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Два купола на фоне небоскрёбов.",
+      "order": "17:20"
+    },
+    {
+      "place": "buffalo-city-hall",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня в стиле ар-деко; рядом здание федерального суда.",
+      "order": "09:31"
+    },
+    {
+      "place": "buffalo-electric-tower",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белая башня с цветной подсветкой.",
+      "order": "18:44"
+    },
+    {
+      "place": "buffalo-savings-bank",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Золотой купол и вход с вывеской M&T Bank.",
+      "order": "18:45"
+    },
+    {
+      "place": "buffalo-liberty-building",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Копии статуи Свободы на крыше.",
+      "order": "19:04"
+    },
+    {
+      "place": "buffalo-county-hall",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часовая башня в зелёной подсветке.",
+      "order": "19:08"
+    },
+    {
+      "place": "buffalo-old-post-office",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Неоготическое здание с высокой башней.",
+      "order": "19:18"
+    },
+    {
+      "place": "buffalo-lafayette-square",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник солдатам и морякам.",
+      "order": "19:27"
+    },
+    {
+      "place": "niagara-terrapin-point",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Край водопада Подкова с американского берега.",
+      "order": "11:19"
+    },
+    {
+      "place": "cave-of-the-winds",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные мостки у подножия водопада, жёлтый дождевик.",
+      "order": "12:07"
+    },
+    {
+      "place": "niagara-balloon",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подъём на привязном шаре: вид на мост Рейнбоу и водопады. Точка у остановки рядом.",
+      "order": "15:27"
+    },
+    {
+      "place": "niagara-prospect-point",
+      "from": "2025-11-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Американский водопад на закате и в цветной подсветке.",
+      "order": "17:09"
+    },
+    {
+      "place": "tribune-tower",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Неоготический вход и башня.",
+      "order": "13:46"
+    },
+    {
+      "place": "wrigley-building",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход и переход между корпусами; позже башня с воды.",
+      "order": "13:47"
+    },
+    {
+      "place": "dusable-bridge",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост и река Чикаго перед прогулкой по воде.",
+      "order": "13:50"
+    },
+    {
+      "place": "dusable-bridge",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Развод мостов: поднятое крыло на фоне Ригли-билдинг.",
+      "order": "09:31"
+    },
+    {
+      "place": "marina-city",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Круглые башни-«кукурузы», снято с воды.",
+      "order": "14:22"
+    },
+    {
+      "place": "ping-tom-park",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Китайский павильон на берегу, снято с воды.",
+      "order": "15:00"
+    },
+    {
+      "place": "willis-tower",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид снизу, с воды.",
+      "order": "15:15"
+    },
+    {
+      "place": "jewelers-building",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня с куполом над рекой.",
+      "order": "15:27"
+    },
+    {
+      "place": "brat-2-bench",
+      "from": "2025-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная скамья с фонарями у реки. Точка у соседнего памятника на Хилд-сквер.",
+      "order": "15:42"
+    },
+    {
+      "place": "chicago-cultural-center",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка входа с венком.",
+      "order": "10:59"
+    },
+    {
+      "place": "cloud-gate",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Зеркальная скульптура в Миллениум-парке.",
+      "order": "11:04"
+    },
+    {
+      "place": "chicago-orchestra-hall",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с именем Вагнера и табличкой Theodore Thomas Orchestra Hall.",
+      "order": "11:14"
+    },
+    {
+      "place": "art-institute-chicago",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "«Стога» Моне, «Американская готика», гравюры Хиросигэ и львы у входа.",
+      "order": "11:24"
+    },
+    {
+      "place": "van-buren-station",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Павильон в стиле парижского метро.",
+      "order": "12:00"
+    },
+    {
+      "place": "harold-washington-library",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красное здание с зелёными фигурами на крыше.",
+      "order": "12:06"
+    },
+    {
+      "place": "wicker-park",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Эстакада у станции Дэймен, магазин Supreme и тыквы на крыльце.",
+      "order": "13:47"
+    },
+    {
+      "place": "ukrainian-village-chicago",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ресторан «Старий Львів».",
+      "order": "14:24"
+    },
+    {
+      "place": "volodymyr-olha-church",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мозаика крещения Руси над входом.",
+      "order": "14:25"
+    },
+    {
+      "place": "marshall-field-building",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Часы на углу и табличка Marshall Field and Company.",
+      "order": "16:20"
+    },
+    {
+      "place": "chicago-theatre",
+      "from": "2025-11-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Светящаяся вывеска CHICAGO.",
+      "order": "17:04"
+    },
+    {
+      "place": "abu-dhabi-corniche-beach",
+      "from": "2025-11-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пляж и вид на Марину.",
+      "order": "14:15"
+    },
+    {
+      "place": "qasr-al-hosn",
+      "from": "2025-11-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белая крепость и сторожевая башня.",
+      "order": "16:47"
+    },
+    {
+      "place": "abu-dhabi-cultural-foundation",
+      "from": "2025-11-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворик со скульптурой из рыб рядом с крепостью.",
+      "order": "16:52"
+    },
+    {
+      "place": "sheikh-zayed-mosque",
+      "from": "2025-11-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер: двор, галереи и молитвенный зал с люстрами.",
+      "order": "19:27"
+    },
+    {
+      "place": "times-square",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Таймс-сквер днём и вечером.",
+      "order": "10:29"
+    },
+    {
+      "place": "times-square",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя площадь.",
+      "order": "17:58"
+    },
+    {
+      "place": "plaza-nyc",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Отель «Плаза».",
+      "order": "10:56"
+    },
+    {
+      "place": "plaza-nyc",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стеклянный куб Apple изнутри.",
+      "order": "11:58"
+    },
+    {
+      "place": "central-park",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пруд и небоскрёбы.",
+      "order": "11:20"
+    },
+    {
+      "place": "central-park",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скалы, осенние деревья и арка.",
+      "order": "12:07"
+    },
+    {
+      "place": "trinity-church-nyc",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Шпиль в конце Уолл-стрит.",
+      "order": "10:36"
+    },
+    {
+      "place": "memorial-911",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бассейны с именами погибших.",
+      "order": "10:45"
+    },
+    {
+      "place": "nypl",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход с колоннами.",
+      "order": "14:27"
+    },
+    {
+      "place": "nypl",
+      "from": "2025-11-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад в вечерней подсветке.",
+      "order": "18:50"
+    },
+    {
+      "place": "flatiron",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание-утюг от Мэдисон-сквер.",
+      "order": "14:55"
+    },
+    {
+      "place": "nyc-chinatown",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пелл-стрит.",
+      "order": "16:19"
+    },
+    {
+      "place": "brooklyn-bridge",
+      "from": "2025-11-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид с борта прогулочного судна.",
+      "order": "15:55"
+    },
+    {
+      "place": "brooklyn-bridge",
+      "from": "2025-11-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по мосту на закате.",
+      "order": "16:48"
+    },
+    {
+      "place": "st-patrick-nyc",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад и шпили.",
+      "order": "11:39"
+    },
+    {
+      "place": "trump-tower",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Атриум с флагами.",
+      "order": "11:51"
+    },
+    {
+      "place": "dumbo",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Манхэттенский мост между кирпичными домами и набережная.",
+      "order": "13:44"
+    },
+    {
+      "place": "chrysler-building",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход в здание; позже шпиль с подсветкой.",
+      "order": "17:32"
+    },
+    {
+      "place": "rockefeller-center",
+      "from": "2025-11-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каток и башня вечером.",
+      "order": "17:51"
     }
   ],
   "legs": [
@@ -27689,7 +29414,7 @@
     },
     {
       "id": "archive-usa25",
-      "name": "Нью-Йорк, Ниагара и Чикаго",
+      "name": "Нью-Йорк, Ниагара, Чикаго и Абу-Даби",
       "from": "2025-11-01",
       "to": "2025-11-10",
       "places": [
@@ -27697,7 +29422,88 @@
         "buffalo",
         "niagara-us",
         "winnetka",
-        "chicago"
+        "chicago",
+        "abudhabi",
+        "central-park-zoo",
+        "bethesda-fountain",
+        "amnh",
+        "statue-of-liberty",
+        "charging-bull",
+        "wall-street",
+        "museum-911",
+        "33-thomas-street",
+        "ghostbusters-firehouse",
+        "madison-square-park",
+        "washington-mews",
+        "manhattan-bridge-arch",
+        "brighton-beach",
+        "empire-state-building",
+        "macys-herald-square",
+        "edge-nyc",
+        "vessel-nyc",
+        "high-line-plinth",
+        "marble-collegiate-church",
+        "harry-potter-store-nyc",
+        "grand-central",
+        "saint-thomas-nyc",
+        "wollman-rink",
+        "sesame-street-nyc",
+        "men-in-black-hq",
+        "battery-control-house",
+        "battery-park",
+        "roosevelt-island-tram",
+        "roosevelt-island",
+        "blackwell-house",
+        "smallpox-hospital",
+        "central-synagogue-nyc",
+        "buffalo-city-hall",
+        "buffalo-electric-tower",
+        "buffalo-savings-bank",
+        "buffalo-liberty-building",
+        "buffalo-county-hall",
+        "buffalo-old-post-office",
+        "buffalo-lafayette-square",
+        "niagara-terrapin-point",
+        "cave-of-the-winds",
+        "niagara-balloon",
+        "niagara-prospect-point",
+        "tribune-tower",
+        "wrigley-building",
+        "dusable-bridge",
+        "marina-city",
+        "ping-tom-park",
+        "willis-tower",
+        "jewelers-building",
+        "brat-2-bench",
+        "chicago-cultural-center",
+        "cloud-gate",
+        "chicago-orchestra-hall",
+        "art-institute-chicago",
+        "van-buren-station",
+        "harold-washington-library",
+        "wicker-park",
+        "ukrainian-village-chicago",
+        "volodymyr-olha-church",
+        "marshall-field-building",
+        "chicago-theatre",
+        "abu-dhabi-corniche-beach",
+        "qasr-al-hosn",
+        "abu-dhabi-cultural-foundation",
+        "sheikh-zayed-mosque",
+        "times-square",
+        "plaza-nyc",
+        "central-park",
+        "trinity-church-nyc",
+        "memorial-911",
+        "nypl",
+        "flatiron",
+        "nyc-chinatown",
+        "brooklyn-bridge",
+        "st-patrick-nyc",
+        "trump-tower",
+        "dumbo",
+        "chrysler-building",
+        "rockefeller-center"
       ]
     },
     {
