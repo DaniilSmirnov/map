@@ -113,7 +113,7 @@ export const knownDays: Record<string, [month: number, from: number, to?: number
 };
 // Each source contributes dated visits; airport records alone never create a city visit.
 for (const item of historyData.places) {
-  if (!places.some(p=>p.id===item.id)) places.push({...item,coords:item.coords as [number,number],region:item.region as Region,evidence:item.evidence as Evidence,coordinateAccuracy:'approximate',months:[],years:[],baseMonths:[]});
+  if (!places.some(p=>p.id===item.id)) places.push({...item,coords:item.coords as [number,number],region:item.region as Region,evidence:item.evidence as Evidence,coordinateAccuracy:('coordinateAccuracy' in item?item.coordinateAccuracy:'approximate') as Place['coordinateAccuracy'],months:[],years:[],baseMonths:[]});
 }
 for (const place of places) {
   const visits=historyData.visits.filter(v=>v.place===place.id);
@@ -140,3 +140,4 @@ export const chapters = [
   {month:11,title:'Ещё немного южнее',text:'Цветная Суботица, крепость Ниша и мосты Скопье.',theme:'castle',tags:['Суботица','Ниш','Скопье']},
   {month:12,title:'Закончить год у океана',text:'Кейптаун, Капский полуостров и большая дорога по ЮАР.',theme:'cape',tags:['Кейптаун','ЮАР','Океан']},
 ];
+

@@ -77,14 +77,14 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,243);assert.equal(history.visits.length,380);
+assert.equal(history.places.length,261);assert.equal(history.visits.length,405);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
 assert(placeMonthMatches(almaty,5,2025));assert(placeMonthMatches(almaty,7,2025));assert(!placeMonthMatches(almaty,8,2025));assert(placeMonthMatches(almaty,8,2022));
 assert(!places.some(p=>['sealand','alishan','kirkenes'].includes(p.id)),'Plans, guest posts and adverts must not create visits');
 for(const p of places) {assert(p.years?.length);assert(p.coords.every(Number.isFinite));assert(Math.abs(p.coords[0])<=180&&Math.abs(p.coords[1])<=85);}
-for(const p of history.places) {assert(p.coordinateSource==='OpenStreetMap'||p.gazetteerId&&p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
+for(const p of history.places) {assert(p.coordinateSource==='OpenStreetMap'||p.coordinateSource==='Wikidata'&&/^Q[1-9][0-9]*$/.test(p.wikidataId)||p.gazetteerId&&p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
 const heidelberg=places.find(p=>p.id==='heidelberg-za');assert(heidelberg.coords[0]>20&&heidelberg.coords[0]<22&&heidelberg.coords[1]<-33,'Heidelberg must be in Western Cape, not Gauteng');
 assert(stopDates.barrydale.some(d=>d.from==='2026-12-20'&&!d.uncertain));
 for(const v of history.visits) {assert(places.some(p=>p.id===v.place));assert(v.from<=(v.to||v.from));for(const id of v.postIds||[])assert(history.posts[id]||[369].includes(id));}
@@ -159,3 +159,26 @@ assert.equal(nov.places.length,37);
 // Google Photos, November 2019 – December 2021.
 assert.equal(firstVisitDay(places.find(p=>p.id==='aalto'),2019),'2019-11-15');assert.equal(firstVisitDay(places.find(p=>p.id==='novgorod'),2020),'2020-10-18');
 assert.equal(firstVisitDay(places.find(p=>p.id==='belgorod'),2021),'2021-06-12');assert(placeMonthMatches(places.find(p=>p.id==='burgas'),12,2021));
+
+
+// Fourth photo pass: dated stops, timezone windows and corrected Kyushu chronology.
+assert.equal(firstVisitDay(places.find(p=>p.id==='sanfrancisco'),2024),null,'Camera timezone uncertainty must not become an exact day');
+assert(placeMonthMatches(places.find(p=>p.id==='sanfrancisco'),7,2024));
+assert(!placeMonthMatches(places.find(p=>p.id==='sanfrancisco'),7,2026));
+assert.equal(firstVisitDay(places.find(p=>p.id==='shanghai'),2024),'2024-09-14');
+assert.equal(firstVisitDay(places.find(p=>p.id==='sakurajima'),2024),'2024-12-08');
+assert.equal(firstVisitDay(places.find(p=>p.id==='shimabara'),2024),'2024-12-08');
+assert.equal(firstVisitDay(places.find(p=>p.id==='nanzoin'),2024),'2024-12-04');
+assert.equal(places.find(p=>p.id==='kumamoto').gazetteerId,'1858420');
+assert.deepEqual(groundLegs.filter(l=>['kyushu-1','kyushu-2','kyushu-photo-5'].includes(l.id)).map(l=>[l.from,l.to]),[['fukuoka','dazaifu'],['dazaifu','yanagawa'],['yanagawa','nagasaki']]);
+assert.deepEqual(groundLegs.filter(l=>['kyushu-photo-8','kyushu-photo-9','kyushu-photo-10','kyushu-photo-11'].includes(l.id)).map(l=>[l.from,l.to]),[['shimabara','kumamoto'],['kumamoto','kagoshima'],['kagoshima','sakurajima'],['sakurajima','kagoshima']]);
+assert(!groundLegs.some(l=>l.from==='sanfrancisco'&&l.to==='airport:LAX'),'Unobserved return route must stay a gap');
+assert(!groundLegs.some(l=>l.from==='osaka'&&l.to==='beijing'),'International flight must not become a ground connection');
+
+// Fourth pass city detail shares the curated trip and keeps uncertain dates as windows.
+inTrip('archive-california24',['santa-monica-pier','venice-canals','hollywood-walk-of-fame','chinese-theatre','alamo-square']);
+inTrip('archive-shanghai24',['shanghai-bund','yuyuan-garden']);inTrip('archive-kyushu',['shimabara-castle','shinchi-chinatown','tenmonkan','dotonbori-glico']);
+assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),null);
+assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
+
+assert.equal(places.length,332);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
