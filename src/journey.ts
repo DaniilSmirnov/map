@@ -27,11 +27,10 @@ export const flightGaps=flights.filter(f=>!f.canceled).flatMap((f,i,list)=>{cons
 export interface StopDate { from: string; to?: string; label: string; source: string; uncertain?: boolean; precision?: string; note?:string; postIds?: number[]; /** Local time of day, only to put the stops of one day in order. */ order?: string }
 // Flight windows are airport anchors; they do not imply an uninterrupted city stay.
 export const stopDates: Record<string, StopDate[]> = {
-  paphos: [{from:'2026-01-01',to:'2026-01-02',label:'Начало января · до вылета с Кипра',source:'Фото + вылет LCA 2 января'}],
-  'north-cyprus': [{from:'2026-01-01',to:'2026-01-02',label:'Начало января · день требует уточнения',source:'Подтверждено владельцем',uncertain:true}],
+  'north-cyprus': [{from:'2026-01-01',order:'14:34',label:'1 января · полуостров Карпас',source:'Фото + подтверждение владельца'}],
   sofia: [{from:'2026-01-03',label:'3 января · между рейсами',source:'Фото + Flighty'}],
-  berlin: [{from:'2026-01-03',to:'2026-01-06',label:'3–6 января · границы по перелётам',source:'Flighty; фото 4 января'}],
-  bucharest: [{from:'2026-01-06',to:'2026-01-07',label:'6–7 января · границы по перелётам',source:'Фото + Flighty'}],
+  berlin: [{from:'2026-01-03',to:'2026-01-06',order:'11:23',label:'3–6 января · границы по перелётам',source:'Flighty; фото 4 января'}],
+  bucharest: [{from:'2026-01-06',to:'2026-01-07',order:'20:23',label:'6–7 января · границы по перелётам',source:'Фото + Flighty'}],
   antalya: [{from:'2026-01-08',to:'2026-01-11',label:'8–11 января · границы по перелётам',source:'Flighty + подтверждение владельца'}],
   samarkand: [{from:'2026-02-21',to:'2026-02-23',label:'21–23 февраля · границы по перелётам',source:'Фото + Flighty'}],
   tashkent: [{from:'2026-02-01',to:'2026-02-28',label:'Февраль · требует перепроверки',source:'Предыдущее визуальное распознавание; в Flighty только Самарканд',uncertain:true},{from:'2026-07-11',to:'2026-07-12',label:'11–12 июля',source:'Фото + Flighty'}],
@@ -90,7 +89,7 @@ export const stopDates: Record<string, StopDate[]> = {
   muizenberg: [{from:'2026-12-22',label:'22 декабря · точка истории у Мёйзенберга',source:'История + узнаваемые фото'}],
 };
 /** These have a stop date for the route, but the source does not say on which day the place itself was seen. */
-const dayUnknown=new Set(['paphos']);
+const dayUnknown=new Set<string>();
 /** First day of the first confirmed visit, or null when only the month is known. */
 export function firstVisitDay(place: Place, year=2026): string|null {
   if(!placeYearMatches(place,year)||(year===2026&&dayUnknown.has(place.id))) return null;
@@ -169,7 +168,7 @@ export const groundLegs: GroundLeg[] = [
 export interface Trip { id: string; name: string; from: string; to: string; places: string[] }
 const trip = (id: string, name: string, from: string, to: string, ids: string[]): Trip => ({id,name,from,to,places:ids});
 export const trips: Trip[] = [
-  trip('winter','Кипр, Европа и Анталья','2026-01-01','2026-01-12',['paphos','north-cyprus','sofia','berlin','bucharest','antalya']),
+  trip('winter','Стамбул, Болгария, Кипр, Берлин, Бухарест и Анталья','2025-12-20','2026-01-12',['istanbul','ahmed-fountain','hagia-irene','topkapi','nesebar','burgas-troikata','burgas','burgas-cathedral','burgas-pier','burgas-seagarden','burgas-pantheon','nesebar-stephen','nesebar-sofia','nesebar-pantocrator','nesebar-john-baptist','sunnybeach','burgas-station','sofia','sofia-lions-bridge','sofia-ndk','sofia-market-hall','sofia-petka','sofia-banya-bashi','sofia-mineral-baths','sofia-council-ministers','sofia-party-house','sofia-basilica','sofia-nevsky','sofia-russian-church','sofia-vazov-theatre','sofia-rotunda','sofia-nedelya','sofia-vitosha','sofia-tsar-liberator','sofia-national-assembly','sofia-academy','sofia-library','limassol','limassol-town-hall','limassol-castle','limassol-ayia-napa','limassol-molos','nicosia','nicosia-chrysaliniotissa','rizokarpaso','rizokarpaso-synesios','cape-apostolos-andreas','larnaca','larnaca-lazarus','petra-tou-romiou','paphos','edro-iii','paphos-sea-caves','larnaca-district-office','berlin-treptow-memorial','berlin-world-clock','berlin-red-town-hall','berlin-cathedral','berlin-bebelplatz','berlin-russian-embassy','berlin-brandenburg-gate','berlin-reichstag','berlin-tv-tower','berlin-marienkirche','berlin-nikolaikirche','berlin-maerkisches-museum','berlin-east-side-gallery','berlin-oberbaum','berlin-checkpoint-charlie','berlin-topography-terror','berlin-gropius-bau','berlin-abgeordnetenhaus','berlin-potsdamer-platz','berlin-holocaust-memorial','berlin-admiralspalast','berlin-ensemble','berlin-state-library','berlin-altes-museum','berlin-charlottenburg','berlin-charlottenburg-town-hall','berlin-karl-marx-allee','berlin-gedaechtniskirche','berlin-friedrichswerder','berlin-tiergarten-memorial','berlin-stasi-museum','berlin-glaubenskirche','berlin-lichtenberg-court','bucharest-cec','bucharest-caru-cu-bere','bucharest-stavropoleos','bucharest-national-bank','bucharest-zlatari','bucharest-military-circle','bucharest-continental','bucharest-university-library','bucharest-athenaeum','bucharest-kretzulescu','bucharest-parliament','bucharest-macca-vilacrosse','belgrade','duden-upper','duden-lower','north-cyprus','berlin','bucharest','antalya']),
   trip('samarkand','Самарканд','2026-02-21','2026-02-23',['samarkand']),
   trip('karelia','Карелия и Валаам','2026-02-25','2026-02-25',['sortavala','valaam']),
   trip('istanbul','Стамбул','2026-03-05','2026-03-09',['istanbul']),
