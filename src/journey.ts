@@ -175,7 +175,7 @@ export const trips: Trip[] = [
   trip('montenegro','Черногория через Белград','2026-09-18','2026-09-27',['kotor','perast','tivat']),
   trip('novisad','Нови-Сад','2026-10-17','2026-10-17',['belgrade','novisad']),
   trip('subotica','Суботица','2026-11-04','2026-11-04',['belgrade','subotica']),
-  trip('nis','Ниш','2026-11-07','2026-11-08',['nis']),
+  trip('nis','Ниш','2026-11-07','2026-11-08',['nis','nis-fortress','skull-tower']),
   trip('skopje','Скопье','2026-11-20','2026-11-21',['skopje']),
   trip('garden-route','Garden Route · 14–21 декабря','2026-12-14','2026-12-21',['capetown','bettysbay','hermanus','agulhas','bredasdorp','swellendam','riversdale','mosselbay','wilderness','knysna','thecrags','plettenberg','keurboom','oudtshoorn','ladismith','barrydale']),
   trip('south-africa','ЮАР · Кейптаун и Garden Route','2026-12-06','2026-12-30',places.filter(p=>p.country==='ЮАР').map(p=>p.id)),
