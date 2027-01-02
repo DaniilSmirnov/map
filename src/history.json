@@ -21032,6 +21032,202 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "27 августа 2022. Указатель с названием пешеходной улицы."
+    },
+    {
+      "id": "sofia-one-man",
+      "name": "Инсталляция «One Man», София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32627,
+        42.69581
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 марта 2022: светящаяся фигура человека из экранов на месте бывшего мавзолея, вечером."
+    },
+    {
+      "id": "sofia-central-station",
+      "name": "Центральный вокзал, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32077,
+        42.71223
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 марта 2022: зал вокзала с часами, поздно вечером."
+    },
+    {
+      "id": "nesebar-mig21",
+      "name": "Памятник лётчикам с МиГ-21, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.70156,
+        42.66414
+      ],
+      "coordinateSource": "Published page",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 марта 2022: истребитель МиГ-21 с номером 277 на постаменте, вечером.",
+      "coordinateReference": "https://www.tracesofwar.com/sights/157030/Nessebar-Pilots-Monument.htm"
+    },
+    {
+      "id": "nesebar-babata-dunes",
+      "name": "Дюны Бабата, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.70667,
+        42.66094
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 марта, 1 и 2 апреля 2022: песчаные дюны у моря между Несебыром и Солнечным берегом. Точка обозначает дюны целиком."
+    },
+    {
+      "id": "burgas-alyosha",
+      "name": "Памятник советским воинам «Алёша», Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.47065,
+        42.49791
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 апреля 2022: колонна с фигурой солдата у площади Тройката."
+    },
+    {
+      "id": "burgas-mechanical-school",
+      "name": "Техникум механотехники, Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.46981,
+        42.50725
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 апреля 2022: фасад со старой вывеской техникума, сейчас гимназия механоэлектротехники и электроники."
+    },
+    {
+      "id": "nesebar-fortress-wall",
+      "name": "Крепостная стена, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.73073,
+        42.65888
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2022: руины стены у входа в старый город."
+    },
+    {
+      "id": "nesebar-assumption",
+      "name": "Церковь Успения Богородицы, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.73637,
+        42.6601
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 апреля 2022: каменная церковь с белой колокольней и старым деревом под навесом во дворе."
+    },
+    {
+      "id": "nesebar-archangels",
+      "name": "Церковь Архангелов Михаила и Гавриила, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.73511,
+        42.65964
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 апреля 2022: полосатые стены с арками и шахматной кладкой, ночью."
+    },
+    {
+      "id": "lappee-bell-tower",
+      "name": "Колокольня церкви Лаппеэ, Лаппеэнранта",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        28.1884,
+        61.05841
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 апреля 2022: жёлтая башня на кирпичном основании. Точка стоит у церкви Святой Марии, рядом с которой находится колокольня."
+    },
+    {
+      "id": "police-vendace",
+      "name": "Скульптура «Полицейские ряпушки», Лаппеэнранта",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        28.19127,
+        61.0573
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 апреля 2022: рыба из стальных колец у отделения полиции."
+    },
+    {
+      "id": "isokristiina",
+      "name": "Торговый центр «ИсоКристина», Лаппеэнранта",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        28.19381,
+        61.0568
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 апреля 2022: стеклянный вход с вывесками."
+    },
+    {
+      "id": "vyborg-castle",
+      "name": "Выборгский замок",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        28.72887,
+        60.71569
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 апреля 2022: замок и башня Святого Олафа в сумерках."
     }
   ],
   "visits": [
@@ -36319,6 +36515,246 @@
       "precision": "day",
       "note": "Прогулка по пешеходной улице.",
       "order": "13:09"
+    },
+    {
+      "place": "tallinn",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утро перед вылетом в Бергамо.",
+      "order": "08:05"
+    },
+    {
+      "place": "oleviste",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Шпиль церкви со стороны улицы, по дороге в аэропорт.",
+      "order": "08:05"
+    },
+    {
+      "place": "sofia",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер после прилёта из Бергамо: метро и прогулка по центру.",
+      "order": "18:09"
+    },
+    {
+      "place": "sofia-lions-bridge",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бронзовый лев на мосту.",
+      "order": "19:17"
+    },
+    {
+      "place": "sofia-one-man",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Светящаяся фигура из экранов.",
+      "order": "21:34"
+    },
+    {
+      "place": "sofia-tsar-liberator",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Конный памятник с подсветкой.",
+      "order": "21:41"
+    },
+    {
+      "place": "sofia-nevsky",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с вечерней подсветкой.",
+      "order": "21:43"
+    },
+    {
+      "place": "sofia-central-station",
+      "from": "2022-03-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Зал вокзала с часами.",
+      "order": "22:17"
+    },
+    {
+      "place": "nesebar",
+      "from": "2022-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер в новой части города.",
+      "order": "20:36"
+    },
+    {
+      "place": "nesebar-mig21",
+      "from": "2022-03-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Самолёт на постаменте.",
+      "order": "20:36"
+    },
+    {
+      "place": "nesebar-babata-dunes",
+      "from": "2022-03-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дюны и море в пасмурный день.",
+      "order": "12:43"
+    },
+    {
+      "place": "nesebar-babata-dunes",
+      "from": "2022-04-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Деревянный настил через дюны.",
+      "order": "16:01"
+    },
+    {
+      "place": "burgas",
+      "from": "2022-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу: старые дома и жилые кварталы.",
+      "order": "15:18"
+    },
+    {
+      "place": "burgas-mechanical-school",
+      "from": "2022-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад со старой вывеской.",
+      "order": "16:38"
+    },
+    {
+      "place": "burgas-alyosha",
+      "from": "2022-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колонна и люди на площади.",
+      "order": "16:51"
+    },
+    {
+      "place": "nesebar-babata-dunes",
+      "from": "2022-04-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дюны на закате.",
+      "order": "19:28"
+    },
+    {
+      "place": "nesebar",
+      "from": "2022-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по старому городу.",
+      "order": "14:52"
+    },
+    {
+      "place": "nesebar-fortress-wall",
+      "from": "2022-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Руины стены.",
+      "order": "14:55"
+    },
+    {
+      "place": "nesebar-pantocrator",
+      "from": "2022-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол и арки церкви.",
+      "order": "14:58"
+    },
+    {
+      "place": "nesebar-sofia",
+      "from": "2022-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арки базилики.",
+      "order": "15:18"
+    },
+    {
+      "place": "nesebar-assumption",
+      "from": "2022-04-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двор церкви.",
+      "order": "15:50"
+    },
+    {
+      "place": "nesebar",
+      "from": "2022-04-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер в старом городе, вид на гавань.",
+      "order": "19:21"
+    },
+    {
+      "place": "nesebar-sofia",
+      "from": "2022-04-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Базилика с ночной подсветкой.",
+      "order": "20:25"
+    },
+    {
+      "place": "nesebar-archangels",
+      "from": "2022-04-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стены с ночной подсветкой.",
+      "order": "20:26"
+    },
+    {
+      "place": "lappeenranta",
+      "from": "2022-04-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День в городе после прилёта из Вены.",
+      "order": "11:11"
+    },
+    {
+      "place": "lappee-bell-tower",
+      "from": "2022-04-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня в заснеженном парке.",
+      "order": "12:25"
+    },
+    {
+      "place": "police-vendace",
+      "from": "2022-04-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рыба из стальных колец.",
+      "order": "13:20"
+    },
+    {
+      "place": "isokristiina",
+      "from": "2022-04-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход в торговый центр.",
+      "order": "13:22"
+    },
+    {
+      "place": "vyborg",
+      "from": "2022-04-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Проезд через город по дороге из Финляндии.",
+      "order": "20:01"
+    },
+    {
+      "place": "vyborg-castle",
+      "from": "2022-04-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Замок в сумерках.",
+      "order": "20:01"
     }
   ],
   "legs": [
@@ -37748,6 +38184,16 @@
       "precision": "day",
       "mode": "Автобус",
       "note": "Горы из окна вечером, в 21:06 снова автовокзал. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "bg22-1",
+      "from": "lappeenranta",
+      "to": "vyborg",
+      "date": "2022-04-10",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автобус",
+      "note": "Автобус Лаппеэнранта — Петербург и граница есть на фото. Точная дорога не установлена."
     }
   ],
   "trips": [
@@ -39456,6 +39902,39 @@
         "moscow",
         "moscow-pykhtino",
         "moscow-city"
+      ]
+    },
+    {
+      "id": "bulgaria-apr22",
+      "name": "София, Несебыр, Бургас и Лаппеэнранта",
+      "from": "2022-03-27",
+      "to": "2022-04-10",
+      "places": [
+        "tallinn",
+        "oleviste",
+        "sofia",
+        "sofia-lions-bridge",
+        "sofia-one-man",
+        "sofia-tsar-liberator",
+        "sofia-nevsky",
+        "sofia-central-station",
+        "nesebar",
+        "nesebar-mig21",
+        "nesebar-babata-dunes",
+        "burgas",
+        "burgas-mechanical-school",
+        "burgas-alyosha",
+        "nesebar-fortress-wall",
+        "nesebar-pantocrator",
+        "nesebar-sofia",
+        "nesebar-assumption",
+        "nesebar-archangels",
+        "lappeenranta",
+        "lappee-bell-tower",
+        "police-vendace",
+        "isokristiina",
+        "vyborg",
+        "vyborg-castle"
       ]
     }
   ],
