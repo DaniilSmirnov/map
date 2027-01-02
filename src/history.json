@@ -19211,6 +19211,21 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "2026-01-10: Водопад в море, вечером и на следующий день."
+    },
+    {
+      "id": "sochi-seaport",
+      "name": "Морской порт и морской вокзал, Сочи",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        39.71864,
+        43.58113
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "14 ноября 2025: морской вокзал со шпилем и яхты."
     }
   ],
   "visits": [
@@ -33001,6 +33016,22 @@
       "precision": "day",
       "note": "Водопад и грот за ним.",
       "order": "13:34"
+    },
+    {
+      "place": "sochi",
+      "from": "2025-11-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка у морского вокзала.",
+      "order": "12:11"
+    },
+    {
+      "place": "sochi-seaport",
+      "from": "2025-11-14",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка у морского вокзала.",
+      "order": "12:11"
     }
   ],
   "legs": [
@@ -35808,6 +35839,16 @@
         "kirovsk-murmansk",
         "kirovsk-bigwood",
         "kirovsk-apatit-museum"
+      ]
+    },
+    {
+      "id": "sochi-nov-2025",
+      "name": "Сочи",
+      "from": "2025-11-13",
+      "to": "2025-11-15",
+      "places": [
+        "sochi",
+        "sochi-seaport"
       ]
     }
   ],
