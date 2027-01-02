@@ -14282,6 +14282,156 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Два минарета с красными завершениями."
+    },
+    {
+      "id": "antalya-hadrian-gate",
+      "name": "Ворота Адриана, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.70855,
+        36.88526
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Мраморные арки римских ворот у входа в старый город."
+    },
+    {
+      "id": "antalya-kaleici",
+      "name": "Калеичи, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.70745,
+        36.88436
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Улицы старого города с деревянными эркерами, вечером и днём."
+    },
+    {
+      "id": "antalya-tekeli-mosque",
+      "name": "Мечеть Текели Мехмета-паши, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.70589,
+        36.88651
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Подсвеченный минарет над торговой улицей."
+    },
+    {
+      "id": "antalya-konyaalti",
+      "name": "Пляж Коньяалты, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.64548,
+        36.86561
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Галечный пляж и вид на горы днём и на закате."
+    },
+    {
+      "id": "antalya-friendship-park",
+      "name": "Парк дружбы народов, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.61654,
+        36.85095
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Ряд больших матрёшек и фонтан на площади."
+    },
+    {
+      "id": "antalya-bogacay",
+      "name": "Мост через Богачай, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.62551,
+        36.85274
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Закат над рекой и горами."
+    },
+    {
+      "id": "perge",
+      "name": "Перге",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.85487,
+        36.96447
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Руины античного города: колонны, арки и стены."
+    },
+    {
+      "id": "perge-stadium",
+      "name": "Стадион, Перге",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.85222,
+        36.95958
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Каменные трибуны и сводчатый проход."
+    },
+    {
+      "id": "perge-hellenistic-gate",
+      "name": "Эллинистические ворота, Перге",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.85422,
+        36.9609
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Остатки двух круглых башен."
+    },
+    {
+      "id": "duden-upper",
+      "name": "Верхний водопад Дюден, Анталья",
+      "country": "Турция",
+      "iso": "792",
+      "region": "Азия",
+      "coords": [
+        30.72666,
+        36.96483
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Водопад, река и вид из пещеры за струями."
     }
   ],
   "visits": [
@@ -24228,6 +24378,126 @@
       "source": "Узнано на фото",
       "precision": "day",
       "note": "Прогулка по городу."
+    },
+    {
+      "place": "antalya",
+      "from": "2023-07-27",
+      "source": "Flighty + фото",
+      "precision": "day",
+      "note": "Прилёт днём, вечером прогулка по старому городу.",
+      "order": "13:25"
+    },
+    {
+      "place": "antalya-hadrian-gate",
+      "from": "2023-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мраморные арки римских ворот у входа в старый город.",
+      "order": "19:28"
+    },
+    {
+      "place": "antalya-kaleici",
+      "from": "2023-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка по улицам старого города.",
+      "order": "21:24"
+    },
+    {
+      "place": "antalya-tekeli-mosque",
+      "from": "2023-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подсвеченный минарет над торговой улицей.",
+      "order": "21:29"
+    },
+    {
+      "place": "antalya-konyaalti",
+      "from": "2023-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Галечный пляж и вид на горы днём и на закате.",
+      "order": "12:33"
+    },
+    {
+      "place": "antalya",
+      "from": "2023-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День у моря в районе Коньяалты.",
+      "order": "14:41"
+    },
+    {
+      "place": "antalya-friendship-park",
+      "from": "2023-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ряд больших матрёшек и фонтан на площади.",
+      "order": "19:14"
+    },
+    {
+      "place": "antalya-bogacay",
+      "from": "2023-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Закат над рекой и горами.",
+      "order": "20:09"
+    },
+    {
+      "place": "perge",
+      "from": "2023-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Руины античного города: колонны, арки и стены.",
+      "order": "14:24"
+    },
+    {
+      "place": "perge-stadium",
+      "from": "2023-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменные трибуны и сводчатый проход.",
+      "order": "14:30"
+    },
+    {
+      "place": "perge-hellenistic-gate",
+      "from": "2023-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Остатки двух круглых башен.",
+      "order": "14:47"
+    },
+    {
+      "place": "duden-upper",
+      "from": "2023-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад, река и вид из пещеры за струями.",
+      "order": "15:56"
+    },
+    {
+      "place": "antalya",
+      "from": "2023-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение в город после Перге и водопада.",
+      "order": "17:31"
+    },
+    {
+      "place": "antalya-kaleici",
+      "from": "2023-07-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дневные улицы старого города.",
+      "order": "18:36"
+    },
+    {
+      "place": "antalya",
+      "from": "2023-07-30",
+      "source": "Flighty + фото",
+      "precision": "day",
+      "note": "Вылет в Москву днём.",
+      "order": "13:48"
     }
   ],
   "legs": [
@@ -26501,6 +26771,25 @@
         "ufa-toratau",
         "ufa-salavat",
         "ufa-lala-tulpan"
+      ]
+    },
+    {
+      "id": "antalya-jul23",
+      "name": "Анталья и Перге",
+      "from": "2023-07-27",
+      "to": "2023-07-30",
+      "places": [
+        "antalya",
+        "antalya-hadrian-gate",
+        "antalya-kaleici",
+        "antalya-tekeli-mosque",
+        "antalya-konyaalti",
+        "antalya-friendship-park",
+        "antalya-bogacay",
+        "perge",
+        "perge-stadium",
+        "perge-hellenistic-gate",
+        "duden-upper"
       ]
     }
   ],
