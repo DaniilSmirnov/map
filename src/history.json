@@ -14434,6 +14434,141 @@
       "detail": "Водопад, река и вид из пещеры за струями."
     },
     {
+      "id": "almaty-officers-house",
+      "name": "Дом офицеров, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.95731,
+        43.25887
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2025: портик с колоннами и звезда над входом у парка Панфиловцев."
+    },
+    {
+      "id": "zhibek-zholy-metro",
+      "name": "Станция метро «Жибек Жолы», Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.94599,
+        43.2605
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2025: майоликовое панно о Шёлковом пути на платформе."
+    },
+    {
+      "id": "green-bazaar-almaty",
+      "name": "Зелёный базар, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.95519,
+        43.26368
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 мая 2025: ряды с сухофруктами и орехами."
+    },
+    {
+      "id": "kbtu-almaty",
+      "name": "Бывший Дом правительства (КБТУ), Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.94313,
+        43.25572
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 мая 2025: колоннада с гербом и флагом."
+    },
+    {
+      "id": "kyzyl-tan",
+      "name": "Дом тканей «Кызыл Тан», Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.9502,
+        43.26267
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 июля 2025: торговый дом купца Габдулвалиева с резьбой и зелёной крышей, снят с дороги."
+    },
+    {
+      "id": "butakovka-gorge",
+      "name": "Бутаковское ущелье",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.09426,
+        43.17899
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 июля 2025: деревянный великан с посохом и тропа вдоль ельника. Точка ущелья обобщена."
+    },
+    {
+      "id": "butakovka-falls",
+      "name": "Бутаковский водопад",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.11401,
+        43.17231
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 июля 2025: нижний водопад между скалами."
+    },
+    {
+      "id": "konaev",
+      "name": "Конаев",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.06146,
+        43.85518
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 июля 2025: название города большими буквами на въезде."
+    },
+    {
+      "id": "kapchagay-beach",
+      "name": "Капчагайское водохранилище, пляж в Конаеве",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.07994,
+        43.85388
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 июля 2025: песчаный берег и купание. Какой именно пляж, не установлено, точка обобщена."
+    },
+    {
       "id": "burgas-port",
       "name": "Порт Бургас",
       "country": "Болгария",
@@ -16427,17 +16562,6 @@
       ]
     },
     {
-      "place": "almaty",
-      "from": "2025-05-08",
-      "to": "2025-05-12",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "postIds": [
-        369
-      ],
-      "note": "Майская поездка описана в посте №369; рейсы ограничивают окно 8–12 мая."
-    },
-    {
       "place": "spb",
       "from": "2025-05-16",
       "source": "Геометка в приложении Фото",
@@ -16543,7 +16667,7 @@
       "from": "2025-07-25",
       "source": "Личный рассказ в Telegram + Flighty",
       "precision": "window",
-      "note": "Караганда, Темиртау и Алматы названы в личном посте №418; отдельные дни нужно уточнить.",
+      "note": "Прилёт утром 25 июля, вылет в Алматы днём 26 июля; поездка описана в посте №418.",
       "to": "2025-07-26",
       "postIds": [
         418
@@ -16552,24 +16676,13 @@
     {
       "place": "temirtau",
       "from": "2025-07-25",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Караганда, Темиртау и Алматы названы в личном посте №418; отдельные дни нужно уточнить.",
-      "to": "2025-07-26",
+      "source": "Личный рассказ в Telegram + фото с дороги",
+      "precision": "day",
+      "note": "Город назван в посте №418; утром 25 июля снят указатель «Темиртау 11 км» по дороге из аэропорта.",
       "postIds": [
         418
-      ]
-    },
-    {
-      "place": "almaty",
-      "from": "2025-07-26",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Караганда, Темиртау и Алматы названы в личном посте №418; отдельные дни нужно уточнить.",
-      "to": "2025-07-29",
-      "postIds": [
-        418
-      ]
+      ],
+      "order": "08:19"
     },
     {
       "place": "nyc",
@@ -24965,6 +25078,246 @@
       "order": "13:48"
     },
     {
+      "place": "medeu",
+      "from": "2025-05-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Посадка на канатную дорогу; на обратном пути флаг и вышки катка.",
+      "order": "11:52"
+    },
+    {
+      "place": "shymbulak",
+      "from": "2025-05-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Склоны курорта, обед и подъём к снегу.",
+      "order": "12:19"
+    },
+    {
+      "place": "almaty",
+      "from": "2025-05-08",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Прилёт утром, вечер в городе после гор.",
+      "postIds": [
+        369
+      ],
+      "order": "17:08"
+    },
+    {
+      "place": "charyn",
+      "from": "2025-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные скалы, спуск по каньону до реки и обратно.",
+      "order": "12:11"
+    },
+    {
+      "place": "almaty",
+      "from": "2025-05-09",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Вечер в городе после каньона.",
+      "postIds": [
+        369
+      ],
+      "order": "18:12"
+    },
+    {
+      "place": "medvezhy-falls",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад и холмы Тургеньского ущелья.",
+      "order": "11:35"
+    },
+    {
+      "place": "issyk-lake",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бирюзовая вода, прогулка по берегу.",
+      "order": "14:34"
+    },
+    {
+      "place": "almaty",
+      "from": "2025-05-10",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Вечерняя прогулка по центру после озера.",
+      "postIds": [
+        369
+      ],
+      "order": "18:04"
+    },
+    {
+      "place": "ascension-cathedral",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор в парке Панфиловцев.",
+      "order": "18:04"
+    },
+    {
+      "place": "glory-memorial",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мемориал с оформлением к 80-летию Победы.",
+      "order": "18:08"
+    },
+    {
+      "place": "almaty-officers-house",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь перед портиком.",
+      "order": "18:10"
+    },
+    {
+      "place": "hotel-kazakhstan",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с короной, вечером с подсветкой.",
+      "order": "18:45"
+    },
+    {
+      "place": "kok-tobe",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Закат над городом и телебашня.",
+      "order": "19:05"
+    },
+    {
+      "place": "zhibek-zholy-metro",
+      "from": "2025-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Панно о Шёлковом пути на платформе.",
+      "order": "20:42"
+    },
+    {
+      "place": "almaty",
+      "from": "2025-05-11",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Вид на горы и телебашню утром, потом прогулка по городу.",
+      "postIds": [
+        369
+      ],
+      "order": "10:32"
+    },
+    {
+      "place": "green-bazaar-almaty",
+      "from": "2025-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ряды с сухофруктами.",
+      "order": "11:35"
+    },
+    {
+      "place": "kbtu-almaty",
+      "from": "2025-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с колоннадой на Старой площади.",
+      "order": "12:15"
+    },
+    {
+      "place": "glory-memorial",
+      "from": "2025-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптура в вечерней подсветке, у подножия цветы.",
+      "order": "19:30"
+    },
+    {
+      "place": "almaty",
+      "from": "2025-05-12",
+      "source": "Узнано на фото + пост в Telegram",
+      "precision": "day",
+      "note": "Аэропорт и утренний вылет домой.",
+      "postIds": [
+        369
+      ],
+      "order": "08:59"
+    },
+    {
+      "place": "almaty",
+      "from": "2025-07-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дорога из аэропорта с видом на горы.",
+      "order": "15:04",
+      "postIds": [
+        418
+      ]
+    },
+    {
+      "place": "almaty",
+      "from": "2025-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на город с холмов перед поездкой в Бутаковку.",
+      "order": "12:24",
+      "postIds": [
+        418
+      ]
+    },
+    {
+      "place": "almaty",
+      "from": "2025-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на горы из города перед поездкой в Конаев.",
+      "order": "12:49",
+      "postIds": [
+        418
+      ]
+    },
+    {
+      "place": "kyzyl-tan",
+      "from": "2025-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снято с дороги, памятная доска на фасаде.",
+      "order": "13:09"
+    },
+    {
+      "place": "butakovka-gorge",
+      "from": "2025-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Деревянный великан у тропы.",
+      "order": "13:52"
+    },
+    {
+      "place": "butakovka-falls",
+      "from": "2025-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад в скальной щели.",
+      "order": "14:16"
+    },
+    {
+      "place": "kapchagay-beach",
+      "from": "2025-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Песчаный берег, купальщики и катера.",
+      "order": "14:15"
+    },
+    {
+      "place": "konaev",
+      "from": "2025-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Буквы «Конаев» у дороги.",
+      "order": "14:38"
+    },
+    {
       "place": "sunnybeach",
       "from": "2025-10-08",
       "source": "Узнано на фото",
@@ -26347,6 +26700,66 @@
       "precision": "day",
       "mode": "Автомобиль",
       "note": "Возвращение вечером того же дня, точная дорога не восстановлена."
+    },
+    {
+      "id": "al25-1",
+      "from": "medeu",
+      "to": "shymbulak",
+      "date": "2025-05-08",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Канатная дорога · видна на фото",
+      "note": "Снимки из кабины; линия соединяет обобщённые маркеры."
+    },
+    {
+      "id": "al25-2",
+      "from": "almaty",
+      "to": "charyn",
+      "date": "2025-05-09",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Снимки из машины по дороге в тот же день, точная дорога не восстановлена."
+    },
+    {
+      "id": "al25-3",
+      "from": "charyn",
+      "to": "almaty",
+      "date": "2025-05-09",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Возвращение вечером того же дня, точная дорога не восстановлена."
+    },
+    {
+      "id": "al25-4",
+      "from": "almaty",
+      "to": "medvezhy-falls",
+      "date": "2025-05-10",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Снимки из машины по дороге в тот же день, точная дорога не восстановлена."
+    },
+    {
+      "id": "al25-5",
+      "from": "medvezhy-falls",
+      "to": "issyk-lake",
+      "date": "2025-05-10",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Снимки из машины по дороге в тот же день, точная дорога не восстановлена."
+    },
+    {
+      "id": "al25-6",
+      "from": "issyk-lake",
+      "to": "almaty",
+      "date": "2025-05-10",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Автомобиль",
+      "note": "Возвращение вечером того же дня, точная дорога не восстановлена."
     }
   ],
   "trips": [
@@ -26852,13 +27265,18 @@
     },
     {
       "id": "archive-birthday",
-      "name": "Караганда, Темиртау и Алматы",
+      "name": "Караганда, Темиртау, Алматы и Конаев",
       "from": "2025-07-25",
       "to": "2025-07-29",
       "places": [
         "karaganda",
         "temirtau",
-        "almaty"
+        "almaty",
+        "kyzyl-tan",
+        "butakovka-gorge",
+        "butakovka-falls",
+        "kapchagay-beach",
+        "konaev"
       ]
     },
     {
@@ -27591,6 +28009,28 @@
         "perge-stadium",
         "perge-hellenistic-gate",
         "duden-upper"
+      ]
+    },
+    {
+      "id": "archive-almaty25",
+      "name": "Алматы, Чарын, Тургень и Иссык",
+      "from": "2025-05-08",
+      "to": "2025-05-12",
+      "places": [
+        "almaty",
+        "medeu",
+        "shymbulak",
+        "charyn",
+        "medvezhy-falls",
+        "issyk-lake",
+        "ascension-cathedral",
+        "glory-memorial",
+        "almaty-officers-house",
+        "hotel-kazakhstan",
+        "kok-tobe",
+        "zhibek-zholy-metro",
+        "green-bazaar-almaty",
+        "kbtu-almaty"
       ]
     },
     {
