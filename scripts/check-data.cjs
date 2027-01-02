@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,869);assert.equal(history.visits.length,1172);
+assert.equal(history.places.length,870);assert.equal(history.visits.length,1173);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,940);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,941);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -246,7 +246,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='dover'),2025),'2025-05-01');as
 
 // Google Photos, 9–16 August 2026: sights inside Belgrade and Tirana join their trip, in the order of the photos.
 assert.deepEqual(outing('balkans').flights.map(f=>f.to),['SAW','BEG','TIA','SAW','LED']);
-assert.deepEqual(outing('balkans').steps.filter(s=>s.kind==='stop').map(s=>s.place.id).filter(id=>!['belgrade','tirana','vsevolozhsk'].includes(id)),['belgrade-drama-theatre','saint-sava','belgrade-railways','zeleni-venac','belgrade-republic-square','gardos-tower','zemun-nicholas-church','galerija-belgrade','tirana-history-museum','skanderbeg-square','bunkart-2','tirana-orthodox-cathedral','tanners-bridge','namazgah-mosque','tirana-pyramid','postbllok','air-albania-stadium','hoxha-villa','house-of-leaves','dajti']);
+assert.deepEqual(outing('balkans').steps.filter(s=>s.kind==='stop').map(s=>s.place.id).filter(id=>!['belgrade','tirana','vsevolozhsk'].includes(id)),['belgrade-drama-theatre','saint-sava','belgrade-railways','zeleni-venac','belgrade-republic-square','gardos-tower','zemun-nicholas-church','galerija-belgrade','tirana-history-museum','skanderbeg-square','bunkart-2','tirana-orthodox-cathedral','tanners-bridge','namazgah-mosque','tirana-pyramid','postbllok','air-albania-stadium','hoxha-villa','house-of-leaves','dajti','pazari-i-ri']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='belgrade'),2026),'2026-08-09');
 
 // Google Photos, 6–15 June 2025: one trip from Belgrade to Sarajevo through London and Scotland.
