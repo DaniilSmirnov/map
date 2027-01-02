@@ -103,8 +103,10 @@ function stepsOf(draft: Draft, own: Flight[], known: GroundLeg[]): Step[] {
     // A recorded link of this day says which of its two stops was first.
     const waits = (step: Step) => step.kind === 'stop' && known.some(leg => leg.date === date && leg.to === step.place.id
       && [...timed, ...free].some(other => other !== step && other.kind === 'stop' && other.place.id === leg.from));
+    // On the first day a stop near the airport, seen before the departure, comes before the flight.
+    const seenBefore = (flight: Flight) => timed[0]?.kind === 'stop' && near(timed[0].place.coords, origin(flight)) && time(timed[0])! < flight.scheduledDeparture.slice(11, 16);
     while (air.length || timed.length || free.length) {
-      const cost = (step: Step) => step.kind === 'flight' ? (at ? distance(at, origin(step.flight)) + 150 : 0) : (waits(step) ? 1e5 : 0) + (at ? distance(at, step.place.coords) : 1);
+      const cost = (step: Step) => step.kind === 'flight' ? (at ? distance(at, origin(step.flight)) + 150 : seenBefore(step.flight) ? 2 : 0) : (waits(step) ? 1e5 : 0) + (at ? distance(at, step.place.coords) : 1);
       const next = [air[0], timed[0], ...free].filter(Boolean).reduce((best, step) => cost(step) < cost(best) ? step : best);
       const queue = [air, timed, free].find(list => list.includes(next))!;
       queue.splice(queue.indexOf(next), 1);
