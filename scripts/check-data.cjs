@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,398);assert.equal(history.visits.length,592);
+assert.equal(history.places.length,445);assert.equal(history.visits.length,654);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),null);
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,469);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,516);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -201,3 +201,7 @@ const riviera=outing('archive-riviera');
 assert.deepEqual(riviera.flights.map(f=>f.to),['DME','IST','LYS','HEL']);
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('fr-photo-')).map(l=>[l.from,l.to]),[['lyon','grenoble'],['grenoble','lyon'],['lyon','nice'],['nice','monaco'],['monaco','ventimiglia'],['ventimiglia','nice']]);
 for(const id of ['lyon','grenoble','nice','monaco','ventimiglia','fourviere-theatre','grenoble-bastille','negresco','oceanographic-monaco']) assert.equal(outingsOf(places.find(p=>p.id===id),2023)[0],riviera,id);
+
+// Google Photos, 1–9 June 2024: one trip from Baku to Narva, with sights in every city.
+inTrip('archive-europe24',['baku','maiden-tower-baku','budapest','hungarian-parliament','charles-bridge','spilberk','warsaw-old-town','tallinn-raekoja','narva']);
+assert.equal(firstVisitDay(places.find(p=>p.id==='charles-bridge'),2024),'2024-06-03');assert.deepEqual(outing('archive-europe24').flights.map(f=>f.to),['GYD','BUD','WAW','TLL']);
