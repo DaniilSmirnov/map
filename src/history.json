@@ -19226,6 +19226,36 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "14 ноября 2025: морской вокзал со шпилем и яхты."
+    },
+    {
+      "id": "st-matthias-richmond",
+      "name": "Церковь Сент-Маттиас, Ричмонд, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.29571,
+        51.45667
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Каменная церковь с высоким шпилем, снята поверх крыш. Место подтвердил владелец."
+    },
+    {
+      "id": "st-barnabas-pimlico",
+      "name": "Церковь Сент-Барнабас, Пимлико, Лондон",
+      "country": "Великобритания",
+      "iso": "826",
+      "region": "Европа",
+      "coords": [
+        -0.15174,
+        51.49041
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Каменная церковь со шпилем и соседнее здание. Место подтвердил владелец."
     }
   ],
   "visits": [
@@ -30336,7 +30366,7 @@
       "from": "2023-12-31",
       "source": "Узнано на фото",
       "precision": "day",
-      "note": "Ричмонд-парк, сады Кью и вечерние улицы Вест-Энда."
+      "note": "Ричмонд-парк, сады Кью и вечерние улицы Вест-Энда. Здесь владелец встретил Новый год."
     },
     {
       "place": "richmond-park",
@@ -33032,6 +33062,22 @@
       "precision": "day",
       "note": "Прогулка у морского вокзала.",
       "order": "12:11"
+    },
+    {
+      "place": "st-matthias-richmond",
+      "from": "2023-12-31",
+      "source": "Фото, место подтвердил владелец",
+      "precision": "day",
+      "note": "Каменная церковь с высоким шпилем, снята поверх крыш.",
+      "order": "11:15"
+    },
+    {
+      "place": "st-barnabas-pimlico",
+      "from": "2024-01-05",
+      "source": "Фото, место подтвердил владелец",
+      "precision": "day",
+      "note": "Каменная церковь со шпилем и соседнее здание.",
+      "order": "14:58"
     }
   ],
   "legs": [
@@ -34453,6 +34499,7 @@
         "eton",
         "windsor-victoria-statue",
         "windsor-alexandra-gardens",
+        "st-matthias-richmond",
         "richmond-park",
         "kew-pagoda",
         "kew-gardens",
@@ -34488,6 +34535,7 @@
         "natural-history-museum",
         "covid-memorial-wall",
         "mi6-building",
+        "st-barnabas-pimlico",
         "royal-hospital-chelsea",
         "battersea-power-station",
         "aeroscopia",

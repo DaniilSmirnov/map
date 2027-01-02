@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1261);assert.equal(history.visits.length,1741);
+assert.equal(history.places.length,1263);assert.equal(history.visits.length,1743);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1331);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1333);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -317,7 +317,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='karaganda'),2026),'2026-05-04'
 assert(!outings.some(o=>o.id!=='asia'&&o.from<'2026-05-25'&&o.to>'2026-04-28'),'Nothing of these days is left outside the trip');
 
 // Google Photos, 23 December 2023 – 7 January 2024: one New Year trip across Dubai, Paris, Britain, Toulouse and Amsterdam.
-inTrip('archive-newyear',['dubai','museum-of-future','paris','champs-elysees','london','cutty-sark','windsor-castle','eton','kew-gardens','british-museum','edinburgh','calton-hill','toulouse','aeroscopia','amsterdam','rijksmuseum']);
+inTrip('archive-newyear',['dubai','museum-of-future','paris','champs-elysees','london','cutty-sark','windsor-castle','eton','kew-gardens','british-museum','edinburgh','calton-hill','toulouse','aeroscopia','amsterdam','rijksmuseum','st-matthias-richmond','st-barnabas-pimlico']);
 assert.deepEqual(outing('archive-newyear').flights.map(f=>f.to),['DXB','CDG','LTN','TLS','AMS','TMP','TLL']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='edinburgh'),2024),'2024-01-04');assert.equal(firstVisitDay(places.find(p=>p.id==='toulouse'),2024),'2024-01-06');
 
