@@ -70,21 +70,21 @@ for(const o of outings) {
   assert(o.legs.every(l=>[l.from,l.to].every(id=>id.startsWith('airport:')||ids.has(id))));
   assert(o.places.every(p=>o.steps.some(s=>s.kind==='stop'&&s.place===p)));
 }
-assert.deepEqual(outing('baltic').steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id),['KGD','kaliningrad','sovetsk','LED']);
+assert.deepEqual(outing('baltic').steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id),['KGD','kaliningrad','kaliningrad-luise-church','kaliningrad-central-park','kaliningrad-planet-ocean','kaliningrad-cathedral','kaliningrad-heart','kaliningrad-kant-tomb','kaliningrad-synagogue','kaliningrad-fishing-village','gvardeysk','gvardeysk-john-baptist','tapiau-castle','chernyakhovsk','chernyakhovsk-st-bruno','chernyakhovsk-water-tower','insterburg-castle','chernyakhovsk-archangel','sovetsk','sovetsk-tram','sovetsk-louise-bridge','znamensk-kaliningrad','allenberg-church','druzhba-kaliningrad','allenburg-church','zheleznodorozhny-kaliningrad','gerdauen-church','LED']);
 assert.deepEqual(outing('archive-dubai').flights.map(f=>f.to),['DXB','LED']);
 assert.equal(outing('garden-route'),undefined);assert.equal(outingsOf(places.find(p=>p.id==='tokyo'),2023)[0].id,'archive-china-hk23');
 assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 июня 2026');
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,898);assert.equal(history.visits.length,1211);
+assert.equal(history.places.length,922);assert.equal(history.visits.length,1236);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
 assert(placeMonthMatches(almaty,5,2025));assert(placeMonthMatches(almaty,7,2025));assert(!placeMonthMatches(almaty,8,2025));assert(placeMonthMatches(almaty,8,2022));
 assert(!places.some(p=>['sealand','alishan','kirkenes'].includes(p.id)),'Plans, guest posts and adverts must not create visits');
 for(const p of places) {assert(p.years?.length);assert(p.coords.every(Number.isFinite));assert(Math.abs(p.coords[0])<=180&&Math.abs(p.coords[1])<=85);}
-for(const p of history.places) {assert(p.coordinateSource==='UNESCO'&&p.unescoId==='775'||p.coordinateSource==='OpenStreetMap'||p.coordinateSource==='Wikidata'&&/^Q[1-9][0-9]*$/.test(p.wikidataId)||p.gazetteerId&&p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
+for(const p of history.places) {assert(p.coordinateSource==='UNESCO'&&p.unescoId==='775'||p.coordinateSource==='OpenStreetMap'||p.coordinateSource==='Official registry'&&p.id==='kirovsk-taina-forest'&&p.coordinateReference?.startsWith('https://minobr.gov-murman.ru/')||p.coordinateSource==='Wikidata'&&/^Q[1-9][0-9]*$/.test(p.wikidataId)||p.gazetteerId&&p.coordinateSource.startsWith('GeoNames'));assert(!p.coords.every(x=>x===0));}
 const heidelberg=places.find(p=>p.id==='heidelberg-za');assert(heidelberg.coords[0]>20&&heidelberg.coords[0]<22&&heidelberg.coords[1]<-33,'Heidelberg must be in Western Cape, not Gauteng');
 assert(stopDates.barrydale.some(d=>d.from==='2026-12-20'&&!d.uncertain));
 for(const v of history.visits) {assert(places.some(p=>p.id===v.place));assert(v.from<=(v.to||v.from));for(const id of v.postIds||[])assert(history.posts[id]||[369].includes(id));}
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,969);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,993);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 

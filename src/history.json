@@ -13759,6 +13759,377 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "2025-08-16: место узнано на фотографиях."
+    },
+    {
+      "id": "kaliningrad-luise-church",
+      "name": "Кирха памяти королевы Луизы, Калининград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.47545,
+        54.71944
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-12: Кукольный театр в бывшей кирхе."
+    },
+    {
+      "id": "kaliningrad-central-park",
+      "name": "Центральный парк, Калининград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.47828,
+        54.71791
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q1194741",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-12: Прогулка по парку и аттракционы."
+    },
+    {
+      "id": "kaliningrad-planet-ocean",
+      "name": "Музей Мирового океана — «Планета Океан», Калининград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.5025,
+        54.7065
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q133734133",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-12: Внешний вид здания с противоположного берега Преголи; вход в музей не подтверждён."
+    },
+    {
+      "id": "kaliningrad-heart",
+      "name": "Сердце Калининграда",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.51284,
+        54.70656
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-12: Камень в форме сердца у собора."
+    },
+    {
+      "id": "kaliningrad-kant-tomb",
+      "name": "Могила Иммануила Канта, Калининград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.51289,
+        54.70649
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-12: Мемориал с надписью Immanuel Kant."
+    },
+    {
+      "id": "kaliningrad-synagogue",
+      "name": "Новая синагога, Калининград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.51512,
+        54.7059
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-12: Купол и фасад с острова Канта."
+    },
+    {
+      "id": "kaliningrad-fishing-village",
+      "name": "Рыбная деревня, Калининград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        20.51582,
+        54.70357
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-12: Панорама историко-этнографического комплекса с берега."
+    },
+    {
+      "id": "gvardeysk",
+      "name": "Гвардейск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.06513,
+        54.64772
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "557710",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Центр Гвардейска и замок Тапиау."
+    },
+    {
+      "id": "gvardeysk-john-baptist",
+      "name": "Храм Иоанна Предтечи, Гвардейск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.07008,
+        54.64777
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Жёлтая бывшая кирха на центральной площади."
+    },
+    {
+      "id": "tapiau-castle",
+      "name": "Замок Тапиау, Гвардейск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.07365,
+        54.64483
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Краснокирпичные здания замкового комплекса."
+    },
+    {
+      "id": "chernyakhovsk",
+      "name": "Черняховск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.81557,
+        54.63345
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "568595",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Здания исторического центра и храмы."
+    },
+    {
+      "id": "chernyakhovsk-st-bruno",
+      "name": "Костёл Святого Бруно, Черняховск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.81617,
+        54.63462
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q4500965",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Интерьер с органом и краснокирпичная башня."
+    },
+    {
+      "id": "chernyakhovsk-water-tower",
+      "name": "Водонапорная башня Инстербурга, Черняховск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.81738,
+        54.63597
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Круглая кирпичная водонапорная башня."
+    },
+    {
+      "id": "insterburg-castle",
+      "name": "Замок Инстербург, Черняховск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.80674,
+        54.63965
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Руины замкового комплекса."
+    },
+    {
+      "id": "chernyakhovsk-archangel",
+      "name": "Собор Архангела Михаила, Черняховск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.81378,
+        54.63252
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q14540769",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Краснокирпичная башня бывшей реформатской кирхи."
+    },
+    {
+      "id": "sovetsk-tram",
+      "name": "Памятник тильзитскому трамваю, Советск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.88926,
+        55.08117
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q18407379",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Исторический вагон на центральной пешеходной улице."
+    },
+    {
+      "id": "sovetsk-louise-bridge",
+      "name": "Мост королевы Луизы, Советск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.90527,
+        55.08314
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Арка моста через Неман, вид с российской стороны."
+    },
+    {
+      "id": "znamensk-kaliningrad",
+      "name": "Знаменск, Калининградская область",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.22722,
+        54.61403
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "462322",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Бывший Велау; серия у исторического комплекса Алленберг."
+    },
+    {
+      "id": "allenberg-church",
+      "name": "Кирха бывшей больницы Алленберг, Знаменск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.22222,
+        54.60396
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Узнана по фасаду с узкой центральной башней; бывший комплекс, памятник архитектуры."
+    },
+    {
+      "id": "druzhba-kaliningrad",
+      "name": "Дружба, Калининградская область",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.19105,
+        54.49186
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "gazetteerId": "564915",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Бывший Алленбург, остановка у кирхи."
+    },
+    {
+      "id": "allenburg-church",
+      "name": "Кирха Алленбурга, Дружба",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.19014,
+        54.4934
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Кирпичная башня с часами и ступенчатыми фронтонами."
+    },
+    {
+      "id": "zheleznodorozhny-kaliningrad",
+      "name": "Железнодорожный, Калининградская область",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.30597,
+        54.36013
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "463356",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Исторический центр бывшего Гердауэна, фахверковые фасады."
+    },
+    {
+      "id": "gerdauen-church",
+      "name": "Кирха Гердауэна, Железнодорожный",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        21.3054,
+        54.36269
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2026-06-13: Кирпичная башня в конце исторической улицы."
+    },
+    {
+      "id": "kirovsk-taina-forest",
+      "name": "Арт-парк «Таинственный лес», Кировск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        33.71609,
+        67.57603
+      ],
+      "coordinateSource": "Official registry",
+      "coordinateReference": "https://minobr.gov-murman.ru/files/Ozdorovlenie-detei/30-places.pdf#page=36",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "confirmed",
+      "detail": "2025-02-08: Арт-парк со световыми инсталляциями; подтверждено владельцем."
     }
   ],
   "visits": [
@@ -23308,6 +23679,206 @@
       "precision": "day",
       "note": "Место узнано на фотографиях.",
       "order": "13:11"
+    },
+    {
+      "place": "kaliningrad-luise-church",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кукольный театр в бывшей кирхе.",
+      "order": "19:13"
+    },
+    {
+      "place": "kaliningrad-central-park",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по парку и аттракционы.",
+      "order": "19:37"
+    },
+    {
+      "place": "kaliningrad-planet-ocean",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Внешний вид здания с противоположного берега Преголи; вход в музей не подтверждён.",
+      "order": "21:04"
+    },
+    {
+      "place": "kaliningrad-heart",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Камень в форме сердца у собора.",
+      "order": "21:24"
+    },
+    {
+      "place": "kaliningrad-kant-tomb",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мемориал с надписью Immanuel Kant.",
+      "order": "21:26"
+    },
+    {
+      "place": "kaliningrad-synagogue",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол и фасад с острова Канта.",
+      "order": "21:31"
+    },
+    {
+      "place": "kaliningrad-fishing-village",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Панорама историко-этнографического комплекса с берега.",
+      "order": "21:32"
+    },
+    {
+      "place": "gvardeysk",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Центр Гвардейска и замок Тапиау.",
+      "order": "12:44"
+    },
+    {
+      "place": "gvardeysk-john-baptist",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтая бывшая кирха на центральной площади.",
+      "order": "12:45"
+    },
+    {
+      "place": "tapiau-castle",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Краснокирпичные здания замкового комплекса.",
+      "order": "13:00"
+    },
+    {
+      "place": "chernyakhovsk",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здания исторического центра и храмы.",
+      "order": "14:18"
+    },
+    {
+      "place": "chernyakhovsk-st-bruno",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Интерьер с органом и краснокирпичная башня.",
+      "order": "14:20"
+    },
+    {
+      "place": "chernyakhovsk-water-tower",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Круглая кирпичная водонапорная башня.",
+      "order": "14:32"
+    },
+    {
+      "place": "insterburg-castle",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Руины замкового комплекса.",
+      "order": "15:18"
+    },
+    {
+      "place": "chernyakhovsk-archangel",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Краснокирпичная башня бывшей реформатской кирхи.",
+      "order": "15:48"
+    },
+    {
+      "place": "sovetsk-tram",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Исторический вагон на центральной пешеходной улице.",
+      "order": "19:01"
+    },
+    {
+      "place": "sovetsk-louise-bridge",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка моста через Неман, вид с российской стороны.",
+      "order": "19:22"
+    },
+    {
+      "place": "znamensk-kaliningrad",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывший Велау; серия у исторического комплекса Алленберг.",
+      "order": "21:33"
+    },
+    {
+      "place": "allenberg-church",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Узнана по фасаду с узкой центральной башней; бывший комплекс, памятник архитектуры.",
+      "order": "21:34"
+    },
+    {
+      "place": "druzhba-kaliningrad",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывший Алленбург, остановка у кирхи.",
+      "order": "22:16"
+    },
+    {
+      "place": "allenburg-church",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная башня с часами и ступенчатыми фронтонами.",
+      "order": "22:16"
+    },
+    {
+      "place": "zheleznodorozhny-kaliningrad",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Исторический центр бывшего Гердауэна, фахверковые фасады.",
+      "order": "22:38"
+    },
+    {
+      "place": "gerdauen-church",
+      "from": "2026-06-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная башня в конце исторической улицы.",
+      "order": "22:41"
+    },
+    {
+      "place": "kirovsk-taina-forest",
+      "from": "2025-02-08",
+      "source": "Подтверждено владельцем",
+      "precision": "day",
+      "note": "Арт-парк со световыми инсталляциями; подтверждено владельцем.",
+      "order": "19:05"
+    },
+    {
+      "place": "kaliningrad-cathedral",
+      "from": "2026-06-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кафедральный собор на острове Канта.",
+      "order": "21:07"
     }
   ],
   "legs": [
@@ -25474,7 +26045,8 @@
       "places": [
         "murmansk",
         "kirovsk-murmansk",
-        "murmansk-alyosha"
+        "murmansk-alyosha",
+        "kirovsk-taina-forest"
       ]
     },
     {
