@@ -17284,6 +17284,759 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Минералогическая экспозиция и часовая башня."
+    },
+    {
+      "id": "kurmangazy-orchestra",
+      "name": "Оркестр имени Курмангазы, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.9407,
+        43.25705
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2026. Кирпичное здание оркестра с надписью на фасаде."
+    },
+    {
+      "id": "almaty-government-house",
+      "name": "Старый Дом правительства (КБТУ), Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.94312,
+        43.25579
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2026. Колоннада главного корпуса КБТУ."
+    },
+    {
+      "id": "kazpotrebsoyuz",
+      "name": "Здание Казпотребсоюза, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.94564,
+        43.25546
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 мая 2026. Угловая башня со шпилем."
+    },
+    {
+      "id": "talgar-pass",
+      "name": "Талгарский перевал, Шымбулак",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.11122,
+        43.11309
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2026. Верхняя станция канатной дороги, снег и вершины."
+    },
+    {
+      "id": "karaganda-station",
+      "name": "Вокзал Караганды",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        73.09476,
+        49.79311
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 мая 2026. Приезд утренним поездом из Алматы."
+    },
+    {
+      "id": "karaganda-independence",
+      "name": "Стела Независимости, Караганда",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        73.08626,
+        49.80702
+      ],
+      "coordinateSource": "Published page",
+      "coordinateReference": "https://www.komandirovka.ru/sights/karaganda/stella-nezavisimosti/",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 мая 2026. Стела с беркутом и крылатыми тулпарами."
+    },
+    {
+      "id": "karaganda-miners-palace",
+      "name": "Дворец культуры горняков, Караганда",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        73.08404,
+        49.80946
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 мая 2026. Колоннада со скульптурами на крыше."
+    },
+    {
+      "id": "karaganda-miners-glory",
+      "name": "Монумент «Шахтёрская слава», Караганда",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        73.08266,
+        49.80903
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 мая 2026. Два шахтёра с глыбой угля над головами."
+    },
+    {
+      "id": "gde-gde-karaganda",
+      "name": "Памятник «Где-где? В Караганде!»",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        73.10175,
+        49.80779
+      ],
+      "coordinateSource": "Published page",
+      "coordinateReference": "https://www.komandirovka.ru/sights/karaganda/pamyatnik-fraze-gde-gde-v-karagande/",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 мая 2026. Две фигуры, сурок и указатель «Караганда, 0 км»."
+    },
+    {
+      "id": "karaganda-fatima",
+      "name": "Собор Девы Марии Фатимской, Караганда",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        73.1349,
+        49.78121
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 мая 2026. Две готические башни, внутри витражи и алтарь."
+    },
+    {
+      "id": "karaganda-mosque",
+      "name": "Мечеть Анет баба, Караганда",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        73.12636,
+        49.77624
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 мая 2026. Белая мечеть с бирюзовым куполом и четырьмя минаретами."
+    },
+    {
+      "id": "temirtau-memorial",
+      "name": "Мемориал «Неизвестный солдат», Темиртау",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        72.95246,
+        50.06129
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 мая 2026. Скорбящая фигура у стелы с датами войны."
+    },
+    {
+      "id": "temirtau-metallurgists",
+      "name": "Монумент металлургам, Темиртау",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        72.97015,
+        50.06575
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 мая 2026. Стела и две фигуры сталеваров."
+    },
+    {
+      "id": "temirtau-palace",
+      "name": "Дворец культуры металлургов, Темиртау",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        72.97201,
+        50.06729
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 мая 2026. Здание со скульптурными масками на фасаде."
+    },
+    {
+      "id": "hai-van-pass",
+      "name": "Перевал Хайван",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        108.13072,
+        16.18745
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2026. Остановка по дороге из Дананга в Хюэ, вид на море."
+    },
+    {
+      "id": "phu-van-lau",
+      "name": "Павильон Фуванлау, Хюэ",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.58089,
+        16.4655
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2026. Двухъярусный павильон на лужайке у реки."
+    },
+    {
+      "id": "hue-ngo-mon",
+      "name": "Ворота Нгомон, Хюэ",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.57908,
+        16.46768
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2026. Южные ворота императорской цитадели, вход и вид с верхнего яруса."
+    },
+    {
+      "id": "hue-the-to-mieu",
+      "name": "Храм Тхето-мьеу, Хюэ",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.57674,
+        16.46716
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2026. Трёхъярусный павильон Хьенлам и бронзовые урны."
+    },
+    {
+      "id": "golden-bridge-bana",
+      "name": "Золотой мост, Бана-Хиллс",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.99623,
+        15.99493
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 мая 2026. Мост в каменных ладонях, днём в тумане и снова перед закатом."
+    },
+    {
+      "id": "bana-french-village",
+      "name": "Французская деревня, Бана-Хиллс",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.98781,
+        15.99736
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 мая 2026. Площадь с церковью Сен-Дени, замок и горки."
+    },
+    {
+      "id": "bana-linh-chua",
+      "name": "Храм Линь-Тьуа-Линь-Ты, Бана-Хиллс",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.98568,
+        15.99756
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 мая 2026. Храмовый двор и лестница на вершине. Точка обозначает группу храмов."
+    },
+    {
+      "id": "am-phu-cave",
+      "name": "Пещера Ам-Фу, Дананг",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        108.2639,
+        16.00315
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 мая 2026. Подземные залы со святилищами в Мраморных горах."
+    },
+    {
+      "id": "xa-loi-tower",
+      "name": "Башня Са-Лой, Мраморные горы",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        108.26424,
+        16.00355
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 мая 2026. Каменная пагода на склоне горы Тхуишон."
+    },
+    {
+      "id": "hoian-japanese-bridge",
+      "name": "Японский мост, Хойан",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        108.32602,
+        15.87712
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 мая 2026. Крытый красный мост в старом городе."
+    },
+    {
+      "id": "cu-lao-cham",
+      "name": "Остров Кулаотям",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        108.52272,
+        15.95086
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "13 мая 2026. Катер к острову, причал с флагами и пляж. Точка обозначает остров."
+    },
+    {
+      "id": "sung-sot-cave",
+      "name": "Пещера Сунгшот, Халонг",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.0905,
+        20.84395
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 мая 2026. Большие залы пещеры и вид на бухту от входа."
+    },
+    {
+      "id": "luon-cave",
+      "name": "Грот Луон, Халонг",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.09487,
+        20.85309
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "15 мая 2026. Каяки под низкой скальной аркой."
+    },
+    {
+      "id": "titov-island",
+      "name": "Остров Титова, Халонг",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        107.08091,
+        20.85902
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "16 мая 2026. Памятник Герману Титову и вид с вершины."
+    },
+    {
+      "id": "hoa-lu",
+      "name": "Древняя столица Хоалы",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.90513,
+        20.28461
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 мая 2026. Ворота и дворы храма Динь Тьен Хоанга."
+    },
+    {
+      "id": "trang-an",
+      "name": "Чанган, Ниньбинь",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.91808,
+        20.25269
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 мая 2026. Лодки между карстовыми скалами, гроты и храмы. Точка обозначает причал."
+    },
+    {
+      "id": "turtle-tower-hanoi",
+      "name": "Озеро Хоанкьем и Башня Черепахи, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.8523,
+        21.02787
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "17 мая 2026. Вечерняя башня на острове; 21 мая снова днём."
+    },
+    {
+      "id": "huu-tiep-lake",
+      "name": "Озеро Хыутьеп с обломками B-52, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.82709,
+        21.03794
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Обломки бомбардировщика в воде среди домов."
+    },
+    {
+      "id": "temple-of-literature",
+      "name": "Храм Литературы, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.83589,
+        21.02858
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Ворота, дворы и павильон Кхюэ-ван. Точка обозначает павильон."
+    },
+    {
+      "id": "hanoi-lenin",
+      "name": "Памятник Ленину, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.83938,
+        21.03183
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Бронзовая фигура в сквере. Точка обозначает парк."
+    },
+    {
+      "id": "hanoi-cathedral",
+      "name": "Собор Святого Иосифа, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.84886,
+        21.02865
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Вечерний фасад; 21 мая внутри, витражи и алтарь."
+    },
+    {
+      "id": "hanoi-train-street",
+      "name": "Железнодорожная улица, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.84332,
+        21.02958
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Кафе вдоль рельсов; 19 и 20 мая снова, с проходящим поездом."
+    },
+    {
+      "id": "hanoi-flag-tower",
+      "name": "Флаговая башня, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.83972,
+        21.0325
+      ],
+      "coordinateSource": "Published page",
+      "coordinateReference": "https://en.wikipedia.org/wiki/Flag_Tower_of_Hanoi",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Подсвеченная башня с флагом."
+    },
+    {
+      "id": "hanoi-foreign-ministry",
+      "name": "Министерство иностранных дел, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.83676,
+        21.03575
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Жёлтое здание колониальной эпохи с ночной подсветкой."
+    },
+    {
+      "id": "ho-chi-minh-mausoleum",
+      "name": "Мавзолей Хо Ши Мина, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.83469,
+        21.03678
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Ночной вид через площадь Бадинь."
+    },
+    {
+      "id": "hanoi-presidential-palace",
+      "name": "Президентский дворец, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.83443,
+        21.0393
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Жёлтый дворец за воротами."
+    },
+    {
+      "id": "quang-an-flower-market",
+      "name": "Цветочный рынок Куанган, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.82728,
+        21.0679
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "18 мая 2026. Ночные ряды с лотосами и зеленью."
+    },
+    {
+      "id": "tran-quoc",
+      "name": "Пагода Чанкуок, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.8368,
+        21.04786
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 мая 2026. Красная пагода над Западным озером."
+    },
+    {
+      "id": "hoa-phong-tower",
+      "name": "Башня Хоафонг, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.85331,
+        21.02634
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "19 мая 2026. Каменная башня на берегу озера Хоанкьем."
+    },
+    {
+      "id": "thong-nhat-park",
+      "name": "Парк Тхонгнят, Ханой",
+      "country": "Вьетнам",
+      "iso": "704",
+      "region": "Азия",
+      "coords": [
+        105.84379,
+        21.01233
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 мая 2026. Озеро Баймау с видом на телебашню."
+    },
+    {
+      "id": "chengdu-panda-base",
+      "name": "База разведения панд, Чэнду",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        104.13293,
+        30.74323
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 мая 2026. Большие и красные панды."
+    },
+    {
+      "id": "chengdu-peoples-park",
+      "name": "Народный парк, Чэнду",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        104.05482,
+        30.65972
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 мая 2026. Аллея с цветными фонарями."
+    },
+    {
+      "id": "chengdu-global-center",
+      "name": "Центр «Новый век», Чэнду",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        104.06308,
+        30.57146
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 мая 2026. Огромное здание с волнистой крышей."
+    },
+    {
+      "id": "chengdu-skp",
+      "name": "SKP и светящиеся башни, Чэнду",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        104.06772,
+        30.57183
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 мая 2026. Торговый центр и высокие колонны с подсветкой у воды."
+    },
+    {
+      "id": "anshun-bridge",
+      "name": "Мост Аньшунь, Чэнду",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        104.08344,
+        30.64414
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 мая 2026. Крытый мост над рекой."
+    },
+    {
+      "id": "wangjianglou",
+      "name": "Парк Ванцзянлоу, Чэнду",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        104.08999,
+        30.63205
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 мая 2026. Башня над рекой, бамбук и пруд."
     }
   ],
   "visits": [
@@ -19124,49 +19877,56 @@
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Императорская цитадель, ворота Нгомон; день оригинала проверен.",
-      "from": "2026-05-10"
+      "from": "2026-05-10",
+      "order": "16:30"
     },
     {
       "place": "banahills",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Личные снимки на Золотом мосту, канатная дорога и комплекс Бана-Хиллс.",
-      "from": "2026-05-11"
+      "from": "2026-05-11",
+      "order": "13:15"
     },
     {
       "place": "marblemountains",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Святилища в скальных пещерах и пагоды Мраморных гор.",
-      "from": "2026-05-12"
+      "from": "2026-05-12",
+      "order": "08:53"
     },
     {
       "place": "hoian",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Вечерняя личная серия в лодке с фонарями на реке в старом городе.",
-      "from": "2026-05-12"
+      "from": "2026-05-12",
+      "order": "17:39"
     },
     {
       "place": "halong",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Личная серия на круизном судне среди карстовых островов; точный водный трек не записан.",
-      "from": "2026-05-15"
+      "from": "2026-05-15",
+      "order": "12:59"
     },
     {
       "place": "halong",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Табличка прямо называет Ti Top / остров Титова; посещение острова подтверждено, отдельная точная координата пока не добавлена.",
-      "from": "2026-05-16"
+      "from": "2026-05-16",
+      "order": "08:36"
     },
     {
       "place": "hangmua",
       "precision": "day",
       "source": "Фото без геометки: визуально проверенная серия и дата в приложении Фото",
       "note": "Подъём на гребень Ханг-Муа, дракон и панорама Тамкока.",
-      "from": "2026-05-17"
+      "from": "2026-05-17",
+      "order": "10:36"
     },
     {
       "place": "baku",
@@ -19198,14 +19958,16 @@
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
       "note": "Узнаваемая панорама с Raffles City; личные фото и видео на смотровой площадке. День проверен на оригинале.",
-      "from": "2026-05-22"
+      "from": "2026-05-22",
+      "order": "20:28"
     },
     {
       "place": "chengdu",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
       "note": "Панды в личной серии после возвращения из Чунцина; день проверен на оригинале.",
-      "from": "2026-05-23"
+      "from": "2026-05-23",
+      "order": "12:58"
     },
     {
       "place": "beijing",
@@ -29609,6 +30371,510 @@
       "precision": "day",
       "note": "Поездка в Хибины и прогулка в Кировске.",
       "order": "16:49"
+    },
+    {
+      "place": "kurmangazy-orchestra",
+      "from": "2026-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичное здание оркестра с надписью на фасаде.",
+      "order": "18:46"
+    },
+    {
+      "place": "almaty-government-house",
+      "from": "2026-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колоннада главного корпуса КБТУ.",
+      "order": "18:52"
+    },
+    {
+      "place": "kazpotrebsoyuz",
+      "from": "2026-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Угловая башня со шпилем.",
+      "order": "18:54"
+    },
+    {
+      "place": "talgar-pass",
+      "from": "2026-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Верхняя станция канатной дороги, снег и вершины.",
+      "order": "12:10"
+    },
+    {
+      "place": "karaganda-station",
+      "from": "2026-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Приезд утренним поездом из Алматы.",
+      "order": "06:30"
+    },
+    {
+      "place": "karaganda-independence",
+      "from": "2026-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стела с беркутом и крылатыми тулпарами.",
+      "order": "10:20"
+    },
+    {
+      "place": "karaganda-miners-palace",
+      "from": "2026-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колоннада со скульптурами на крыше.",
+      "order": "10:08"
+    },
+    {
+      "place": "karaganda-miners-glory",
+      "from": "2026-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Два шахтёра с глыбой угля над головами.",
+      "order": "10:13"
+    },
+    {
+      "place": "gde-gde-karaganda",
+      "from": "2026-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Две фигуры, сурок и указатель «Караганда, 0 км».",
+      "order": "10:55"
+    },
+    {
+      "place": "karaganda-fatima",
+      "from": "2026-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Две готические башни, внутри витражи и алтарь.",
+      "order": "11:12"
+    },
+    {
+      "place": "karaganda-mosque",
+      "from": "2026-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белая мечеть с бирюзовым куполом и четырьмя минаретами.",
+      "order": "11:28"
+    },
+    {
+      "place": "temirtau-memorial",
+      "from": "2026-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скорбящая фигура у стелы с датами войны.",
+      "order": "18:00"
+    },
+    {
+      "place": "temirtau-metallurgists",
+      "from": "2026-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стела и две фигуры сталеваров.",
+      "order": "18:22"
+    },
+    {
+      "place": "temirtau-palace",
+      "from": "2026-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание со скульптурными масками на фасаде.",
+      "order": "18:35"
+    },
+    {
+      "place": "hai-van-pass",
+      "from": "2026-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Остановка по дороге из Дананга в Хюэ, вид на море.",
+      "order": "14:28"
+    },
+    {
+      "place": "phu-van-lau",
+      "from": "2026-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Двухъярусный павильон на лужайке у реки.",
+      "order": "16:31"
+    },
+    {
+      "place": "hue-ngo-mon",
+      "from": "2026-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Южные ворота императорской цитадели, вход и вид с верхнего яруса.",
+      "order": "16:48"
+    },
+    {
+      "place": "hue-the-to-mieu",
+      "from": "2026-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Трёхъярусный павильон Хьенлам и бронзовые урны.",
+      "order": "17:28"
+    },
+    {
+      "place": "golden-bridge-bana",
+      "from": "2026-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост в каменных ладонях, днём в тумане и снова перед закатом.",
+      "order": "13:44"
+    },
+    {
+      "place": "bana-french-village",
+      "from": "2026-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с церковью Сен-Дени, замок и горки.",
+      "order": "15:20"
+    },
+    {
+      "place": "bana-linh-chua",
+      "from": "2026-05-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Храмовый двор и лестница на вершине. Точка обозначает группу храмов.",
+      "order": "16:48"
+    },
+    {
+      "place": "am-phu-cave",
+      "from": "2026-05-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подземные залы со святилищами в Мраморных горах.",
+      "order": "09:00"
+    },
+    {
+      "place": "xa-loi-tower",
+      "from": "2026-05-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная пагода на склоне горы Тхуишон.",
+      "order": "09:38"
+    },
+    {
+      "place": "hoian-japanese-bridge",
+      "from": "2026-05-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крытый красный мост в старом городе.",
+      "order": "17:40"
+    },
+    {
+      "place": "cu-lao-cham",
+      "from": "2026-05-13",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Катер к острову, причал с флагами и пляж. Точка обозначает остров.",
+      "order": "08:27"
+    },
+    {
+      "place": "sung-sot-cave",
+      "from": "2026-05-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большие залы пещеры и вид на бухту от входа.",
+      "order": "15:03"
+    },
+    {
+      "place": "luon-cave",
+      "from": "2026-05-15",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каяки под низкой скальной аркой.",
+      "order": "16:34"
+    },
+    {
+      "place": "titov-island",
+      "from": "2026-05-16",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник Герману Титову и вид с вершины.",
+      "order": "07:36"
+    },
+    {
+      "place": "hoa-lu",
+      "from": "2026-05-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота и дворы храма Динь Тьен Хоанга.",
+      "order": "13:58"
+    },
+    {
+      "place": "trang-an",
+      "from": "2026-05-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Лодки между карстовыми скалами, гроты и храмы. Точка обозначает причал.",
+      "order": "14:52"
+    },
+    {
+      "place": "turtle-tower-hanoi",
+      "from": "2026-05-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя башня на острове; 21 мая снова днём.",
+      "order": "20:21"
+    },
+    {
+      "place": "huu-tiep-lake",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Обломки бомбардировщика в воде среди домов.",
+      "order": "08:47"
+    },
+    {
+      "place": "temple-of-literature",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота, дворы и павильон Кхюэ-ван. Точка обозначает павильон.",
+      "order": "10:37"
+    },
+    {
+      "place": "hanoi-lenin",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бронзовая фигура в сквере. Точка обозначает парк.",
+      "order": "11:20"
+    },
+    {
+      "place": "hanoi-cathedral",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерний фасад; 21 мая внутри, витражи и алтарь.",
+      "order": "19:43"
+    },
+    {
+      "place": "hanoi-train-street",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кафе вдоль рельсов; 19 и 20 мая снова, с проходящим поездом.",
+      "order": "22:06"
+    },
+    {
+      "place": "hanoi-flag-tower",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подсвеченная башня с флагом.",
+      "order": "22:14"
+    },
+    {
+      "place": "hanoi-foreign-ministry",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтое здание колониальной эпохи с ночной подсветкой.",
+      "order": "22:22"
+    },
+    {
+      "place": "ho-chi-minh-mausoleum",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночной вид через площадь Бадинь.",
+      "order": "22:24"
+    },
+    {
+      "place": "hanoi-presidential-palace",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтый дворец за воротами.",
+      "order": "22:29"
+    },
+    {
+      "place": "quang-an-flower-market",
+      "from": "2026-05-18",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночные ряды с лотосами и зеленью.",
+      "order": "23:07"
+    },
+    {
+      "place": "tran-quoc",
+      "from": "2026-05-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красная пагода над Западным озером.",
+      "order": "09:44"
+    },
+    {
+      "place": "hoa-phong-tower",
+      "from": "2026-05-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменная башня на берегу озера Хоанкьем.",
+      "order": "10:26"
+    },
+    {
+      "place": "thong-nhat-park",
+      "from": "2026-05-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Озеро Баймау с видом на телебашню.",
+      "order": "10:16"
+    },
+    {
+      "place": "chengdu-panda-base",
+      "from": "2026-05-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большие и красные панды.",
+      "order": "12:59"
+    },
+    {
+      "place": "chengdu-peoples-park",
+      "from": "2026-05-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Аллея с цветными фонарями.",
+      "order": "17:35"
+    },
+    {
+      "place": "chengdu-global-center",
+      "from": "2026-05-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Огромное здание с волнистой крышей.",
+      "order": "18:53"
+    },
+    {
+      "place": "chengdu-skp",
+      "from": "2026-05-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговый центр и высокие колонны с подсветкой у воды.",
+      "order": "20:24"
+    },
+    {
+      "place": "anshun-bridge",
+      "from": "2026-05-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крытый мост над рекой.",
+      "order": "10:53"
+    },
+    {
+      "place": "wangjianglou",
+      "from": "2026-05-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня над рекой, бамбук и пруд.",
+      "order": "11:47"
+    },
+    {
+      "place": "hotel-kazakhstan",
+      "from": "2026-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с подсвеченной короной.",
+      "order": "19:20"
+    },
+    {
+      "place": "abai-square",
+      "from": "2026-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник Абаю перед Дворцом Республики.",
+      "order": "19:24"
+    },
+    {
+      "place": "almaty-2",
+      "from": "2026-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Отъезд поездом в Караганду.",
+      "order": "16:34"
+    },
+    {
+      "place": "temirtau",
+      "from": "2026-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поездка на вечер из Караганды.",
+      "order": "17:56"
+    },
+    {
+      "place": "shymbulak",
+      "from": "2026-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Склоны курорта по дороге к перевалу.",
+      "order": "11:43"
+    },
+    {
+      "place": "medeu",
+      "from": "2026-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид из кабины канатной дороги.",
+      "order": "13:02"
+    },
+    {
+      "place": "ninhbinh",
+      "from": "2026-05-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Лотосовые пруды и велосипеды среди рисовых полей.",
+      "order": "11:14"
+    },
+    {
+      "place": "turtle-tower-hanoi",
+      "from": "2026-05-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дневной вид на башню.",
+      "order": "14:48"
+    },
+    {
+      "place": "hanoi-cathedral",
+      "from": "2026-05-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Витражи и алтарь.",
+      "order": "14:25"
+    },
+    {
+      "place": "hanoi-train-street",
+      "from": "2026-05-19",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кафе вдоль рельсов.",
+      "order": "11:21"
+    },
+    {
+      "place": "hanoi-train-street",
+      "from": "2026-05-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Проходящий поезд.",
+      "order": "09:27"
+    },
+    {
+      "place": "karaganda-independence",
+      "from": "2026-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь по дороге с вокзала.",
+      "order": "06:32"
+    },
+    {
+      "place": "karaganda-miners-palace",
+      "from": "2026-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на фасад по дороге с вокзала.",
+      "order": "06:33"
     }
   ],
   "legs": [
