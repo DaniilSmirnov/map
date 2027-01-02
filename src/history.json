@@ -1055,7 +1055,7 @@
       "gazetteerId": "1502026",
       "coordinateScope": "Публичная координата города или объекта, не GPS камеры",
       "evidence": "telegram",
-      "detail": "Личный рассказ №425; границы поездки по рейсам LED–KJA 2 августа и KJA–LED 5 августа. День похода пока не установлен. Публичная координата города или объекта, не GPS камеры."
+      "detail": "Личный рассказ №425; границы поездки по рейсам LED–KJA 2 августа и KJA–LED 5 августа. День похода установлен по фото — 3 августа 2025. Публичная координата города или объекта, не GPS камеры."
     },
     {
       "id": "stolby",
@@ -1071,7 +1071,7 @@
       "gazetteerId": "1490818",
       "coordinateScope": "Район объекта, маркер ориентировочный",
       "evidence": "telegram",
-      "detail": "Личный рассказ №425; границы поездки по рейсам LED–KJA 2 августа и KJA–LED 5 августа. День похода пока не установлен. Район объекта, маркер ориентировочный."
+      "detail": "Личный рассказ №425; границы поездки по рейсам LED–KJA 2 августа и KJA–LED 5 августа. День похода установлен по фото — 3 августа 2025. Район объекта, маркер ориентировочный."
     },
     {
       "id": "derbent",
@@ -13408,6 +13408,159 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "4 ноября 2026. Жёлтый фасад с двумя атлантами у входа."
+    },
+    {
+      "id": "murmansk-alyosha",
+      "name": "Мемориал «Алёша», Мурманск",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        33.07105,
+        68.9929
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q4189105",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-02-09: место узнано на фотографиях."
+    },
+    {
+      "id": "stolby-perya",
+      "name": "Скала Перья, Красноярские Столбы",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        92.744858,
+        55.917042
+      ],
+      "coordinateSource": "Wikidata",
+      "wikidataId": "Q109323366",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-08-03: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd",
+      "name": "Волгоград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.50183,
+        48.71939
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "472757",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-04: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd-motherland",
+      "name": "Родина-мать зовёт!, Волгоград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.53713,
+        48.74236
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-04: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd-pavlov",
+      "name": "Дом Павлова, Волгоград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.53111,
+        48.71626
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-04: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd-mill",
+      "name": "Мельница Гергардта, Волгоград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.53307,
+        48.71555
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-04: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd-panorama",
+      "name": "Музей-панорама «Сталинградская битва»",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.53279,
+        48.71501
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-04: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd-station",
+      "name": "Вокзал Волгоград-1",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.51355,
+        48.71258
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-05: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd-barmaley",
+      "name": "Фонтан «Бармалей», Волгоград",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.51391,
+        48.71218
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-05: место узнано на фотографиях."
+    },
+    {
+      "id": "volgograd-planetarium",
+      "name": "Волгоградский планетарий",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        44.524555,
+        48.714389
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2025-10-05: место узнано на фотографиях."
     }
   ],
   "visits": [
@@ -15080,28 +15233,6 @@
       "to": "2025-07-29",
       "postIds": [
         418
-      ]
-    },
-    {
-      "place": "krasnoyarsk",
-      "from": "2025-08-02",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Личный рассказ №425; границы поездки по рейсам LED–KJA 2 августа и KJA–LED 5 августа. День похода пока не установлен.",
-      "to": "2025-08-05",
-      "postIds": [
-        425
-      ]
-    },
-    {
-      "place": "stolby",
-      "from": "2025-08-02",
-      "source": "Личный рассказ в Telegram + Flighty",
-      "precision": "window",
-      "note": "Личный рассказ №425; границы поездки по рейсам LED–KJA 2 августа и KJA–LED 5 августа. День похода пока не установлен.",
-      "to": "2025-08-05",
-      "postIds": [
-        425
       ]
     },
     {
@@ -22704,6 +22835,116 @@
       "precision": "day",
       "note": "Жёлтый фасад с двумя атлантами у входа.",
       "order": "13:37"
+    },
+    {
+      "place": "murmansk-alyosha",
+      "from": "2025-02-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "stolby-perya",
+      "from": "2025-08-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "volgograd",
+      "from": "2025-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "volgograd-motherland",
+      "from": "2025-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "12:46"
+    },
+    {
+      "place": "volgograd-pavlov",
+      "from": "2025-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "volgograd-mill",
+      "from": "2025-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "16:56"
+    },
+    {
+      "place": "volgograd-panorama",
+      "from": "2025-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "17:05"
+    },
+    {
+      "place": "volgograd-station",
+      "from": "2025-10-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "11:45"
+    },
+    {
+      "place": "volgograd-barmaley",
+      "from": "2025-10-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "11:47"
+    },
+    {
+      "place": "volgograd-planetarium",
+      "from": "2025-10-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях.",
+      "order": "13:59"
+    },
+    {
+      "place": "volgograd",
+      "from": "2025-10-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "pskov",
+      "from": "2025-10-17",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Место узнано на фотографиях."
+    },
+    {
+      "place": "krasnoyarsk",
+      "from": "2025-08-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День уточнён по фото; границы поездки подтверждены рейсами.",
+      "postIds": [
+        425
+      ]
+    },
+    {
+      "place": "stolby",
+      "from": "2025-08-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День уточнён по фото; границы поездки подтверждены рейсами.",
+      "postIds": [
+        425
+      ]
     }
   ],
   "legs": [
@@ -24272,7 +24513,8 @@
       "to": "2025-08-05",
       "places": [
         "krasnoyarsk",
-        "stolby"
+        "stolby",
+        "stolby-perya"
       ]
     },
     {
@@ -24865,7 +25107,8 @@
       "to": "2025-02-10",
       "places": [
         "murmansk",
-        "kirovsk-murmansk"
+        "kirovsk-murmansk",
+        "murmansk-alyosha"
       ]
     },
     {
@@ -24878,6 +25121,31 @@
         "minsk-gates",
         "minsk-upper-town",
         "minsk-island-tears"
+      ]
+    },
+    {
+      "id": "volgograd-oct25",
+      "name": "Волгоград · октябрь",
+      "from": "2025-10-04",
+      "to": "2025-10-05",
+      "places": [
+        "volgograd",
+        "volgograd-motherland",
+        "volgograd-pavlov",
+        "volgograd-mill",
+        "volgograd-panorama",
+        "volgograd-station",
+        "volgograd-barmaley",
+        "volgograd-planetarium"
+      ]
+    },
+    {
+      "id": "pskov-oct25",
+      "name": "Псков · октябрь",
+      "from": "2025-10-17",
+      "to": "2025-10-17",
+      "places": [
+        "pskov"
       ]
     }
   ],
