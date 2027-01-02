@@ -11081,6 +11081,1356 @@
       "detail": "27 марта 2025. Жираф, эму, утконос и бабочки."
     },
     {
+      "id": "tokyo-tower",
+      "name": "Токийская башня, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.74554,
+        35.65845
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июня 2026. Утро в парке Сиба и у подножия башни."
+    },
+    {
+      "id": "zojoji",
+      "name": "Храм Дзодзёдзи и парк Сиба, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.74834,
+        35.65728
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июня 2026. Крыша главного зала и лужайка парка утром."
+    },
+    {
+      "id": "tokyo-station",
+      "name": "Токийский вокзал, район Маруноути",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.76602,
+        35.68158
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июня 2026. Кирпичный фасад, купол внутри и ров у Императорского дворца рядом."
+    },
+    {
+      "id": "kabukicho",
+      "name": "Кабукитё и голова Годзиллы, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.70188,
+        35.69507
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июня 2026. Улица с Годзиллой на крыше, днём ещё раз Синдзюку с трёхмерной кошкой на экране."
+    },
+    {
+      "id": "harajuku",
+      "name": "Харадзюку и Омотэсандо, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.70598,
+        35.6687
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июня 2026. Перекрёсток Дзингумаэ с террасы на крыше и магазин Гарри Поттера."
+    },
+    {
+      "id": "roppongi-hills",
+      "name": "Смотровая Tokyo City View, Роппонги-Хиллс",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.72906,
+        35.66043
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июня 2026. Ночной вид на Токийскую башню и шоссе к Сибуе."
+    },
+    {
+      "id": "osaka-castle",
+      "name": "Замок Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.52586,
+        34.68738
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 и 25 июня 2026. Рвы, стены и главная башня днём. Подсвеченная башня под дождём."
+    },
+    {
+      "id": "osaka-hokoku",
+      "name": "Святилище Хококу, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.52642,
+        34.68424
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июня 2026. Святилище в парке замка."
+    },
+    {
+      "id": "tsutenkaku",
+      "name": "Башня Цутэнкаку и Синсэкай, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.50631,
+        34.65254
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июня 2026. Улица Синсэкай и башня с фиолетовой подсветкой."
+    },
+    {
+      "id": "denden-town",
+      "name": "Квартал Дэн-Дэн-таун, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.50611,
+        34.65999
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июня 2026. Фигурки, игровые автоматы и старые приставки. Точка обозначает квартал Ниппонбаси."
+    },
+    {
+      "id": "nakanoshima",
+      "name": "Остров Наканосима, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.50371,
+        34.69326
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 и 26 июня 2026. Мост с каменными фонарями. Каменный лев на мосту и красный зал собраний."
+    },
+    {
+      "id": "nara-park",
+      "name": "Парк Нара",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.83996,
+        34.68404
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июня 2026. Олени на лужайках и у дороги."
+    },
+    {
+      "id": "todaiji",
+      "name": "Храм Тодайдзи, Нара",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.84043,
+        34.6885
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июня 2026. Большие ворота на дороге к храму."
+    },
+    {
+      "id": "kasuga-taisha",
+      "name": "Святилище Касуга-тайся, Нара",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.84608,
+        34.68051
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июня 2026. Бронзовые и каменные фонари, олени среди деревьев."
+    },
+    {
+      "id": "ukimido",
+      "name": "Павильон Укимидо, Нара",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.83879,
+        34.68005
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июня 2026. Беседка на воде. Точка обозначает пруд Саги."
+    },
+    {
+      "id": "sarusawa-pond",
+      "name": "Пруд Сарусава, Нара",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.83095,
+        34.68144
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июня 2026. Пруд и восьмиугольный зал храма Кофукудзи."
+    },
+    {
+      "id": "fushimi-momoyama",
+      "name": "Замок Фусими-Момояма, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.77875,
+        34.94021
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июня 2026. Две башни в пустом парке под дождём. Точка обозначает квартал вокруг замка."
+    },
+    {
+      "id": "ninenzaka",
+      "name": "Улицы Ниндзака и Саннэндзака, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.78084,
+        34.99811
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июня 2026. Каменные спуски и деревянные дома под дождём."
+    },
+    {
+      "id": "yasaka-pagoda",
+      "name": "Пагода Ясака, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.77932,
+        34.99849
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июня 2026. Пагода храма Хокандзи с обеих сторон улицы."
+    },
+    {
+      "id": "ippombashi",
+      "name": "Мост Иппомбаси на реке Сиракава, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.77867,
+        35.00711
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июня 2026. Узкий каменный мост без перил и ивы."
+    },
+    {
+      "id": "heian-jingu",
+      "name": "Святилище Хэйан, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.78289,
+        35.01607
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июня 2026. Красные тории над улицей, ворота и двор."
+    },
+    {
+      "id": "kawaiahao",
+      "name": "Церковь Каваяхао, Гонолулу",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.85782,
+        21.30434
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 июня 2026. Церковь с часами на башне."
+    },
+    {
+      "id": "hawaii-capitol",
+      "name": "Капитолий штата Гавайи, Гонолулу",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.85699,
+        21.30733
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 июня 2026. Вход с большой печатью штата."
+    },
+    {
+      "id": "iolani-palace",
+      "name": "Дворец Иолани, Гонолулу",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.85877,
+        21.30681
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 июня 2026. Дворец, герб на ограде и баньяны в саду."
+    },
+    {
+      "id": "honolulu-chinatown",
+      "name": "Чайна-таун, Гонолулу",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.8628,
+        21.3129
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 июня 2026. Старые дома и здание с пагодой."
+    },
+    {
+      "id": "izumo-taisha-hawaii",
+      "name": "Святилище Идзумо-тайся, Гонолулу",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.86098,
+        21.31568
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 июня 2026. Японское святилище с каменными тории."
+    },
+    {
+      "id": "waikiki",
+      "name": "Пляж Вайкики, Гонолулу",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.82779,
+        21.27684
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26, 27 и 28 июня 2026. Закат в первый вечер. Купание и закат с видом на Даймонд-Хед. Последний вечер у океана."
+    },
+    {
+      "id": "hoomaluhia",
+      "name": "Ботанический сад Хоомалухиа, Оаху",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.80702,
+        21.38827
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 июня 2026. Дорога под горами Коолау и озеро."
+    },
+    {
+      "id": "pearl-harbor",
+      "name": "Пёрл-Харбор",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.93845,
+        21.36748
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 июня 2026. Мемориал, вид на гавань и подводная лодка «Боуфин»."
+    },
+    {
+      "id": "kualoa-ranch",
+      "name": "Ранчо Куалоа, Оаху",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.83726,
+        21.52077
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 июня 2026. Джип-тур по долине, бункер и вид на островок Мокольи."
+    },
+    {
+      "id": "diamond-head",
+      "name": "Кратер Даймонд-Хед, Гонолулу",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -157.80679,
+        21.26249
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "28 июня 2026. Туннель, подъём и вид на Вайкики с вершины."
+    },
+    {
+      "id": "capitol-records",
+      "name": "Башня Capitol Records, Голливуд",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.32691,
+        34.10367
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июня 2026. Круглая башня на Вайн-стрит. Точка обозначает ближайший перекрёсток."
+    },
+    {
+      "id": "marciano",
+      "name": "Фонд искусств Марчиано, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.32236,
+        34.0617
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июня 2026. Галереи и масонский архив в бывшем храме. Точка обозначает ближайший перекрёсток."
+    },
+    {
+      "id": "koreatown",
+      "name": "Кореатаун, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.30545,
+        34.06179
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июня 2026. Большой мурал на стене ресторана. Точка обозначает район."
+    },
+    {
+      "id": "filipinotown",
+      "name": "Исторический Филипинотаун, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.27241,
+        34.07044
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июня 2026. Арка над улицей. Точка обозначает район."
+    },
+    {
+      "id": "little-tokyo",
+      "name": "Литл-Токио, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.24016,
+        34.04888
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июня 2026. Пешеходная улица с фонариками."
+    },
+    {
+      "id": "venice-sign",
+      "name": "Вывеска Venice, Венис",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.47236,
+        33.98761
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 июля 2026. Буквы над улицей у пляжа."
+    },
+    {
+      "id": "beverly-hills-city-hall",
+      "name": "Мэрия Беверли-Хиллз",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.39894,
+        34.07329
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 июля 2026. Белая башня мэрии."
+    },
+    {
+      "id": "the-grove",
+      "name": "The Grove, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.35752,
+        34.07131
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "1 июля 2026. Торговая улица с трамваем и кино."
+    },
+    {
+      "id": "fresno-chandler",
+      "name": "Аэродром Чандлер, Фресно",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.81991,
+        36.73221
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июля 2026. Старый терминал и обед в кафе Flight Line."
+    },
+    {
+      "id": "forestiere",
+      "name": "Подземные сады Форестьере, Фресно",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.88184,
+        36.80758
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июля 2026. Вырытые вручную дворики с цитрусовыми деревьями."
+    },
+    {
+      "id": "mariposa",
+      "name": "Марипоса",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.96628,
+        37.48494
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июля 2026. Главная улица, украшенная к 250-летию США."
+    },
+    {
+      "id": "bridalveil-fall",
+      "name": "Водопад Брайдлвейл, Йосемити",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.64677,
+        37.7168
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июля 2026. Водопад от парковки."
+    },
+    {
+      "id": "tunnel-view",
+      "name": "Смотровая Tunnel View, Йосемити",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.67689,
+        37.71557
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2 июля 2026. Долина с Эль-Капитаном на закате."
+    },
+    {
+      "id": "el-capitan-yosemite",
+      "name": "Скала Эль-Капитан, Йосемити",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.63762,
+        37.73422
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 июля 2026. Отвесная стена из долины."
+    },
+    {
+      "id": "lower-yosemite-fall",
+      "name": "Нижний Йосемитский водопад",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.59714,
+        37.75144
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "3 июля 2026. У подножия водопада."
+    },
+    {
+      "id": "universal-overlook",
+      "name": "Смотровая над Юниверсал-Сити, Малхолланд-драйв",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.36522,
+        34.12894
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июля 2026. Вид на долину Сан-Фернандо и Бербанк."
+    },
+    {
+      "id": "beverly-gardens",
+      "name": "Знак Beverly Hills и парк Беверли-Гарденс",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.40353,
+        34.07241
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июля 2026. Парк у знаменитой надписи."
+    },
+    {
+      "id": "dodger-stadium",
+      "name": "Стадион «Доджерс», Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.23985,
+        34.07363
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 июля 2026. Бейсбол и салют в День независимости."
+    },
+    {
+      "id": "warner-bros-gate",
+      "name": "Студия Warner Bros., Бербанк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.33902,
+        34.15139
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июля 2026. Ворота № 4."
+    },
+    {
+      "id": "wende-museum",
+      "name": "Музей Венде, Калвер-Сити",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.40413,
+        34.01132
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 июля 2026. Советский фарфор, книги и журналы в музее холодной войны."
+    },
+    {
+      "id": "lincoln-road",
+      "name": "Линкольн-роуд и театр Colony, Майами-Бич",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.13978,
+        25.79024
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 и 7 июля 2026. Пешеходная улица в стиле ар-деко. Ещё раз днём."
+    },
+    {
+      "id": "little-havana",
+      "name": "Маленькая Гавана, Майами",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.21967,
+        25.76536
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июля 2026. Калле-Очо: памятники, петухи, звёзды на тротуаре и парк домино."
+    },
+    {
+      "id": "ferre-park",
+      "name": "Парк Мориса Ферре, Майами",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.18732,
+        25.78425
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июля 2026. Набережная с видом на небоскрёбы и порт."
+    },
+    {
+      "id": "freedom-tower-miami",
+      "name": "Башня Свободы, Майами",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.18971,
+        25.78031
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июля 2026. Жёлтая башня 1925 года."
+    },
+    {
+      "id": "gesu-church",
+      "name": "Церковь Иисуса, Майами",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.19166,
+        25.77598
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июля 2026. Розовая церковь в центре."
+    },
+    {
+      "id": "ocean-drive",
+      "name": "Оушен-драйв, Майами-Бич",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.1316,
+        25.77747
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 и 7 июля 2026. Неоновые вывески отелей после дождя. Те же фасады ар-деко днём."
+    },
+    {
+      "id": "casa-casuarina",
+      "name": "Вилла Каза Казуарина, Майами-Бич",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.13063,
+        25.78202
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 июля 2026. Бывший дом Версаче на Оушен-драйв."
+    },
+    {
+      "id": "espanola-way",
+      "name": "Эспаньола-уэй, Майами-Бич",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.133,
+        25.7869
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 и 7 июля 2026. Пешеходная улица с гирляндами. Утром."
+    },
+    {
+      "id": "south-beach",
+      "name": "Пляж Саут-Бич, Майами-Бич",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.13001,
+        25.78551
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 июля 2026. Утреннее купание и цветные будки спасателей. Точка обозначает середину пляжного района."
+    },
+    {
+      "id": "miami-beach-post-office",
+      "name": "Почта Майами-Бич",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.13242,
+        25.78437
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 июля 2026. Круглое здание почты 1930-х годов."
+    },
+    {
+      "id": "south-pointe-park",
+      "name": "Парк Саут-Пойнт, Майами-Бич",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -80.13345,
+        25.76592
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 июля 2026. Южная оконечность острова и пляж."
+    },
+    {
+      "id": "lenin-norfolk",
+      "name": "Статуя Ленина на Норфолк-стрит, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98574,
+        40.72134
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Ленин на крыше дома в Нижнем Ист-Сайде."
+    },
+    {
+      "id": "nyc-chinatown",
+      "name": "Чайна-таун и Дойерс-стрит, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.99815,
+        40.71441
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Изогнутая улица с фонариками."
+    },
+    {
+      "id": "nyc-city-hall",
+      "name": "Мэрия Нью-Йорка",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.00594,
+        40.71274
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Мэрия и Муниципальное здание на закате."
+    },
+    {
+      "id": "trinity-church-nyc",
+      "name": "Церковь Троицы, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01221,
+        40.70805
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Готический шпиль на Бродвее."
+    },
+    {
+      "id": "memorial-911",
+      "name": "Мемориал 11 сентября, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01308,
+        40.71103
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Бассейн мемориала и башня One World Trade Center."
+    },
+    {
+      "id": "oculus",
+      "name": "Окулус, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01092,
+        40.71124
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Белый зал станции, вечером снаружи."
+    },
+    {
+      "id": "soho-nyc",
+      "name": "Сохо, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.99817,
+        40.72412
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Бродвей и чугунный фасад дома Зингера."
+    },
+    {
+      "id": "flatiron",
+      "name": "Флэтайрон-билдинг, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98964,
+        40.74106
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Дом-утюг на углу Бродвея и Пятой авеню."
+    },
+    {
+      "id": "nypl",
+      "name": "Публичная библиотека Нью-Йорка",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.98215,
+        40.75334
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Выставка с Декларацией независимости и вестибюль."
+    },
+    {
+      "id": "st-patrick-nyc",
+      "name": "Собор Святого Патрика, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97637,
+        40.75856
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 и 9 июля 2026. Портал с флагами. Внутри собора: своды и витражи."
+    },
+    {
+      "id": "rockefeller-center",
+      "name": "Рокфеллер-центр, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.9788,
+        40.75885
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 и 9 июля 2026. Площадь перед небоскрёбом. Большая копия кубка мира над катком."
+    },
+    {
+      "id": "trump-tower",
+      "name": "Башня Трампа, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.9739,
+        40.76245
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 и 9 июля 2026. Вход с Пятой авеню. Мраморный атриум."
+    },
+    {
+      "id": "plaza-nyc",
+      "name": "Отель «Плаза» и куб Apple, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97449,
+        40.76446
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Юго-восточный угол Центрального парка."
+    },
+    {
+      "id": "dumbo",
+      "name": "Дамбо, Бруклин",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.99012,
+        40.7029
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Манхэттенский мост между кирпичными домами."
+    },
+    {
+      "id": "brooklyn-bridge",
+      "name": "Бруклинский мост",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.99702,
+        40.70622
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Мост с набережной Бруклина и с парома."
+    },
+    {
+      "id": "jersey-city",
+      "name": "Джерси-Сити",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.03411,
+        40.71602
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Паром через Гудзон и вид на Манхэттен с набережной. Точка обозначает станцию Exchange Place."
+    },
+    {
+      "id": "jersey-peter-paul",
+      "name": "Церковь Петра и Павла, Джерси-Сити",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.03887,
+        40.71519
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Православная церковь и Музей русского искусства неподалёку."
+    },
+    {
+      "id": "katyn-memorial",
+      "name": "Катынский мемориал, Джерси-Сити",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.0327,
+        40.71623
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 июля 2026. Памятник на площади Exchange Place."
+    },
+    {
+      "id": "central-park",
+      "name": "Центральный парк, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97782,
+        40.76921
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июля 2026. Пицца на скале с видом на небоскрёбы."
+    },
+    {
+      "id": "radio-city",
+      "name": "Радио-сити-мьюзик-холл, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97927,
+        40.75982
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июля 2026. Вывеска на Шестой авеню."
+    },
+    {
+      "id": "staten-island-ferry",
+      "name": "Паром на Статен-Айленд, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -74.01306,
+        40.70096
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июля 2026. Туда и обратно под дождём, по дороге виден остров Свободы. Точка обозначает терминал на Манхэттене."
+    },
+    {
+      "id": "tudor-city",
+      "name": "Тьюдор-сити, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97052,
+        40.74913
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июля 2026. Мост над 42-й улицей."
+    },
+    {
+      "id": "un-headquarters",
+      "name": "Штаб-квартира ООН, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.96739,
+        40.74963
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июля 2026. Вид снаружи."
+    },
+    {
+      "id": "chrysler-building",
+      "name": "Крайслер-билдинг, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.97554,
+        40.75156
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июля 2026. Небоскрёб в пасмурный вечер."
+    },
+    {
+      "id": "times-square",
+      "name": "Таймс-сквер, Нью-Йорк",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -73.9859,
+        40.75726
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 июля 2026. Вечерние экраны."
+    },
+    {
+      "id": "magic-city",
+      "name": "Парк Magic City, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.24502,
+        41.30356
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июля 2026. Замок у озера и копии исторических зданий."
+    },
+    {
+      "id": "chorsu-bazaar",
+      "name": "Базар Чорсу, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.23686,
+        41.32623
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июля 2026. Купол базара и ряды вокруг."
+    },
+    {
+      "id": "kukeldash",
+      "name": "Медресе Кукельдаш, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.23601,
+        41.32343
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 июля 2026. Портал и угловые башни."
+    },
+    {
       "id": "skopje-fortress",
       "name": "Крепость Кале, Скопье",
       "country": "Северная Македония",
@@ -18790,6 +20140,966 @@
       "precision": "day",
       "note": "Вечером вернулись с Великой океанской дороги.",
       "order": "18:50"
+    },
+    {
+      "place": "tokyo-tower",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утро в парке Сиба и у подножия башни.",
+      "order": "07:52"
+    },
+    {
+      "place": "zojoji",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крыша главного зала и лужайка парка утром.",
+      "order": "07:51"
+    },
+    {
+      "place": "tokyo-station",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичный фасад, купол внутри и ров у Императорского дворца рядом.",
+      "order": "09:58"
+    },
+    {
+      "place": "kabukicho",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улица с Годзиллой на крыше, днём ещё раз Синдзюку с трёхмерной кошкой на экране.",
+      "order": "10:46"
+    },
+    {
+      "place": "harajuku",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Перекрёсток Дзингумаэ с террасы на крыше и магазин Гарри Поттера.",
+      "order": "13:04"
+    },
+    {
+      "place": "roppongi-hills",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночной вид на Токийскую башню и шоссе к Сибуе.",
+      "order": "20:31"
+    },
+    {
+      "place": "osaka-castle",
+      "from": "2026-06-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рвы, стены и главная башня днём.",
+      "order": "16:10"
+    },
+    {
+      "place": "osaka-castle",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Подсвеченная башня под дождём.",
+      "order": "20:00"
+    },
+    {
+      "place": "osaka-hokoku",
+      "from": "2026-06-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Святилище в парке замка.",
+      "order": "16:23"
+    },
+    {
+      "place": "tsutenkaku",
+      "from": "2026-06-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улица Синсэкай и башня с фиолетовой подсветкой.",
+      "order": "20:23"
+    },
+    {
+      "place": "denden-town",
+      "from": "2026-06-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фигурки, игровые автоматы и старые приставки. Точка обозначает квартал Ниппонбаси.",
+      "order": "16:01"
+    },
+    {
+      "place": "nakanoshima",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост с каменными фонарями.",
+      "order": "17:19"
+    },
+    {
+      "place": "nakanoshima",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменный лев на мосту и красный зал собраний.",
+      "order": "15:16"
+    },
+    {
+      "place": "nara-park",
+      "from": "2026-06-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Олени на лужайках и у дороги.",
+      "order": "10:12"
+    },
+    {
+      "place": "todaiji",
+      "from": "2026-06-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большие ворота на дороге к храму.",
+      "order": "10:50"
+    },
+    {
+      "place": "kasuga-taisha",
+      "from": "2026-06-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бронзовые и каменные фонари, олени среди деревьев.",
+      "order": "11:22"
+    },
+    {
+      "place": "ukimido",
+      "from": "2026-06-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Беседка на воде. Точка обозначает пруд Саги.",
+      "order": "11:50"
+    },
+    {
+      "place": "sarusawa-pond",
+      "from": "2026-06-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пруд и восьмиугольный зал храма Кофукудзи.",
+      "order": "12:47"
+    },
+    {
+      "place": "fushimi-momoyama",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Две башни в пустом парке под дождём. Точка обозначает квартал вокруг замка.",
+      "order": "09:21"
+    },
+    {
+      "place": "ninenzaka",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменные спуски и деревянные дома под дождём.",
+      "order": "10:29"
+    },
+    {
+      "place": "yasaka-pagoda",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пагода храма Хокандзи с обеих сторон улицы.",
+      "order": "10:36"
+    },
+    {
+      "place": "ippombashi",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Узкий каменный мост без перил и ивы.",
+      "order": "11:54"
+    },
+    {
+      "place": "heian-jingu",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные тории над улицей, ворота и двор.",
+      "order": "12:05"
+    },
+    {
+      "place": "kawaiahao",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Церковь с часами на башне.",
+      "order": "40:10"
+    },
+    {
+      "place": "hawaii-capitol",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход с большой печатью штата.",
+      "order": "40:14"
+    },
+    {
+      "place": "iolani-palace",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворец, герб на ограде и баньяны в саду.",
+      "order": "40:15"
+    },
+    {
+      "place": "honolulu-chinatown",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старые дома и здание с пагодой.",
+      "order": "40:27"
+    },
+    {
+      "place": "izumo-taisha-hawaii",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Японское святилище с каменными тории.",
+      "order": "40:35"
+    },
+    {
+      "place": "waikiki",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Закат в первый вечер.",
+      "order": "43:29"
+    },
+    {
+      "place": "waikiki",
+      "from": "2026-06-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купание и закат с видом на Даймонд-Хед.",
+      "order": "18:19"
+    },
+    {
+      "place": "waikiki",
+      "from": "2026-06-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Последний вечер у океана.",
+      "order": "18:53"
+    },
+    {
+      "place": "hoomaluhia",
+      "from": "2026-06-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дорога под горами Коолау и озеро.",
+      "order": "10:31"
+    },
+    {
+      "place": "pearl-harbor",
+      "from": "2026-06-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мемориал, вид на гавань и подводная лодка «Боуфин».",
+      "order": "16:11"
+    },
+    {
+      "place": "kualoa-ranch",
+      "from": "2026-06-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Джип-тур по долине, бункер и вид на островок Мокольи.",
+      "order": "10:10"
+    },
+    {
+      "place": "diamond-head",
+      "from": "2026-06-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Туннель, подъём и вид на Вайкики с вершины.",
+      "order": "15:11"
+    },
+    {
+      "place": "capitol-records",
+      "from": "2026-06-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Круглая башня на Вайн-стрит. Точка обозначает ближайший перекрёсток.",
+      "order": "16:22"
+    },
+    {
+      "place": "marciano",
+      "from": "2026-06-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Галереи и масонский архив в бывшем храме. Точка обозначает ближайший перекрёсток.",
+      "order": "16:50"
+    },
+    {
+      "place": "koreatown",
+      "from": "2026-06-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большой мурал на стене ресторана. Точка обозначает район.",
+      "order": "17:36"
+    },
+    {
+      "place": "filipinotown",
+      "from": "2026-06-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка над улицей. Точка обозначает район.",
+      "order": "18:30"
+    },
+    {
+      "place": "little-tokyo",
+      "from": "2026-06-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пешеходная улица с фонариками.",
+      "order": "19:10"
+    },
+    {
+      "place": "venice-sign",
+      "from": "2026-07-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Буквы над улицей у пляжа.",
+      "order": "14:00"
+    },
+    {
+      "place": "beverly-hills-city-hall",
+      "from": "2026-07-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белая башня мэрии.",
+      "order": "17:41"
+    },
+    {
+      "place": "the-grove",
+      "from": "2026-07-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговая улица с трамваем и кино.",
+      "order": "18:37"
+    },
+    {
+      "place": "fresno-chandler",
+      "from": "2026-07-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старый терминал и обед в кафе Flight Line.",
+      "order": "12:21"
+    },
+    {
+      "place": "forestiere",
+      "from": "2026-07-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вырытые вручную дворики с цитрусовыми деревьями.",
+      "order": "14:09"
+    },
+    {
+      "place": "mariposa",
+      "from": "2026-07-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Главная улица, украшенная к 250-летию США.",
+      "order": "16:37"
+    },
+    {
+      "place": "bridalveil-fall",
+      "from": "2026-07-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад от парковки.",
+      "order": "20:24"
+    },
+    {
+      "place": "tunnel-view",
+      "from": "2026-07-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Долина с Эль-Капитаном на закате.",
+      "order": "20:32"
+    },
+    {
+      "place": "el-capitan-yosemite",
+      "from": "2026-07-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Отвесная стена из долины.",
+      "order": "10:14"
+    },
+    {
+      "place": "lower-yosemite-fall",
+      "from": "2026-07-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "У подножия водопада.",
+      "order": "12:29"
+    },
+    {
+      "place": "universal-overlook",
+      "from": "2026-07-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на долину Сан-Фернандо и Бербанк.",
+      "order": "12:25"
+    },
+    {
+      "place": "beverly-gardens",
+      "from": "2026-07-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парк у знаменитой надписи.",
+      "order": "12:58"
+    },
+    {
+      "place": "dodger-stadium",
+      "from": "2026-07-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бейсбол и салют в День независимости.",
+      "order": "19:09"
+    },
+    {
+      "place": "warner-bros-gate",
+      "from": "2026-07-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота № 4.",
+      "order": "10:01"
+    },
+    {
+      "place": "wende-museum",
+      "from": "2026-07-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Советский фарфор, книги и журналы в музее холодной войны.",
+      "order": "14:18"
+    },
+    {
+      "place": "lincoln-road",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пешеходная улица в стиле ар-деко.",
+      "order": "13:21"
+    },
+    {
+      "place": "lincoln-road",
+      "from": "2026-07-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ещё раз днём.",
+      "order": "12:07"
+    },
+    {
+      "place": "little-havana",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Калле-Очо: памятники, петухи, звёзды на тротуаре и парк домино.",
+      "order": "14:05"
+    },
+    {
+      "place": "ferre-park",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Набережная с видом на небоскрёбы и порт.",
+      "order": "16:27"
+    },
+    {
+      "place": "freedom-tower-miami",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтая башня 1925 года.",
+      "order": "16:44"
+    },
+    {
+      "place": "gesu-church",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Розовая церковь в центре.",
+      "order": "16:55"
+    },
+    {
+      "place": "ocean-drive",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Неоновые вывески отелей после дождя.",
+      "order": "20:18"
+    },
+    {
+      "place": "ocean-drive",
+      "from": "2026-07-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Те же фасады ар-деко днём.",
+      "order": "12:38"
+    },
+    {
+      "place": "casa-casuarina",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывший дом Версаче на Оушен-драйв.",
+      "order": "20:25"
+    },
+    {
+      "place": "espanola-way",
+      "from": "2026-07-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пешеходная улица с гирляндами.",
+      "order": "21:29"
+    },
+    {
+      "place": "espanola-way",
+      "from": "2026-07-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утром.",
+      "order": "10:10"
+    },
+    {
+      "place": "south-beach",
+      "from": "2026-07-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утреннее купание и цветные будки спасателей. Точка обозначает середину пляжного района.",
+      "order": "09:11"
+    },
+    {
+      "place": "miami-beach-post-office",
+      "from": "2026-07-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Круглое здание почты 1930-х годов.",
+      "order": "10:06"
+    },
+    {
+      "place": "south-pointe-park",
+      "from": "2026-07-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Южная оконечность острова и пляж.",
+      "order": "14:12"
+    },
+    {
+      "place": "lenin-norfolk",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ленин на крыше дома в Нижнем Ист-Сайде.",
+      "order": "11:10"
+    },
+    {
+      "place": "nyc-chinatown",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Изогнутая улица с фонариками.",
+      "order": "11:33"
+    },
+    {
+      "place": "nyc-city-hall",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мэрия и Муниципальное здание на закате.",
+      "order": "19:50"
+    },
+    {
+      "place": "trinity-church-nyc",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Готический шпиль на Бродвее.",
+      "order": "12:22"
+    },
+    {
+      "place": "memorial-911",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бассейн мемориала и башня One World Trade Center.",
+      "order": "12:30"
+    },
+    {
+      "place": "oculus",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белый зал станции, вечером снаружи.",
+      "order": "12:37"
+    },
+    {
+      "place": "soho-nyc",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бродвей и чугунный фасад дома Зингера.",
+      "order": "13:07"
+    },
+    {
+      "place": "flatiron",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дом-утюг на углу Бродвея и Пятой авеню.",
+      "order": "15:29"
+    },
+    {
+      "place": "nypl",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Выставка с Декларацией независимости и вестибюль.",
+      "order": "15:53"
+    },
+    {
+      "place": "st-patrick-nyc",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Портал с флагами.",
+      "order": "16:12"
+    },
+    {
+      "place": "st-patrick-nyc",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Внутри собора: своды и витражи.",
+      "order": "14:58"
+    },
+    {
+      "place": "rockefeller-center",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь перед небоскрёбом.",
+      "order": "16:13"
+    },
+    {
+      "place": "rockefeller-center",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большая копия кубка мира над катком.",
+      "order": "14:54"
+    },
+    {
+      "place": "trump-tower",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вход с Пятой авеню.",
+      "order": "16:19"
+    },
+    {
+      "place": "trump-tower",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мраморный атриум.",
+      "order": "15:06"
+    },
+    {
+      "place": "plaza-nyc",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Юго-восточный угол Центрального парка.",
+      "order": "16:23"
+    },
+    {
+      "place": "dumbo",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Манхэттенский мост между кирпичными домами.",
+      "order": "17:02"
+    },
+    {
+      "place": "brooklyn-bridge",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост с набережной Бруклина и с парома.",
+      "order": "17:17"
+    },
+    {
+      "place": "jersey-city",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Паром через Гудзон и вид на Манхэттен с набережной. Точка обозначает станцию Exchange Place.",
+      "order": "18:38"
+    },
+    {
+      "place": "jersey-peter-paul",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Православная церковь и Музей русского искусства неподалёку.",
+      "order": "19:11"
+    },
+    {
+      "place": "katyn-memorial",
+      "from": "2026-07-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Памятник на площади Exchange Place.",
+      "order": "19:18"
+    },
+    {
+      "place": "central-park",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пицца на скале с видом на небоскрёбы.",
+      "order": "11:56"
+    },
+    {
+      "place": "radio-city",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска на Шестой авеню.",
+      "order": "15:22"
+    },
+    {
+      "place": "staten-island-ferry",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Туда и обратно под дождём, по дороге виден остров Свободы. Точка обозначает терминал на Манхэттене.",
+      "order": "16:04"
+    },
+    {
+      "place": "tudor-city",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост над 42-й улицей.",
+      "order": "19:47"
+    },
+    {
+      "place": "un-headquarters",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид снаружи.",
+      "order": "19:53"
+    },
+    {
+      "place": "chrysler-building",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Небоскрёб в пасмурный вечер.",
+      "order": "19:59"
+    },
+    {
+      "place": "times-square",
+      "from": "2026-07-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерние экраны.",
+      "order": "20:24"
+    },
+    {
+      "place": "magic-city",
+      "from": "2026-07-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Замок у озера и копии исторических зданий.",
+      "order": "11:41"
+    },
+    {
+      "place": "chorsu-bazaar",
+      "from": "2026-07-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купол базара и ряды вокруг.",
+      "order": "13:56"
+    },
+    {
+      "place": "kukeldash",
+      "from": "2026-07-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Портал и угловые башни.",
+      "order": "14:18"
+    },
+    {
+      "place": "sensoji",
+      "from": "2026-06-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пагода днём и вечером, прогулка к реке Сумида.",
+      "order": "18:00"
+    },
+    {
+      "place": "ginza",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утренняя прогулка от Кёбаси.",
+      "order": "08:51"
+    },
+    {
+      "place": "shinjuku",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Магазины и рамен.",
+      "order": "11:00"
+    },
+    {
+      "place": "shibuya-crossing",
+      "from": "2026-06-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с Хатико и улицы вокруг.",
+      "order": "14:08"
+    },
+    {
+      "place": "dotonbori-glico",
+      "from": "2026-06-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска Glico и канал.",
+      "order": "19:48"
+    },
+    {
+      "place": "osaka",
+      "from": "2026-06-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер в Осаке после Нары.",
+      "order": "15:48"
+    },
+    {
+      "place": "osaka",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер в Осаке после Киото.",
+      "order": "17:04"
+    },
+    {
+      "place": "dotonbori-glico",
+      "from": "2026-06-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фонари Дотонбори под дождём.",
+      "order": "20:44"
+    },
+    {
+      "place": "osaka",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Последний день перед вылетом из Кансая.",
+      "order": "11:15"
+    },
+    {
+      "place": "dotonbori-glico",
+      "from": "2026-06-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Канал и колесо обозрения.",
+      "order": "12:30"
+    },
+    {
+      "place": "griffith-observatory",
+      "from": "2026-06-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на Даунтаун, купол и зал с маятником.",
+      "order": "13:48"
+    },
+    {
+      "place": "la-downtown",
+      "from": "2026-06-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Небоскрёбы из машины.",
+      "order": "18:00"
+    },
+    {
+      "place": "venice-canals",
+      "from": "2026-07-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каналы, мостики и дома.",
+      "order": "13:41"
+    },
+    {
+      "place": "santamonica",
+      "from": "2026-07-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пирс и океан.",
+      "order": "15:33"
+    },
+    {
+      "place": "santa-monica-pier",
+      "from": "2026-07-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Знак конца Route 66, колесо обозрения и причал.",
+      "order": "15:34"
+    },
+    {
+      "place": "fresno",
+      "from": "2026-07-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Остановка по дороге в Йосемити.",
+      "order": "12:20"
+    },
+    {
+      "place": "yosemite",
+      "from": "2026-07-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Въезд в долину вечером.",
+      "order": "20:06"
+    },
+    {
+      "place": "hollywood-walk-of-fame",
+      "from": "2026-07-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Звёзды на тротуаре.",
+      "order": "13:38"
+    },
+    {
+      "place": "silver-lake",
+      "from": "2026-07-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улицы района.",
+      "order": "14:26"
+    },
+    {
+      "place": "navoi-metro",
+      "from": "2026-07-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купола и бирюзовые панно станции.",
+      "order": "13:05"
     },
     {
       "place": "skopje-fortress",
