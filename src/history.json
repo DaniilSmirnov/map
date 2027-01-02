@@ -5340,6 +5340,66 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Двор церкви и часовня 29 апреля 2024."
+    },
+    {
+      "id": "issyk-lake",
+      "name": "Озеро Иссык",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.48594,
+        43.25281
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 октября 2024: бирюзовая вода, осенний берег и снежные вершины."
+    },
+    {
+      "id": "medvezhy-falls",
+      "name": "Медвежий водопад, Тургень",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        77.71544,
+        43.28144
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 октября 2024: водопад среди скал в Тургеньском ущелье."
+    },
+    {
+      "id": "zhambyl-monument",
+      "name": "Памятник Жамбылу, Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.9571,
+        43.2489
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 октября 2024: акын с домброй у каменного родника. Отмечено пересечение Достык и Жамбыла."
+    },
+    {
+      "id": "hotel-kazakhstan",
+      "name": "Гостиница «Казахстан», Алматы",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.95714,
+        43.24494
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 октября 2024: вечерняя подсветка короны."
     }
   ],
   "visits": [
@@ -9215,6 +9275,94 @@
       "precision": "day",
       "note": "Двор церкви и часовня 29 апреля 2024.",
       "order": "18:04"
+    },
+    {
+      "place": "medeu",
+      "from": "2024-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дорога в горы, обед у Медеу и канатная дорога.",
+      "order": "11:35"
+    },
+    {
+      "place": "shymbulak",
+      "from": "2024-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Склоны над курортом, первый снег и вершины.",
+      "order": "13:08"
+    },
+    {
+      "place": "almaty",
+      "from": "2024-10-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прилёт утром, вечер в городе.",
+      "order": "19:46"
+    },
+    {
+      "place": "almaty",
+      "from": "2024-10-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утренний вид на город, телебашню и горы перед выездом.",
+      "order": "09:29"
+    },
+    {
+      "place": "issyk-lake",
+      "from": "2024-10-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Берег озера и смотровая площадка.",
+      "order": "11:56"
+    },
+    {
+      "place": "medvezhy-falls",
+      "from": "2024-10-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тропа к водопаду и река в ущелье.",
+      "order": "14:18"
+    },
+    {
+      "place": "almaty",
+      "from": "2024-10-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя прогулка по центру.",
+      "order": "18:50"
+    },
+    {
+      "place": "ascension-cathedral",
+      "from": "2024-10-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор с ночной подсветкой.",
+      "order": "18:56"
+    },
+    {
+      "place": "glory-memorial",
+      "from": "2024-10-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Скульптура в парке Панфиловцев после дождя.",
+      "order": "19:01"
+    },
+    {
+      "place": "zhambyl-monument",
+      "from": "2024-10-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фигура акына и вода по камню.",
+      "order": "19:27"
+    },
+    {
+      "place": "hotel-kazakhstan",
+      "from": "2024-10-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание с подсвеченной короной.",
+      "order": "19:36"
     }
   ],
   "legs": [
@@ -10966,6 +11114,23 @@
         "shanghai",
         "shanghai-bund",
         "yuyuan-garden"
+      ]
+    },
+    {
+      "id": "archive-almaty24",
+      "name": "Алматы, озеро Иссык и Тургень",
+      "from": "2024-10-04",
+      "to": "2024-10-06",
+      "places": [
+        "almaty",
+        "medeu",
+        "shymbulak",
+        "issyk-lake",
+        "medvezhy-falls",
+        "ascension-cathedral",
+        "glory-memorial",
+        "zhambyl-monument",
+        "hotel-kazakhstan"
       ]
     },
     {
