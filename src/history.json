@@ -3927,7 +3927,7 @@
       "gazetteerId": "5391959",
       "coordinateScope": "Публичный городской маркер, не GPS камеры",
       "evidence": "visual",
-      "detail": "Июль 2024: Painted Ladies и личная серия у Golden Gate. Из-за часового пояса камеры дата оставлена окном 23–25 июля; отдельный точный день не утверждается."
+      "detail": "23 и 24 июля 2024: Чайна-таун, Хейт-Эшбери, Painted Ladies, Золотые Ворота и набережная."
     },
     {
       "id": "shanghai",
@@ -4075,7 +4075,7 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "coordinateAccuracy": "landmark",
       "evidence": "visual",
-      "detail": "Личная серия Painted Ladies. Часовой пояс камеры не установлен, поэтому дата оставлена окном. Маркер общественного парка, не частных домов.",
+      "detail": "23 июля 2024: личная серия Painted Ladies. Маркер общественного парка, не частных домов.",
       "gazetteerId": "5322820"
     },
     {
@@ -6242,6 +6242,583 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "10 мая 2023: фонтаны и арка с птицами."
+    },
+    {
+      "id": "fresno",
+      "name": "Фресно",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.77237,
+        36.74773
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "5350937",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июля 2024: центр города: статуя Давида Сасунского и старые здания."
+    },
+    {
+      "id": "cupertino",
+      "name": "Купертино",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.03218,
+        37.323
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "5341145",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: визит-центр Apple Park."
+    },
+    {
+      "id": "mountainview",
+      "name": "Маунтин-Вью",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.08385,
+        37.38605
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "5375480",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: статуи Android у офисов Google."
+    },
+    {
+      "id": "santaclara",
+      "name": "Санта-Клара",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -121.95524,
+        37.35411
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "5393015",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: музей Intel."
+    },
+    {
+      "id": "monterey",
+      "name": "Монтерей",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -121.89468,
+        36.60024
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "5374361",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июля 2024: городской ретроавтобус MST, морские львы у пристани."
+    },
+    {
+      "id": "pacificgrove",
+      "name": "Пасифик-Гров",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -121.91662,
+        36.61774
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "5380437",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июля 2024: маяк Пойнт-Пинос."
+    },
+    {
+      "id": "carmel",
+      "name": "Кармел-бай-те-Си",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -121.92329,
+        36.55524
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "5334320",
+      "coordinateScope": "Публичный маркер населённого пункта, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июля 2024: сказочные домики и дворики в центре города."
+    },
+    {
+      "id": "griffith-observatory",
+      "name": "Обсерватория Гриффита, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.30029,
+        34.11822
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 июля 2024: вид со смотровой площадки на надпись Hollywood и небоскрёбы Даунтауна."
+    },
+    {
+      "id": "el-capitan",
+      "name": "Кинотеатр «Эль-Капитан», Голливуд",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.33981,
+        34.1011
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 июля 2024: неоновая афиша с адресом сайта кинотеатра."
+    },
+    {
+      "id": "magic-castle",
+      "name": "«Волшебный замок», Голливуд",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.34241,
+        34.10452
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "20 июля 2024: особняк с башенками в ночной подсветке, указатель Franklin. Точка поставлена у соседнего отеля."
+    },
+    {
+      "id": "sixth-street-viaduct",
+      "name": "Виадук Шестой улицы, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.2283,
+        34.03845
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 июля 2024: ночной проезд между белыми арками моста."
+    },
+    {
+      "id": "la-downtown",
+      "name": "Даунтаун Лос-Анджелеса",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.25143,
+        34.05497
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 июля 2024: небоскрёбы ночью из машины; днём того же числа U.S. Bank Tower с эстакады."
+    },
+    {
+      "id": "blessed-sacrament",
+      "name": "Церковь Святых Даров и «Перекрёсток мира», Голливуд",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.3351,
+        34.09851
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 июля 2024: кирпичная колокольня и белая башня с глобусом на бульваре Сансет, снято из машины."
+    },
+    {
+      "id": "little-armenia",
+      "name": "Маленькая Армения, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.3045,
+        34.09817
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 июля 2024: указатель Little Armenia на перекрёстке."
+    },
+    {
+      "id": "baldwin-hills",
+      "name": "Болдуин-Хиллс, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.33908,
+        34.00586
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 июля 2024: указатель Don Felipe Dr и вид на Даунтаун с холма. Отмечен район, не точка съёмки."
+    },
+    {
+      "id": "downey-mcdonalds",
+      "name": "Старейший «Макдоналдс», Дауни",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.11746,
+        33.9474
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "21 июля 2024: вывеска со Speedee и жёлтые арки."
+    },
+    {
+      "id": "tunnel-rock",
+      "name": "Туннель-Рок, парк «Секвойя»",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.81234,
+        36.50213
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июля 2024: валун над старой дорогой."
+    },
+    {
+      "id": "moro-rock",
+      "name": "Моро-Рок, парк «Секвойя»",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.76511,
+        36.54409
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июля 2024: гранитный купол, вид снизу с дороги; подъём по фото не установлен."
+    },
+    {
+      "id": "giant-forest",
+      "name": "Гигантский лес, парк «Секвойя»",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.77273,
+        36.56468
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июля 2024: секвойя «Часовой» и музей Giant Forest."
+    },
+    {
+      "id": "david-sassoun",
+      "name": "Памятник Давиду Сасунскому, Фресно",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -119.78901,
+        36.73602
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "22 июля 2024: конная статуя у здания суда. Отмечен сквер Courthouse Park."
+    },
+    {
+      "id": "apple-park-visitor",
+      "name": "Визит-центр Apple Park, Купертино",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.00537,
+        37.33285
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: стеклянный павильон, оливковая роща и терраса."
+    },
+    {
+      "id": "android-statues",
+      "name": "Статуи Android у Google, Маунтин-Вью",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.08309,
+        37.42065
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: Lollipop, Jelly Bean, KitKat и Honeycomb."
+    },
+    {
+      "id": "sf-chinatown",
+      "name": "Чайна-таун, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.40602,
+        37.79316
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: красные фонари и флажки над улицей, китайские вывески."
+    },
+    {
+      "id": "haight-ashbury",
+      "name": "Хейт-Эшбери, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.44698,
+        37.77003
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: угол Masonic и знаменитые ноги над витриной Piedmont Boutique."
+    },
+    {
+      "id": "pier-39",
+      "name": "Пирс 39 и морские львы, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.41158,
+        37.81064
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: морские львы на понтонах, вид на Алькатрас."
+    },
+    {
+      "id": "golden-gate-bridge",
+      "name": "Мост Золотые Ворота",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.47839,
+        37.81829
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "23 июля 2024: мост в тумане; 24 июля снят с мыса Бонита и на закате от воды."
+    },
+    {
+      "id": "intel-museum",
+      "name": "Музей Intel, Санта-Клара",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -121.96336,
+        37.38783
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: синий куб Intel у входа и микросхемы в витринах."
+    },
+    {
+      "id": "dolores-park",
+      "name": "Парк Мишн-Долорес, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.42713,
+        37.75976
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: башня Mission High School и вид на город с холма."
+    },
+    {
+      "id": "sf-japanese-garden",
+      "name": "Японский чайный сад, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.47009,
+        37.77029
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: красная пагода среди деревьев."
+    },
+    {
+      "id": "marin-headlands",
+      "name": "Марин-Хедлендс",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.52464,
+        37.83088
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: бывшая часовня Форт-Барри, теперь визит-центр."
+    },
+    {
+      "id": "point-bonita",
+      "name": "Мыс Бонита",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.52955,
+        37.81559
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: тропа, туннель в скале и вид на Золотые Ворота."
+    },
+    {
+      "id": "palace-fine-arts",
+      "name": "Дворец изящных искусств, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.44839,
+        37.80292
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: ротонда и колоннады."
+    },
+    {
+      "id": "ghirardelli-square",
+      "name": "Площадь Гирарделли, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.42295,
+        37.80587
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: светящаяся вывеска Ghirardelli."
+    },
+    {
+      "id": "sf-union-square",
+      "name": "Юнион-сквер, Сан-Франциско",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -122.40752,
+        37.78793
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 июля 2024: ночная улица у отеля и бутиков возле площади."
+    },
+    {
+      "id": "point-pinos",
+      "name": "Маяк Пойнт-Пинос, Пасифик-Гров",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -121.93302,
+        36.6335
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июля 2024: белая башня с красным куполом за кипарисами."
+    },
+    {
+      "id": "bixby-bridge",
+      "name": "Мост Биксби, Биг-Сур",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -121.90209,
+        36.37197
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 июля 2024: арка моста в тумане."
+    },
+    {
+      "id": "pyramid-lake",
+      "name": "Озеро Пирамид",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.78127,
+        34.66689
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "26 июля 2024: озеро и горы из окна машины на обратной дороге в Лос-Анджелес."
+    },
+    {
+      "id": "silver-lake",
+      "name": "Силвер-Лейк, Лос-Анджелес",
+      "country": "США",
+      "iso": "840",
+      "region": "Америка",
+      "coords": [
+        -118.27731,
+        34.09047
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "27 июля 2024: стена с надписью Silverlake Queer Joy и блошиный рынок."
     }
   ],
   "visits": [
@@ -9142,29 +9719,32 @@
       "from": "2024-07-20",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
-      "note": "Вечерний Китайский театр Голливуда. Часть кадров другой камеры показывает уже 21 июля; дата этого телефонного оригинала в заголовке Фото — 20 июля."
+      "note": "Вечерний Китайский театр Голливуда. Часть кадров другой камеры показывает уже 21 июля; дата этого телефонного оригинала в заголовке Фото — 20 июля.",
+      "order": "14:03"
     },
     {
       "place": "santamonica",
       "from": "2024-07-20",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
-      "note": "Пирс: читаемая надпись Santa Monica и день 20 июля в заголовке телефонного оригинала. Другой снимок заката показывает 21 июля из-за расхождения камер."
+      "note": "Пирс: читаемая надпись Santa Monica и день 20 июля в заголовке телефонного оригинала. Другой снимок заката показывает 21 июля из-за расхождения камер.",
+      "order": "18:29"
     },
     {
       "place": "downey",
       "from": "2024-07-21",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
-      "note": "Телефонный оригинал исторического ресторана с двойными арками и Speedee датирован 21 июля. Архитектурный ориентир сверён с LA Conservancy."
+      "note": "Телефонный оригинал исторического ресторана с двойными арками и Speedee датирован 21 июля. Архитектурный ориентир сверён с LA Conservancy.",
+      "order": "18:22"
     },
     {
       "place": "sanfrancisco",
       "from": "2024-07-23",
-      "precision": "window",
+      "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
-      "note": "Painted Ladies и личный кадр у Golden Gate. Камера показывает раннее утро 24–25 июля при дневном свете; местный часовой пояс не установлен. 23–25 июля — окно возможных дат, не непрерывное пребывание.",
-      "to": "2024-07-25"
+      "note": "Чайна-таун, Хейт-Эшбери, Аламо-сквер и набережная. Часы камеры шли по московскому времени (+10 часов), день пересчитан на местный.",
+      "order": "14:00"
     },
     {
       "place": "shanghai",
@@ -9253,36 +9833,40 @@
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
       "note": "Пирс и читаемая въездная арка. Заголовок оригинала: 20 июля, 19:10. Маркер пирса, не точки съёмки.",
-      "from": "2024-07-20"
+      "from": "2024-07-20",
+      "order": "18:33"
     },
     {
       "place": "venice-canals",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
       "note": "Мостики, каналы и пальмы в оригинале 20 июля, 19:56; после пирса и до Голливуда. Публичная прогулочная зона, без адресов домов.",
-      "from": "2024-07-20"
+      "from": "2024-07-20",
+      "order": "19:56"
     },
     {
       "place": "hollywood-walk-of-fame",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
       "note": "Звезда Jonas Brothers в оригинале 20 июля, 21:04. Маркер всей аллеи, точная звезда отдельно не геокодирована.",
-      "from": "2024-07-20"
+      "from": "2024-07-20",
+      "order": "21:04"
     },
     {
       "place": "chinese-theatre",
       "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
       "note": "Узнаваемый фасад театра в оригинале 20 июля, 21:37; после аллеи славы.",
-      "from": "2024-07-20"
+      "from": "2024-07-20",
+      "order": "21:37"
     },
     {
       "place": "alamo-square",
-      "precision": "window",
+      "precision": "day",
       "source": "Фото без геометки: оригинал и дата проверены в приложении Фото",
-      "note": "Личная серия Painted Ladies. Часовой пояс камеры не установлен, поэтому дата оставлена окном. Маркер общественного парка, не частных домов.",
+      "note": "Личная серия Painted Ladies. Часы камеры шли по московскому времени (+10 часов), день пересчитан на местный. Маркер общественного парка, не частных домов.",
       "from": "2024-07-23",
-      "to": "2024-07-25"
+      "order": "17:11"
     },
     {
       "place": "shanghai-bund",
@@ -10801,6 +11385,342 @@
       "precision": "day",
       "note": "10 мая 2023: фонтаны и арка с птицами.",
       "order": "17:49"
+    },
+    {
+      "place": "fresno",
+      "from": "2024-07-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Центр города: статуя Давида Сасунского и старые здания.",
+      "order": "18:20"
+    },
+    {
+      "place": "cupertino",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Визит-центр Apple Park.",
+      "order": "10:27"
+    },
+    {
+      "place": "mountainview",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Статуи Android у офисов Google.",
+      "order": "11:19"
+    },
+    {
+      "place": "santaclara",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Музей Intel.",
+      "order": "10:51"
+    },
+    {
+      "place": "monterey",
+      "from": "2024-07-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Городской ретроавтобус MST, морские львы у пристани.",
+      "order": "14:22"
+    },
+    {
+      "place": "pacificgrove",
+      "from": "2024-07-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Маяк Пойнт-Пинос.",
+      "order": "15:29"
+    },
+    {
+      "place": "carmel",
+      "from": "2024-07-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Сказочные домики и дворики в центре города.",
+      "order": "16:31"
+    },
+    {
+      "place": "griffith-observatory",
+      "from": "2024-07-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид со смотровой площадки на надпись Hollywood и небоскрёбы Даунтауна.",
+      "order": "14:20"
+    },
+    {
+      "place": "el-capitan",
+      "from": "2024-07-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Неоновая афиша с адресом сайта кинотеатра.",
+      "order": "21:14"
+    },
+    {
+      "place": "magic-castle",
+      "from": "2024-07-20",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Особняк с башенками в ночной подсветке, указатель Franklin. Точка поставлена у соседнего отеля.",
+      "order": "21:46"
+    },
+    {
+      "place": "sixth-street-viaduct",
+      "from": "2024-07-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночной проезд между белыми арками моста.",
+      "order": "00:10"
+    },
+    {
+      "place": "la-downtown",
+      "from": "2024-07-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Небоскрёбы ночью из машины; днём того же числа U.S. Bank Tower с эстакады.",
+      "order": "00:38"
+    },
+    {
+      "place": "blessed-sacrament",
+      "from": "2024-07-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичная колокольня и белая башня с глобусом на бульваре Сансет, снято из машины.",
+      "order": "14:25"
+    },
+    {
+      "place": "little-armenia",
+      "from": "2024-07-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Указатель Little Armenia на перекрёстке.",
+      "order": "14:31"
+    },
+    {
+      "place": "baldwin-hills",
+      "from": "2024-07-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Указатель Don Felipe Dr и вид на Даунтаун с холма. Отмечен район, не точка съёмки.",
+      "order": "17:12"
+    },
+    {
+      "place": "downey-mcdonalds",
+      "from": "2024-07-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска со Speedee и жёлтые арки.",
+      "order": "18:22"
+    },
+    {
+      "place": "tunnel-rock",
+      "from": "2024-07-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Валун над старой дорогой.",
+      "order": "11:57"
+    },
+    {
+      "place": "moro-rock",
+      "from": "2024-07-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Гранитный купол, вид снизу с дороги; подъём по фото не установлен.",
+      "order": "12:29"
+    },
+    {
+      "place": "giant-forest",
+      "from": "2024-07-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Секвойя «Часовой» и музей Giant Forest.",
+      "order": "13:23"
+    },
+    {
+      "place": "david-sassoun",
+      "from": "2024-07-22",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Конная статуя у здания суда. Отмечен сквер Courthouse Park.",
+      "order": "18:20"
+    },
+    {
+      "place": "apple-park-visitor",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стеклянный павильон, оливковая роща и терраса.",
+      "order": "10:27"
+    },
+    {
+      "place": "android-statues",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Lollipop, Jelly Bean, KitKat и Honeycomb.",
+      "order": "11:19"
+    },
+    {
+      "place": "sf-chinatown",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные фонари и флажки над улицей, китайские вывески.",
+      "order": "14:00"
+    },
+    {
+      "place": "haight-ashbury",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Угол Masonic и знаменитые ноги над витриной Piedmont Boutique.",
+      "order": "15:58"
+    },
+    {
+      "place": "pier-39",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Морские львы на понтонах, вид на Алькатрас.",
+      "order": "18:24"
+    },
+    {
+      "place": "golden-gate-bridge",
+      "from": "2024-07-23",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мост в тумане; 24 июля снят с мыса Бонита и на закате от воды.",
+      "order": "19:51"
+    },
+    {
+      "place": "intel-museum",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Синий куб Intel у входа и микросхемы в витринах.",
+      "order": "10:51"
+    },
+    {
+      "place": "dolores-park",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня Mission High School и вид на город с холма.",
+      "order": "12:49"
+    },
+    {
+      "place": "sf-japanese-garden",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красная пагода среди деревьев.",
+      "order": "14:37"
+    },
+    {
+      "place": "marin-headlands",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывшая часовня Форт-Барри, теперь визит-центр.",
+      "order": "17:28"
+    },
+    {
+      "place": "point-bonita",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Тропа, туннель в скале и вид на Золотые Ворота.",
+      "order": "18:00"
+    },
+    {
+      "place": "palace-fine-arts",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ротонда и колоннады.",
+      "order": "18:49"
+    },
+    {
+      "place": "ghirardelli-square",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Светящаяся вывеска Ghirardelli.",
+      "order": "20:18"
+    },
+    {
+      "place": "sf-union-square",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночная улица у отеля и бутиков возле площади.",
+      "order": "22:05"
+    },
+    {
+      "place": "point-pinos",
+      "from": "2024-07-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белая башня с красным куполом за кипарисами.",
+      "order": "15:29"
+    },
+    {
+      "place": "bixby-bridge",
+      "from": "2024-07-25",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Арка моста в тумане.",
+      "order": "18:05"
+    },
+    {
+      "place": "pyramid-lake",
+      "from": "2024-07-26",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Озеро и горы из окна машины на обратной дороге в Лос-Анджелес.",
+      "order": "12:52"
+    },
+    {
+      "place": "silver-lake",
+      "from": "2024-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Стена с надписью Silverlake Queer Joy и блошиный рынок.",
+      "order": "11:00"
+    },
+    {
+      "place": "sanfrancisco",
+      "from": "2024-07-24",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мишн-Долорес, Японский сад, Дворец изящных искусств и площадь Гирарделли.",
+      "order": "12:45"
+    },
+    {
+      "place": "la",
+      "from": "2024-07-21",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Голливуд, Маленькая Армения и Даунтаун.",
+      "order": "11:25"
+    },
+    {
+      "place": "la",
+      "from": "2024-07-27",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Силвер-Лейк и Голливуд.",
+      "order": "11:00"
+    },
+    {
+      "place": "la",
+      "from": "2024-07-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на Даунтаун из машины в день вылета.",
+      "order": "14:09"
     }
   ],
   "legs": [
@@ -11517,28 +12437,6 @@
       "precision": "day",
       "mode": "Способ переезда не установлен",
       "note": "После пирса Санта-Моники — вечерний Голливуд. Отдельные кадры камер имеют разные часовые пояса. Линия схематична, не является записанным треком."
-    },
-    {
-      "id": "ca24-2",
-      "from": "la",
-      "to": "downey",
-      "date": "2024-07-20",
-      "source": "photo",
-      "precision": "window",
-      "mode": "Способ переезда не установлен",
-      "note": "Лос-Анджелес 20 июля и Дауни 21 июля. Автомобильные кадры подтверждают части поездки, но полный путь неизвестен. Линия схематична, не является записанным треком.",
-      "endDate": "2024-07-21"
-    },
-    {
-      "id": "ca24-3",
-      "from": "downey",
-      "to": "sanfrancisco",
-      "date": "2024-07-21",
-      "source": "photo",
-      "precision": "window",
-      "mode": "Способ переезда не установлен",
-      "note": "После серии Дауни — Сан-Франциско. День приезда зависит от часового пояса камеры, поэтому оставлено окно до 25 июля; промежуточные остановки не установлены. Линия схематична, не является записанным треком.",
-      "endDate": "2024-07-25"
     },
     {
       "id": "sh24-1",
@@ -12622,7 +13520,7 @@
     },
     {
       "id": "archive-california24",
-      "name": "Калифорния · Санта-Моника, Дауни и Сан-Франциско",
+      "name": "Калифорния · Лос-Анджелес, секвойи, Сан-Франциско и Биг-Сур",
       "from": "2024-07-19",
       "to": "2024-07-30",
       "places": [
@@ -12634,7 +13532,45 @@
         "venice-canals",
         "hollywood-walk-of-fame",
         "chinese-theatre",
-        "alamo-square"
+        "alamo-square",
+        "fresno",
+        "cupertino",
+        "mountainview",
+        "santaclara",
+        "monterey",
+        "pacificgrove",
+        "carmel",
+        "griffith-observatory",
+        "el-capitan",
+        "magic-castle",
+        "sixth-street-viaduct",
+        "la-downtown",
+        "blessed-sacrament",
+        "little-armenia",
+        "baldwin-hills",
+        "downey-mcdonalds",
+        "tunnel-rock",
+        "moro-rock",
+        "giant-forest",
+        "david-sassoun",
+        "apple-park-visitor",
+        "android-statues",
+        "sf-chinatown",
+        "haight-ashbury",
+        "pier-39",
+        "golden-gate-bridge",
+        "intel-museum",
+        "dolores-park",
+        "sf-japanese-garden",
+        "marin-headlands",
+        "point-bonita",
+        "palace-fine-arts",
+        "ghirardelli-square",
+        "sf-union-square",
+        "point-pinos",
+        "bixby-bridge",
+        "pyramid-lake",
+        "silver-lake"
       ]
     },
     {
