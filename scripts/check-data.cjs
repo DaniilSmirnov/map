@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,720);assert.equal(history.visits.length,976);
+assert.equal(history.places.length,810);assert.equal(history.visits.length,1096);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,791);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,881);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -261,3 +261,11 @@ assert(june25Stop('belgrade-republic-square')<june25Flight('LHR')&&june25Flight(
 inTrip('archive-australia',['brisbane-city-hall','tamborine-mountain','juicenet-cafe','look-at-me-now','motorcycle-museum-nabiac','newcastle-cathedral','sydney-opera-house','glow-worm-tunnel','taronga-zoo','flinders-street-station','twelve-apostles','brighton-boxes','penguin-parade','kerferd-pier','melbourne-zoo']);
 assert.deepEqual(outing('archive-australia').flights.map(f=>f.to),['DXB','BNE','DXB','LED']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='sydney-opera-house'),2025),'2025-03-19');
+
+// Google Photos, 20 June – 12 July 2026: one trip around the world, Osaka is the base for Nara and Kyoto.
+const world=outing('pacific');
+inTrip('pacific',['tokyo-tower','sensoji','osaka-castle','nara-park','yasaka-pagoda','iolani-palace','kualoa-ranch','dodger-stadium','tunnel-view','mariposa','little-havana','ocean-drive','jersey-city','times-square','chorsu-bazaar']);
+assert.deepEqual(world.flights.map(f=>f.to),['PKX','HND','HNL','BUR','MIA','LGA','TAS','LED']);
+assert.deepEqual(groundLegs.filter(l=>/^(jp|us)-[1-6]$/.test(l.id)).map(l=>l.to),['osaka','nara','osaka','kyoto','osaka','airport:KIX','la','fresno','mariposa','yosemite','la','airport:LAX']);
+const worldOrder=world.steps.map(s=>s.kind==='flight'?s.flight.to:s.place.id),at=id=>worldOrder.lastIndexOf(id);
+assert(at('nakanoshima')<at('HNL')&&at('HNL')<worldOrder.indexOf('kawaiahao')&&worldOrder.indexOf('kawaiahao')<at('diamond-head')&&at('diamond-head')<at('BUR'),'26 June happens twice: in Osaka, then in Honolulu');
