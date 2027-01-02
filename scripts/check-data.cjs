@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1349);assert.equal(history.visits.length,1869);
+assert.equal(history.places.length,1378);assert.equal(history.visits.length,1914);
 assert(availableYears.includes(2018));assert(availableYears.includes(2027));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -148,7 +148,8 @@ assert.equal(firstVisitDay(sofia,2019),'2019-07-22');assert.equal(firstVisitDay(
 const nov=outingsOf(places.find(p=>p.id==='vienna'),2022)[0];
 assert.equal(nov.id,'archive-andorra');assert.deepEqual(nov.flights.map(f=>f.to),['SAW','VIE','BCN','PMI','BCN','TLL']);
 for(const id of ['karlskirche','donauturm','casa-batllo','park-guell','noblesse-du-temps','palma','palma-cathedral','mnac','can-pere-antoni','barceloneta','almaty']) assert.equal(outingsOf(places.find(p=>p.id===id),2022)[0],nov,id);
-assert.equal(firstVisitDay(places.find(p=>p.id==='palma'),2022),'2022-11-11');assert.equal(firstVisitDay(places.find(p=>p.id==='sagrada-familia'),2022),'2022-11-09');
+assert.equal(firstVisitDay(places.find(p=>p.id==='palma'),2022),'2022-11-11');assert.equal(firstVisitDay(places.find(p=>p.id==='sagrada-familia'),2022),'2022-08-17');
+const aug22=outingsOf(places.find(p=>p.id==='trigrad'),2022)[0];assert.equal(aug22.places.length,49);assert.deepEqual(aug22.flights.map(f=>f.from+f.to),['TLLARN','ARNBOJ','SOFBCN','BCNTLL']);for(const id of ['plovdiv','boqueria','casa-de-la-vall','viru-gate']) assert.equal(outingsOf(places.find(p=>p.id===id),2022).some(o=>o.id===aug22.id),true,id);
 
 // Google Photos, May, June and October 2022.
 const inTrip=(id,ids)=>{for(const p of ids) assert(outings.some(o=>o.id===id&&o.places.some(q=>q.id===p)),id+' '+p);};
@@ -182,7 +183,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1419);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1448);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
