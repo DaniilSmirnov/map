@@ -182,7 +182,7 @@ export const trips: Trip[] = [
   trip('novisad','Нови-Сад','2026-10-17','2026-10-17',['belgrade','novisad']),
   trip('subotica','Суботица','2026-11-04','2026-11-04',['belgrade','subotica']),
   trip('nis','Ниш','2026-11-07','2026-11-08',['nis','nis-liberators','nis-court','skull-tower','bubanj-fists','nis-obrenoviceva','nisava-quay','nis-fortress','bali-bey-mosque','nis-city-hall','nis-teachers-house','nis-saint-luke']),
-  trip('skopje','Скопье','2026-11-20','2026-11-21',['skopje','macedonia-square','skopje-constantine-helena','skopje-old-station','mother-teresa-house','porta-macedonia','skopje-stone-bridge','skopje-post-office']),
+  trip('skopje','Скопье','2026-11-20','2026-11-21',['skopje','macedonia-square','skopje-constantine-helena','skopje-old-station','mother-teresa-house','porta-macedonia','skopje-stone-bridge','skopje-post-office','skopje-fortress','mustafa-pasha-mosque']),
   trip('garden-route','Garden Route · 14–21 декабря','2026-12-14','2026-12-21',['capetown','bettysbay','hermanus','agulhas','bredasdorp','swellendam','riversdale','mosselbay','wilderness','knysna','thecrags','plettenberg','keurboom','oudtshoorn','ladismith','barrydale']),
   trip('south-africa','ЮАР · Кейптаун и Garden Route','2026-12-06','2026-12-30',places.filter(p=>p.country==='ЮАР').map(p=>p.id)),
 ];
