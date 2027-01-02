@@ -20310,6 +20310,22 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "confirmed",
       "detail": "2023-09-05: Уличная сцена из бамбука и китайская опера вечером. Район назвал владелец, точка примерная: центр Сентрала."
+    },
+    {
+      "id": "stavropol",
+      "name": "Ставрополь",
+      "country": "Россия",
+      "iso": "643",
+      "region": "Европа",
+      "coords": [
+        41.9642,
+        45.03442
+      ],
+      "coordinateSource": "GeoNames",
+      "gazetteerId": "487846",
+      "coordinateScope": "Публичная координата центра города, не GPS камеры",
+      "evidence": "flight",
+      "detail": "Поездка в Ставрополь в ноябре 2024 года; дата приезда по Flighty."
     }
   ],
   "visits": [
@@ -34963,6 +34979,21 @@
       "precision": "day",
       "note": "Уличная сцена из бамбука и китайская опера вечером. Район назвал владелец, точка примерная: центр Сентрала.",
       "order": "21:17"
+    },
+    {
+      "place": "stavropol",
+      "from": "2024-11-03",
+      "source": "Flighty + описание поездки",
+      "precision": "day",
+      "note": "Прилёт в Ставрополь."
+    },
+    {
+      "place": "volgograd",
+      "from": "2024-11-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Проезд через Волгоград: дорожный указатель и кадры из автомобиля.",
+      "order": "13:46"
     }
   ],
   "legs": [
@@ -37961,6 +37992,16 @@
         "yekaterinburg-sevastyanov",
         "yekaterinburg-yeltsin-center",
         "yekaterinburg-church-on-blood"
+      ]
+    },
+    {
+      "id": "photo-stavropol-2024-11",
+      "name": "Ставрополь и Волгоград в пути",
+      "from": "2024-11-03",
+      "to": "2024-11-07",
+      "places": [
+        "stavropol",
+        "volgograd"
       ]
     }
   ],
