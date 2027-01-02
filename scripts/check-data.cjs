@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,942);assert.equal(history.visits.length,1276);
+assert.equal(history.places.length,946);assert.equal(history.visits.length,1294);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,7 +182,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1012);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1016);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -292,3 +292,7 @@ assert.equal(firstVisitDay(places.find(p=>p.id==='kazan'),2025),'2025-08-16');
 // Google Photos, 27–30 July 2023: Antalya with Perge and the Düden waterfall.
 inTrip('antalya-jul23',['antalya-hadrian-gate','antalya-kaleici','antalya-konyaalti','antalya-friendship-park','perge','perge-stadium','duden-upper']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='antalya'),2023),'2023-07-27');assert.equal(firstVisitDay(places.find(p=>p.id==='antalya'),2026),'2026-01-08');
+
+// Google Photos, 8–12 May 2025: Almaty, Charyn canyon, Turgen and Issyk.
+inTrip('archive-almaty25',['almaty','medeu','shymbulak','charyn','medvezhy-falls','issyk-lake','ascension-cathedral','glory-memorial','almaty-officers-house','hotel-kazakhstan','kok-tobe','zhibek-zholy-metro','green-bazaar-almaty','kbtu-almaty']);
+assert.deepEqual(outing('archive-almaty25').flights.map(f=>f.to),['ALA','LED']);
