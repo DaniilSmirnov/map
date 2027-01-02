@@ -14432,6 +14432,471 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Водопад, река и вид из пещеры за струями."
+    },
+    {
+      "id": "burgas-port",
+      "name": "Порт Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.48261,
+        42.48484
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 октября 2025: здание порта, 10 октября: вывеска у входа. Точка стоит у морского вокзала."
+    },
+    {
+      "id": "nesebar-windmill",
+      "name": "Ветряная мельница, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.72805,
+        42.65957
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 октября 2025: мельница на перешейке перед старым городом."
+    },
+    {
+      "id": "nesebar-stephen",
+      "name": "Церковь Святого Стефана, Несебыр",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.73309,
+        42.65781
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 октября 2025: церковь XI века с фреской над боковой дверью."
+    },
+    {
+      "id": "burgas-pier",
+      "name": "Пирс «Мост», Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.48633,
+        42.49519
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 октября 2025: пирс у Морского сада, вид на залив и на лестницу к парку."
+    },
+    {
+      "id": "burgas-station",
+      "name": "Железнодорожный вокзал, Бургас",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.47264,
+        42.49096
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 октября 2025: перрон и зал вокзала с деревянными панелями."
+    },
+    {
+      "id": "varna-cathedral",
+      "name": "Успенский собор, Варна",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.90997,
+        43.20524
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 октября 2025: кафедральный собор с золотыми куполами."
+    },
+    {
+      "id": "varna-drama-theatre",
+      "name": "Драматический театр, Варна",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.91224,
+        43.20355
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 октября 2025: красно-белое здание театра имени Стояна Бачварова."
+    },
+    {
+      "id": "varna-roman-baths",
+      "name": "Римские термы, Варна",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.91816,
+        43.20026
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 октября 2025: руины больших терм."
+    },
+    {
+      "id": "varna-st-nicholas",
+      "name": "Церковь Святого Николая, Варна",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        27.91783,
+        43.20448
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "11 октября 2025: каменная церковь с зелёным куполом в центре города."
+    },
+    {
+      "id": "sofia-druzhba",
+      "name": "Район Дружба, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.39459,
+        42.65918
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: станция метро и жилые башни, соединённые переходом. Точка стоит у станции метро."
+    },
+    {
+      "id": "sofia-eagles-bridge",
+      "name": "Орлов мост, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33618,
+        42.69057
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: колонны с бронзовыми орлами. Точка стоит у одноимённой станции метро."
+    },
+    {
+      "id": "sofia-levski-monument",
+      "name": "Памятник Василу Левскому, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33533,
+        42.69667
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: гранитный обелиск."
+    },
+    {
+      "id": "sofia-kvadrat-500",
+      "name": "Национальная галерея «Квадрат 500», София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33417,
+        42.69615
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: фасад галереи."
+    },
+    {
+      "id": "sofia-basilica",
+      "name": "Базилика Святой Софии, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33123,
+        42.69662
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: кирпичный храм и памятник Неизвестному солдату у его стены."
+    },
+    {
+      "id": "sofia-synod",
+      "name": "Синодальная палата, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33135,
+        42.69545
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: здание Болгарской патриархии."
+    },
+    {
+      "id": "sofia-tsar-samuel",
+      "name": "Памятник царю Самуилу, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33065,
+        42.6963
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: бронзовая фигура царя."
+    },
+    {
+      "id": "sofia-moscow-house",
+      "name": "Дом Москвы, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32984,
+        42.6962
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: вход в Дом Москвы."
+    },
+    {
+      "id": "sofia-national-bank",
+      "name": "Болгарский народный банк, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32513,
+        42.69623
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: здание банка."
+    },
+    {
+      "id": "sofia-presidency",
+      "name": "Резиденция президента, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32386,
+        42.69679
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: почётный караул у входа."
+    },
+    {
+      "id": "sofia-council-ministers",
+      "name": "Совет министров, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32416,
+        42.69833
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: здание правительства."
+    },
+    {
+      "id": "sofia-party-house",
+      "name": "Партийный дом, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32495,
+        42.6972
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: бывшее здание ЦК со шпилем, теперь в нём работает парламент."
+    },
+    {
+      "id": "sofia-statue",
+      "name": "Статуя Святой Софии",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.3214,
+        42.69796
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: фигура на высокой колонне в центре города."
+    },
+    {
+      "id": "sofia-serdica",
+      "name": "Античная Сердика, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32208,
+        42.69846
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: раскопки римского города, за ними мечеть Баня-Баши."
+    },
+    {
+      "id": "sofia-nedelya",
+      "name": "Церковь Святой Недели, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32139,
+        42.69672
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: купол храма, позже вид на него с бульвара Витоша."
+    },
+    {
+      "id": "sofia-court",
+      "name": "Дворец правосудия, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.31977,
+        42.69584
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: лев у колонн здания суда."
+    },
+    {
+      "id": "sofia-vitosha",
+      "name": "Бульвар Витоша, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.31922,
+        42.68968
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: пешеходный бульвар, вид на гору и на церковь Святой Недели."
+    },
+    {
+      "id": "sofia-vazov-theatre",
+      "name": "Театр Ивана Вазова, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.32657,
+        42.69417
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: фасад театра и фонтаны."
+    },
+    {
+      "id": "sofia-tsar-liberator",
+      "name": "Памятник Царю-Освободителю, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33232,
+        42.69374
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: конный памятник Александру II."
+    },
+    {
+      "id": "sofia-national-assembly",
+      "name": "Народное собрание, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33277,
+        42.69443
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: историческое здание парламента."
+    },
+    {
+      "id": "sofia-academy",
+      "name": "Болгарская академия наук, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33217,
+        42.69488
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: фасад академии. Точка стоит у её книжного магазина."
+    },
+    {
+      "id": "sofia-library",
+      "name": "Библиотека Кирилла и Мефодия, София",
+      "country": "Болгария",
+      "iso": "100",
+      "region": "Европа",
+      "coords": [
+        23.33598,
+        42.69473
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "12 октября 2025: Национальная библиотека и памятник Кириллу и Мефодию."
     }
   ],
   "visits": [
@@ -24498,6 +24963,342 @@
       "precision": "day",
       "note": "Вылет в Москву днём.",
       "order": "13:48"
+    },
+    {
+      "place": "sunnybeach",
+      "from": "2025-10-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Билет на автобус Бургас – Солнечный берег, отправление в 14:30.",
+      "order": "15:10"
+    },
+    {
+      "place": "burgas",
+      "from": "2025-10-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пересадка по дороге из Варны; фото у порта.",
+      "order": "12:38"
+    },
+    {
+      "place": "burgas-port",
+      "from": "2025-10-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:39"
+    },
+    {
+      "place": "nesebar-windmill",
+      "from": "2025-10-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "18:00"
+    },
+    {
+      "place": "nesebar",
+      "from": "2025-10-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по старому городу.",
+      "order": "18:05"
+    },
+    {
+      "place": "nesebar-stephen",
+      "from": "2025-10-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "18:37"
+    },
+    {
+      "place": "nesebar-sofia",
+      "from": "2025-10-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Руины церкви с вечерней подсветкой.",
+      "order": "19:19"
+    },
+    {
+      "place": "burgas",
+      "from": "2025-10-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу.",
+      "order": "11:51"
+    },
+    {
+      "place": "burgas-pier",
+      "from": "2025-10-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:08"
+    },
+    {
+      "place": "burgas-seagarden",
+      "from": "2025-10-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парк снят с пирса.",
+      "order": "14:09"
+    },
+    {
+      "place": "burgas-port",
+      "from": "2025-10-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска порта у входа.",
+      "order": "15:21"
+    },
+    {
+      "place": "burgas-station",
+      "from": "2025-10-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "15:27"
+    },
+    {
+      "place": "nesebar",
+      "from": "2025-10-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Берег с видом на старый город на закате.",
+      "order": "18:42"
+    },
+    {
+      "place": "varna",
+      "from": "2025-10-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка по городу перед вылетом в Софию.",
+      "order": "14:01"
+    },
+    {
+      "place": "varna-cathedral",
+      "from": "2025-10-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:10"
+    },
+    {
+      "place": "varna-drama-theatre",
+      "from": "2025-10-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:13"
+    },
+    {
+      "place": "varna-roman-baths",
+      "from": "2025-10-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:34"
+    },
+    {
+      "place": "varna-st-nicholas",
+      "from": "2025-10-11",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:49"
+    },
+    {
+      "place": "sofia",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Последний день перед вылетом; прогулка по городу.",
+      "order": "10:37"
+    },
+    {
+      "place": "sofia-druzhba",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "11:13"
+    },
+    {
+      "place": "sofia-eagles-bridge",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:00"
+    },
+    {
+      "place": "sofia-nevsky",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Собор снаружи и внутри.",
+      "order": "12:03"
+    },
+    {
+      "place": "sofia-levski-monument",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:27"
+    },
+    {
+      "place": "sofia-kvadrat-500",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:29"
+    },
+    {
+      "place": "sofia-basilica",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:43"
+    },
+    {
+      "place": "sofia-synod",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:44"
+    },
+    {
+      "place": "sofia-tsar-samuel",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:45"
+    },
+    {
+      "place": "sofia-moscow-house",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:46"
+    },
+    {
+      "place": "sofia-national-bank",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:51"
+    },
+    {
+      "place": "sofia-presidency",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:52"
+    },
+    {
+      "place": "sofia-council-ministers",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:54"
+    },
+    {
+      "place": "sofia-party-house",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:56"
+    },
+    {
+      "place": "sofia-statue",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Снимок сделан в 12:28 издалека; в порядке остановок место стоит рядом с Сердикой.",
+      "order": "12:57"
+    },
+    {
+      "place": "sofia-serdica",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "12:58"
+    },
+    {
+      "place": "sofia-nedelya",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "13:00"
+    },
+    {
+      "place": "sofia-court",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "13:03"
+    },
+    {
+      "place": "sofia-vitosha",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:02"
+    },
+    {
+      "place": "sofia-vazov-theatre",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:46"
+    },
+    {
+      "place": "sofia-tsar-liberator",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:55"
+    },
+    {
+      "place": "sofia-national-assembly",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:56"
+    },
+    {
+      "place": "sofia-academy",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "14:57"
+    },
+    {
+      "place": "sofia-library",
+      "from": "2025-10-12",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фото этого дня.",
+      "order": "15:04"
     }
   ],
   "legs": [
@@ -26790,6 +27591,53 @@
         "perge-stadium",
         "perge-hellenistic-gate",
         "duden-upper"
+      ]
+    },
+    {
+      "id": "bulgaria-oct25",
+      "name": "Бургас, Несебыр, Варна и София",
+      "from": "2025-10-08",
+      "to": "2025-10-12",
+      "places": [
+        "sunnybeach",
+        "burgas",
+        "burgas-port",
+        "nesebar-windmill",
+        "nesebar",
+        "nesebar-stephen",
+        "nesebar-sofia",
+        "burgas-pier",
+        "burgas-seagarden",
+        "burgas-station",
+        "varna",
+        "varna-cathedral",
+        "varna-drama-theatre",
+        "varna-roman-baths",
+        "varna-st-nicholas",
+        "sofia",
+        "sofia-druzhba",
+        "sofia-eagles-bridge",
+        "sofia-nevsky",
+        "sofia-levski-monument",
+        "sofia-kvadrat-500",
+        "sofia-basilica",
+        "sofia-synod",
+        "sofia-tsar-samuel",
+        "sofia-moscow-house",
+        "sofia-national-bank",
+        "sofia-presidency",
+        "sofia-council-ministers",
+        "sofia-party-house",
+        "sofia-statue",
+        "sofia-serdica",
+        "sofia-nedelya",
+        "sofia-court",
+        "sofia-vitosha",
+        "sofia-vazov-theatre",
+        "sofia-tsar-liberator",
+        "sofia-national-assembly",
+        "sofia-academy",
+        "sofia-library"
       ]
     }
   ],
