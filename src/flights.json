@@ -1150,26 +1150,6 @@
     "scheduledArrival": "2024-04-05T11:10"
   },
   {
-    "id": "flight-2024-04-07-HND-PVG-CES576",
-    "date": "2024-04-07",
-    "from": "HND",
-    "to": "PVG",
-    "flight": "CES576",
-    "canceled": false,
-    "scheduledDeparture": "2024-04-07T08:40",
-    "scheduledArrival": "2024-04-07T10:55"
-  },
-  {
-    "id": "flight-2024-04-07-PVG-SVO-CES591",
-    "date": "2024-04-07",
-    "from": "PVG",
-    "to": "SVO",
-    "flight": "CES591",
-    "canceled": false,
-    "scheduledDeparture": "2024-04-07T11:55",
-    "scheduledArrival": "2024-04-07T17:00"
-  },
-  {
     "id": "flight-2024-04-07-NRT-PVG-CES522",
     "date": "2024-04-07",
     "from": "NRT",
