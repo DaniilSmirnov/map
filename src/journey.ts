@@ -24,7 +24,7 @@ export function airportSummary(year=0) {
   return [...result.values()].map(x=>({...x,dates:[...new Set(x.dates)].sort()})).sort((a,b)=>a.dates[0].localeCompare(b.dates[0]));
 }
 export const flightGaps=flights.filter(f=>!f.canceled).flatMap((f,i,list)=>{const next=list[i+1];return next&&airports[flightDestination(f)].canonicalCode!==airports[next.from].canonicalCode?[{from:flightDestination(f),to:next.from,after:flightArrivalDate(f),before:next.date}]:[];});
-export interface StopDate { from: string; to?: string; label: string; source: string; uncertain?: boolean; precision?: string; note?:string; postIds?: number[] }
+export interface StopDate { from: string; to?: string; label: string; source: string; uncertain?: boolean; precision?: string; note?:string; postIds?: number[]; /** Local time of day, only to put the stops of one day in order. */ order?: string }
 // Flight windows are airport anchors; they do not imply an uninterrupted city stay.
 export const stopDates: Record<string, StopDate[]> = {
   paphos: [{from:'2026-01-01',to:'2026-01-02',label:'Начало января · до вылета с Кипра',source:'Фото + вылет LCA 2 января'}],
@@ -112,7 +112,7 @@ export function shortDate(date: string) {
 
 for(const visit of historyData.visits) {
   const dates=stopDates[visit.place] ||= [];
-  dates.push({from:visit.from,to:visit.to,source:visit.source,label:(visit.precision==='window'?'Окно поездки: ':'')+shortDate(visit.from)+(visit.to?' — '+shortDate(visit.to):''),precision:visit.precision,note:visit.note,postIds:visit.postIds});
+  dates.push({from:visit.from,to:visit.to,source:visit.source,label:(visit.precision==='window'?'Окно поездки: ':'')+shortDate(visit.from)+(visit.to?' — '+shortDate(visit.to):''),precision:visit.precision,note:visit.note,postIds:visit.postIds,order:(visit as {order?:string}).order});
 }
 // The new photo pass resolved the day previously left open in Barrydale.
 stopDates.barrydale=stopDates.barrydale.filter(d=>!d.uncertain);
