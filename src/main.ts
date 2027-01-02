@@ -3,7 +3,7 @@ import '@fontsource-variable/onest/wght.css';
 import './style.css';
 import { places, months, monthsGenitive, knownDays, type Place, type Region } from './data';
 import { initJourney } from './routes';
-import { stopDates, availableYears, flights, airports, flightPath, flightDestination, airportSummary, shortDate, placeYearMatches, placeMonthMatches, stopYearMatches } from './journey';
+import { stopDates, availableYears, recordedSpan, flights, airports, flightPath, flightDestination, airportSummary, shortDate, placeYearMatches, placeMonthMatches, stopYearMatches } from './journey';
 import { dateRange, outingsOf, type Outing } from './outings';
 import { channelName, channelUrl, notes, placeNotes, countryNotes } from './notes';
 import { photos } from './photos';
@@ -37,7 +37,7 @@ app.innerHTML = `
         </button>
       </div>
       <label class="list-year-filter">Период<select id="list-year-filter"><option value="0">За всё время</option>${availableYears.map(y=>`<option value="${y}">${y}</option>`).join('')}</select></label>
-      <p id="places-caption" class="section-caption">Места по фото и хронологии · 2026</p>
+      <p id="places-caption" class="section-caption"></p>
       <ul id="countries" class="countries"></ul>
       <section id="airport-index" class="airport-index" aria-label="Аэропорты из Flighty"></section>
     </section>
@@ -150,9 +150,6 @@ const countries = [...byIso.values()].sort((a,b)=>firstVisit(a.places[0]).locale
 countries.forEach(country => {
   country.months = [...new Set(country.places.flatMap(p => p.months))].sort((a, b) => a - b);
 });
-
-document.querySelector('#summary')!.textContent =
-  `2026 год. ${plural(countries.length, 'страна', 'страны', 'стран')}, ${plural(places.filter(p=>p.id!=='grodno').length, 'место', 'места', 'мест')}`;
 
 /* Map */
 const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -450,10 +447,11 @@ const placeButtons = new Map<string, HTMLButtonElement>();
 const list = document.querySelector<HTMLUListElement>('#countries')!;
 
 function monthsForYear(p:Place) {return Array.from({length:12},(_,i)=>i+1).filter(m=>placeMonthMatches(p,m,activeYear));}
+/** Countries with the most places of the chosen period first; equal ones by the first visit. */
 function renderCountries() {
 const expanded=new Set([...items].filter(([,item])=>item.button.getAttribute('aria-expanded')==='true').map(([id])=>id));
 items.clear();placeButtons.clear();list.replaceChildren();
-const scopedCountries=countries.map(original=>({...original,places:original.places.filter(p=>placeYearMatches(p,activeYear)).sort((a,b)=>firstVisit(a,activeYear).localeCompare(firstVisit(b,activeYear)))})).filter(c=>c.places.length).sort((a,b)=>firstVisit(a.places[0],activeYear).localeCompare(firstVisit(b.places[0],activeYear)));
+const scopedCountries=countries.map(original=>({...original,places:original.places.filter(p=>placeYearMatches(p,activeYear)).sort((a,b)=>firstVisit(a,activeYear).localeCompare(firstVisit(b,activeYear)))})).filter(c=>c.places.length).sort((a,b)=>b.places.length-a.places.length||firstVisit(a.places[0],activeYear).localeCompare(firstVisit(b.places[0],activeYear)));
 for (const original of scopedCountries) {
   const country={...original,months:[...new Set(original.places.flatMap(monthsForYear))].sort((a,b)=>a-b)};
   const element = el('li', 'country');
@@ -496,10 +494,11 @@ for (const original of scopedCountries) {
 
 let activity: ReturnType<typeof activityCalendar>|undefined;
 function renderActivity() {
-  const year=activeYear||2026;
+  const year=activeYear||Math.max(...places.flatMap(p=>p.years||[]));
   activity?.dispose();activity?.remove();
   activity=activityCalendar(places.filter(p=>p.id!=='grodno'&&placeYearMatches(p,year)), place=>{showTab('map');openCard(place);},year);
-  activity.hidden=!places.some(p=>p.id!=='grodno'&&placeYearMatches(p,year));
+  // The newest year shows its empty calendar before the first trip.
+  activity.hidden=year!==availableYears[0]&&!places.some(p=>p.id!=='grodno'&&placeYearMatches(p,year));
   document.querySelector('#places-caption')!.before(activity);
 }
 
@@ -563,13 +562,12 @@ function renderAirportIndex() {
   const records=airportSummary(activeYear);
   const count=flights.filter(f=>!f.canceled&&(!activeYear||Number(f.date.slice(0,4))===activeYear)).length;
   const canceled=flights.filter(f=>f.canceled&&(!activeYear||Number(f.date.slice(0,4))===activeYear)).length;
-  document.querySelector('#summary')!.textContent=`${activeYear||'2016–2026'} · ${plural(count,'перелёт','перелёта','перелётов')} · ${plural(records.length,'аэропорт','аэропорта','аэропортов')}${canceled?' · отменён: '+canceled:''}`;
+  document.querySelector('#summary')!.textContent=`${activeYear||recordedSpan} · ${plural(count,'перелёт','перелёта','перелётов')} · ${plural(records.length,'аэропорт','аэропорта','аэропортов')}${canceled?' · отменён: '+canceled:''}`;
   const sourcePlaces=places.filter(p=>p.id!=='grodno'&&placeYearMatches(p,activeYear));
   const showPlaces=sourcePlaces.length>0;
   document.querySelector<HTMLElement>('#countries')!.hidden=!showPlaces;
-  document.querySelector<HTMLElement>('#places-caption')!.hidden=!showPlaces;
   renderActivity();
-  document.querySelector('#places-caption')!.textContent=`Места по фото, истории и личным постам · ${activeYear||'все годы'} · ${plural(new Set(sourcePlaces.map(p=>p.iso)).size,'страна или территория','страны и территории','стран и территорий')} · ${plural(sourcePlaces.length,'место','места','мест')}`;
+  document.querySelector('#places-caption')!.textContent=!showPlaces?`За ${activeYear} год мест пока нет`:`Места по фото, истории и личным постам · ${activeYear||'все годы'} · ${plural(new Set(sourcePlaces.map(p=>p.iso)).size,'страна или территория','страны и территории','стран и территорий')} · ${plural(sourcePlaces.length,'место','места','мест')}`;
   document.querySelector<HTMLSelectElement>('#list-year-filter')!.value=String(activeYear);
   const index=document.querySelector<HTMLElement>('#airport-index')!;
   index.replaceChildren(el('h2','','Аэропорты из Flighty'),el('p','airport-explainer','По первому появлению в журнале. Это точки прилёта и вылета; выход в город и наземный маршрут требуют других подтверждений.'));
