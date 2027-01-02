@@ -6947,6 +6947,51 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "9 июня 2024: башня ворот в начале улицы Длинная Нога."
+    },
+    {
+      "id": "olympic-park-seoul",
+      "name": "Олимпийский парк, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        127.12172,
+        37.51927
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 мая 2023: прогулка перед башней Lotte, на фото белый тигрёнок."
+    },
+    {
+      "id": "tashkent-plov-centre",
+      "name": "Центр плова, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.28532,
+        41.34779
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2023: плов рядом с телебашней."
+    },
+    {
+      "id": "tashkent-exhibition-hall",
+      "name": "Центральный выставочный зал, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.26637,
+        41.30896
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вечер 10 мая 2023: белый фасад с арками и голубым узором."
     }
   ],
   "visits": [
@@ -12008,6 +12053,30 @@
       "precision": "day",
       "note": "Автобус из Таллина и пеший переход границы в Ивангород.",
       "order": "18:00"
+    },
+    {
+      "place": "olympic-park-seoul",
+      "from": "2023-05-08",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "8 мая 2023: прогулка перед башней Lotte, на фото белый тигрёнок.",
+      "order": "17:42"
+    },
+    {
+      "place": "tashkent-plov-centre",
+      "from": "2023-05-10",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "10 мая 2023: плов рядом с телебашней.",
+      "order": "15:34"
+    },
+    {
+      "place": "tashkent-exhibition-hall",
+      "from": "2023-05-10",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Вечер 10 мая 2023: белый фасад с арками и голубым узором.",
+      "order": "18:13"
     }
   ],
   "legs": [
@@ -13567,7 +13636,10 @@
         "tashkent-tower",
         "hazrati-imam",
         "navoi-metro",
-        "mustaqillik"
+        "mustaqillik",
+        "olympic-park-seoul",
+        "tashkent-plov-centre",
+        "tashkent-exhibition-hall"
       ],
       "from": "2023-05-02"
     },
