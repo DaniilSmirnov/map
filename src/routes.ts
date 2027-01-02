@@ -1,7 +1,7 @@
 import './routes.css';
 import type { TravelMap, RouteLine, AirportMark } from './map';
 import { places, months, type Place, type Region } from './data';
-import { airports, flights, groundLegs, trips, stopDates, node, shortDate, monthMatches, inWindow, flightPath, availableYears, flightYearMatches, flightDestination, flightArrivalDate, placeYearMatches, placeMonthMatches, stopYearMatches, flightGaps, type Flight, type GroundLeg } from './journey';
+import { airports, flights, groundLegs, trips, stopDates, node, shortDate, monthMatches, inWindow, flightPath, availableYears, recordedSpan, flightYearMatches, flightDestination, flightArrivalDate, placeYearMatches, placeMonthMatches, stopYearMatches, flightGaps, type Flight, type GroundLeg } from './journey';
 
 import type { Outing } from './outings';
 
@@ -127,7 +127,7 @@ export function initJourney(map: TravelMap, leaveOverview: ()=>void, panelToggle
     summary.textContent=`${counted(filteredFlights.length,['перелёт','перелёта','перелётов'])} · ${counted(airportCount,['аэропорт','аэропорта','аэропортов'])} · ${counted(filteredLegs.length,['связь мест','связи мест','связей мест'])}${canceled?' · отменённых скрыто: '+canceled:''}`;
     const holes=flightGaps.filter(g=>(!year||g.after.startsWith(String(year))||g.before.startsWith(String(year)))&&monthMatches(g.after,g.before,month,year)&&withinTrip(g.after,g.before)&&(region==='all'||airports[g.from].region===region||airports[g.to].region===region));
     gaps.innerHTML=`<summary>Пробелы журнала: ${holes.length}</summary><p>Между следующими рейсами меняется аэропорт. Это может быть наземная поездка или отсутствующий рейс; соединительные линии не добавлены.</p>${holes.map(g=>`<p>${shortDate(g.after)} → ${shortDate(g.before)}: ${escape(airports[g.from].city)} (${g.from}) → ${escape(airports[g.to].city)} (${g.to})</p>`).join('')}`;
-    document.querySelector('#itinerary-range')!.textContent=currentTrip()?`${shortDate(currentTrip()!.from)} – ${shortDate(currentTrip()!.to)}`:month?`${months[month-1]}${year?' '+year:' · все годы'}`:year?String(year):'2016–2026';
+    document.querySelector('#itinerary-range')!.textContent=currentTrip()?`${shortDate(currentTrip()!.from)} – ${shortDate(currentTrip()!.to)}`:month?`${months[month-1]}${year?' '+year:' · все годы'}`:year?String(year):recordedSpan;
     renderList();if(selected) selectRoute(selected,false);
   }
   function renderList() {

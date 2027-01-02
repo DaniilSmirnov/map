@@ -78,7 +78,7 @@ console.log(`Validated ${flights.length} flight records, ${airportSummary().leng
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
 assert.equal(history.places.length,1334);assert.equal(history.visits.length,1848);
-assert(availableYears.includes(2018));
+assert(availableYears.includes(2018));assert(availableYears.includes(2027));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
 assert(placeMonthMatches(almaty,5,2025));assert(placeMonthMatches(almaty,7,2025));assert(!placeMonthMatches(almaty,8,2025));assert(placeMonthMatches(almaty,8,2022));

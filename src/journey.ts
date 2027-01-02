@@ -12,7 +12,11 @@ export const flights = flightData as Flight[];
 export function flightDestination(f: Flight) {return f.divertedTo||f.to;}
 export function flightArrivalDate(f: Flight) {return !f.divertedTo&&f.scheduledArrival?f.scheduledArrival.slice(0,10):f.date;}
 export const sourceCoverage=coverageData;
-export const availableYears=[...new Set([...flights.map(f=>Number(f.date.slice(0,4))),...places.flatMap(p=>p.years||[])])].sort((a,b)=>b-a);
+/** Years that already have flights or places, the latest first. */
+export const recordedYears=[...new Set([...flights.map(f=>Number(f.date.slice(0,4))),...places.flatMap(p=>p.years||[])])].sort((a,b)=>b-a);
+export const recordedSpan=`${recordedYears.at(-1)}–${recordedYears[0]}`;
+/** Years of the filters: the current one is there before its first trip, and never earlier than 2027. */
+export const availableYears=[...new Set([Math.max(2027,new Date().getFullYear()),...recordedYears])].sort((a,b)=>b-a);
 export function flightYearMatches(f: Flight,year: number) {return !year||Number(f.date.slice(0,4))===year;}
 export function placeYearMatches(p: {years?: number[]},year: number) {return !year||(p.years||[2026]).includes(year);}
 export function airportSummary(year=0) {
