@@ -48,7 +48,7 @@ const pacific=flightPath(airports.KIX.coords,airports.HNL.coords);
 assert(pacific.at(-1)[0]>180,'KIX–HNL must run on past the date line');
 assert.deepEqual(places.find(p=>p.id==='oahu').months,[6]);
 assert.deepEqual(Array.from({length:12},(_,i)=>i+1).filter(m=>placeMonthMatches(places.find(p=>p.id==='almaty'),m,2026)),[4,5]);
-assert.deepEqual(places.find(p=>p.id==='tashkent').months,[7]);
+assert.deepEqual(Array.from({length:12},(_,i)=>i+1).filter(m=>placeMonthMatches(places.find(p=>p.id==='tashkent'),m,2026)),[7]);assert(placeMonthMatches(places.find(p=>p.id==='tashkent'),5,2023));
 assert(monthMatches('2026-06-29','2026-07-03',6)&&monthMatches('2026-06-29','2026-07-03',7));
 assert(!monthMatches('2026-06-26','2026-06-29',7));
 for(const leg of groundLegs) {
@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,375);assert.equal(history.visits.length,553);
+assert.equal(history.places.length,398);assert.equal(history.visits.length,592);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -178,11 +178,11 @@ assert(!groundLegs.some(l=>l.from==='osaka'&&l.to==='beijing'),'International fl
 // Fourth pass city detail shares the curated trip and keeps uncertain dates as windows.
 inTrip('archive-california24',['santa-monica-pier','venice-canals','hollywood-walk-of-fame','chinese-theatre','alamo-square']);
 inTrip('archive-shanghai24',['shanghai-bund','yuyuan-garden']);inTrip('archive-kyushu',['shimabara-castle','shinchi-chinatown','tenmonkan','dotonbori-glico']);
-inTrip('archive-spring-japan',['tokyo','chureito-pagoda','okayama-castle','hiroshima','genbaku-dome','misen','taipei','jiufen','longshan-temple','sensoji']);inTrip('archive-armenia',['yerevan','garni','sevan','kecharis']);inTrip('archive-gibraltar',['london','tower-bridge','gibraltar','st-michaels-cave','primrose-hill']);
+inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chureito-pagoda','kawaguchiko','imjingak','dora-observatory','tashkent','hazrati-imam']);inTrip('archive-spring-japan',['tokyo','chureito-pagoda','okayama-castle','hiroshima','genbaku-dome','misen','taipei','jiufen','longshan-temple','sensoji']);inTrip('archive-armenia',['yerevan','garni','sevan','kecharis']);inTrip('archive-gibraltar',['london','tower-bridge','gibraltar','st-michaels-cave','primrose-hill']);
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),null);
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,446);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,469);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 

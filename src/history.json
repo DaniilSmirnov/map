@@ -5897,6 +5897,351 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "4 апреля 2023: фасад с куполом в вечерней подсветке."
+    },
+    {
+      "id": "sungnyemun",
+      "name": "Ворота Суннемун, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.97523,
+        37.55986
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Ворота и роспись свода, 2 мая 2023."
+    },
+    {
+      "id": "yeongjongdo",
+      "name": "Остров Йонджон, Инчхон",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.50243,
+        37.51856
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вечер 2 и раннее утро 3 мая 2023: берег моря, утром на фото дорожные указатели острова. Точка обозначает район."
+    },
+    {
+      "id": "imado-shrine",
+      "name": "Святилище Имадо, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.80351,
+        35.7192
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вечер 3 мая 2023: фигурки манэки-нэко и таблички эма."
+    },
+    {
+      "id": "imperial-east-gardens",
+      "name": "Восточные сады Императорского дворца, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.7574,
+        35.6867
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 мая 2023: сад Ниномару, карпы, башни и ров."
+    },
+    {
+      "id": "nijubashi",
+      "name": "Мост Нидзюбаси, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.75467,
+        35.68026
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 мая 2023: мосты перед Императорским дворцом."
+    },
+    {
+      "id": "meiji-jingu",
+      "name": "Святилище Мэйдзи, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.69963,
+        35.67484
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "4 мая 2023: деревянные тории, бочки сакэ и главный двор."
+    },
+    {
+      "id": "kawaguchiko-station",
+      "name": "Станция Кавагутико",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        138.76898,
+        35.49803
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "5 мая 2023: платформа, табличка станции и расписанные поезда."
+    },
+    {
+      "id": "hamarikyu",
+      "name": "Сад Хамарикю, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.76362,
+        35.65955
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 мая 2023: пруд, чайный домик и чай с вагаси."
+    },
+    {
+      "id": "shibuya-parco",
+      "name": "Shibuya PARCO, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.69875,
+        35.66193
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "6 мая 2023: пиксельный Марио на террасе торгового центра."
+    },
+    {
+      "id": "namsan-tower",
+      "name": "Гора Намсан и телебашня, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.9883,
+        37.55127
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 мая 2023: павильон на вершине, замки влюблённых и вид на город."
+    },
+    {
+      "id": "gyeongbokgung",
+      "name": "Дворец Кёнбоккун, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.97668,
+        37.57975
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "7 мая 2023: главные ворота, дворы и павильон Хянвонджон на пруду."
+    },
+    {
+      "id": "bukchon",
+      "name": "Деревня ханок Пукчхон, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.98338,
+        37.58332
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 мая 2023: улица с традиционными домами и видом на центр."
+    },
+    {
+      "id": "gangnam-stage",
+      "name": "Сцена Gangnam Style у станции Каннам, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        127.02782,
+        37.49835
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 мая 2023: сцена с надписью Gangnam Style и деловой квартал."
+    },
+    {
+      "id": "coex",
+      "name": "COEX и памятник Gangnam Style, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        127.06071,
+        37.51228
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 мая 2023: золотые руки из клипа и большой изогнутый экран."
+    },
+    {
+      "id": "bongeunsa",
+      "name": "Храм Понынса, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        127.05679,
+        37.51513
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "8 мая 2023: бумажные фонари-фигуры во дворе храма."
+    },
+    {
+      "id": "lotte-tower",
+      "name": "Башня и торговый центр Lotte World, Сеул",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        127.10268,
+        37.51256
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "Вечер 8 мая 2023: магазин с Тоторо и подсвеченная башня."
+    },
+    {
+      "id": "imjingak",
+      "name": "Имджингак, Пхаджу",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.74038,
+        37.88952
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2023: паровоз с пробоинами, алтарь Манбэдан и памятник Трумэну."
+    },
+    {
+      "id": "third-tunnel",
+      "name": "Третий туннель, граница с КНДР",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.69916,
+        37.91665
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2023: площадка у туннеля, буквы DMZ и расколотый шар."
+    },
+    {
+      "id": "dora-observatory",
+      "name": "Обсерватория Дора, граница с КНДР",
+      "country": "Южная Корея",
+      "iso": "410",
+      "region": "Азия",
+      "coords": [
+        126.70552,
+        37.91008
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "9 мая 2023: вид на демилитаризованную зону и флагшток в Северной Корее."
+    },
+    {
+      "id": "tashkent-tower",
+      "name": "Ташкентская телебашня",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.28482,
+        41.34568
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2023: башня снизу."
+    },
+    {
+      "id": "hazrati-imam",
+      "name": "Ансамбль Хазрати Имам, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.24008,
+        41.3373
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2023: мечеть, резные колонны и медресе Барак-хан."
+    },
+    {
+      "id": "navoi-metro",
+      "name": "Станция метро «Алишер Навои», Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.2543,
+        41.31892
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2023: купола с росписью над платформой."
+    },
+    {
+      "id": "mustaqillik",
+      "name": "Площадь Независимости, Ташкент",
+      "country": "Узбекистан",
+      "iso": "860",
+      "region": "Азия",
+      "coords": [
+        69.26986,
+        41.31559
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "10 мая 2023: фонтаны и арка с птицами."
     }
   ],
   "visits": [
@@ -10148,6 +10493,314 @@
       "precision": "day",
       "note": "Фасад с куполом в вечерней подсветке.",
       "order": "20:19"
+    },
+    {
+      "place": "seoul",
+      "from": "2023-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Первый день после прилёта: центр города и ворота Суннемун."
+    },
+    {
+      "place": "sungnyemun",
+      "from": "2023-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота и роспись свода, 2 мая 2023.",
+      "order": "12:31"
+    },
+    {
+      "place": "yeongjongdo",
+      "from": "2023-05-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер 2 и раннее утро 3 мая 2023: берег моря, утром на фото дорожные указатели острова. Точка обозначает район.",
+      "order": "17:48"
+    },
+    {
+      "place": "yeongjongdo",
+      "from": "2023-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Раннее утро перед рейсом в Токио, на фото дорожные указатели острова.",
+      "order": "05:51"
+    },
+    {
+      "place": "skytree",
+      "from": "2023-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня снизу и канал рядом с ней.",
+      "order": "17:15"
+    },
+    {
+      "place": "sensoji",
+      "from": "2023-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговая улица, ворота и пагода вечером.",
+      "order": "18:03"
+    },
+    {
+      "place": "imado-shrine",
+      "from": "2023-05-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер 3 мая 2023: фигурки манэки-нэко и таблички эма.",
+      "order": "18:48"
+    },
+    {
+      "place": "imperial-east-gardens",
+      "from": "2023-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "4 мая 2023: сад Ниномару, карпы, башни и ров.",
+      "order": "10:25"
+    },
+    {
+      "place": "nijubashi",
+      "from": "2023-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "4 мая 2023: мосты перед Императорским дворцом.",
+      "order": "11:52"
+    },
+    {
+      "place": "meiji-jingu",
+      "from": "2023-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "4 мая 2023: деревянные тории, бочки сакэ и главный двор.",
+      "order": "13:56"
+    },
+    {
+      "place": "shibuya-crossing",
+      "from": "2023-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Перекрёсток и памятник Хатико днём.",
+      "order": "15:11"
+    },
+    {
+      "place": "skytree",
+      "from": "2023-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговый центр у башни, потом закат со смотровой площадки.",
+      "order": "17:24"
+    },
+    {
+      "place": "akihabara",
+      "from": "2023-05-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерние вывески и автоматы с игрушками.",
+      "order": "19:47"
+    },
+    {
+      "place": "chureito-pagoda",
+      "from": "2023-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красная пагода на фоне Фудзи.",
+      "order": "12:56"
+    },
+    {
+      "place": "kawaguchiko",
+      "from": "2023-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Катер по озеру, вид на Фудзи с воды.",
+      "order": "17:02"
+    },
+    {
+      "place": "kawaguchiko-station",
+      "from": "2023-05-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "5 мая 2023: платформа, табличка станции и расписанные поезда.",
+      "order": "17:55"
+    },
+    {
+      "place": "fujiyoshida",
+      "from": "2023-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Утренний вид на Фудзи перед возвращением в Токио.",
+      "order": "06:06"
+    },
+    {
+      "place": "tokyo",
+      "from": "2023-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение от Фудзи: Гиндза, сад Хамарикю и Сибуя."
+    },
+    {
+      "place": "ginza",
+      "from": "2023-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Главная улица и магазин Uniqlo.",
+      "order": "11:30"
+    },
+    {
+      "place": "hamarikyu",
+      "from": "2023-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "6 мая 2023: пруд, чайный домик и чай с вагаси.",
+      "order": "13:05"
+    },
+    {
+      "place": "shibuya-parco",
+      "from": "2023-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "6 мая 2023: пиксельный Марио на террасе торгового центра.",
+      "order": "15:05"
+    },
+    {
+      "place": "shibuya-crossing",
+      "from": "2023-05-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Перекрёсток в сумерках.",
+      "order": "18:33"
+    },
+    {
+      "place": "seoul",
+      "from": "2023-05-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение из Токио: Намсан и дворец Кёнбоккун."
+    },
+    {
+      "place": "namsan-tower",
+      "from": "2023-05-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "7 мая 2023: павильон на вершине, замки влюблённых и вид на город.",
+      "order": "13:11"
+    },
+    {
+      "place": "gyeongbokgung",
+      "from": "2023-05-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "7 мая 2023: главные ворота, дворы и павильон Хянвонджон на пруду.",
+      "order": "15:03"
+    },
+    {
+      "place": "bukchon",
+      "from": "2023-05-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "8 мая 2023: улица с традиционными домами и видом на центр.",
+      "order": "11:16"
+    },
+    {
+      "place": "gangnam-stage",
+      "from": "2023-05-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "8 мая 2023: сцена с надписью Gangnam Style и деловой квартал.",
+      "order": "14:22"
+    },
+    {
+      "place": "coex",
+      "from": "2023-05-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "8 мая 2023: золотые руки из клипа и большой изогнутый экран.",
+      "order": "16:21"
+    },
+    {
+      "place": "bongeunsa",
+      "from": "2023-05-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "8 мая 2023: бумажные фонари-фигуры во дворе храма.",
+      "order": "16:40"
+    },
+    {
+      "place": "lotte-tower",
+      "from": "2023-05-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер 8 мая 2023: магазин с Тоторо и подсвеченная башня.",
+      "order": "18:33"
+    },
+    {
+      "place": "imjingak",
+      "from": "2023-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "9 мая 2023: паровоз с пробоинами, алтарь Манбэдан и памятник Трумэну.",
+      "order": "08:32"
+    },
+    {
+      "place": "third-tunnel",
+      "from": "2023-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "9 мая 2023: площадка у туннеля, буквы DMZ и расколотый шар.",
+      "order": "10:57"
+    },
+    {
+      "place": "dora-observatory",
+      "from": "2023-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "9 мая 2023: вид на демилитаризованную зону и флагшток в Северной Корее.",
+      "order": "11:09"
+    },
+    {
+      "place": "seoul",
+      "from": "2023-05-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечер после поездки к границе.",
+      "order": "17:02"
+    },
+    {
+      "place": "tashkent",
+      "from": "2023-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "День и вечер между рейсами из Сеула и в Петербург."
+    },
+    {
+      "place": "tashkent-tower",
+      "from": "2023-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "10 мая 2023: башня снизу.",
+      "order": "16:04"
+    },
+    {
+      "place": "hazrati-imam",
+      "from": "2023-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "10 мая 2023: мечеть, резные колонны и медресе Барак-хан.",
+      "order": "16:25"
+    },
+    {
+      "place": "navoi-metro",
+      "from": "2023-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "10 мая 2023: купола с росписью над платформой.",
+      "order": "17:32"
+    },
+    {
+      "place": "mustaqillik",
+      "from": "2023-05-10",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "10 мая 2023: фонтаны и арка с птицами.",
+      "order": "17:49"
     }
   ],
   "legs": [
@@ -10463,14 +11116,13 @@
     },
     {
       "id": "fuji-photo-2",
-      "to": "airport:HND",
-      "date": "2023-05-05",
+      "to": "tokyo",
+      "date": "2023-05-06",
       "source": "photo",
       "mode": "Способ переезда не установлен",
-      "precision": "window",
+      "precision": "day",
       "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "fujiyoshida",
-      "endDate": "2023-05-07"
+      "from": "fujiyoshida"
     },
     {
       "id": "central-europe-1",
@@ -11676,14 +12328,45 @@
     },
     {
       "id": "archive-fuji-seoul",
-      "name": "Токио, Фудзи и Сеул",
+      "name": "Сеул, Токио, Фудзи и Ташкент",
       "to": "2023-05-10",
       "places": [
         "tokyo",
         "fujiyoshida",
-        "seoul"
+        "seoul",
+        "sungnyemun",
+        "yeongjongdo",
+        "skytree",
+        "sensoji",
+        "imado-shrine",
+        "imperial-east-gardens",
+        "nijubashi",
+        "meiji-jingu",
+        "shibuya-crossing",
+        "akihabara",
+        "chureito-pagoda",
+        "kawaguchiko",
+        "kawaguchiko-station",
+        "ginza",
+        "hamarikyu",
+        "shibuya-parco",
+        "namsan-tower",
+        "gyeongbokgung",
+        "bukchon",
+        "gangnam-stage",
+        "coex",
+        "bongeunsa",
+        "lotte-tower",
+        "imjingak",
+        "third-tunnel",
+        "dora-observatory",
+        "tashkent",
+        "tashkent-tower",
+        "hazrati-imam",
+        "navoi-metro",
+        "mustaqillik"
       ],
-      "from": "2023-05-03"
+      "from": "2023-05-02"
     },
     {
       "id": "archive-europe24",
