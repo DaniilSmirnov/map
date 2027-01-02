@@ -172,7 +172,7 @@ export const trips: Trip[] = [
   trip('pacific','Япония, Гавайи и США','2026-06-20','2026-07-12',['tokyo','osaka','nara','kyoto','oahu','la','santamonica','anaheim','yosemite','miami','nyc','tashkent']),
   trip('balkans','Белград и Тирана','2026-08-09','2026-08-17',['belgrade','tirana','vsevolozhsk','belgrade-drama-theatre','saint-sava','belgrade-railways','zeleni-venac','belgrade-republic-square','gardos-tower','zemun-nicholas-church','galerija-belgrade','tirana-history-museum','skanderbeg-square','bunkart-2','tirana-orthodox-cathedral','tanners-bridge','namazgah-mosque','tirana-pyramid','postbllok','air-albania-stadium','hoxha-villa','house-of-leaves','dajti']),
   trip('samara','Самара · аэропорт KUF','2026-09-06','2026-09-10',[]),
-  trip('montenegro','Черногория через Белград','2026-09-18','2026-09-27',['kotor','perast','tivat']),
+  trip('montenegro','Черногория через Белград','2026-09-18','2026-09-27',['belgrade','hotel-moskva-belgrade','tivat','porto-montenegro','kavac','trojica-kotor','skaljari','kotor','gurdic-gate','kotor-sea-gate','kotor-clock-tower','kotor-st-mary','kotor-st-nicholas','kotor-st-tryphon','karampana','kotor-river-gate','dobrota','perast','perast-st-nicholas','kalimanj']),
   trip('novisad','Нови-Сад','2026-10-17','2026-10-17',['belgrade','novisad']),
   trip('subotica','Суботица','2026-11-04','2026-11-04',['belgrade','subotica']),
   trip('nis','Ниш','2026-11-07','2026-11-08',['nis','nis-fortress','skull-tower']),
