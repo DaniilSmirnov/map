@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,338);assert.equal(history.visits.length,507);
+assert.equal(history.places.length,345);assert.equal(history.visits.length,515);
 assert(availableYears.includes(2018));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -182,8 +182,12 @@ inTrip('archive-spring-japan',['tokyo','chureito-pagoda','okayama-castle','hiros
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),null);
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,409);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,416);assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
 assert.equal(firstVisitDay(places.find(p=>p.id==='okayama'),2024),'2024-03-29');assert.equal(firstVisitDay(places.find(p=>p.id==='astana'),2022),'2022-12-26');
+
+// Google Photos, 4–5 January 2025: Baku and the way north belong to the Dagestan trip.
+inTrip('archive-dagestan',['baku','icherisheher','heydar-aliyev-center','beshbarmag','masazir-lake','derbent']);
+assert.equal(firstVisitDay(places.find(p=>p.id==='baku'),2025),'2025-01-04');assert.equal(outing('archive-dagestan').flights[0].from,'KUF');
