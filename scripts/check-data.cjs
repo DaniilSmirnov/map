@@ -12,13 +12,13 @@ function load(file) {
 }
 const {airports,flights,groundLegs,trips,node,flightPath,monthMatches,stopDates,airportSummary,flightYearMatches,placeYearMatches,flightGaps,sourceCoverage,flightDestination,flightArrivalDate,placeMonthMatches,availableYears,firstVisitDay}=load('src/journey.ts');
 const {places}=load('src/data.ts');
-assert.equal(flights.length,262);assert.equal(Object.keys(airports).length,100);
-assert.equal(flights.filter(f=>!f.canceled).length,261);assert.equal(flights.filter(f=>f.canceled).length,1);
+assert.equal(flights.length,264);assert.equal(Object.keys(airports).length,100);
+assert.equal(flights.filter(f=>!f.canceled).length,263);assert.equal(flights.filter(f=>f.canceled).length,1);
 assert.equal(airportSummary().length,99);assert.deepEqual(airports.TSE.coords,airports.NQZ.coords);assert.equal(airports.TSE.canonicalCode,"NQZ");
 assert.equal(flights.filter(f=>flightYearMatches(f,2026)&&!f.canceled).length,51);
 assert.equal(airportSummary(2020).length,0);
 assert.equal(sourceCoverage.sources.timeline.from,"2026-10-03");assert.equal(sourceCoverage.sources.timeline.to,"2026-12-31");
-assert.equal(new Set(flights.map(f=>f.id)).size,262);
+assert.equal(new Set(flights.map(f=>f.id)).size,264);
 assert.equal(new Set(places.map(p=>p.id)).size,places.length);
 for(const p of places) for(const year of p.years) {const day=firstVisitDay(p,year);if(day){assert(day.startsWith(String(year)));assert(placeMonthMatches(p,Number(day.slice(5,7)),year));}}
 assert.equal(firstVisitDay(places.find(p=>p.id==='hue')),'2026-05-10');assert.equal(firstVisitDay(places.find(p=>p.id==='tashkent')),'2026-07-11');
