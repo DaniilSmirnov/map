@@ -77,7 +77,7 @@ assert.equal(dateRange('2026-06-12','2026-06-13').replace(/\s/g,' '),'12–13 и
 console.log(`Validated ${flights.length} flight records, ${airportSummary().length} physical airports, ${groundLegs.length} dated connections and ${trips.length} trips; privacy fields and dateline geometry checked.`);
 
 const history=JSON.parse(fs.readFileSync('src/history.json','utf8'));
-assert.equal(history.places.length,1396);assert.equal(history.visits.length,1958);
+assert.equal(history.places.length,1393);assert.equal(history.visits.length,1955);
 assert(availableYears.includes(2018));assert(availableYears.includes(2027));
 const tokyo=places.find(p=>p.id==='tokyo'),almaty=places.find(p=>p.id==='almaty');
 assert(placeMonthMatches(tokyo,5,2023));assert(!placeMonthMatches(tokyo,6,2023));assert(placeMonthMatches(tokyo,6,2026));assert(!placeMonthMatches(tokyo,5,2026));
@@ -183,7 +183,7 @@ inTrip('archive-fuji-seoul',['seoul','gyeongbokgung','tokyo','imado-shrine','chu
 assert.equal(firstVisitDay(places.find(p=>p.id==='alamo-square'),2024),'2024-07-23');
 assert.deepEqual(groundLegs.filter(l=>l.id.startsWith('photo24-sight-')).slice(0,3).map(l=>[l.from,l.to]),[['santa-monica-pier','venice-canals'],['venice-canals','hollywood-walk-of-fame'],['hollywood-walk-of-fame','chinese-theatre']]);
 
-assert.equal(places.length,1466);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
+assert.equal(places.length,1463);assert(!places.some(p=>p.id==='anaheim'),'The owner was not in Anaheim');assert.equal(places.find(p=>p.id==='venice-canals').coordinateAccuracy,'landmark');
 
 assert(stopDates.fujiyoshida.some(v=>v.from==='2024-03-28'&&v.precision==='day'));
 
@@ -340,3 +340,6 @@ assert.deepEqual(china23.flights.map(f=>f.to),['PEK','HKG','NRT','HKG','PEK','LE
 inTrip('archive-china-hk23',['mao-mausoleum','hk-tst-promenade','hk-monster-building','sensoji','tokyo-tower','osaka-castle','fushimi-inari','kiyomizudera','take-no-michi','kobe-oji-zoo','nara-park','osaka-tempozan','macau-st-paul','macau-tower','hk-statue-square','hk-street-opera']);
 assert.deepEqual(china23Ids.filter(id=>['tokyo','osaka','kyoto','muko','kobe','nara','macau'].includes(id)),['tokyo','osaka','kyoto','muko','osaka','kobe','nara','macau']);
 inTrip('archive-shanghai24',['tianshan-tea-city']);assert.equal(firstVisitDay(places.find(p=>p.id==='tianshan-tea-city'),2024),'2024-09-16');
+// Merged duplicates: one place has one marker.
+for(const id of ['almaty-government-house','sevanavank','itsukushima-torii'])assert(!places.some(p=>p.id===id),id+' was merged into another place');
+for(const [id,days] of [['kbtu-almaty',['2022-08-23','2025-05-11','2026-05-02']],['sevan',['2024-04-30']],['itsukushima',['2024-03-31','2024-12-03']]])assert.deepEqual(history.visits.filter(v=>v.place===id).map(v=>v.from).sort(),days);
