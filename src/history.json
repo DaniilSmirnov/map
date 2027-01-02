@@ -3159,7 +3159,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "3 мая 2022: две башни ворот. 9 июня 2024: башни ворот, утром и ещё раз под дождём."
+      "detail": "3 мая 2022: две башни ворот. 30 июля 2022: башни ворот утром. 9 июня 2024: башни ворот, утром и ещё раз под дождём."
     },
     {
       "id": "kohtuotsa",
@@ -3174,7 +3174,7 @@
       "coordinateSource": "OpenStreetMap",
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
-      "detail": "13 июня 2022: закат над старым городом. 9 июня 2024: вид на крыши, Олевисте и порт."
+      "detail": "13 июня 2022: закат над старым городом. 30 июля 2022: крыши старого города и море. 9 июня 2024: вид на крыши, Олевисте и порт."
     },
     {
       "id": "dramaten",
@@ -20357,6 +20357,201 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "Узнано по фотографиям поездок в Москву в 2023 году."
+    },
+    {
+      "id": "narva-sign",
+      "name": "Надпись Narva на площади Петра, Нарва",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        28.19452,
+        59.37602
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Белые буквы Narva на ступенях рано утром. Площадь рядом с пограничным переходом."
+    },
+    {
+      "id": "vana-turg",
+      "name": "Площадь Вана-Тург, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.74646,
+        59.43674
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Старые дома и терраса ресторана Olde Hansa."
+    },
+    {
+      "id": "tallinn-d-terminal",
+      "name": "Старый порт, терминал D, Таллин",
+      "country": "Эстония",
+      "iso": "233",
+      "region": "Европа",
+      "coords": [
+        24.76673,
+        59.44349
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Посадочный на паром в Хельсинки и вид на порт с борта."
+    },
+    {
+      "id": "bad-bad-boy",
+      "name": "Скульптура Bad Bad Boy, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.92078,
+        60.15583
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Большая розовая фигура по дороге из порта."
+    },
+    {
+      "id": "amos-rex",
+      "name": "Музей Amos Rex, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.93644,
+        60.17069
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Купола на площади и старая труба Ласипалатси. Снято снаружи."
+    },
+    {
+      "id": "helsinki-central",
+      "name": "Центральный вокзал, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.94125,
+        60.17036
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Фасад вокзала, вечером статуи с фонарями и часовая башня. Точка стоит на остановке у вокзала."
+    },
+    {
+      "id": "kallio-church",
+      "name": "Церковь Каллио, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.94934,
+        60.18431
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Башня церкви в конце улицы. Церковь снята с улицы, внутрь не заходили."
+    },
+    {
+      "id": "helsinki-cathedral",
+      "name": "Кафедральный собор, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.95218,
+        60.17042
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Белые колонны и ступени собора на закате."
+    },
+    {
+      "id": "senate-square",
+      "name": "Сенатская площадь, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.95215,
+        60.16913
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "30 июля 2022. Вид на площадь и памятник со ступеней собора."
+    },
+    {
+      "id": "kaisa-house",
+      "name": "Библиотека Кайса, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.94786,
+        60.17114
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 июля 2022. Кирпичный фасад с аркой и сеткой окон. Снято снаружи."
+    },
+    {
+      "id": "aleksanterinkatu",
+      "name": "Улица Алексантеринкату, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.94589,
+        60.1689
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 июля 2022. Трамвай № 5 и вывеска универмага Stockmann."
+    },
+    {
+      "id": "design-museum-helsinki",
+      "name": "Музей дизайна, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.94661,
+        60.16309
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 июля 2022. Залы музея: табуреты Аалто, плакаты, старые компьютеры и игры."
+    },
+    {
+      "id": "kamppi",
+      "name": "Автовокзал Камппи, Хельсинки",
+      "country": "Финляндия",
+      "iso": "246",
+      "region": "Европа",
+      "coords": [
+        24.9333,
+        60.16965
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "31 июля 2022. Выход к автобусам на автовокзале под торговым центром."
     }
   ],
   "visits": [
@@ -21381,7 +21576,8 @@
       "from": "2022-07-30",
       "source": "Геометка в приложении Фото",
       "precision": "day",
-      "note": "Linjat; далее городские снимки 30–31 июля."
+      "note": "Linjat; далее городские снимки 30–31 июля.",
+      "to": "2022-07-31"
     },
     {
       "place": "tallinn",
@@ -35070,6 +35266,126 @@
       "precision": "day",
       "note": "Деловой район, вечерние фотографии.",
       "order": "21:03"
+    },
+    {
+      "place": "narva-sign",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белые буквы Narva на ступенях рано утром.",
+      "order": "04:58"
+    },
+    {
+      "place": "vana-turg",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старые дома и терраса ресторана Olde Hansa.",
+      "order": "09:09"
+    },
+    {
+      "place": "tallinn-d-terminal",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Посадочный на паром в Хельсинки и вид на порт с борта.",
+      "order": "13:12"
+    },
+    {
+      "place": "bad-bad-boy",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большая розовая фигура по дороге из порта.",
+      "order": "15:55"
+    },
+    {
+      "place": "amos-rex",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Купола на площади и старая труба Ласипалатси. Снято снаружи.",
+      "order": "16:23"
+    },
+    {
+      "place": "helsinki-central",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад вокзала, вечером статуи с фонарями и часовая башня.",
+      "order": "16:41"
+    },
+    {
+      "place": "kallio-church",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня церкви в конце улицы.",
+      "order": "19:25"
+    },
+    {
+      "place": "helsinki-cathedral",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белые колонны и ступени собора на закате.",
+      "order": "20:59"
+    },
+    {
+      "place": "senate-square",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на площадь и памятник со ступеней собора.",
+      "order": "21:00"
+    },
+    {
+      "place": "kaisa-house",
+      "from": "2022-07-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кирпичный фасад с аркой и сеткой окон. Снято снаружи.",
+      "order": "10:13"
+    },
+    {
+      "place": "aleksanterinkatu",
+      "from": "2022-07-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Трамвай № 5 и вывеска универмага Stockmann.",
+      "order": "10:18"
+    },
+    {
+      "place": "design-museum-helsinki",
+      "from": "2022-07-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Залы музея: табуреты Аалто, плакаты, старые компьютеры и игры.",
+      "order": "11:15"
+    },
+    {
+      "place": "kamppi",
+      "from": "2022-07-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Выход к автобусам на автовокзале под торговым центром.",
+      "order": "15:08"
+    },
+    {
+      "place": "viru-gate",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башни ворот утром.",
+      "order": "08:07"
+    },
+    {
+      "place": "kohtuotsa",
+      "from": "2022-07-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крыши старого города, Олевисте и море.",
+      "order": "09:37"
     }
   ],
   "legs": [
@@ -35272,9 +35588,9 @@
       "to": "helsinki",
       "date": "2022-07-30",
       "source": "photo",
-      "mode": "Способ переезда не установлен",
+      "mode": "Паром",
       "precision": "day",
-      "note": "Таллинские городские кадры предшествуют хельсинкской серии с геометкой Linjat в тот же день. Вид транспорта не указан."
+      "note": "Посадочный талон парома Таллин – Хельсинки и снимки с борта 30 июля. Линия схематична."
     },
     {
       "id": "kz-photo-22-1",
@@ -36477,8 +36793,23 @@
       "to": "2022-07-31",
       "places": [
         "narva",
+        "narva-sign",
         "tallinn",
-        "helsinki"
+        "viru-gate",
+        "vana-turg",
+        "kohtuotsa",
+        "tallinn-d-terminal",
+        "helsinki",
+        "bad-bad-boy",
+        "amos-rex",
+        "helsinki-central",
+        "kallio-church",
+        "helsinki-cathedral",
+        "senate-square",
+        "kaisa-house",
+        "aleksanterinkatu",
+        "design-museum-helsinki",
+        "kamppi"
       ]
     },
     {
