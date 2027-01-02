@@ -19228,6 +19228,786 @@
       "detail": "14 ноября 2025: морской вокзал со шпилем и яхты."
     },
     {
+      "id": "mao-mausoleum",
+      "name": "Площадь Тяньаньмэнь и мавзолей Мао Цзэдуна, Пекин",
+      "country": "Китай",
+      "iso": "156",
+      "region": "Азия",
+      "coords": [
+        116.39144,
+        39.90272
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-28: Ворота Тяньаньмэнь со стороны площади и скульптурная группа у мавзолея."
+    },
+    {
+      "id": "hk-tst-promenade",
+      "name": "Набережная Чимсачёй и Аллея звёзд, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.17579,
+        22.29415
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Гавань Виктория и небоскрёбы острова Гонконг с набережной днём, в сумерках и вечером."
+    },
+    {
+      "id": "hk-city-hall",
+      "name": "Площадь Эдинбург и мэрия, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.16157,
+        22.28235
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Табличка Edinburgh Place и башни Адмиралтейства."
+    },
+    {
+      "id": "hk-bank-of-china",
+      "name": "Башня Банка Китая, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.16214,
+        22.27948
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Башня вблизи с соседних улиц."
+    },
+    {
+      "id": "hk-tai-kwun",
+      "name": "Тай Квун, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.15401,
+        22.28115
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Бывший полицейский участок; на ограде афиша выставки Patricia Piccinini."
+    },
+    {
+      "id": "hk-sun-yat-sen-museum",
+      "name": "Музей Сунь Ятсена, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.15081,
+        22.282
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Парадная деревянная лестница особняка Ком Тонг Холл на Касл-роуд."
+    },
+    {
+      "id": "hk-central-market",
+      "name": "Центральный рынок, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.15539,
+        22.28401
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Вывески «Street Food Central» и «Heart of Hong Kong» в обновлённом здании рынка."
+    },
+    {
+      "id": "hk-kowloon-park",
+      "name": "Парк Коулун, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.17011,
+        22.30053
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Фламинго в пруду и парковые дорожки."
+    },
+    {
+      "id": "hk-canton-road",
+      "name": "Кантон-роуд, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.16942,
+        22.29533
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Вечерняя улица с витринами."
+    },
+    {
+      "id": "hk-star-ferry",
+      "name": "Пирс «Стар Ферри» в Сентрале, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.16006,
+        22.28661
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-29: Ночные пирсы Сентрала с парома через гавань."
+    },
+    {
+      "id": "asahi-flamme",
+      "name": "Штаб-квартира Asahi и «Золотое пламя», Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.80032,
+        35.70973
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-31: Золотая скульптура на крыше у реки Сумида."
+    },
+    {
+      "id": "shimbashi-shiodome",
+      "name": "Симбаси и Сиодомэ, Токио",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        139.7583,
+        35.6634
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-08-31: Святилище Хибия с красными ториями, эстакада и небоскрёбы Сиодомэ."
+    },
+    {
+      "id": "osaka-shinsaibashi",
+      "name": "Синсайбаси, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.50096,
+        34.67326
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-04: Кафе Pokémon в универмаге Daimaru и станция метро."
+    },
+    {
+      "id": "fushimi-inari",
+      "name": "Фусими Инари-тайся, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.77336,
+        34.96717
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-02: Главные ворота, статуи лис и коридоры красных торий."
+    },
+    {
+      "id": "kiyomizudera",
+      "name": "Храм Киёмидзу-дэра, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.78444,
+        34.9943
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-02: Западные ворота, трёхъярусная пагода, каменные статуи и пруд."
+    },
+    {
+      "id": "yasaka-shrine",
+      "name": "Святилище Ясака, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.77826,
+        35.0036
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-02: Западные ворота на лестнице."
+    },
+    {
+      "id": "kamo-river",
+      "name": "Река Камо, Киото",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.7716,
+        35.01456
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-02: Берег и низкая плотина у переправы Эбисугава."
+    },
+    {
+      "id": "muko",
+      "name": "Муко",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.69809,
+        34.94872
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-02: Городок к юго-западу от Киото; приехал на поезде Hankyu."
+    },
+    {
+      "id": "take-no-michi",
+      "name": "Бамбуковая дорога Такэ-но-мити, Муко",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.69011,
+        34.95856
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-02: Дорога между бамбуковыми рощами с плетёными изгородями; место определено по кадрам и маршруту поезда."
+    },
+    {
+      "id": "kobe",
+      "name": "Кобе",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.19437,
+        34.69324
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-03: Люки с животными зоопарка и городские улицы."
+    },
+    {
+      "id": "kobe-oji-zoo",
+      "name": "Зоопарк Одзи, Кобе",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.21423,
+        34.71073
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-03: Входные ворота, коала, белая сова, капибара, кенгуру, пингвины и бегемот."
+    },
+    {
+      "id": "kobe-kitano",
+      "name": "Квартал иностранных домов Китано, Кобе",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.18925,
+        34.701
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-03: Дом Моэги, табличка о дружбе с Монмартром и лестница к святилищу."
+    },
+    {
+      "id": "kobe-jain-temple",
+      "name": "Джайнский храм, Кобе",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.1893,
+        34.70004
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-03: Белый мраморный вход с резными арками."
+    },
+    {
+      "id": "kobe-mosque",
+      "name": "Мечеть Кобе",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.1879,
+        34.6962
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-03: Фасад с двумя минаретами."
+    },
+    {
+      "id": "kobe-nankinmachi",
+      "name": "Нанкинмати · чайнатаун, Кобе",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.18816,
+        34.68822
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-03: Площадь с беседкой, фонари и уличная еда."
+    },
+    {
+      "id": "nara-national-museum",
+      "name": "Национальный музей Нары",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.83831,
+        34.6831
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-03: Старое здание снаружи на закате, рядом олени."
+    },
+    {
+      "id": "osaka-tempozan",
+      "name": "Гавань Тэмподзан и колесо обозрения, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.43097,
+        34.6562
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-04: Колесо обозрения, жираф из Lego и комнатный зоопарк «Тэмподзан Анипа»."
+    },
+    {
+      "id": "osaka-tempozan-park",
+      "name": "Парк Тэмподзан, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.43271,
+        34.65807
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-04: Мозаика со старым видом холма, памятный камень и мост над гаванью."
+    },
+    {
+      "id": "osaka-umeda",
+      "name": "Умэда, Осака",
+      "country": "Япония",
+      "iso": "392",
+      "region": "Азия",
+      "coords": [
+        135.49619,
+        34.70445
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-05: Перекрёсток у торгового центра LINKS UMEDA."
+    },
+    {
+      "id": "macau-tap-seac",
+      "name": "Площадь Тап-Сеак, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.5471,
+        22.19894
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Красно-жёлтые колониальные дома на площади."
+    },
+    {
+      "id": "macau-st-michael",
+      "name": "Кладбище и часовня Святого Михаила, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.54554,
+        22.19864
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Мятная неоготическая часовня."
+    },
+    {
+      "id": "macau-st-paul",
+      "name": "Руины собора Святого Павла, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.54086,
+        22.19746
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Фасад на вершине лестницы и вид на город."
+    },
+    {
+      "id": "macau-senado",
+      "name": "Площадь Сенаду, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.54005,
+        22.19385
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Волнистая мостовая, Санта-Каза; вечером ещё раз."
+    },
+    {
+      "id": "macau-st-dominic",
+      "name": "Церковь Святого Доминика, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.54036,
+        22.19484
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Жёлтый фасад."
+    },
+    {
+      "id": "macau-felicidade",
+      "name": "Руа-да-Фелисидаде, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.53765,
+        22.19421
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Улица двухэтажных домов с зелёными ставнями."
+    },
+    {
+      "id": "macau-st-augustine",
+      "name": "Площадь Святого Августина, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.53818,
+        22.19226
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Мостовая, зелёные ставни и колониальные фасады."
+    },
+    {
+      "id": "macau-dom-pedro",
+      "name": "Театр Дона Педру V, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.53821,
+        22.19191
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Зрительный зал изнутри."
+    },
+    {
+      "id": "macau-tower",
+      "name": "Башня Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.5368,
+        22.1798
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Прогулка Skywalk по внешнему краю смотровой площадки."
+    },
+    {
+      "id": "macau-panda-pavilion",
+      "name": "Павильон больших панд, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.55923,
+        22.12663
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Большая панда в вольере."
+    },
+    {
+      "id": "macau-parisian",
+      "name": "Эйфелева башня The Parisian, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.56283,
+        22.14357
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Копия Эйфелевой башни на Котае."
+    },
+    {
+      "id": "macau-londoner",
+      "name": "The Londoner, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.56534,
+        22.14588
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Копия Биг-Бена на Котае."
+    },
+    {
+      "id": "macau-venetian",
+      "name": "The Venetian, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.56016,
+        22.14672
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Колокольня, крытые каналы с гондолами и расписные потолки."
+    },
+    {
+      "id": "macau-grand-lisboa",
+      "name": "Гранд Лиссабон, Макао",
+      "country": "Китай · Макао",
+      "iso": "446",
+      "region": "Азия",
+      "coords": [
+        113.54333,
+        22.19077
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-06: Башня-лотос казино днём и с вечерней подсветкой."
+    },
+    {
+      "id": "hk-monster-building",
+      "name": "Monster Building, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.21285,
+        22.28435
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-07: Дворы-колодцы жилого комплекса в Куорри-Бей."
+    },
+    {
+      "id": "hk-park",
+      "name": "Гонконгский парк",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.16151,
+        22.27742
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-07: Водопад, пруд с черепахами и башни Липпо вокруг."
+    },
+    {
+      "id": "hk-victoria-peak",
+      "name": "Пик Виктория, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.14999,
+        22.27126
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-07: Вид на город и море в облаках, затем торговый центр Peak Galleria."
+    },
+    {
+      "id": "hk-peak-garden",
+      "name": "Сад пика Виктория, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.14425,
+        22.27376
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-07: Старая сторожка с голубыми окнами и регулярный сад с беседкой."
+    },
+    {
+      "id": "hk-zoo-botanical",
+      "name": "Зоологический и ботанический сад, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.1564,
+        22.2776
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-07: Кошачий лемур на скалах."
+    },
+    {
+      "id": "hk-st-joseph",
+      "name": "Церковь Святого Иосифа, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.15796,
+        22.27731
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-07: Голубая церковь на Гарден-роуд, снаружи."
+    },
+    {
+      "id": "hk-statue-square",
+      "name": "Площадь Статуи, здание HSBC и Верховный суд, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.16012,
+        22.28177
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-08: Здание HSBC и купол Апелляционного суда последней инстанции."
+    },
+    {
+      "id": "hk-lee-tung",
+      "name": "Ли Тунг-авеню, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.17237,
+        22.27586
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-08: Красные фонари над пешеходной улицей."
+    },
+    {
+      "id": "hk-causeway-bay",
+      "name": "Козуэй-Бей, Гонконг",
+      "country": "Китай · Гонконг",
+      "iso": "344",
+      "region": "Азия",
+      "coords": [
+        114.18428,
+        22.28039
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "2023-09-08: Перекрёсток у SOGO и вечерняя поездка на двухэтажном трамвае."
+    },
+    {
       "id": "st-matthias-richmond",
       "name": "Церковь Сент-Маттиас, Ричмонд, Лондон",
       "country": "Великобритания",
@@ -21193,21 +21973,24 @@
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
       "note": "Тяньаньмэнь и Цяньмэнь; оригинал с воротами датирован 28 августа.",
-      "from": "2023-08-28"
+      "from": "2023-08-28",
+      "order": "12:04"
     },
     {
       "place": "hongkong",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
       "note": "Личная серия на набережной гавани Виктория, Bank of China Tower и трамвайные улицы.",
-      "from": "2023-08-29"
+      "from": "2023-08-29",
+      "order": "12:24"
     },
     {
       "place": "tokyo",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
       "note": "Ночные ворота Каминаримон и Сэнсодзи после рейса HKG–NRT. Оригинал датирован 30 августа.",
-      "from": "2023-08-30"
+      "from": "2023-08-30",
+      "order": "21:40"
     },
     {
       "place": "taipei",
@@ -21303,7 +22086,8 @@
       "from": "2023-09-05",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "Вечерняя личная городская серия после прилёта из Японии; до поездки в Макао."
+      "note": "Вечерняя личная городская серия после прилёта из Японии; до поездки в Макао.",
+      "order": "18:50"
     },
     {
       "place": "macau",
@@ -21313,14 +22097,16 @@
       "note": "Оригинал руин Святого Павла и личный кадр на Macau Tower датированы 6 сентября 2023. Пост о Макао опубликован позднее; его дата не заменяет дату поездки.",
       "postIds": [
         185
-      ]
+      ],
+      "order": "12:15"
     },
     {
       "place": "hongkong",
       "from": "2023-09-07",
       "precision": "day",
       "source": "Фото без геометки: оригинал и день проверены в приложении Фото",
-      "note": "Личный кадр в Monster Building после Макао, затем городские парки и пик Виктория."
+      "note": "Личный кадр в Monster Building после Макао, затем городские парки и пик Виктория.",
+      "order": "11:50"
     },
     {
       "place": "stephansdom",
@@ -33064,6 +33850,647 @@
       "order": "12:11"
     },
     {
+      "place": "mao-mausoleum",
+      "from": "2023-08-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота Тяньаньмэнь со стороны площади и скульптурная группа у мавзолея.",
+      "order": "12:54"
+    },
+    {
+      "place": "hk-tst-promenade",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Гавань Виктория и небоскрёбы острова Гонконг с набережной днём, в сумерках и вечером.",
+      "order": "13:30"
+    },
+    {
+      "place": "hk-city-hall",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Табличка Edinburgh Place и башни Адмиралтейства.",
+      "order": "14:22"
+    },
+    {
+      "place": "hk-bank-of-china",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня вблизи с соседних улиц.",
+      "order": "14:28"
+    },
+    {
+      "place": "hk-tai-kwun",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бывший полицейский участок; на ограде афиша выставки Patricia Piccinini.",
+      "order": "14:53"
+    },
+    {
+      "place": "hk-sun-yat-sen-museum",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Парадная деревянная лестница особняка Ком Тонг Холл на Касл-роуд.",
+      "order": "15:12"
+    },
+    {
+      "place": "hk-central-market",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывески «Street Food Central» и «Heart of Hong Kong» в обновлённом здании рынка.",
+      "order": "16:22"
+    },
+    {
+      "place": "hk-kowloon-park",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фламинго в пруду и парковые дорожки.",
+      "order": "18:04"
+    },
+    {
+      "place": "hk-canton-road",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерняя улица с витринами.",
+      "order": "18:59"
+    },
+    {
+      "place": "hk-star-ferry",
+      "from": "2023-08-29",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночные пирсы Сентрала с парома через гавань.",
+      "order": "20:53"
+    },
+    {
+      "place": "asahi-flamme",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Золотая скульптура на крыше у реки Сумида.",
+      "order": "09:15"
+    },
+    {
+      "place": "shimbashi-shiodome",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Святилище Хибия с красными ториями, эстакада и небоскрёбы Сиодомэ.",
+      "order": "14:09"
+    },
+    {
+      "place": "osaka-shinsaibashi",
+      "from": "2023-09-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кафе Pokémon в универмаге Daimaru и станция метро.",
+      "order": "13:23"
+    },
+    {
+      "place": "fushimi-inari",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Главные ворота, статуи лис и коридоры красных торий.",
+      "order": "10:24"
+    },
+    {
+      "place": "kiyomizudera",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Западные ворота, трёхъярусная пагода, каменные статуи и пруд.",
+      "order": "12:30"
+    },
+    {
+      "place": "yasaka-shrine",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Западные ворота на лестнице.",
+      "order": "14:31"
+    },
+    {
+      "place": "kamo-river",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Берег и низкая плотина у переправы Эбисугава.",
+      "order": "16:19"
+    },
+    {
+      "place": "muko",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Городок к юго-западу от Киото; приехал на поезде Hankyu.",
+      "order": "17:50"
+    },
+    {
+      "place": "take-no-michi",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дорога между бамбуковыми рощами с плетёными изгородями; место определено по кадрам и маршруту поезда.",
+      "order": "18:15"
+    },
+    {
+      "place": "kobe",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Люки с животными зоопарка и городские улицы.",
+      "order": "11:17"
+    },
+    {
+      "place": "kobe-oji-zoo",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Входные ворота, коала, белая сова, капибара, кенгуру, пингвины и бегемот.",
+      "order": "11:25"
+    },
+    {
+      "place": "kobe-kitano",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дом Моэги, табличка о дружбе с Монмартром и лестница к святилищу.",
+      "order": "14:27"
+    },
+    {
+      "place": "kobe-jain-temple",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Белый мраморный вход с резными арками.",
+      "order": "14:51"
+    },
+    {
+      "place": "kobe-mosque",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад с двумя минаретами.",
+      "order": "15:02"
+    },
+    {
+      "place": "kobe-nankinmachi",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Площадь с беседкой, фонари и уличная еда.",
+      "order": "15:48"
+    },
+    {
+      "place": "nara-national-museum",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старое здание снаружи на закате, рядом олени.",
+      "order": "18:24"
+    },
+    {
+      "place": "osaka-tempozan",
+      "from": "2023-09-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колесо обозрения, жираф из Lego и комнатный зоопарк «Тэмподзан Анипа».",
+      "order": "15:47"
+    },
+    {
+      "place": "osaka-tempozan-park",
+      "from": "2023-09-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мозаика со старым видом холма, памятный камень и мост над гаванью.",
+      "order": "17:01"
+    },
+    {
+      "place": "osaka-umeda",
+      "from": "2023-09-05",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Перекрёсток у торгового центра LINKS UMEDA.",
+      "order": "10:55"
+    },
+    {
+      "place": "macau-tap-seac",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красно-жёлтые колониальные дома на площади.",
+      "order": "12:26"
+    },
+    {
+      "place": "macau-st-michael",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мятная неоготическая часовня.",
+      "order": "12:29"
+    },
+    {
+      "place": "macau-st-paul",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Фасад на вершине лестницы и вид на город.",
+      "order": "12:41"
+    },
+    {
+      "place": "macau-senado",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Волнистая мостовая, Санта-Каза; вечером ещё раз.",
+      "order": "12:46"
+    },
+    {
+      "place": "macau-st-dominic",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Жёлтый фасад.",
+      "order": "12:48"
+    },
+    {
+      "place": "macau-felicidade",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Улица двухэтажных домов с зелёными ставнями.",
+      "order": "12:56"
+    },
+    {
+      "place": "macau-st-augustine",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Мостовая, зелёные ставни и колониальные фасады.",
+      "order": "13:01"
+    },
+    {
+      "place": "macau-dom-pedro",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Зрительный зал изнутри.",
+      "order": "13:05"
+    },
+    {
+      "place": "macau-tower",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Прогулка Skywalk по внешнему краю смотровой площадки.",
+      "order": "13:44"
+    },
+    {
+      "place": "macau-panda-pavilion",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большая панда в вольере.",
+      "order": "15:58"
+    },
+    {
+      "place": "macau-parisian",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Копия Эйфелевой башни на Котае.",
+      "order": "17:06"
+    },
+    {
+      "place": "macau-londoner",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Копия Биг-Бена на Котае.",
+      "order": "17:18"
+    },
+    {
+      "place": "macau-venetian",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Колокольня, крытые каналы с гондолами и расписные потолки.",
+      "order": "17:26"
+    },
+    {
+      "place": "macau-grand-lisboa",
+      "from": "2023-09-06",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня-лотос казино днём и с вечерней подсветкой.",
+      "order": "18:06"
+    },
+    {
+      "place": "hk-monster-building",
+      "from": "2023-09-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Дворы-колодцы жилого комплекса в Куорри-Бей.",
+      "order": "11:57"
+    },
+    {
+      "place": "hk-park",
+      "from": "2023-09-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Водопад, пруд с черепахами и башни Липпо вокруг.",
+      "order": "12:52"
+    },
+    {
+      "place": "hk-victoria-peak",
+      "from": "2023-09-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вид на город и море в облаках, затем торговый центр Peak Galleria.",
+      "order": "14:08"
+    },
+    {
+      "place": "hk-peak-garden",
+      "from": "2023-09-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старая сторожка с голубыми окнами и регулярный сад с беседкой.",
+      "order": "14:36"
+    },
+    {
+      "place": "hk-zoo-botanical",
+      "from": "2023-09-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кошачий лемур на скалах.",
+      "order": "17:03"
+    },
+    {
+      "place": "hk-st-joseph",
+      "from": "2023-09-07",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Голубая церковь на Гарден-роуд, снаружи.",
+      "order": "17:19"
+    },
+    {
+      "place": "hk-statue-square",
+      "from": "2023-09-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Здание HSBC и купол Апелляционного суда последней инстанции.",
+      "order": "16:57"
+    },
+    {
+      "place": "hk-lee-tung",
+      "from": "2023-09-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Красные фонари над пешеходной улицей.",
+      "order": "17:26"
+    },
+    {
+      "place": "hk-causeway-bay",
+      "from": "2023-09-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Перекрёсток у SOGO и вечерняя поездка на двухэтажном трамвае.",
+      "order": "18:03"
+    },
+    {
+      "place": "zhengyangmen-tower",
+      "from": "2023-08-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня над деревьями к югу от площади.",
+      "order": "12:50"
+    },
+    {
+      "place": "qianmen-street",
+      "from": "2023-08-28",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пешеходная улица с воротами-пайлоу и трамвайными путями.",
+      "order": "14:26"
+    },
+    {
+      "place": "sensoji",
+      "from": "2023-08-30",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ворота Каминаримон, пагода и зал ночью.",
+      "order": "21:42"
+    },
+    {
+      "place": "imperial-east-gardens",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Бамбук, пруд с карпами и башня Фудзими-ягура.",
+      "order": "10:34"
+    },
+    {
+      "place": "ginza",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Центральная улица днём.",
+      "order": "12:51"
+    },
+    {
+      "place": "zojoji",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Крыша храма на фоне Токийской башни.",
+      "order": "14:40"
+    },
+    {
+      "place": "tokyo-tower",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Смотровая площадка и спуск пешком по наружной лестнице.",
+      "order": "14:53"
+    },
+    {
+      "place": "shibuya-crossing",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Перекрёсток и памятник Хатико.",
+      "order": "16:54"
+    },
+    {
+      "place": "sensoji",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Торговая улица Накамисэ и кварталы Асакусы.",
+      "order": "17:46"
+    },
+    {
+      "place": "akihabara",
+      "from": "2023-08-31",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вечерние вывески у железнодорожного моста.",
+      "order": "19:24"
+    },
+    {
+      "place": "osaka",
+      "from": "2023-09-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Приезд из Токио на синкансэне; по дороге видна Фудзи.",
+      "order": "14:15"
+    },
+    {
+      "place": "osaka-castle",
+      "from": "2023-09-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Рвы, башня над воротами и главная башня.",
+      "order": "15:02"
+    },
+    {
+      "place": "osaka-hokoku",
+      "from": "2023-09-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Каменные тории у святилища.",
+      "order": "15:12"
+    },
+    {
+      "place": "dotonbori-glico",
+      "from": "2023-09-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Канал, вывески и уличная еда Дотонбори.",
+      "order": "18:06"
+    },
+    {
+      "place": "midosuji",
+      "from": "2023-09-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Витрины бульвара вечером.",
+      "order": "19:07"
+    },
+    {
+      "place": "tsutenkaku",
+      "from": "2023-09-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Башня и улицы Синсэкая ночью.",
+      "order": "20:57"
+    },
+    {
+      "place": "denden-town",
+      "from": "2023-09-01",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Кафе и игровые залы по дороге из Синсэкая.",
+      "order": "21:36"
+    },
+    {
+      "place": "kyoto",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поездка на день из Осаки.",
+      "order": "10:17"
+    },
+    {
+      "place": "ninenzaka",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Старые торговые улицы на склоне.",
+      "order": "13:08"
+    },
+    {
+      "place": "yasaka-pagoda",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Пагода над улицей.",
+      "order": "13:15"
+    },
+    {
+      "place": "heian-jingu",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Большие тории, павильоны и сад с прудом и каменными ступенями по воде.",
+      "order": "15:11"
+    },
+    {
+      "place": "osaka",
+      "from": "2023-09-02",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Возвращение вечером, ужин.",
+      "order": "20:16"
+    },
+    {
+      "place": "nara-park",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Олени на лужайках парка.",
+      "order": "17:58"
+    },
+    {
+      "place": "dotonbori-glico",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночные вывески над каналом.",
+      "order": "20:56"
+    },
+    {
+      "place": "dotonbori-glico",
+      "from": "2023-09-04",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Вывеска Glico днём.",
+      "order": "14:21"
+    },
+    {
+      "place": "nara",
+      "from": "2023-09-03",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Поездка на поезде из Кобе.",
+      "order": "17:41"
+    },
+    {
+      "place": "hongkong",
+      "from": "2023-09-08",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Город после рекордного ливня 7–8 сентября.",
+      "order": "11:58"
+    },
+    {
+      "place": "beijing",
+      "from": "2023-09-09",
+      "source": "Узнано на фото",
+      "precision": "day",
+      "note": "Ночь между рейсами из Гонконга и в Петербург.",
+      "order": "20:53",
+      "to": "2023-09-10"
+    },
+    {
       "place": "st-matthias-richmond",
       "from": "2023-12-31",
       "source": "Фото, место подтвердил владелец",
@@ -34367,6 +35794,86 @@
       "precision": "day",
       "mode": "Наземный переезд",
       "note": "Порядок и день видны по фото. Точная дорога не установлена."
+    },
+    {
+      "id": "jp23-1",
+      "from": "tokyo",
+      "to": "osaka",
+      "date": "2023-09-01",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд синкансэн",
+      "note": "Снимки Фудзи из окна вагона и поезд на платформе в день приезда. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp23-2",
+      "from": "osaka",
+      "to": "kyoto",
+      "date": "2023-09-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Утром Осака, с 10:17 станция Фусими-Инари в Киото. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp23-3",
+      "from": "kyoto",
+      "to": "muko",
+      "date": "2023-09-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Линия Hankyu Kyoto из центра Киото, кадры из вагона. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp23-4",
+      "from": "muko",
+      "to": "osaka",
+      "date": "2023-09-02",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Обратно в Осаку по линии Hankyu Kyoto, вечером ужин в Осаке. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp23-5",
+      "from": "osaka",
+      "to": "kobe",
+      "date": "2023-09-03",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Утром поезд из Осаки, с 11:17 кадры в Кобе. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp23-6",
+      "from": "kobe",
+      "to": "nara",
+      "date": "2023-09-03",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "После чайнатауна в Кобе поезд через Осаку в Нару, олени с 17:58. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp23-7",
+      "from": "nara",
+      "to": "osaka",
+      "date": "2023-09-03",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Поезд",
+      "note": "Вечерний поезд из Нары, с 19:44 кадры в Осаке. Линия схематична, точная дорога не восстановлена."
+    },
+    {
+      "id": "jp23-8",
+      "from": "osaka",
+      "to": "airport:KIX",
+      "date": "2023-09-05",
+      "source": "photo",
+      "precision": "day",
+      "mode": "Наземный переезд",
+      "note": "Утром Умэда, затем мост к аэропорту Кансай перед рейсом в Гонконг. Линия схематична, точная дорога не восстановлена."
     }
   ],
   "trips": [
@@ -35225,12 +36732,87 @@
     },
     {
       "id": "archive-china-hk23",
-      "name": "Пекин, Гонконг и Токио",
-      "to": "2023-08-30",
+      "name": "Пекин, Гонконг, Япония и Макао",
+      "to": "2023-09-10",
       "places": [
         "beijing",
         "hongkong",
-        "tokyo"
+        "tokyo",
+        "osaka",
+        "kyoto",
+        "nara",
+        "macau",
+        "zhengyangmen-tower",
+        "qianmen-street",
+        "sensoji",
+        "imperial-east-gardens",
+        "ginza",
+        "zojoji",
+        "tokyo-tower",
+        "shibuya-crossing",
+        "akihabara",
+        "osaka-castle",
+        "osaka-hokoku",
+        "dotonbori-glico",
+        "midosuji",
+        "tsutenkaku",
+        "denden-town",
+        "ninenzaka",
+        "yasaka-pagoda",
+        "heian-jingu",
+        "nara-park",
+        "mao-mausoleum",
+        "hk-tst-promenade",
+        "hk-city-hall",
+        "hk-bank-of-china",
+        "hk-tai-kwun",
+        "hk-sun-yat-sen-museum",
+        "hk-central-market",
+        "hk-kowloon-park",
+        "hk-canton-road",
+        "hk-star-ferry",
+        "asahi-flamme",
+        "shimbashi-shiodome",
+        "osaka-shinsaibashi",
+        "fushimi-inari",
+        "kiyomizudera",
+        "yasaka-shrine",
+        "kamo-river",
+        "muko",
+        "take-no-michi",
+        "kobe",
+        "kobe-oji-zoo",
+        "kobe-kitano",
+        "kobe-jain-temple",
+        "kobe-mosque",
+        "kobe-nankinmachi",
+        "nara-national-museum",
+        "osaka-tempozan",
+        "osaka-tempozan-park",
+        "osaka-umeda",
+        "macau-tap-seac",
+        "macau-st-michael",
+        "macau-st-paul",
+        "macau-senado",
+        "macau-st-dominic",
+        "macau-felicidade",
+        "macau-st-augustine",
+        "macau-dom-pedro",
+        "macau-tower",
+        "macau-panda-pavilion",
+        "macau-parisian",
+        "macau-londoner",
+        "macau-venetian",
+        "macau-grand-lisboa",
+        "hk-monster-building",
+        "hk-park",
+        "hk-victoria-peak",
+        "hk-peak-garden",
+        "hk-zoo-botanical",
+        "hk-st-joseph",
+        "hk-statue-square",
+        "hk-lee-tung",
+        "hk-causeway-bay"
       ],
       "from": "2023-08-28"
     },
@@ -35326,16 +36908,6 @@
         "dumbo",
         "chrysler-building",
         "rockefeller-center"
-      ]
-    },
-    {
-      "id": "archive-hk-macau23",
-      "name": "Гонконг и Макао",
-      "from": "2023-09-05",
-      "to": "2023-09-10",
-      "places": [
-        "hongkong",
-        "macau"
       ]
     },
     {
