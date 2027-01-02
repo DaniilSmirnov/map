@@ -21228,6 +21228,36 @@
       "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
       "evidence": "visual",
       "detail": "10 апреля 2022: замок и башня Святого Олафа в сумерках."
+    },
+    {
+      "id": "devichi-slezy-almaty",
+      "name": "Водопад «Девичьи слёзы», Проходное ущелье",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        76.90776,
+        43.08226
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "24 августа 2022. Водопад у тропы в ущелье Алма-Арасан, подтверждён владельцем."
+    },
+    {
+      "id": "charyn-river-bridge",
+      "name": "Мост через Чарын на Кегенской трассе",
+      "country": "Казахстан",
+      "iso": "398",
+      "region": "Азия",
+      "coords": [
+        78.97188,
+        43.26735
+      ],
+      "coordinateSource": "OpenStreetMap",
+      "coordinateScope": "Публичная координата объекта или района, не GPS камеры",
+      "evidence": "visual",
+      "detail": "25 августа 2022. Остановка у реки по дороге к каньону, подтверждена владельцем."
     }
   ],
   "visits": [
@@ -36755,6 +36785,22 @@
       "precision": "day",
       "note": "Замок в сумерках.",
       "order": "20:01"
+    },
+    {
+      "place": "devichi-slezy-almaty",
+      "from": "2022-08-24",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Прогулка вдоль бурной реки к водопаду до поездки на Медеу.",
+      "order": "11:26"
+    },
+    {
+      "place": "charyn-river-bridge",
+      "from": "2022-08-25",
+      "source": "Узнано на фото, подтверждено владельцем",
+      "precision": "day",
+      "note": "Остановка у реки среди скал перед каньоном.",
+      "order": "08:34"
     }
   ],
   "legs": [
@@ -36970,17 +37016,6 @@
       "precision": "day",
       "note": "Горная серия Шымбулака предшествует кадру Медеу с канатной дороги 24 августа. Линия соединяет обобщённые маркеры.",
       "from": "shymbulak"
-    },
-    {
-      "id": "kz-photo-22-2",
-      "to": "charyn",
-      "date": "2022-08-24",
-      "source": "photo",
-      "mode": "Способ переезда не установлен",
-      "precision": "day",
-      "note": "Последовательность подтверждённых фотографиями остановок. Линия схематична; промежуточные остановки и точная дорога неизвестны.",
-      "from": "medeu",
-      "endDate": "2022-08-25"
     },
     {
       "id": "andorra-1",
@@ -38306,10 +38341,12 @@
       "places": [
         "almaty",
         "kbtu-almaty",
+        "devichi-slezy-almaty",
         "medeu",
         "shymbulak",
         "talgar-pass",
         "hotel-kazakhstan",
+        "charyn-river-bridge",
         "charyn",
         "green-bazaar-almaty",
         "kok-tobe",
